@@ -144,7 +144,10 @@ data class MailRevue(val titre: String, val critere: MailCriteria, val mails: Li
 /** Un mail de la corbeille, pour le remettre dans la boite. */
 data class TrashedMail(val uid: Long, val from: String, val subject: String, val date: Long)
 
-class MailException(msg: String) : Exception(msg)
+open class MailException(msg: String) : Exception(msg)
+
+/** Le serveur refuse l'adresse ou le mot de passe (souvent : mot de passe d'application manquant ou revoque). */
+class MotDePasseRefuse(msg: String) : MailException(msg)
 
 /** Parcourt un mail et appelle [onFile] pour chaque piece jointe (partie avec un nom de fichier). */
 fun attachments(mp: Multipart, onFile: (Part) -> Unit) {
@@ -244,7 +247,7 @@ class MailCleaner(private val ctx: Context) {
         try {
             st.connect(host, 993, email, pass)
         } catch (e: AuthenticationFailedException) {
-            throw MailException(Tr.t("Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel."))
+            throw MotDePasseRefuse(Tr.t("Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel."))
         } catch (e: Exception) {
             var root: Throwable = e
             while (root.cause != null && root.cause !== root) root = root.cause!!

@@ -922,55 +922,57 @@
 944	🔍 Ekli e-postaları ara
 945	🔍 Başla
 946	🔎 Diski kontrol et (her fotoğrafı yeniden okur)
-947	🔒 Şifren telefonunda şifreli kalır. Yalnızca e-posta sağlayıcının sunucusuna gönderilir.
-948	🔓 İzin ver
-949	🔓 Dosyalara erişime izin ver
-950	🔓 Daha fazlası için bir izin
-951	🔓 Bir izin, yalnızca bir kez
-952	🔓 Yalnızca bir kez: Clean Smart'ın Download klasörünü görmesi için «Tüm dosyalara erişim»e izin ver. Yalnızca %1 dosyalarını okur.
-953	🔔 %1 e-postası
-954	🔔 Sana yazdığında haber verilecek
-955	🕰️ Eski e-postalar
-956	🕰️ Eski e-postalar (önemliler korunur)
-957	🗑️ Çöp kutusu boşaltıldı: %1 kalıcı olarak kazanıldı
-958	🗑️ Kaldır
-959	🗑️ Dosya telefondan silindi: sonraki için yer açıldı
-960	🗑️ «Her zaman at» gönderenlerim
-961	🗑️ %1 çöp kutusuna at
-962	🗑️ Silmek için %1 aç
-963	🗑️ E-postaları her gece çöp kutusuna gidecek
-964	🗑️ Bu ZIP'i telefondan sil (önerilen)
-965	🗑️ Her zaman at: %1   🛡️ Her zaman tut: %2   🔔 Bana haber ver: %3
-966	🗜️ Sıkıştır (%1)
-967	😴 3 aydır açılmadı
-968	🚫 Abonelikten çık
-970	🛟 Hiçbir şey kaybolmadı
-971	🛡️ %1 (favori yapıldı)
-972	🛡️ %1 e-postanın «Korunanlar» klasörüne konuldu
-973	🛡️ Önemli gönderen (banka, resmi kurum, sağlık…): e-postaları asla atılmaz.
-974	🛡️ Silme düğmesi, kopya tamamlandığında ve 1 ile 2 numaralı kutular işaretlendiğinde görünür.
-975	🛡️ Bankandan, resmi kurumlardan veya sağlıktan gelen e-postalar asla çöp kutusuna gitmez.
-976	🛡️ Kopya kontrol edilmeden %1 asla boşaltılmaz: önce ilk kutuyu işaretle.
-977	🛡️ Koru (%1)
-978	🛡️ Önemli e-postalarımı yerleştir
-979	🛡️ E-postaları asla atılmayacak
-980	🤖 Fotoğraflarının otomatik kopyası
-981	🤖 Otomatik modu başlat
-982	🤖 Tamamen otomatik (en kolayı)
-983	🧊 Önbelleğini temizle
-984	🧬 %1 kopya ve 🎞️ %2 seri çekim fotoğrafı ayrıldı\n
-985	🧬 kopyalar   🎞️ başarısız seri çekimler\n📱 ekran görüntüleri   🎬 büyük videolar\n💬 WhatsApp medyası   👥 kopya kişiler\n✉️ bültenler ve büyük e-postalar
-986	🧭 Temizlik
-987	🧭 E-posta temizliği
-988	🧭 Rehberli temizlik
-989	🧹 Gereksiz dosyalar
-990	🧹 %1 e-postalarını at
-991	🧹 Güvenli temizlik
-992	🧹 E-postalar bu gece ayıklandı
-993	🧹 %1 çöp kutusuna at
-994	🧹 Güvenli temizlik
-995	🧹 Güvenli temizlik: bültenler, bildirimler, kopyalar
-996	🧹 Bunların hepsini temizle
-997	🧹 Temizle · %1
-998	🧹 Temizle · %1 · %2
-999	🧹 Telefon
+947	🔑 Şifreyi değiştir
+948	🔑 E-posta hizmetin kayıtlı şifreyi reddediyor
+949	🔒 Şifren telefonunda şifreli kalır. Yalnızca e-posta sağlayıcının sunucusuna gönderilir.
+950	🔓 İzin ver
+951	🔓 Dosyalara erişime izin ver
+952	🔓 Daha fazlası için bir izin
+953	🔓 Bir izin, yalnızca bir kez
+954	🔓 Yalnızca bir kez: Clean Smart'ın Download klasörünü görmesi için «Tüm dosyalara erişim»e izin ver. Yalnızca %1 dosyalarını okur.
+955	🔔 %1 e-postası
+956	🔔 Sana yazdığında haber verilecek
+957	🕰️ Eski e-postalar
+958	🕰️ Eski e-postalar (önemliler korunur)
+959	🗑️ Çöp kutusu boşaltıldı: %1 kalıcı olarak kazanıldı
+960	🗑️ Kaldır
+961	🗑️ Dosya telefondan silindi: sonraki için yer açıldı
+962	🗑️ «Her zaman at» gönderenlerim
+963	🗑️ %1 çöp kutusuna at
+964	🗑️ Silmek için %1 aç
+965	🗑️ E-postaları her gece çöp kutusuna gidecek
+966	🗑️ Bu ZIP'i telefondan sil (önerilen)
+967	🗑️ Her zaman at: %1   🛡️ Her zaman tut: %2   🔔 Bana haber ver: %3
+968	🗜️ Sıkıştır (%1)
+969	😴 3 aydır açılmadı
+970	🚫 Abonelikten çık
+972	🛟 Hiçbir şey kaybolmadı
+973	🛡️ %1 (favori yapıldı)
+974	🛡️ %1 e-postanın «Korunanlar» klasörüne konuldu
+975	🛡️ Önemli gönderen (banka, resmi kurum, sağlık…): e-postaları asla atılmaz.
+976	🛡️ Silme düğmesi, kopya tamamlandığında ve 1 ile 2 numaralı kutular işaretlendiğinde görünür.
+977	🛡️ Bankandan, resmi kurumlardan veya sağlıktan gelen e-postalar asla çöp kutusuna gitmez.
+978	🛡️ Kopya kontrol edilmeden %1 asla boşaltılmaz: önce ilk kutuyu işaretle.
+979	🛡️ Koru (%1)
+980	🛡️ Önemli e-postalarımı yerleştir
+981	🛡️ E-postaları asla atılmayacak
+982	🤖 Fotoğraflarının otomatik kopyası
+983	🤖 Otomatik modu başlat
+984	🤖 Tamamen otomatik (en kolayı)
+985	🧊 Önbelleğini temizle
+986	🧬 %1 kopya ve 🎞️ %2 seri çekim fotoğrafı ayrıldı\n
+987	🧬 kopyalar   🎞️ başarısız seri çekimler\n📱 ekran görüntüleri   🎬 büyük videolar\n💬 WhatsApp medyası   👥 kopya kişiler\n✉️ bültenler ve büyük e-postalar
+988	🧭 Temizlik
+989	🧭 E-posta temizliği
+990	🧭 Rehberli temizlik
+991	🧹 Gereksiz dosyalar
+992	🧹 %1 e-postalarını at
+993	🧹 Güvenli temizlik
+994	🧹 E-postalar bu gece ayıklandı
+995	🧹 %1 çöp kutusuna at
+996	🧹 Güvenli temizlik
+997	🧹 Güvenli temizlik: bültenler, bildirimler, kopyalar
+998	🧹 Bunların hepsini temizle
+999	🧹 Temizle · %1
+1000	🧹 Temizle · %1 · %2
+1001	🧹 Telefon

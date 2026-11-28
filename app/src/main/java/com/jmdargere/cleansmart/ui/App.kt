@@ -996,6 +996,20 @@ private fun Mails(vm: AppViewModel, ask: (Confirm) -> Unit, openSave: () -> Unit
                     Tr.t("4 étapes"), Tr.t("CONSEILLÉ"), Vert, Modifier.fillMaxWidth().padding(vertical = 6.dp), onClick = openGuide)
                 BoxCard {
                     InfoRow("✉️", a.email, a.host)
+                    if (vm.mailRefuse) {
+                        val pv = runCatching { Provider.valueOf(a.provider) }.getOrDefault(Provider.GMAIL)
+                        Gap(6)
+                        Column(Modifier.fillMaxWidth().background(Rouge.copy(alpha = 0.10f), RoundedCornerShape(14.dp)).padding(12.dp)) {
+                            Text(Tr.t("🔑 Ta messagerie refuse le mot de passe enregistré"), fontWeight = FontWeight.ExtraBold, color = Rouge, fontSize = 15.sp)
+                            Text(pv.help, color = Gris, fontSize = 13.sp, lineHeight = 18.sp)
+                            Provider.APP_PASSWORD_URL[pv]?.let { url ->
+                                TextButton(onClick = { runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url))) } }) {
+                                    Text(Tr.t("Ouvrir la page du mot de passe d'application"), color = Violet2)
+                                }
+                            }
+                            BigButton(Tr.t("🔑 Changer le mot de passe"), color = Rouge) { edit = true }
+                        }
+                    }
                     Gap()
                     BigButton(if (vm.mailResult == null) Tr.t("🔍 Analyser ma boîte mail") else Tr.t("🔄 Analyser à nouveau")) { vm.analyseMail() }
                     Text(Tr.t("Analyse des 3 000 mails les plus récents de la boîte de réception."), color = Gris, fontSize = 12.sp,

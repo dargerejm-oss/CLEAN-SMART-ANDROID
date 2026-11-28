@@ -922,55 +922,57 @@
 944	🔍 Tìm email có tệp đính kèm
 945	🔍 Bắt đầu
 946	🔎 Kiểm tra ổ đĩa (đọc lại từng ảnh)
-947	🔒 Mật khẩu của bạn được mã hóa trên điện thoại. Nó chỉ được gửi tới máy chủ email của bạn.
-948	🔓 Cho phép
-949	🔓 Cho phép truy cập tệp
-950	🔓 Một quyền để biết thêm
-951	🔓 Một quyền, chỉ một lần
-952	🔓 Chỉ một lần: cho phép «Truy cập tất cả tệp» để Clean Smart thấy thư mục Download. Ứng dụng chỉ đọc tệp của %1.
-953	🔔 Email từ %1
-954	🔔 Bạn sẽ được báo khi người này gửi email
-955	🕰️ Email cũ
-956	🕰️ Email cũ (giữ email quan trọng)
-957	🗑️ Đã dọn thùng rác: lấy lại vĩnh viễn %1
-958	🗑️ Gỡ cài đặt
-959	🗑️ Đã xóa tệp khỏi điện thoại: có chỗ cho tệp tiếp theo
-960	🗑️ Người gửi «luôn bỏ» của tôi
-961	🗑️ Bỏ %1 vào thùng rác
-962	🗑️ Mở %1 để xóa
-963	🗑️ Email của người này sẽ vào thùng rác mỗi đêm
-964	🗑️ Xóa ZIP này khỏi điện thoại (nên làm)
-965	🗑️ Luôn bỏ: %1   🛡️ Luôn giữ: %2   🔔 Báo cho tôi: %3
-966	🗜️ Nén (%1)
-967	😴 Chưa mở 3 tháng
-968	🚫 Hủy đăng ký
-970	🛟 Không mất gì cả
-971	🛡️ %1 (đã đặt làm yêu thích)
-972	🛡️ Đã xếp %1 vào thư mục «Được bảo vệ» trong hộp thư
-973	🛡️ Người gửi quan trọng (ngân hàng, cơ quan nhà nước, y tế…): email của họ không bao giờ bị bỏ.
-974	🛡️ Nút xóa xuất hiện khi bản sao đầy đủ và ô 1, ô 2 đã được chọn.
-975	🛡️ Email từ ngân hàng, cơ quan nhà nước hay y tế không bao giờ vào thùng rác.
-976	🛡️ Không bao giờ giải phóng %1 trước khi kiểm tra bản sao: hãy chọn ô đầu tiên trước.
-977	🛡️ Bảo vệ (%1)
-978	🛡️ Xếp gọn email quan trọng của tôi
-979	🛡️ Email của người này sẽ không bao giờ bị bỏ
-980	🤖 Tự động sao chép ảnh của bạn
-981	🤖 Bắt đầu chế độ tự động
-982	🤖 Hoàn toàn tự động (dễ nhất)
-983	🧊 Xóa bộ nhớ đệm
-984	🧬 Đã loại %1 ảnh trùng và 🎞️ %2 ảnh liên tiếp\n
-985	🧬 ảnh trùng   🎞️ ảnh chụp liên tiếp hỏng\n📱 ảnh chụp màn hình   🎬 video lớn\n💬 tệp WhatsApp   👥 danh bạ trùng\n✉️ bản tin và email lớn
-986	🧭 Dọn dẹp
-987	🧭 Dọn email
-988	🧭 Dọn dẹp có hướng dẫn
-989	🧹 Tệp vô ích
-990	🧹 Bỏ email của %1
-991	🧹 Dọn dẹp an toàn
-992	🧹 Đã sắp xếp email đêm nay
-993	🧹 Bỏ %1 vào thùng rác
-994	🧹 Dọn dẹp an toàn
-995	🧹 Dọn dẹp an toàn: bản tin, thông báo, ảnh trùng
-996	🧹 Dọn tất cả
-997	🧹 Dọn · %1
-998	🧹 Dọn · %1 · %2
-999	🧹 Điện thoại
+947	🔑 Đổi mật khẩu
+948	🔑 Dịch vụ thư từ chối mật khẩu đã lưu
+949	🔒 Mật khẩu của bạn được mã hóa trên điện thoại. Nó chỉ được gửi tới máy chủ email của bạn.
+950	🔓 Cho phép
+951	🔓 Cho phép truy cập tệp
+952	🔓 Một quyền để biết thêm
+953	🔓 Một quyền, chỉ một lần
+954	🔓 Chỉ một lần: cho phép «Truy cập tất cả tệp» để Clean Smart thấy thư mục Download. Ứng dụng chỉ đọc tệp của %1.
+955	🔔 Email từ %1
+956	🔔 Bạn sẽ được báo khi người này gửi email
+957	🕰️ Email cũ
+958	🕰️ Email cũ (giữ email quan trọng)
+959	🗑️ Đã dọn thùng rác: lấy lại vĩnh viễn %1
+960	🗑️ Gỡ cài đặt
+961	🗑️ Đã xóa tệp khỏi điện thoại: có chỗ cho tệp tiếp theo
+962	🗑️ Người gửi «luôn bỏ» của tôi
+963	🗑️ Bỏ %1 vào thùng rác
+964	🗑️ Mở %1 để xóa
+965	🗑️ Email của người này sẽ vào thùng rác mỗi đêm
+966	🗑️ Xóa ZIP này khỏi điện thoại (nên làm)
+967	🗑️ Luôn bỏ: %1   🛡️ Luôn giữ: %2   🔔 Báo cho tôi: %3
+968	🗜️ Nén (%1)
+969	😴 Chưa mở 3 tháng
+970	🚫 Hủy đăng ký
+972	🛟 Không mất gì cả
+973	🛡️ %1 (đã đặt làm yêu thích)
+974	🛡️ Đã xếp %1 vào thư mục «Được bảo vệ» trong hộp thư
+975	🛡️ Người gửi quan trọng (ngân hàng, cơ quan nhà nước, y tế…): email của họ không bao giờ bị bỏ.
+976	🛡️ Nút xóa xuất hiện khi bản sao đầy đủ và ô 1, ô 2 đã được chọn.
+977	🛡️ Email từ ngân hàng, cơ quan nhà nước hay y tế không bao giờ vào thùng rác.
+978	🛡️ Không bao giờ giải phóng %1 trước khi kiểm tra bản sao: hãy chọn ô đầu tiên trước.
+979	🛡️ Bảo vệ (%1)
+980	🛡️ Xếp gọn email quan trọng của tôi
+981	🛡️ Email của người này sẽ không bao giờ bị bỏ
+982	🤖 Tự động sao chép ảnh của bạn
+983	🤖 Bắt đầu chế độ tự động
+984	🤖 Hoàn toàn tự động (dễ nhất)
+985	🧊 Xóa bộ nhớ đệm
+986	🧬 Đã loại %1 ảnh trùng và 🎞️ %2 ảnh liên tiếp\n
+987	🧬 ảnh trùng   🎞️ ảnh chụp liên tiếp hỏng\n📱 ảnh chụp màn hình   🎬 video lớn\n💬 tệp WhatsApp   👥 danh bạ trùng\n✉️ bản tin và email lớn
+988	🧭 Dọn dẹp
+989	🧭 Dọn email
+990	🧭 Dọn dẹp có hướng dẫn
+991	🧹 Tệp vô ích
+992	🧹 Bỏ email của %1
+993	🧹 Dọn dẹp an toàn
+994	🧹 Đã sắp xếp email đêm nay
+995	🧹 Bỏ %1 vào thùng rác
+996	🧹 Dọn dẹp an toàn
+997	🧹 Dọn dẹp an toàn: bản tin, thông báo, ảnh trùng
+998	🧹 Dọn tất cả
+999	🧹 Dọn · %1
+1000	🧹 Dọn · %1 · %2
+1001	🧹 Điện thoại

@@ -72,6 +72,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     var settings by mutableStateOf(Settings.load(app)); private set
     var storage by mutableStateOf(Storage()); private set
     var busy by mutableStateOf<Busy?>(null); private set
+    /** La messagerie a refuse le mot de passe enregistre : l'ecran Mails propose de le changer tout de suite. */
+    var mailRefuse by mutableStateOf(false)
     var message by mutableStateOf<String?>(null)
 
     var media by mutableStateOf<MediaResult?>(null); private set
@@ -175,7 +177,11 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             val start = System.currentTimeMillis()
             var ok = false
-            try { block(); ok = true } catch (e: Exception) { say(e.message ?: Tr.t("Erreur inattendue")) }
+            try { block(); ok = true }
+            catch (e: Exception) {
+                if (e is com.jmdargere.cleansmart.data.MotDePasseRefuse) mailRefuse = true
+                say(e.message ?: Tr.t("Erreur inattendue"))
+            }
             finally {
                 busy = null
                 refreshStorage()
@@ -472,6 +478,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         withContext(Dispatchers.IO) { mail.saveAndTest(p, host.ifBlank { p.host }, email, password) }
         mailAccount = withContext(Dispatchers.IO) { mail.account() }
         mailResult = null
+        mailRefuse = false
         say(Tr.t("✅ Boîte mail connectée"))
         onOk()
     }
@@ -485,6 +492,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun analyseMail() = run(Tr.t("Analyse de la boîte mail")) {
         if (demo) { demoAttente(Tr.t("Analyse de la boîte mail")); mailResult = com.jmdargere.cleansmart.data.Demo.mails(); return@run }
         mailResult = withContext(Dispatchers.IO) { mail.scan(3000, settings, progress(Tr.t("Analyse de la boîte mail"))) }
+        mailRefuse = false
     }
 
     fun trashNewsletters() = mailResult?.senders?.filter { it.newsletter }?.map { it.email }?.let {
@@ -901,7 +909,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                     pcMailsSurs = withContext(Dispatchers.IO) { mail.apercu(critereMailsSurs(r)) }
                     pcSpams = withContext(Dispatchers.IO) { runCatching { mail.apercu(MailCriteria.Spam).size }.getOrDefault(0) }
                 }
-            } catch (e: Exception) { pcMailErreur = true }
+            } catch (e: Exception) {
+                pcMailErreur = true
+                if (e is com.jmdargere.cleansmart.data.MotDePasseRefuse) mailRefuse = true
+            }
         }
     }
 

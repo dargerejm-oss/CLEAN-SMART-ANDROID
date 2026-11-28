@@ -1003,5 +1003,7 @@ object TrEn {
         put("Ménage fait aujourd'hui", "Cleaned today")
         put("Ménage fait il y a %1", "Cleaned %1 ago")
         put("Dernier ménage il y a %1", "Last clean-up %1 ago")
+        put("🔑 Ta messagerie refuse le mot de passe enregistré", "🔑 Your mail service refuses the saved password")
+        put("🔑 Changer le mot de passe", "🔑 Change the password")
     } }
 }

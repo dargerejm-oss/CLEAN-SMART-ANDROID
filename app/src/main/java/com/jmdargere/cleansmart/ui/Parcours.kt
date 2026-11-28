@@ -180,13 +180,14 @@ private fun Etape2(vm: AppViewModel, a: ParcoursActions, accesFichiers: Boolean,
     val mails = vm.pcMailsAJeter
     Ligne("✉️", Tr.t("Mails"),
         if (!vm.mailAccount.ready) Tr.t("Boîte mail pas encore connectée")
+        else if (vm.mailRefuse) Tr.t("🔑 Ta messagerie refuse le mot de passe enregistré")
         else if (vm.pcMailErreur) Tr.t("La boîte mail n'a pas répondu : réessaie plus tard.")
         else if (mails.isEmpty() && vm.pcSpams == 0) Tr.t("Rien à nettoyer")
         else Tr.t("%1 : pubs, newsletters, notifications, doublons.", plural(mails.size, "mail")) +
                 (if (vm.pcSpams > 0) " " + Tr.t("Et %1 dans le dossier Spam.", plural(vm.pcSpams, "spam")) else "") +
                 " " + Tr.t("Les mails importants (banque, impôts, santé…) ne sont jamais touchés."),
-        if (!vm.mailAccount.ready) Tr.t("Connecter") else if (vm.pcMailsSurs.orEmpty().isNotEmpty()) Tr.t("Voir") else null,
-        onClick = if (!vm.mailAccount.ready) a.connecterMail else voirMails)
+        if (!vm.mailAccount.ready) Tr.t("Connecter") else if (vm.mailRefuse) Tr.t("Changer") else if (vm.pcMailsSurs.orEmpty().isNotEmpty()) Tr.t("Voir") else null,
+        onClick = if (!vm.mailAccount.ready || vm.mailRefuse) a.connecterMail else voirMails)
     Gap(8)
     val rien = vm.pcJunkSurs.isEmpty() && safe.isEmpty() && mails.isEmpty() && vm.pcSpams == 0
     if (rien) BigButton(Tr.t("Rien à nettoyer · Suivant ›"), color = Vert) { vm.parcoursSuivant() }

@@ -922,55 +922,57 @@
 944	🔍 Mails mit Anhängen suchen
 945	🔍 Los geht's
 946	🔎 Datenträger prüfen (liest jedes Foto neu)
-947	🔒 Dein Passwort bleibt verschlüsselt auf deinem Handy. Es wird nur an den Server deines Mailanbieters gesendet.
-948	🔓 Erlauben
-949	🔓 Zugriff auf Dateien erlauben
-950	🔓 Eine Berechtigung für mehr Infos
-951	🔓 Eine Berechtigung, nur einmal
-952	🔓 Nur einmal: Erlaube „Zugriff auf alle Dateien“, damit Clean Smart den Ordner Download sieht. Es liest nur die Dateien von %1.
-953	🔔 Mail von %1
-954	🔔 Du wirst benachrichtigt, wenn er dir schreibt
-955	🕰️ Alte Mails
-956	🕰️ Alte Mails (wichtige bleiben)
-957	🗑️ Papierkorb geleert: %1 endgültig zurückgewonnen
-958	🗑️ Deinstallieren
-959	🗑️ Datei vom Handy gelöscht: Platz für die nächste
-960	🗑️ Meine „immer wegwerfen“-Absender
-961	🗑️ %1 in den Papierkorb
-962	🗑️ %1 zum Löschen öffnen
-963	🗑️ Seine Mails kommen jede Nacht in den Papierkorb
-964	🗑️ Diese ZIP vom Handy löschen (empfohlen)
-965	🗑️ Immer wegwerfen: %1   🛡️ Immer behalten: %2   🔔 Benachrichtigen: %3
-966	🗜️ Komprimieren (%1)
-967	😴 Seit 3 Monaten nicht geöffnet
-968	🚫 Abmelden
-970	🛟 Nichts ist verloren
-971	🛡️ %1 (als Favorit markiert)
-972	🛡️ %1 im Ordner „Geschützt“ deines Postfachs abgelegt
-973	🛡️ Wichtiger Absender (Bank, Behörde, Gesundheit…): Seine Mails werden nie weggeworfen.
-974	🛡️ Die Löschtaste erscheint, wenn die Kopie vollständig ist und die Felder 1 und 2 angekreuzt sind.
-975	🛡️ Mails von deiner Bank, von Behörden oder zur Gesundheit kommen nie in den Papierkorb.
-976	🛡️ %1 wird nie freigeräumt, bevor die Kopie geprüft ist: Kreuze zuerst das erste Feld an.
-977	🛡️ Schützen (%1)
-978	🛡️ Meine wichtigen Mails ablegen
-979	🛡️ Seine Mails werden nie weggeworfen
-980	🤖 Automatische Kopie deiner Fotos
-981	🤖 Automatikmodus starten
-982	🤖 Ganz automatisch (am einfachsten)
-983	🧊 Cache leeren
-984	🧬 %1 Duplikate und 🎞️ %2 Serienfotos aussortiert\n
-985	🧬 Duplikate   🎞️ misslungene Serienbilder\n📱 Screenshots   🎬 große Videos\n💬 WhatsApp-Medien   👥 doppelte Kontakte\n✉️ Newsletter und große Mails
-986	🧭 Reinigung
-987	🧭 Postfach-Reinigung
-988	🧭 Geführte Reinigung
-989	🧹 Unnötige Dateien
-990	🧹 Die Mails von %1 wegwerfen
-991	🧹 Die sichere Reinigung
-992	🧹 Mails heute Nacht sortiert
-993	🧹 %1 in den Papierkorb
-994	🧹 Sichere Reinigung
-995	🧹 Sichere Reinigung: Newsletter, Benachrichtigungen, Duplikate
-996	🧹 Das alles reinigen
-997	🧹 Reinigen · %1
-998	🧹 Reinigen · %1 · %2
-999	🧹 Telefon
+947	🔑 Passwort ändern
+948	🔑 Dein Mailanbieter lehnt das gespeicherte Passwort ab
+949	🔒 Dein Passwort bleibt verschlüsselt auf deinem Handy. Es wird nur an den Server deines Mailanbieters gesendet.
+950	🔓 Erlauben
+951	🔓 Zugriff auf Dateien erlauben
+952	🔓 Eine Berechtigung für mehr Infos
+953	🔓 Eine Berechtigung, nur einmal
+954	🔓 Nur einmal: Erlaube „Zugriff auf alle Dateien“, damit Clean Smart den Ordner Download sieht. Es liest nur die Dateien von %1.
+955	🔔 Mail von %1
+956	🔔 Du wirst benachrichtigt, wenn er dir schreibt
+957	🕰️ Alte Mails
+958	🕰️ Alte Mails (wichtige bleiben)
+959	🗑️ Papierkorb geleert: %1 endgültig zurückgewonnen
+960	🗑️ Deinstallieren
+961	🗑️ Datei vom Handy gelöscht: Platz für die nächste
+962	🗑️ Meine „immer wegwerfen“-Absender
+963	🗑️ %1 in den Papierkorb
+964	🗑️ %1 zum Löschen öffnen
+965	🗑️ Seine Mails kommen jede Nacht in den Papierkorb
+966	🗑️ Diese ZIP vom Handy löschen (empfohlen)
+967	🗑️ Immer wegwerfen: %1   🛡️ Immer behalten: %2   🔔 Benachrichtigen: %3
+968	🗜️ Komprimieren (%1)
+969	😴 Seit 3 Monaten nicht geöffnet
+970	🚫 Abmelden
+972	🛟 Nichts ist verloren
+973	🛡️ %1 (als Favorit markiert)
+974	🛡️ %1 im Ordner „Geschützt“ deines Postfachs abgelegt
+975	🛡️ Wichtiger Absender (Bank, Behörde, Gesundheit…): Seine Mails werden nie weggeworfen.
+976	🛡️ Die Löschtaste erscheint, wenn die Kopie vollständig ist und die Felder 1 und 2 angekreuzt sind.
+977	🛡️ Mails von deiner Bank, von Behörden oder zur Gesundheit kommen nie in den Papierkorb.
+978	🛡️ %1 wird nie freigeräumt, bevor die Kopie geprüft ist: Kreuze zuerst das erste Feld an.
+979	🛡️ Schützen (%1)
+980	🛡️ Meine wichtigen Mails ablegen
+981	🛡️ Seine Mails werden nie weggeworfen
+982	🤖 Automatische Kopie deiner Fotos
+983	🤖 Automatikmodus starten
+984	🤖 Ganz automatisch (am einfachsten)
+985	🧊 Cache leeren
+986	🧬 %1 Duplikate und 🎞️ %2 Serienfotos aussortiert\n
+987	🧬 Duplikate   🎞️ misslungene Serienbilder\n📱 Screenshots   🎬 große Videos\n💬 WhatsApp-Medien   👥 doppelte Kontakte\n✉️ Newsletter und große Mails
+988	🧭 Reinigung
+989	🧭 Postfach-Reinigung
+990	🧭 Geführte Reinigung
+991	🧹 Unnötige Dateien
+992	🧹 Die Mails von %1 wegwerfen
+993	🧹 Die sichere Reinigung
+994	🧹 Mails heute Nacht sortiert
+995	🧹 %1 in den Papierkorb
+996	🧹 Sichere Reinigung
+997	🧹 Sichere Reinigung: Newsletter, Benachrichtigungen, Duplikate
+998	🧹 Das alles reinigen
+999	🧹 Reinigen · %1
+1000	🧹 Reinigen · %1 · %2
+1001	🧹 Telefon
