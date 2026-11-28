@@ -215,7 +215,10 @@ class MailCleaner(private val ctx: Context) {
 
     /** Teste la connexion puis enregistre. Un mot de passe vide garde l'ancien. */
     fun saveAndTest(provider: Provider, host: String, email: String, password: String) {
-        val pass = password.ifEmpty { prefs.getString("password", "") ?: "" }
+        // Google, Yahoo, iCloud et Microsoft affichent le mot de passe d'application par groupes (« abcd efgh ijkl mnop ») :
+        // les espaces (et ceux ajoutes par le clavier) font refuser la connexion, on les enleve.
+        val saisi = if (provider in setOf(Provider.GMAIL, Provider.YAHOO, Provider.ICLOUD, Provider.OUTLOOK)) password.filterNot { it.isWhitespace() } else password.trim()
+        val pass = saisi.ifEmpty { prefs.getString("password", "") ?: "" }
         if (email.isBlank() || host.isBlank() || pass.isEmpty())
             throw MailException(Tr.t("Adresse, serveur et mot de passe sont obligatoires."))
         connect(host.trim(), email.trim(), pass).close()
@@ -247,7 +250,10 @@ class MailCleaner(private val ctx: Context) {
         try {
             st.connect(host, 993, email, pass)
         } catch (e: AuthenticationFailedException) {
-            throw MotDePasseRefuse(Tr.t("Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel."))
+            // la reponse exacte du serveur aide a comprendre (mot de passe faux, connexion web demandee, compte bloque...)
+            android.util.Log.w("CleanSmart", "Connexion refusee par $host : ${e.message}")
+            val serveur = e.message?.trim()?.takeIf { it.isNotEmpty() }?.let { "\n\n" + Tr.t("Réponse du serveur : %1", it.take(160)) } ?: ""
+            throw MotDePasseRefuse(Tr.t("Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.") + serveur)
         } catch (e: Exception) {
             var root: Throwable = e
             while (root.cause != null && root.cause !== root) root = root.cause!!

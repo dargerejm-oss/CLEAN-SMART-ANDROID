@@ -1005,5 +1005,6 @@ object TrEn {
         put("Dernier ménage il y a %1", "Last clean-up %1 ago")
         put("🔑 Ta messagerie refuse le mot de passe enregistré", "🔑 Your mail service refuses the saved password")
         put("🔑 Changer le mot de passe", "🔑 Change the password")
+        put("Réponse du serveur : %1", "Server reply: %1")
     } }
 }
