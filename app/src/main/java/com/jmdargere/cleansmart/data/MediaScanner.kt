@@ -93,7 +93,7 @@ class MediaScanner(ctx: Context) {
                         removable.forEach { dupRemovable += it.key }
                     }
                 }
-            if (i % 20 == 0) progress(Tr.t("Recherche des doublons"), 15 + 20 * i / bySize.size.coerceAtLeast(1))
+            progress(Tr.t("Recherche des doublons"), 15 + 20 * i / bySize.size.coerceAtLeast(1))
         }
 
         // --- Photos similaires : rafales (quelques secondes d'ecart) qui se ressemblent ---
@@ -114,7 +114,7 @@ class MediaScanner(ctx: Context) {
 
         val similar = ArrayList<MediaGroup>()
         bursts.forEachIndexed { bi, burst ->
-            if (bi % 5 == 0) progress(Tr.t("Recherche des photos similaires"), 35 + 20 * bi / bursts.size.coerceAtLeast(1))
+            progress(Tr.t("Recherche des photos similaires"), 35 + 20 * bi / bursts.size.coerceAtLeast(1))
             val sig = HashMap<String, LongArray>()
             burst.forEach { item -> signature(item)?.let { sig[item.key] = it } }
             val groups = ArrayList<MutableList<MediaItem>>()
@@ -183,7 +183,7 @@ class MediaScanner(ctx: Context) {
                 Callable {
                     val q = quality(item)
                     val n = done.incrementAndGet()
-                    if (n % 50 == 0) progress(100 * n / photos.size)
+                    if (n % 5 == 0) progress(100 * n / photos.size)
                     item to q
                 }
             }).mapNotNull { f -> runCatching { f.get() }.getOrNull() }

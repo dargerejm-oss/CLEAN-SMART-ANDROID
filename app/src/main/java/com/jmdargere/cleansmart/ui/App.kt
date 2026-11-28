@@ -496,8 +496,9 @@ private fun Accueil(
             // tout le reste, replie
             var ouvert by rememberSaveable { mutableStateOf(false) }
             BoxCard {
-                InfoRow("🧰", Tr.t("Plus d'outils"), if (ouvert) "" else Tr.t("Photos, téléphone, mails, sauvegarde, Google Photos…"),
-                    onClick = { ouvert = !ouvert })
+                // ferme : une ligne ; ouvert : directement les outils, et « Replier ▲ » en bas (plus de ligne vide en haut)
+                if (!ouvert) InfoRow("🧰", Tr.t("Plus d'outils"), Tr.t("Photos, téléphone, mails, sauvegarde, Google Photos…"),
+                    onClick = { ouvert = true })
                 if (ouvert) {
                     InfoRow("📸", Tr.t("Photos"), if (m == null) Tr.t("Doublons, rafales, floues") else Tr.t("%1 analysées", fmtNum(m.photoCount)), onClick = openPhotos)
                     InfoRow("🧹", Tr.t("Téléphone"), Tr.t("Fichiers inutiles"), onClick = openInutiles)
@@ -508,7 +509,9 @@ private fun Accueil(
                         onClick = { if (ok) vm.backupEverything() else chooseFolder() })
                     InfoRow("📦", Tr.t("Quitter Google Photos"), Tr.t("Toutes tes photos sur une clé ou un disque, par année, sans doublon"), onClick = openGoogle)
                     InfoRow("🍏", Tr.t("Récupérer mes photos iCloud (ancien iPhone)"), Tr.t("Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque"), onClick = openIcloud)
-                    InfoRow("📖", Tr.t("Mode d'emploi"), "", onClick = openManual)
+                    InfoRow("📖", Tr.t("Mode d'emploi"), Tr.NOMS.take(3).joinToString(", ") + "… (16)", onClick = openManual)
+                    Text(Tr.t("Replier ▲"), color = Gris, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth().clickable { ouvert = false }.padding(10.dp))
                 }
             }
         }
@@ -650,7 +653,7 @@ private fun Photos(
             var ouvert by rememberSaveable { mutableStateOf(false) }
             var choixPdf by remember { mutableStateOf(false) }
             BoxCard {
-                InfoRow("🧰", Tr.t("Plus d'outils"), if (ouvert) "" else Tr.t("Libérer la place, PDF souvenir…"), onClick = { ouvert = !ouvert })
+                if (!ouvert) InfoRow("🧰", Tr.t("Plus d'outils"), Tr.t("Libérer la place, PDF souvenir…"), onClick = { ouvert = true })
                 if (ouvert) {
                     InfoRow("🧹", Tr.t("Libérer la place"),
                         Tr.t("Met à la corbeille les photos de plus de %1 mois déjà sauvegardées", vm.settings.keepMonths),
@@ -659,6 +662,8 @@ private fun Photos(
                         onClick = { choixPdf = true })
                     InfoRow("🗜️", Tr.t("Réduire mes vidéos"), Tr.t("Ouvre « Grosses vidéos », coche-les puis « Compresser »"),
                         onClick = { if (vm.media != null) openCat(Cat.BIG_VIDEOS) else analyser() })
+                    Text(Tr.t("Replier ▲"), color = Gris, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth().clickable { ouvert = false }.padding(10.dp))
                 }
             }
             if (choixPdf) {
@@ -1322,7 +1327,7 @@ private fun Options(vm: AppViewModel, chooseFolder: () -> Unit, openManual: () -
 
             // 3. aide et contact
             BoxCard {
-                InfoRow("📖", Tr.t("Mode d'emploi"), Tr.t("Français / English"), onClick = openManual)
+                InfoRow("📖", Tr.t("Mode d'emploi"), Tr.NOMS.take(3).joinToString(", ") + "… (16)", onClick = openManual)
                 Gap(4)
                 Text(Tr.t("Une question, un souci, la version complète ? Écris-moi :"), color = Gris, fontSize = 14.sp)
                 Gap(8)

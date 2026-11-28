@@ -158,8 +158,16 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun say(t: String) { message = t }
 
-    private fun progress(title: String): (String, Int) -> Unit = { step, pct ->
-        viewModelScope.launch(Dispatchers.Main) { upd(title, step, pct) }
+    private fun progress(title: String): (String, Int) -> Unit {
+        // les moteurs donnent des nouvelles souvent : au plus une mise a jour de l'ecran tous les 150 ms
+        var dernier = 0L
+        return { step, pct ->
+            val t = System.currentTimeMillis()
+            if (t - dernier >= 150 || pct >= 100) {
+                dernier = t
+                viewModelScope.launch(Dispatchers.Main) { upd(title, step, pct) }
+            }
+        }
     }
 
     /** Met a jour la fenetre du sablier en gardant l'heure de depart (pour le temps passe / restant). */

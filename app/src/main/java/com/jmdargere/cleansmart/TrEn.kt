@@ -1011,5 +1011,6 @@ object TrEn {
         put("Photos, téléphone, mails, sauvegarde, Google Photos…", "Photos, phone, emails, backup, Google Photos…")
         put("Touche pour vérifier à nouveau", "Tap to check again")
         put("%1 à libérer sans risque", "%1 to free up risk-free")
+        put("Replier ▲", "Fold ▲")
     } }
 }

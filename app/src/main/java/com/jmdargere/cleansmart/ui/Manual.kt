@@ -11,7 +11,9 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -60,9 +62,9 @@ fun Manual() {
 
     LazyColumn(contentPadding = PaddingValues(12.dp, 4.dp, 12.dp, 24.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         item {
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.Center) {
-                // langue de l'appli + francais + anglais
-                listOf(com.jmdargere.cleansmart.Tr.langue, "fr", "en").distinct().filter { it in dispo }.map { it to Tr.NOMS[Tr.CODES.indexOf(it)] }.forEach { (code, label) ->
+            // 2.3.1 : les 16 langues, celle de l'appli en premier (bande qui defile)
+            Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState())) {
+                (listOf(com.jmdargere.cleansmart.Tr.langue) + Tr.CODES).distinct().filter { it in dispo }.map { it to Tr.NOMS[Tr.CODES.indexOf(it)] }.forEach { (code, label) ->
                     FilterChip(selected = lang == code, onClick = { lang = code }, label = { Text(label) },
                         modifier = Modifier.padding(horizontal = 6.dp),
                         colors = FilterChipDefaults.filterChipColors(selectedContainerColor = Violet, selectedLabelColor = Color.White))

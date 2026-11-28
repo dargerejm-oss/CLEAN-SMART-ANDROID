@@ -235,32 +235,50 @@ fun BusyDialog(b: Busy) {
     // rythme), il continue de baisser entre deux mises a jour, il est lisse (pas de sauts) et arrondi.
     val mesures = remember(b.start) { ArrayDeque<Pair<Long, Int>>() }
     var lisse by remember(b.start) { mutableStateOf(-1.0) }
+    // 2.3.1 : avancement AFFICHE, qui continue de glisser doucement entre deux nouvelles du moteur (jamais d'arret net,
+    // jamais plus de 3 % d'avance sur le vrai chiffre, jamais en arriere sauf si une nouvelle etape repart de zero)
+    var vitesse by remember(b.start) { mutableStateOf(0.0) }      // % par ms
+    var glisse by remember(b.start) { mutableStateOf(b.pct.toFloat()) }
     LaunchedEffect(b.pct) {
         val t = System.currentTimeMillis()
-        if (mesures.isNotEmpty() && b.pct < mesures.last().second) { mesures.clear(); lisse = -1.0 }
+        if (mesures.isNotEmpty() && b.pct < mesures.last().second) { mesures.clear(); lisse = -1.0; glisse = b.pct.toFloat() }
         mesures.addLast(t to b.pct)
         while (mesures.size > 2 && t - mesures.first().first > 30_000) mesures.removeFirst()
+        if (glisse < b.pct) glisse = b.pct.toFloat()
     }
     LaunchedEffect(b.start) {
+        var tick = System.currentTimeMillis()
         while (true) {
-            kotlinx.coroutines.delay(500)
-            now = System.currentTimeMillis()
+            kotlinx.coroutines.delay(100)
+            val t = System.currentTimeMillis()
+            val dt = t - tick; tick = t
+            now = t
             val passeMs = now - b.start
             val (tDer, pDer) = mesures.lastOrNull() ?: continue
+            if (pDer in 1..99) {
+                val global = pDer / passeMs.toDouble().coerceAtLeast(1.0)
+                val (t0, p0) = mesures.first()
+                val recent = if (tDer - t0 >= 3000 && pDer > p0) (pDer - p0) / (tDer - t0).toDouble() else global
+                vitesse = 0.65 * recent + 0.35 * global
+                // le pourcentage affiche avance au rythme estime, en ralentissant pres de la limite (+3 %)
+                val limite = (pDer + 3f).coerceAtMost(99f)
+                val pas = (vitesse * dt).toFloat() * ((limite - glisse) / 3f).coerceIn(0f, 1f)
+                glisse = (glisse + pas).coerceAtMost(limite)
+            } else glisse = pDer.toFloat()
             if (passeMs < 4000 || pDer < 2 || pDer >= 100) { lisse = -1.0; continue }
-            val global = pDer / passeMs.toDouble()                       // % par ms depuis le debut
-            val (t0, p0) = mesures.first()
-            val recent = if (tDer - t0 >= 3000 && pDer > p0) (pDer - p0) / (tDer - t0).toDouble() else global
-            val vitesse = 0.65 * recent + 0.35 * global
-            val brut = ((100 - pDer) / vitesse - (now - tDer)).coerceAtLeast(0.0)
-            lisse = if (lisse < 0) brut else ((lisse - 500).coerceAtLeast(0.0) * 0.85 + brut * 0.15)
+            val brut = ((100 - pDer) / vitesse - (now - tDer)).coerceAtLeast(5_000.0)
+            // le temps restant descend seconde par seconde, et se recale tout doucement sur l'estimation
+            lisse = if (lisse < 0) brut else ((lisse - dt).coerceAtLeast(0.0) * 0.97 + brut * 0.03)
         }
     }
     val passe = now - b.start
-    // arrondi lisible : 10 s pres sous 2 min, 1 min pres au-dela
+    // lisible : a la seconde sous 2 min (il descend en continu), a la minute au-dela
     val reste = if (lisse < 0) -1L else lisse.toLong().let { r ->
-        if (r < 120_000) ((r + 9_999) / 10_000) * 10_000 else ((r + 30_000) / 60_000) * 60_000
+        if (r < 120_000) (r / 1000) * 1000 else ((r + 30_000) / 60_000) * 60_000
     }
+    val affiche by androidx.compose.animation.core.animateFloatAsState(
+        glisse.coerceIn(0f, 100f) / 100f,
+        androidx.compose.animation.core.tween(400, easing = androidx.compose.animation.core.LinearEasing), label = "avance")
     // l'ecran reste allume pendant le travail (le telephone ne se met pas en veille)
     val vue = androidx.compose.ui.platform.LocalView.current
     androidx.compose.runtime.DisposableEffect(Unit) {
@@ -273,15 +291,15 @@ fun BusyDialog(b: Busy) {
             Column(Modifier.padding(22.dp).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(b.title, fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Bleu, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(10.dp))
-                Sablier(b.pct / 100f)
+                Sablier(affiche)
                 Spacer(Modifier.height(10.dp))
-                Text("${b.pct} %", fontWeight = FontWeight.Black, fontSize = 34.sp, color = sableCouleur(b.pct / 100f))
+                Text("${(affiche * 100).toInt()} %", fontWeight = FontWeight.Black, fontSize = 34.sp, color = sableCouleur(affiche))
                 Text(b.step.ifEmpty { Tr.t("Préparation…") }, color = Gris, fontSize = 14.sp, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(12.dp))
                 LinearProgressIndicator(
-                    progress = { b.pct / 100f },
+                    progress = { affiche },
                     modifier = Modifier.fillMaxWidth().height(12.dp).clip(RoundedCornerShape(99.dp)),
-                    color = sableCouleur(b.pct / 100f), trackColor = Carte2,
+                    color = sableCouleur(affiche), trackColor = Carte2,
                 )
                 Spacer(Modifier.height(10.dp))
                 Row(Modifier.fillMaxWidth()) {
