@@ -1,7 +1,13 @@
 package com.jmdargere.cleansmart.data
 
+import android.app.PendingIntent
+import android.content.BroadcastReceiver
 import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageInstaller
+import java.io.File
 import com.jmdargere.cleansmart.BuildConfig
+import com.jmdargere.cleansmart.Tr
 import org.json.JSONObject
 import java.net.HttpURLConnection
 import java.net.URL
@@ -9,7 +15,8 @@ import java.net.URL
 /**
  * Mise a jour en un geste : a chaque retour dans l'appli (au plus toutes les 3 heures), l'appli regarde sur GitHub le numero de la derniere version
  * (petit fichier version.json publie avec l'APK). Aucune donnee personnelle n'est envoyee.
- * Si une version plus recente existe, un bandeau propose de la telecharger directement.
+ * Si une version plus recente existe, un bandeau propose de l'installer : l'appli telecharge elle-meme le fichier et lance
+ * l'installation d'Android (2.2 : plus de page blanche dans le navigateur d'une autre appli).
  */
 object MiseAJour {
 
@@ -36,5 +43,63 @@ object MiseAJour {
             p.edit().putLong("dernier", maintenant).putInt("code", code).putString("nouvelle", nom).apply()
             nom.takeIf { code > BuildConfig.VERSION_CODE }
         }.getOrNull()
+    }
+
+    /** Telecharge la nouvelle version dans le cache de l'appli (avec la progression du sablier). */
+    fun telecharger(ctx: Context, progress: (String, Int) -> Unit): File {
+        val dossier = File(ctx.cacheDir, "maj").apply { mkdirs() }
+        dossier.listFiles()?.forEach { it.delete() }
+        val f = File(dossier, "CleanSmart.apk")
+        val c = URL(lienApk).openConnection() as HttpURLConnection
+        c.connectTimeout = 15000; c.readTimeout = 30000
+        c.instanceFollowRedirects = true
+        val total = c.contentLengthLong
+        if (c.responseCode != 200) throw IllegalStateException("HTTP " + c.responseCode)
+        c.inputStream.use { i ->
+            f.outputStream().use { o ->
+                val buf = ByteArray(64 * 1024)
+                var lu = 0L
+                var dernier = -1
+                while (true) {
+                    val n = i.read(buf)
+                    if (n < 0) break
+                    o.write(buf, 0, n); lu += n
+                    val pct = if (total > 0) (100 * lu / total).toInt() else 50
+                    if (pct != dernier) { dernier = pct; progress(Tr.t("Téléchargement : %1 sur %2", fmtBytes(lu), fmtBytes(total.coerceAtLeast(lu))), pct) }
+                }
+            }
+        }
+        if (total > 0 && f.length() != total) throw IllegalStateException("incomplet")
+        return f
+    }
+
+    /** Donne le fichier a l'installateur d'Android, qui demande la confirmation (et une seule fois l'autorisation). */
+    fun installer(ctx: Context, f: File) {
+        val pi = ctx.packageManager.packageInstaller
+        val params = PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL)
+        params.setAppPackageName(ctx.packageName)
+        val id = pi.createSession(params)
+        pi.openSession(id).use { s ->
+            f.inputStream().use { i ->
+                s.openWrite("CleanSmart", 0, f.length()).use { o -> i.copyTo(o); s.fsync(o) }
+            }
+            val intent = Intent(ctx, Recepteur::class.java).setPackage(ctx.packageName)
+            val pend = PendingIntent.getBroadcast(ctx, id, intent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_MUTABLE)
+            s.commit(pend.intentSender)
+        }
+    }
+
+    /** Reponse de l'installateur : on ouvre sa fenetre de confirmation. */
+    class Recepteur : BroadcastReceiver() {
+        override fun onReceive(ctx: Context, intent: Intent) {
+            val status = intent.getIntExtra(PackageInstaller.EXTRA_STATUS, PackageInstaller.STATUS_FAILURE)
+            if (status == PackageInstaller.STATUS_PENDING_USER_ACTION) {
+                @Suppress("DEPRECATION")
+                val confirmer = intent.getParcelableExtra<Intent>(Intent.EXTRA_INTENT) ?: return
+                confirmer.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                runCatching { ctx.startActivity(confirmer) }
+            }
+        }
     }
 }

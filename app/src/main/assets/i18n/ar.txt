@@ -17,8 +17,10 @@
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 محذوفة
 %1 : %2 %	%1: %2 %
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: نشرات إخبارية وإعلانات (%2 مرسلين)، إشعارات، رسائل مكررة.
+%1 : pubs, newsletters, notifications, doublons.	%1: إعلانات، نشرات، إشعارات، مكررات.
 %1 Go · prévois %2	%1 GB · جهّز %2
 %1 analysées	تم تحليل %1
+%1 attendent ta décision	%1 بانتظار قرارك
 %1 avec pièces jointes (dont %2 avec PDF)	%1 تحتوي مرفقات (%2 بها PDF)
 %1 avec succès. En mettant les originaux à la corbeille, tu gagnes %2.	%1 ناجحة. احذف الأصول إلى السلة لتوفير %2.
 %1 ce mois-ci. 	هذا الشهر %1
@@ -51,7 +53,11 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: مكررات، متتابعات زائدة، صور سوداء أو بيضاء، لقطات شاشة أقدم من شهر. يُحتفظ بأفضل صورة.
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	المجموع %1 · %2. المس تطبيقًا لإلغاء تثبيته أو مسح ذاكرته المؤقتة.
 %1 à jeter	احذف %1
+%1 à nettoyer sans risque	%1 للتنظيف بلا مخاطر
+%1 à nettoyer sans risque · %2 attendent ta décision	%1 للتنظيف بلا مخاطر · %2 بانتظار قرارك
+%1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 للمراجعة: ضبابية قليلًا، مستلمة عبر WhatsApp، لقطات شاشة حديثة.
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	راجع %1 واحدة تلو الأخرى. اسحب يسارًا للحذف، ويمينًا للاحتفاظ (مفضلة ⭐).
+%1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 للفرز: تحتفظ بكل رسائلهم أو تحذفها.
 %1, %2, %3 copiés · %4 et %5 écartés.	تم نسخ %1، %2، %3 · استبعاد %4 و%5
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1ستذهب الرسائل الأقدم من %2 سنوات إلى السلة (ما عدا المهمة).
 (sans objet)	(بلا موضوع)
@@ -80,7 +86,10 @@ Analyse du téléphone	تحليل الهاتف
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	تحليل صندوق البريد «%1»: النشرات، الرسائل الكبيرة، الرسائل القديمة. يُحتفظ بالمهمة دائمًا.
 Analyser ma boîte mail	حلّل صندوق بريدي
 Analyser mon téléphone	حلّل هاتفي
+Android va te demander une confirmation pour les photos : réponds « Autoriser ».	سيطلب منك Android تأكيدًا للصور: أجب «السماح».
 Annuler	إلغاء
+Annuler le ménage d'aujourd'hui	إلغاء تنظيف اليوم
+Annuler le ménage d'aujourd'hui ?	إلغاء تنظيف اليوم؟
 Annuler, ne rien jeter	إلغاء، لا تحذف شيئًا
 Appeler	اتصال
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	تتحقق Apple من الطلب ثم ترسل رسالة، عادةً خلال 3 إلى 7 أيام. بعدها نزّل الملفات من privacy.apple.com (سجّل الدخول من الهاتف).
@@ -98,6 +107,7 @@ Aucun fichier inutile.	لا توجد ملفات غير مفيدة
 Aucune boîte mail connectée.	لا يوجد صندوق بريد متصل
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	لم يُعثر على ذاكرة USB أو قرص. صِلها (محول USB-C) ثم أعد فتح هذه الخطوة.
 Aucune vidéo n'a pu être réduite davantage.	لا يوجد فيديو يمكن تصغيره أكثر
+Autoriser	السماح
 Autre	أخرى
 Autres fichiers d'installation (.apk)	ملفات تثبيت أخرى (‎.apk)
 Avant tout : analyser	أولًا: التحليل
@@ -106,11 +116,14 @@ BOÎTE MAIL	صندوق البريد
 Banque	البنك
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC.	البنك، الإدارات، الصحة، الفواتير وكل الرسائل التي فيها PDF: تُنسخ احتياطيًا، وتُجمع ملفات PDF، مع أرشيف index.html للحاسوب.
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	البنك، الإدارات، الصحة، الفواتير وكل الرسائل التي فيها PDF: تُنسخ احتياطيًا، وتُجمع ملفات PDF، مع أرشيف index.html للحاسوب. وفي صندوق البريد تُرتب في «محمية».
+Banque, impôts, santé, factures et tous les mails avec un PDF.	البنك والضرائب والصحة والفواتير وكل رسالة فيها PDF.
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	البنك، الضرائب، الصحة، المنزل، العائلة (جهات اتصالك): تُرتب جانبًا ولا تُحذف أبدًا.
 Batterie faible (%1 %)	البطارية منخفضة (%1 %)
+Bilan	الحصيلة
 Bonjour	مرحبًا
 Boutique Mode	متجر أزياء
 Boîte mail en ordre !	صندوق البريد مرتب!
+Boîte mail pas encore connectée	البريد غير متصل بعد
 Boîte mail remplie à %1 % (%2 / %3)	صندوق البريد ممتلئ بنسبة %1 % (%2 / %3)
 Boîte protégée	صندوق بريد محمي
 Boîte remplie à %1 % (%2 / %3). 	ممتلئ بنسبة %1 % (%2 / %3)
@@ -128,12 +141,16 @@ Carte SD, clé USB, Drive… choisis où tu veux	بطاقة SD، ذاكرة USB�
 Carte SD, clé USB, Google Drive…	بطاقة SD، ذاكرة USB، Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	هذا الملف نُسخ وتم التحقق منه سابقًا. إعادته لن تنشئ مكررات، لكنها غير ضرورية.\n\nربما تقصد الملف التالي (%1).
 Ce mois-ci	هذا الشهر
+Ce que je nettoie tout seul	ما أنظفه بنفسي
 Cette année	هذه السنة
+Changer	تغيير
 Changer de compte	تغيير الحساب
 Changer de dossier	تغيير المجلد
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	كل يوم أحد تُنظف الملفات غير المفيدة الآمنة والرسائل المزعجة تلقائيًا. يخبرك إشعار بالمساحة المحررة وما إذا كانت هناك صور للفرز.
+Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	كل يوم أحد تُحذف تلقائيًا الملفات غير المفيدة الآمنة والرسائل المزعجة والإعلانات والنشرات (قابلة للاسترجاع 30 يومًا). يخبرك إشعار بالمساحة المحررة وإن كانت هناك صور للفرز.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	كل رسالة مختارة تُحفظ في مجلد النسخ الاحتياطي:
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	يُعاد إنشاء كل فيديو بدقة 720p، غالبًا أصغر بـ 3 إلى 5 مرات، ويُحفظ في Movies / Clean Smart.
+Choisir	اختر
 Choisir le dossier sur le disque	اختر مجلدًا على القرص
 Choisir un dossier	اختر مجلدًا
 Choisis d'abord le dossier sur ta clé ou ton disque (étape 2).	اختر أولًا مجلدًا على ذاكرة USB أو القرص (الخطوة 2).
@@ -149,6 +166,7 @@ Choix des plus belles photos…	اختيار أجمل الصور…
 Clean Smart : copie automatique	Clean Smart: نسخ تلقائي
 Clean Smart attend les fichiers dans Download…	Clean Smart ينتظر ملفًا في Download…
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	يقرأ Clean Smart آخر 3,000 رسالة (لا يحذف شيئًا).
+Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	يفحص Clean Smart هاتفك وصورك وبريدك. لا يُحذف شيء في هذه الخطوة.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	يفحص Clean Smart كل صورك (لا يحذف شيئًا).
 Clean Smart trouve en un clic :	يجد Clean Smart بلمسة واحدة:
 Clé USB (démonstration)	ذاكرة USB (عرض)
@@ -188,6 +206,7 @@ Demander une copie de tes données	اطلب نسخة من بياناتك
 Demandée · attends le mail de %1	تم الطلب · بانتظار رسالة %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	منذ Android 11 لا يستطيع أي تطبيق تنظيف مسح ذاكرة التطبيقات الأخرى أو ملفات النظام. Android يفعل ذلك بنفسه: هذا الزر يفتح شاشته «تحرير المساحة».
 Depuis l'installation	منذ التثبيت
+Dernier ménage il y a %1	آخر تنظيف منذ %1
 Dernière vérification	آخر فحص
 Des applis téléchargées mais pas installées. À vérifier.	تطبيقات مُنزّلة لكن غير مثبتة، للمراجعة.
 Disque	القرص
@@ -207,6 +226,7 @@ Doublons	مكررات
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	المكررات والمتتابعات الزائدة (يُحتفظ بالأفضل)، الصور السوداء أو البيضاء، لقطات الشاشة القديمة. المس صورة للاحتفاظ بها. كل شيء يذهب إلى سلة المعرض (30 يومًا).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	مكررات، متتابعات زائدة، صور سوداء أو بيضاء، لقطات شاشة قديمة
 Doublons, rafales, floues	مكررات، متتابعات، ضبابية
+Doublons, rafales, photos ratées, captures	مكررات، لقطات متتابعة، صور فاشلة، لقطات شاشة
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	أزل العلامة عن الرسائل التي تريد الاحتفاظ بها. رسائل البنك والضرائب والصحة ومرسلي «احتفظ دائمًا» ليست في هذه القائمة. كل شيء يذهب إلى سلة البريد (يمكن استرجاعه).
 Démonstration…	عرض…
 Déplacement vers la corbeille…	النقل إلى السلة…
@@ -221,6 +241,7 @@ Erreur inattendue	خطأ غير متوقع
 Espace libéré	المساحة المستعادة
 Espace libéré depuis le début : %1. Une petite analyse ?	المساحة المستعادة منذ البداية: %1. تحليل سريع؟
 Espace à récupérer	المساحة التي ستُستعاد
+Et %1 dans le dossier Spam.	و%1 في مجلد البريد المزعج.
 Et tes mails	ورسائلك
 Factures et papiers	الفواتير والمستندات
 Faire le ménage sûr ?	إجراء التنظيف الآمن؟
@@ -241,6 +262,7 @@ Floue	ضبابية
 Floues, trop sombres ou trop claires — vérifie avant de cocher	ضبابية، داكنة جدًا أو فاتحة جدًا — راجعها قبل الاختيار
 GARDÉE	احتفظ
 Garder sur le téléphone les photos des derniers…	احتفظ بالصور الحديثة على الهاتف…
+Gardé ✔	محفوظ ✔
 Gardés	احتفظ
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	يحتاج Gmail إلى كلمة مرور تطبيق (16 حرفًا):\n1. فعّل التحقق بخطوتين في حساب Google\n2. افتح myaccount.google.com/apppasswords\n3. أنشئ كلمة مرور باسم «Clean Smart» والصقها هنا
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	ترسل Google رسالة عندما يكون جاهزًا: خلال ساعات أو أيام. يمكنك إغلاق التطبيق في الأثناء.
@@ -248,8 +270,11 @@ Gros	كبير
 Gros mails (+ 5 Mo)	رسائل كبيرة (5 MB فأكثر)
 Grosses vidéos	فيديوهات كبيرة
 Groupe %1 · %2 photos	المجموعة %1 · %2 صور
+Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	هنا الأمور شخصية: أنت تختار. شيء واحد في كل مرة: اسحب لليسار للحذف ولليمين للاحتفاظ.
+Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	لا مخاطرة هنا: ليس عليك فرز أي شيء. كل شيء يذهب إلى سلة المهملات ويمكن استرجاعه لمدة 30 يومًا.
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	رُفض تسجيل الدخول. يحتاج Gmail وYahoo وiCloud إلى كلمة مرور تطبيق، لا كلمة مرورك العادية.
 Il a besoin d'un bon ménage	يحتاج تنظيفًا كبيرًا
+Il faut donner une fois l'accès aux fichiers pour les nettoyer.	يجب منح الوصول إلى الملفات مرة واحدة لتنظيفها.
 Il ne reste que %1. Ouvre Clean Smart pour libérer de la place en un clic.	بقي %1 فقط. افتح Clean Smart لتحرير المساحة بلمسة.
 Ils ne contiennent rien.	لا يوجد شيء بالداخل.
 Ils prennent encore de la place pendant 30 jours	ما زالت تشغل مساحة لمدة 30 يومًا.
@@ -268,7 +293,10 @@ Jamais jetés, rangés dans « Protégés »	لا تُحذف أبدًا، تُر
 Je libère la boîte	أنظف صندوق البريد
 Je libère la place	أحرر المساحة
 Je mets l'important à l'abri	أضع المهم في أمان
+Je mets à l'abri	أحفظ نسخة آمنة
 Je mets à l'abri les bonnes	أضع الصور الجيدة في أمان
+Je regarde	أفحص
+Je regarde tout	أفحص كل شيء
 Je trie par expéditeur	أفرز المرسلين
 Je vérifie le douteux	أراجع الصور المشكوك فيها
 Jeter %1 ?	حذف %1؟
@@ -284,6 +312,7 @@ L'important est à l'abri, le reste est parti	المهم في أمان، وال�
 L'original n'est pas touché : je te proposerai ensuite de le mettre à la corbeille.\n\nCela peut prendre quelques minutes.	لا تُلمس الأصول: سيُسألك بعدها إن كنت تريد نقلها إلى السلة.\n\nقد يستغرق ذلك بضع دقائق.
 LA NUIT	ليلًا
 LIBÉRER LA PLACE	حرّر المساحة
+La boîte mail n'a pas répondu : réessaie plus tard.	لم يستجب البريد: حاول لاحقًا.
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	تم حذف النسخة على القرص: سينسخ Clean Smart كل شيء من البداية.
 La corbeille est vide.	السلة فارغة.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	تتحرر مساحة البريد عندما تُفرغ سلة البريد (عادةً خلال 30 يومًا).
@@ -303,6 +332,7 @@ Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas
 Le mois dernier	الشهر الماضي
 Le ménage sûr	التنظيف الآمن
 Le refaire quand même	أعد على أي حال
+Le téléchargement n'a pas marché : on essaie avec le navigateur.	لم ينجح التنزيل: سنحاول عبر المتصفح.
 Le téléphone	الهاتف
 Le téléphone est presque plein (il faut au moins 300 Mo libres pour travailler).\n\n• Vide la corbeille de la Galerie.\n• Supprime les fichiers ZIP déjà traités (Téléchargements).\n• Fais le Ménage guidé de Clean Smart.\n\nRien n'a été touché.	الهاتف شبه ممتلئ (يلزم 300 MB متاحة على الأقل للعمل).\n\n• أفرغ سلة المعرض\n• احذف ملفات ZIP المعالجة (Download)\n• شغّل التنظيف الموجّه في Clean Smart\n\nلم يُلمس شيء.
 Le téléphone s'est éteint ou le disque s'est débranché ? Relance simplement le même ZIP : Clean Smart reprend sans rien perdre ni doubler.	انطفأ الهاتف أو انفصل القرص؟ فقط أعد فتح ملف ZIP نفسه: يتابع Clean Smart دون فقدان ودون تكرار.
@@ -314,15 +344,18 @@ Les .apk d'applis déjà installées : ils ne servent plus.	ملفات ‎.apk �
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	آخر 200 رسالة في سلة البريد. اختر ما تريد إعادته إلى صندوق الوارد.
 Les 30 photos et vidéos qui prennent le plus de place	الصور والفيديوهات الـ 30 الأكثر استهلاكًا للمساحة
 Les autres cases : inutile	البطاقات الأخرى: غير مفيدة
+Les favoris vont aussi dans « Mes meilleures ».	المفضلة تذهب أيضًا إلى «أفضل صوري».
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	ملفات Apple متاحة للتنزيل حوالي أسبوعين على privacy.apple.com: بعدها قدّم طلبًا جديدًا (لا يضيع شيء، المتابعة دون تكرار).
 Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	الملفات المنقولة إلى السلة يمكن استرجاعها من المعرض.
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	الرسائل الأقدم من %1 سنوات تذهب إلى سلة البريد. يُحتفظ بالمهمة.
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	الرسائل الأقدم من سنتين تذهب إلى سلة البريد.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	الرسائل الأكبر من 5 MB تذهب إلى سلة البريد.
+Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	الرسائل المهمة (البنك، الضرائب، الصحة…) لا تُمسّ أبدًا.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	النشرات والإعلانات والإشعارات والرسائل المكررة تذهب إلى سلة البريد (كل صندوق الوارد).\n\nالرسائل المهمة لا تُلمس أبدًا.
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	الصور أولًا (فرز، الاحتفاظ بالأفضل، نسخ احتياطي، تحرير)، ثم الملفات غير المفيدة في الهاتف، ثم الرسائل.
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	الصور الأقدم من %1 أشهر والمنسوخة احتياطيًا ستغادر الهاتف (السلة 30 يومًا).
 Les photos mises en favori (ou protégées avec le bouton 🛡️) ne sont jamais proposées	الصور المفضلة (أو المحمية بزر 🛡️) لا تُقترح للحذف أبدًا.
+Les photos reviennent dans la galerie et les mails dans ta boîte de réception. Les fichiers inutiles, eux, ne reviennent pas (ils ne servaient à rien).	تعود الصور إلى المعرض والرسائل إلى صندوق الوارد. أما الملفات غير المفيدة فلا تعود (لم تكن لها فائدة).
 Les photos un peu floues, WhatsApp, captures récentes : c'est toi qui décides.	صور ضبابية قليلًا، WhatsApp، لقطات شاشة حديثة: أنت تقرر.
 Les photos, vidéos et musiques ne sont jamais touchées.	الصور والفيديوهات والموسيقى لا تُلمس أبدًا.
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	لا تُقترح الصور القديمة للحذف إلا إذا كانت في النسخة الاحتياطية.
@@ -350,6 +383,8 @@ Maison	المنزل
 Me prévenir	نبّهني
 Merci d'avoir essayé Clean Smart ! Installe la version complète pour continuer à nettoyer ton téléphone. 	شكرًا لتجربة Clean Smart! ثبّت النسخة الكاملة لمواصلة تنظيف هاتفك.
 Mes applis	تطبيقاتي
+Mes bonnes photos	صوري الجيدة
+Mes mails importants	رسائلي المهمة
 Mes plus gros fichiers	أكبر ملفاتي
 Mes règles	قواعدي
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	انقل إلى السلة الصور الأقدم من %1 أشهر المنسوخة احتياطيًا
@@ -367,6 +402,8 @@ Mot de passe (vide = garder l'actuel)	كلمة المرور (فارغة = الإ
 Mot de passe d'application	كلمة مرور التطبيق
 Médias WhatsApp	وسائط WhatsApp
 Ménage complet	تنظيف شامل
+Ménage fait aujourd'hui	تم التنظيف اليوم
+Ménage fait il y a %1	تم التنظيف منذ %1
 Ménage guidé	تنظيف موجّه
 Ménage guidé des mails	تنظيف موجّه للبريد
 Ménage sûr de la boîte mail	تنظيف آمن لصندوق البريد
@@ -374,6 +411,7 @@ Ménage terminé !	انتهى التنظيف!
 NOUVEAU	جديد
 Nettoyage de la boîte mail	تنظيف صندوق البريد
 Nettoyage des fichiers inutiles	تنظيف الملفات غير المفيدة
+Nettoyage sans risque	تنظيف بلا مخاطر
 Nettoyer	تنظيف
 Nettoyer %1 ?	تنظيف %1؟
 Nettoyer le téléphone	تنظيف الهاتف
@@ -387,6 +425,7 @@ Nouvelle version %1 disponible	إصدار جديد %1 متاح
 Oublier	حذف الحساب
 Oublier ce compte ?	حذف هذا الحساب؟
 Oui, c'est fini	نعم، تم
+Oui, chaque dimanche	نعم، كل يوم أحد
 Ouverte aujourd'hui	فُتح اليوم
 Ouverte il y a %1	فُتح قبل %1
 Ouverture de %1…	فتح %1…
@@ -404,8 +443,11 @@ PDF souvenir	PDF الذكريات
 PHOTOS ET VIDÉOS	الصور والفيديوهات
 PROTECTION	الحماية
 Pas de photos pour cette période.	لا توجد صور في هذه الفترة
+Pas encore de ménage : touche ici pour commencer	لم يتم التنظيف بعد: المس هنا للبدء
+Pas encore regardé	لم يُفحص بعد
 Pas ouverte depuis plus d'un an	لم يُفتح منذ أكثر من سنة
 Passer	تخطي
+Passer cette étape ›	تخطَّ هذه الخطوة ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	نسخ صغيرة من الصور للعرض، يُعاد إنشاؤها تلقائيًا.
 Photos	الصور
 Photos : %1 · vidéos : %2 · doublons écartés : %3	صور: %1 · فيديو: %2 · مكررات مستبعدة: %3
@@ -419,6 +461,7 @@ Photos, téléphone et mails, étape par étape	الصور، الهاتف وال
 Place prise : %1	المساحة المستخدمة: %1
 Plus d'outils	أدوات إضافية
 Plus de 100 Mo chacune	كل ملف أكبر من 100 MB
+Plus tard · Suivant ›	لاحقًا · التالي ›
 Pour gagner des points : %1.	لرفع النتيجة: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	للحصول على النسخة الكاملة من Clean Smart أو لطرح سؤال، راسلني:
 Pour obtenir la version complète, écris-moi :	للحصول على النسخة الكاملة، راسلني:
@@ -453,6 +496,7 @@ Rechercher une mise à jour	البحث عن تحديث
 Recommencer	ابدأ من جديد
 Recommencer avec un autre compte	ابدأ من جديد بحساب آخر
 Recommencer depuis le début ?	البدء من الصفر؟
+Regarder	افحص
 Regarder la taille de %1	عرض حجم %1
 Relance l'analyse après un changement.	أعد التحليل بعد تغيير الإعداد.
 Remettre des mails	استرجاع الرسائل
@@ -466,6 +510,9 @@ Rien n'a été supprimé.	لم يُحذف شيء
 Rien n'est perdu	لا يضيع شيء.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	لا يُحذف شيء دون موافقتك: كل شيء يمر بالسلة.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	لا شيء لتحريره: لا توجد صور قديمة في النسخة الاحتياطية بعد. شغّل أولًا «نسخ كل صوري احتياطيًا».
+Rien à nettoyer	لا شيء للتنظيف
+Rien à nettoyer · Suivant ›	لا شيء للتنظيف · التالي ›
+Rien à trier	لا شيء للفرز
 RÉSULTAT	النتيجة
 Règle retirée	تم إلغاء القاعدة
 Récupère des mails mis à la corbeille de ta messagerie	استرجع رسائل نُقلت إلى سلة البريد.
@@ -475,6 +522,7 @@ Réglages avancés	إعدادات متقدمة
 Réglages de stockage Android	إعدادات تخزين Android
 SAUVEGARDE	النسخ الاحتياطي
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	دون الوصول إلى الصور لا يستطيع Clean Smart تحليل أي شيء.
+Sans risque	بلا مخاطر
 Santé	الصحة
 Sauvegarde %1 / %2	النسخ الاحتياطي %1 / %2
 Sauvegarde automatique chaque nuit	نسخ احتياطي تلقائي كل ليلة
@@ -483,6 +531,7 @@ Sauvegarde de mes bonnes photos	نسخ صوري الجيدة احتياطيًا
 Sauvegarde des mails	نسخ الرسائل احتياطيًا
 Sauvegarde des mails importants	نسخ الرسائل المهمة احتياطيًا
 Sauvegarde du mail %1 / %2	حفظ الرسالة %1 / %2
+Sauvegarder	احفظ
 Sauvegarder avant de supprimer	نسخ احتياطي قبل الحذف
 Sauvegarder des mails	حفظ الرسائل
 Sauvegarder mes bonnes photos	نسخ صوري الجيدة احتياطيًا
@@ -490,6 +539,7 @@ Se connecter avec ton identifiant Apple	سجّل الدخول بـ Apple ID.
 Serveur IMAP	خادم IMAP
 Serveur introuvable : vérifie internet et le nom du serveur.	لم يُعثر على الخادم: تحقق من الإنترنت واسم الخادم.
 Ses mails partent à la corbeille chaque nuit, tout seuls	رسائل هذا المرسل تذهب إلى السلة تلقائيًا كل ليلة.
+Seulement ce qui est sans risque (fichiers inutiles, spam, pubs). Tu reçois une petite notification avec la place gagnée.	فقط ما هو بلا مخاطر (ملفات غير مفيدة، بريد مزعج، إعلانات). تصلك إشعارات صغيرة بالمساحة المكتسبة.
 Seulement les bonnes photos : jamais les doublons, rafales en trop ou ratées. Les favoris vont aussi dans « Mes meilleures ».	الصور الجيدة فقط: لا مكررات ولا متتابعات زائدة ولا صور فاشلة. المفضلة موجودة أيضًا في «Mes meilleures» (أفضل صوري).
 Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google Drive. Même Google Photos peut être rapatrié.	نسخ احتياطي للصور الجيدة فقط، إلى ذاكرة USB أو قرص أو Google Drive. حتى Google Photos يمكن استرجاعه.
 Seules les nouvelles photos sont copiées à chaque fois.	في كل مرة تُنسخ الصور الجديدة فقط.
@@ -502,6 +552,7 @@ Souvent inutiles après coup	غالبًا لا فائدة منها لاحقًا.
 Stockage du téléphone	تخزين الهاتف
 Stricte	صارم
 Suivant	التالي
+Suivant ›	التالي ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	احذف هذا الملف بنفسك من Download لتحرير المساحة.
 Supprimer	حذف
 Supprimer %1 ?	حذف %1؟
@@ -528,6 +579,7 @@ Taille du texte	حجم النص
 Taille maximale des fichiers : 1 Go ou 2 Go	الحجم الأقصى للملف: 1 GB أو 2 GB
 Temps passé	الوقت المنقضي
 Temps restant	الوقت المتبقي
+Terminer	إنهاء
 Terminer la demande	أكمل الطلب
 Terminé	انتهى
 Tes photos d'iPhone sur une clé ou un disque, par année, sans doublon	صور iPhone الخاصة بك على ذاكرة USB أو قرص، مرتبة حسب السنة، دون مكررات.
@@ -538,11 +590,13 @@ Tes réglages et ta boîte mail seront conservés.	تبقى إعداداتك و�
 Ton téléphone est plein ?	هاتفك ممتلئ؟
 Ton téléphone est propre et tes photos sont à l'abri	هاتفك نظيف وصورك في أمان.
 Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	هاتفك وصندوق بريدك نظيفان، وصورك في أمان.
+Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	المس هنا: يتم التنزيل والتثبيت تلقائيًا (يطلب منك Android فقط «تحديث»)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	المس هنا للتنزيل، ثم افتح الملف للتثبيت
 Touche ici pour la version complète ou une question	المس هنا للنسخة الكاملة أو لطرح سؤال
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	فقط المس روابط «تنزيل» في رسالة Google. ينسخ Clean Smart كل ملف إلى القرص فور وصوله إلى Download، حتى أثناء تنزيل الملفات الأخرى.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	المس مرسلًا: احذف دائمًا، احتفظ دائمًا، نبّهني، إلغاء الاشتراك.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	المس مرسلًا في «من يراسلك أكثر» للاختيار.
+Touche un mail pour le garder.	المس رسالة للاحتفاظ بها.
 Touche une image pour la cocher · appui long pour la voir en grand	المس صورة للاختيار · اضغط مطولًا للتكبير
 Toucher pour analyser	المس للتحليل
 Toucher pour voir	المس للعرض
@@ -551,14 +605,17 @@ Toujours jeter	احذف دائمًا
 Tous les fichiers sont traités ?	هل عولجت كل الملفات؟
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	كل رسائل %1 (%2 على الأقل) تذهب إلى سلة البريد.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	كل رسائل %1 مرسلي النشرات تذهب إلى سلة البريد (كل صندوق الوارد، لا المحللة فقط).\n\nيمكن استرجاعها من السلة.
+Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	كل ما حُذف موجود في سلة المهملات لمدة 30 يومًا. يمكنك إعادة كل شيء بلمسة واحدة.
 Tout cocher	اختر الكل
 Tout décocher	ألغِ الكل
 Tout désélectionner	ألغِ تحديد الكل
+Tout est propre	كل شيء نظيف
 Tout mettre à la corbeille	انقل الكل إلى السلة
 Tout nettoyer	تنظيف الكل
 Tout passe par la corbeille : 30 jours pour récupérer. Et « J'ai fait une bêtise » annule en un geste.	كل شيء يمر بالسلة: يمكن استرجاعه 30 يومًا، و«أخطأت» يتراجع بلمسة.
 Tout recommencer	كل شيء من البداية
 Tout recommencer ?	البدء بكل شيء من الصفر؟
+Tout remettre	إعادة كل شيء
 Tout son contenu est copié et vérifié sur le disque. Le supprimer fait de la place pour le suivant.\n\nTes photos restent aussi dans Google Photos.	كل المحتوى نُسخ وتم التحقق منه على القرص. حذفه يحرر مساحة للملف التالي.\n\nصورك تبقى أيضًا في Google Photos.
 Tout va bien, continue comme ça !	كل شيء على ما يرام، استمر هكذا!
 Tout était déjà sauvegardé 👍	كل شيء منسوخ احتياطيًا بالفعل 👍
@@ -567,6 +624,7 @@ Tri avant la sauvegarde	افرز قبل النسخ الاحتياطي
 Tri des expéditeurs	فرز المرسلين
 Tri rapide	فرز سريع
 Tri terminé !	انتهى الفرز!
+Trier	فرز
 Trier d'abord, garder le meilleur, sauvegarder seulement les bonnes photos, libérer la place, puis faire le ménage des mails.	افرز أولًا، احتفظ بالأفضل، انسخ الصور الجيدة فقط، حرّر المساحة، ثم نظّف الرسائل.
 Trier d'abord, garder le meilleur, sauvegarder seulement les bonnes photos, puis libérer la place.	افرز أولًا، احتفظ بالأفضل، انسخ الصور الجيدة فقط، ثم حرّر المساحة.
 Trier d'abord, mettre l'important à l'abri, puis vider la boîte. Les mails de ta banque, de l'administration ou de santé ne sont jamais jetés.	افرز أولًا، ضع المهم في أمان، ثم نظّف صندوق البريد. رسائل البنك أو الإدارات أو الصحة لا تُحذف أبدًا.
@@ -585,10 +643,13 @@ Tu peux quitter l'appli pour toucher les liens : la copie continue (notification
 Type : .zip   ·   Taille : 2 Go	النوع: ‎.zip   ·   الحجم: 2 GB
 Télécharge UN seul ZIP à la fois, en Wi-Fi. Traite-le, supprime-le, puis télécharge le suivant.	نزّل ملف ZIP واحدًا في كل مرة، عبر Wi-Fi. عالجه، احذفه، ثم نزّل التالي.
 Télécharge simplement les fichiers sur privacy.apple.com. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download.	فقط نزّل الملفات على privacy.apple.com. ينسخ Clean Smart كل ملف إلى القرص فور وصوله إلى Download.
+Téléchargement : %1 sur %2	التنزيل: %1 من %2
 Téléphone	الهاتف
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	الهاتف ممتلئ: أفرغ سلة المعرض، احذف ملفات ZIP المعالجة، شغّل التنظيف الموجّه. يلزم 300 MB متاحة على الأقل.
+Téléphone, photos et mails : je te guide, un écran après l'autre	الهاتف والصور والبريد: أرشدك شاشة بعد شاشة
 Un bouton, et c'est trié	زر واحد، كل شيء مرتب
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	بطاقة لكل مرسل: اسحب يسارًا لحذف كل رسائله، ويمينًا للاحتفاظ بها.
+Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	نسخة مما يهم على بطاقة SD أو مفتاح USB أو Google Drive. الصور الجيدة فقط: لا مكررات ولا صور فاشلة.
 Une notification quand il t'écrit	تنبيه عندما يراسلك
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	صورة صورة: اسحب يسارًا للحذف، ويمينًا للاحتفاظ.
 Une question, un souci, la version complète ? Écris-moi :	سؤال، مشكلة، أو تريد النسخة الكاملة؟ راسلني:
@@ -607,6 +668,7 @@ Vider la corbeille maintenant	أفرغ السلة الآن
 Vider maintenant	أفرغ الآن
 Vieux mails vers la corbeille…	الرسائل القديمة إلى السلة…
 Vieux téléchargements (plus de 6 mois)	تنزيلات قديمة (أكثر من 6 أشهر)
+Voir	عرض
 Voir la liste et jeter	اعرض القائمة واحذف
 Voir la liste et libérer	اعرض القائمة وحرّر
 Voir le courrier indésirable puis le mettre à la corbeille	اعرض الرسائل المزعجة، ثم انقلها إلى السلة.
@@ -658,6 +720,7 @@ mail	رسالة
 mail remis	رسالة مسترجعة
 mails	رسائل
 mails remis	رسائل مسترجعة
+mails à la corbeille	رسائل في سلة المهملات
 nettoie les fichiers inutiles du téléphone	تنظيف الملفات غير المفيدة في الهاتف
 nouveau fichier	ملف جديد
 nouveaux fichiers	ملفات جديدة
@@ -693,10 +756,14 @@ vieux mails	رسائل قديمة
 À GARDER	احتفظ
 À JETER	احذف
 À RETROUVER VITE	سريع الإيجاد
+À l'abri	في أمان
 À nettoyer	للتنظيف
+À toi	قرارك
+À toi de décider	القرار لك
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	استخدمه عندما تحذف النسخة على القرص: ينسى Clean Smart ما تم نسخه، وستُنسخ ملفات ZIP التالية بالكامل من جديد.\n\nيبقى القرص المختار وإعداداتك. لا يُحذف شيء على القرص ولا في %1.
 Écriture impossible	غير قابل للكتابة
 Électricité	فاتورة الكهرباء
+Étape %1 sur %2	الخطوة %1 من %2
 à jeter	للحذف
 élément	عنصر
 éléments	عناصر
@@ -706,8 +773,10 @@ vieux mails	رسائل قديمة
 ↩️ %1 dans la boîte de réception	↩️ %1 في صندوق الوارد
 ↩️ %1 remis dans la galerie	↩️ أُعيدت %1 إلى المعرض
 ↩️ %1 remis à leur place	↩️ أُعيدت %1 إلى مكانها
+↩️ Annuler le ménage d'aujourd'hui	↩️ إلغاء تنظيف اليوم
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ أخطأت: استرجاع %1
 ↩️ Mails remis (démonstration)	↩️ تم استرجاع الرسائل (عرض)
+↩️ Ménage annulé (démonstration)	↩️ أُلغي التنظيف (عرض توضيحي)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 أُعيدت إلى صندوق البريد
 ↩️ Remettre des mails	↩️ استرجاع الرسائل
 ↩️ Tout remettre à sa place	↩️ إعادة كل شيء إلى مكانه
@@ -759,7 +828,9 @@ vieux mails	رسائل قديمة
 ✉️ Boîte mail	✉️ صندوق البريد
 ✉️ Mails	✉️ الرسائل
 ✉️ Mails de %1	✉️ رسالة من %1
+✉️ Mails sans risque	✉️ رسائل بلا مخاطر
 ✓ %1 choisi	✓ تم اختيار %1
+✓ C'est bon	✓ تمام
 ✨ %1 libérés (récupérables 30 jours dans la corbeille de la Galerie)	✨ تم تحرير %1 (يمكن استرجاعها 30 يومًا في سلة المعرض)
 ✨ %1 mails mis à la corbeille	✨ %1 رسائل إلى السلة
 ✨ %1 mis à la corbeille (démonstration)	✨ %1 إلى السلة (عرض)
@@ -769,8 +840,12 @@ vieux mails	رسائل قديمة
 ✨ 1 249 mails mis à la corbeille (démonstration)	✨ 1,249 رسالة إلى السلة (عرض)
 ✨ 1,1 Go libérés (démonstration)	✨ تم تحرير 1.1 GB (عرض)
 ✨ 6,4 Go libérés (démonstration)	✨ تم تحرير 6.4 GB (عرض)
+✨ C'est noté : chaque dimanche, le ménage sans risque se fera tout seul.	✨ تم: كل يوم أحد سيتم التنظيف الآمن تلقائيًا.
+✨ Et chaque dimanche, je le fais tout seul ?	✨ هل أقوم بذلك تلقائيًا كل يوم أحد؟
 ✨ Mails mis à la corbeille (démonstration)	✨ الرسائل إلى السلة (عرض)
 ✨ Ménage automatique du dimanche	✨ تنظيف يوم الأحد التلقائي
+✨ Ménage complet	✨ تنظيف كامل
+✨ Ménage complet guidé	✨ تنظيف كامل موجَّه
 ✨ Ménage du dimanche	✨ تنظيف يوم الأحد
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ الرسائل القديمة إلى السلة (عرض)
 ❤️ Santé du téléphone : %1 / 100	❤️ صحة الهاتف: %1 / 100
@@ -844,6 +919,7 @@ vieux mails	رسائل قديمة
 🔍 Analyser ma boîte mail	🔍 حلّل صندوق بريدي
 🔍 Analyser mon téléphone	🔍 حلّل هاتفي
 🔍 Chercher les mails avec pièces jointes	🔍 ابحث عن الرسائل التي بها مرفقات
+🔍 Commencer	🔍 ابدأ
 🔎 Vérifier le disque (relit chaque photo)	🔎 تحقق من القرص (أعد قراءة كل صورة)
 🔒 Ton mot de passe reste chiffré sur ton téléphone. Il n'est envoyé qu'au serveur de ta messagerie.	🔒 كلمة مرورك مشفرة على الهاتف. تُرسل فقط إلى خادم بريدك.
 🔓 Autoriser	🔓 اسمح
@@ -867,6 +943,7 @@ vieux mails	رسائل قديمة
 🗜️ Compresser (%1)	🗜️ ضغط (%1)
 😴 Pas ouvertes depuis 3 mois	😴 لم يُفتح منذ 3 أشهر
 🚫 Se désabonner	🚫 إلغاء الاشتراك
+🛟 Rien n'est perdu	🛟 لم يضع شيء
 🛡️ %1 (mises en favori)	🛡️ %1 (أصبحت مفضلة)
 🛡️ %1 rangés dans le dossier « Protégés » de ta messagerie	🛡️ رُتبت %1 في مجلد «محمية» في صندوق البريد
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ المرسلون المهمون (البنك، الإدارات، الصحة…): رسائلهم لا تُحذف أبدًا.
@@ -892,5 +969,7 @@ vieux mails	رسائل قديمة
 🧹 Mettre %1 à la corbeille	🧹 انقل %1 إلى السلة
 🧹 Ménage sûr	🧹 تنظيف آمن
 🧹 Ménage sûr : newsletters, notifications, doublons	🧹 تنظيف آمن: نشرات، إشعارات، مكررات
+🧹 Nettoyer tout ça	🧹 نظّف كل هذا
 🧹 Nettoyer · %1	🧹 تنظيف · %1
 🧹 Nettoyer · %1 · %2	🧹 تنظيف · %1 · %2
+🧹 Téléphone	🧹 الهاتف

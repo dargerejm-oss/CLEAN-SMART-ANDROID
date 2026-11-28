@@ -22,6 +22,9 @@ import javax.mail.Store
 import javax.mail.UIDFolder
 import javax.mail.internet.InternetAddress
 import javax.mail.search.ComparisonTerm
+import javax.mail.search.MessageIDTerm
+import javax.mail.search.OrTerm
+import javax.mail.search.SearchTerm
 import javax.mail.search.FromStringTerm
 import javax.mail.search.ReceivedDateTerm
 import javax.mail.search.SizeTerm
@@ -358,10 +361,13 @@ class MailCleaner(private val ctx: Context) {
 
     /** Taille des mails mis a la corbeille par le dernier appel a [trash] (pour le bilan « mails »). */
     @Volatile var derniersOctets = 0L; private set
+    /** Identifiants (Message-ID) des derniers mails mis a la corbeille depuis la boite de reception (pour les remettre). */
+    @Volatile var derniersIds: List<String> = emptyList(); private set
 
     /** Deplace dans la corbeille du compte les mails de la boite de reception qui correspondent. */
     fun trash(c: MailCriteria, dansSpam: Boolean = false): Int {
         derniersOctets = 0L
+        derniersIds = emptyList()
         val st = connect()
         var inbox: IMAPFolder? = null
         try {
@@ -370,6 +376,8 @@ class MailCleaner(private val ctx: Context) {
                 ?: throw MailException(Tr.t("Dossier Spam introuvable sur ce compte."))) as IMAPFolder).apply { open(Folder.READ_WRITE) }
             val all = trouver(inbox, c, spam = dansSpam || c is MailCriteria.Spam).toTypedArray()
             derniersOctets = all.sumOf { m -> runCatching { m.size.toLong().coerceAtLeast(0) }.getOrDefault(0L) }
+            derniersIds = if (dansSpam || c is MailCriteria.Spam) emptyList()
+                          else all.mapNotNull { m -> runCatching { (m as javax.mail.internet.MimeMessage).messageID }.getOrNull() }
             var needExpunge = false
             all.toList().chunked(200).forEach { part ->
                 val arr = part.toTypedArray()
@@ -552,6 +560,36 @@ class MailCleaner(private val ctx: Context) {
                         (m.receivedDate ?: m.sentDate)?.time ?: 0L)
                 }.getOrNull()
             }
+        } finally {
+            runCatching { if (trash?.isOpen == true) trash.close(false) }
+            runCatching { st.close() }
+        }
+    }
+
+    /** Remet dans la boite de reception les mails de la corbeille reconnus par leur Message-ID (« annuler le menage »). */
+    fun restoreIds(ids: List<String>): Int {
+        if (ids.isEmpty()) return 0
+        val st = connect()
+        var trash: IMAPFolder? = null
+        try {
+            trash = (findTrash(st) ?: throw MailException(Tr.t("Dossier Corbeille introuvable."))) as IMAPFolder
+            trash.open(Folder.READ_WRITE)
+            val inbox = st.getFolder("INBOX")
+            var n = 0
+            ids.distinct().chunked(40).forEach { part ->
+                val terme: SearchTerm = if (part.size == 1) MessageIDTerm(part[0]) else OrTerm(part.map { MessageIDTerm(it) }.toTypedArray())
+                val msgs = trash.search(terme)
+                if (msgs.isEmpty()) return@forEach
+                try {
+                    trash.moveMessages(msgs, inbox)
+                } catch (e: Exception) {
+                    trash.copyMessages(msgs, inbox)
+                    trash.setFlags(msgs, Flags(Flags.Flag.DELETED), true)
+                    try { trash.expunge(msgs) } catch (x: Exception) { trash.expunge() }
+                }
+                n += msgs.size
+            }
+            return n
         } finally {
             runCatching { if (trash?.isOpen == true) trash.close(false) }
             runCatching { st.close() }

@@ -11,6 +11,21 @@
   mails → corbeille du compte (IMAP MOVE), contacts → export .vcf avant suppression si la sauvegarde est active.
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
+## Version 2.2 : Ménage complet en 5 écrans (`ui/Parcours.kt`, `vm.parcours*`)
+- La tuile verte de l'accueil (et le widget, la note de santé) ouvre le parcours : 1 Je regarde tout (rien n'est touché)
+  → 2 Sans risque, vert (fichiers inutiles sûrs + photos sûres + pubs/newsletters/notifications/doublons + spam, un seul bouton)
+  → 3 À toi, orange (le personnel : photos douteuses, expéditeurs inconnus, en glissant) → 4 À l'abri → 5 Bilan.
+- Règle mails changée (accord de l'utilisateur) : les mails SANS RISQUE et le spam partent sans relecture (corbeille du
+  compte, 30 jours ; « Voir » permet d'en garder). Les mails personnels passent toujours par le tri. Jamais les importants.
+- Bilan : « Annuler le ménage d'aujourd'hui » remet les photos (liste `pcPhotos`) et les mails (Message-ID, `MailCleaner.restoreIds`).
+- Accueil : feu vert/orange (`FeuMenage`). Ménage du dimanche : aussi pubs, newsletters, doublons.
+- Mise à jour : l'appli télécharge l'APK et l'installe elle-même (`MiseAJour.telecharger/installer`, PackageInstaller,
+  REQUEST_INSTALL_PACKAGES) ; repli sur le navigateur si ça échoue.
+- Nouveaux textes : les ajouter dans un fichier comme `store/i18n/textes_2_2.py` puis `python store/i18n/ajouter_textes.py <fichier>`
+  (renumérote les langues, ajoute l'anglais dans TrEn.kt, refait les tables).
+- Tester sur l'émulateur sans la vraie clé : clé de test jetable (KEYSTORE_FILE/KEYSTORE_PASSWORD) + ANDROID_HOME ;
+  il faut alors désinstaller l'appli de l'émulateur (signature différente).
+
 ## Version 2.1 : 16 langues
 - Langues (`Tr.CODES`) : fr en es pt de it th hi zh ar id ja ko tr vi el. Option Langue : 0 = comme le téléphone, sinon 1 + index.
   Arabe = écran de droite à gauche (`Tr.rtl`). Repli : langue → anglais (`TrEn.kt`) → français.

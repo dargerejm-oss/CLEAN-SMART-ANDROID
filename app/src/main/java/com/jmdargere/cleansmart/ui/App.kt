@@ -77,7 +77,7 @@ import com.jmdargere.cleansmart.data.fmtNum
 import com.jmdargere.cleansmart.data.plural
 
 /** Les ecrans de l'appli (navigation simple, sans bibliotheque). */
-private enum class Ecran { ACCUEIL, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS }
+private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS }
 
 private fun mediaPerms(): Array<String> =
     if (Build.VERSION.SDK_INT >= 33) arrayOf(Manifest.permission.READ_MEDIA_IMAGES, Manifest.permission.READ_MEDIA_VIDEO)
@@ -110,9 +110,11 @@ fun CleanSmartApp(vm: AppViewModel) {
     }
 
     var depuisGuide by rememberSaveable { mutableStateOf(false) }
+    var depuisParcours by rememberSaveable { mutableStateOf(false) }
     var revueSure by rememberSaveable { mutableStateOf(false) }
     fun retour() {
         ecran = when {
+            (ecran == Ecran.TRI || ecran == Ecran.MAIL_TRI || ecran == Ecran.INUTILES || ecran == Ecran.MAILS) && depuisParcours -> Ecran.PARCOURS
             ecran == Ecran.TRI && depuisGuide -> Ecran.GUIDE
             ecran == Ecran.TRI || ecran == Ecran.CATEGORIE -> Ecran.PHOTOS
             ecran == Ecran.APPLIS -> Ecran.INUTILES
@@ -121,21 +123,49 @@ fun CleanSmartApp(vm: AppViewModel) {
             else -> Ecran.ACCUEIL
         }
         if (ecran != Ecran.TRI) depuisGuide = false
+        if (ecran == Ecran.PARCOURS || ecran == Ecran.ACCUEIL) depuisParcours = false
     }
     BackHandler(enabled = ecran != Ecran.ACCUEIL) { retour() }
 
     // bouton « Menage » du widget : on ouvre directement le Menage guide
-    LaunchedEffect(vm.ouvrirGuide) { if (vm.ouvrirGuide) { ecran = Ecran.GUIDE; vm.ouvrirGuide = false } }
 
     LaunchedEffect(vm.message) {
         vm.message?.let { snack.showSnackbar(it); vm.message = null }
     }
 
     // --- Autorisations : photos (obligatoire) + contacts (facultatif) ---
+    var parcoursApresPerm by remember { mutableStateOf(false) }
+    var revueParcours by rememberSaveable { mutableStateOf(false) }
     val permLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) {
-        if (granted(ctx, mediaPerms())) vm.analyse(granted(ctx, contactPerms))
+        if (parcoursApresPerm) { parcoursApresPerm = false; vm.parcoursAnalyser(granted(ctx, mediaPerms()), granted(ctx, contactPerms)) }
+        else if (granted(ctx, mediaPerms())) vm.analyse(granted(ctx, contactPerms))
         else vm.message = Tr.t("Sans l'accès aux photos, Clean Smart ne peut rien analyser.")
     }
+    /** Le Menage complet : 5 tableaux l'un apres l'autre (un menage fini recommence au debut). */
+    fun ouvrirParcours() {
+        if (vm.parcoursEtape == 5) vm.parcoursNouveau()
+        ecran = Ecran.PARCOURS
+    }
+    LaunchedEffect(vm.ouvrirGuide) { if (vm.ouvrirGuide) { ouvrirParcours(); vm.ouvrirGuide = false } }
+    fun parcoursAnalyser() {
+        if (granted(ctx, mediaPerms()) && granted(ctx, contactPerms)) vm.parcoursAnalyser(true, true)
+        else { parcoursApresPerm = true; permLauncher.launch(mediaPerms() + contactPerms) }
+    }
+    // --- « Annuler le menage d'aujourd'hui » (confirme par Android pour les photos) ---
+    val annulerParcoursLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) {
+        vm.onParcoursAnnule(it.resultCode == Activity.RESULT_OK)
+    }
+    // --- acces aux fichiers (fichiers inutiles) : relu a chaque retour dans l'appli ---
+    var accesFichiers by remember { mutableStateOf(vm.demo || vm.junkAcces()) }
+    val cycle = androidx.compose.ui.platform.LocalLifecycleOwner.current
+    androidx.compose.runtime.DisposableEffect(cycle) {
+        val o = androidx.lifecycle.LifecycleEventObserver { _, e ->
+            if (e == androidx.lifecycle.Lifecycle.Event.ON_RESUME) accesFichiers = vm.demo || vm.junkAcces()
+        }
+        cycle.lifecycle.addObserver(o)
+        onDispose { cycle.lifecycle.removeObserver(o) }
+    }
+    val notifLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }
     fun analyser() {
         if (granted(ctx, mediaPerms()) && granted(ctx, contactPerms)) vm.analyse(true)
         else permLauncher.launch(mediaPerms() + contactPerms)
@@ -263,6 +293,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                 title = {
                     Text(when (ecran) {
                         Ecran.ACCUEIL -> Tr.t("CLEAN SMART")
+                        Ecran.PARCOURS -> Tr.t("✨ Ménage complet")
                         Ecran.GUIDE -> Tr.t("🧭 Ménage guidé")
                         Ecran.GOOGLE -> if (vm.gpSource == com.jmdargere.cleansmart.data.SourceExport.GOOGLE) Tr.t("📦 Quitter Google Photos") else Tr.t("🍏 Mes photos iCloud")
                         Ecran.CATEGORIE -> cat.emoji + " " + cat.title
@@ -298,8 +329,9 @@ fun CleanSmartApp(vm: AppViewModel) {
         Box(Modifier.padding(pad).fillMaxSize()) {
             when (ecran) {
                 Ecran.ACCUEIL -> Accueil(vm, ::analyser, joursEssai, ::viderCorbeille, ::annuler, ::souvenir,
+                    toutFaire = ::ouvrirParcours,
                     openCat = { cat = it; ecran = Ecran.CATEGORIE },
-                    openGuide = { ecran = Ecran.GUIDE },
+                    openGuide = ::ouvrirParcours,
                     openGoogle = { vm.gpUtiliser(com.jmdargere.cleansmart.data.SourceExport.GOOGLE); ecran = Ecran.GOOGLE },
                     openIcloud = { vm.gpUtiliser(com.jmdargere.cleansmart.data.SourceExport.ICLOUD); ecran = Ecran.GOOGLE },
                     openTri = { if (granted(ctx, mediaPerms())) ecran = Ecran.TRI else permLauncher.launch(mediaPerms() + contactPerms) },
@@ -311,8 +343,38 @@ fun CleanSmartApp(vm: AppViewModel) {
                     ask = { confirm = it })
                 Ecran.CATEGORIE -> Categorie(vm, cat, envoyer = ::envoyer, proteger = ::proteger, compresser = ::compresser)
                 Ecran.GOOGLE -> GooglePhotos(vm, ask = { confirm = it })
+                Ecran.PARCOURS -> Parcours(vm, accesFichiers = accesFichiers, a = ParcoursActions(
+                    analyser = ::parcoursAnalyser,
+                    nettoyerSur = { vm.parcoursNettoyerSur { s -> trashLauncher.launch(IntentSenderRequest.Builder(s).build()) } },
+                    voirPhotos = { revueParcours = true; revueSure = true },
+                    donnerAccesFichiers = {
+                        runCatching {
+                            ctx.startActivity(Intent(android.provider.Settings.ACTION_MANAGE_APP_ALL_FILES_ACCESS_PERMISSION, Uri.parse("package:" + ctx.packageName)))
+                        }.onFailure { runCatching { ctx.startActivity(Intent(android.provider.Settings.ACTION_MANAGE_ALL_FILES_ACCESS_PERMISSION)) } }
+                    },
+                    connecterMail = { depuisParcours = true; ecran = Ecran.MAILS },
+                    voirFichiers = { depuisParcours = true; ecran = Ecran.INUTILES },
+                    trierPhotos = { vm.guideReview(); depuisParcours = true; ecran = Ecran.TRI },
+                    trierMails = { vm.mailGuideReview(); depuisParcours = true; ecran = Ecran.MAIL_TRI },
+                    choisirDossier = { folderLauncher.launch(null) },
+                    annuler = {
+                        confirm = Confirm(Tr.t("Annuler le ménage d'aujourd'hui ?"),
+                            Tr.t("Les photos reviennent dans la galerie et les mails dans ta boîte de réception. Les fichiers inutiles, eux, ne reviennent pas (ils ne servaient à rien)."),
+                            Tr.t("Tout remettre"), danger = false) {
+                            vm.parcoursAnnuler { s -> annulerParcoursLauncher.launch(IntentSenderRequest.Builder(s).build()) }
+                        }
+                    },
+                    activerDimanche = {
+                        if (Build.VERSION.SDK_INT >= 33 && ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS)
+                            != PackageManager.PERMISSION_GRANTED) notifLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                        vm.updateSettings(vm.settings.copy(sundayClean = true))
+                        vm.message = Tr.t("✨ C'est noté : chaque dimanche, le ménage sans risque se fera tout seul.")
+                    },
+                    terminer = { ecran = Ecran.ACCUEIL },
+                ))
                 Ecran.GUIDE -> MenageGuide(vm,
                     analyser = ::analyser,
+                    toutFaire = ::ouvrirParcours,
                     nettoyerSur = { revueSure = true },
                     verifier = { vm.guideReview(); depuisGuide = true; ecran = Ecran.TRI },
                     chooseFolder = { folderLauncher.launch(null) },
@@ -348,9 +410,11 @@ fun CleanSmartApp(vm: AppViewModel) {
     }
 
     MailRevueDialog(vm)
-    if (revueSure) PhotoRevueDialog(vm, fermer = { revueSure = false }) {
+    if (revueSure) PhotoRevueDialog(vm, fermer = { revueSure = false; revueParcours = false },
+        bouton = if (revueParcours) Tr.t("✓ C'est bon") else null) {
         revueSure = false
-        vm.guideClean { s -> trashLauncher.launch(IntentSenderRequest.Builder(s).build()) }
+        if (revueParcours) revueParcours = false
+        else vm.guideClean { s -> trashLauncher.launch(IntentSenderRequest.Builder(s).build()) }
     }
     vm.busy?.let { BusyDialog(it) }
     vm.done?.let { DoneDialog(it) { vm.done = null } }
@@ -369,6 +433,7 @@ private fun Accueil(
     viderCorbeille: () -> Unit,
     annuler: () -> Unit,
     souvenir: (Int) -> Unit,
+    toutFaire: () -> Unit,
     openCat: (Cat) -> Unit,
     openGuide: () -> Unit,
     openGoogle: () -> Unit,
@@ -394,9 +459,11 @@ private fun Accueil(
         vm.nouvelleVersion?.let { v ->
             item {
                 val c = LocalContext.current
-                CatTile("🆕", Tr.t("Nouvelle version %1 disponible", v), Tr.t("Touche ici pour la télécharger, puis ouvre le fichier pour l'installer"),
+                CatTile("🆕", Tr.t("Nouvelle version %1 disponible", v), Tr.t("Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)"),
                     "", "", Orange, Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
-                    runCatching { c.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(com.jmdargere.cleansmart.data.MiseAJour.lienApk))) }
+                    vm.installerMiseAJour {
+                        runCatching { c.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(com.jmdargere.cleansmart.data.MiseAJour.lienApk))) }
+                    }
                 }
             }
         }
@@ -447,9 +514,11 @@ private fun Accueil(
                 }
             }
             Gap()
-            // le Menage complet : photos, telephone et mails, dans le bon ordre (le plus simple)
-            CatTile("✨", Tr.t("Ménage complet"), Tr.t("Photos, téléphone et mails, étape par étape"),
-                Tr.t("le plus simple"), Tr.t("CONSEILLÉ"), Vert, Modifier.fillMaxWidth(), onClick = openGuide)
+            // le Menage complet : telephone, photos et mails, 5 tableaux l'un apres l'autre (le plus simple)
+            FeuMenage(vm, toutFaire)
+            Gap(4)
+            CatTile("✨", Tr.t("Ménage complet"), Tr.t("Téléphone, photos et mails : je te guide, un écran après l'autre"),
+                Tr.t("le plus simple"), Tr.t("CONSEILLÉ"), Vert, Modifier.fillMaxWidth(), onClick = toutFaire)
             Gap(10)
             // ou une seule partie : 3 portes
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -633,6 +702,7 @@ private fun Photos(
 private fun MenageGuide(
     vm: AppViewModel,
     analyser: () -> Unit,
+    toutFaire: () -> Unit,
     nettoyerSur: () -> Unit,
     verifier: () -> Unit,
     chooseFolder: () -> Unit,
@@ -660,6 +730,8 @@ private fun MenageGuide(
             Text(Tr.t("Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails."),
                 color = Gris, fontSize = 15.sp, lineHeight = 21.sp, modifier = Modifier.padding(4.dp, 0.dp, 4.dp, 8.dp))
             BilanMenage(vm)
+            BigButton(Tr.t("✨ Ménage complet guidé"), color = Vert, onClick = toutFaire)
+            Gap(4)
             if (m == null) {
                 EtapeCarte(0, "🔍", Tr.t("Avant tout : analyser"), Tr.t("Clean Smart regarde toutes tes photos (rien n'est supprimé)."),
                     Bleu, prochaine == 0, false, Tr.t("Analyser mon téléphone"), analyser)
@@ -1162,7 +1234,7 @@ private fun Options(vm: AppViewModel, chooseFolder: () -> Unit, openManual: () -
             SectionTitle(Tr.t("AUTOMATIQUE"))
             BoxCard {
                 OptionSwitch(Tr.t("✨ Ménage automatique du dimanche"),
-                    Tr.t("Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier."),
+                    Tr.t("Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier."),
                     s.sundayClean) {
                     if (it) demanderNotif()
                     vm.updateSettings(s.copy(sundayClean = it))

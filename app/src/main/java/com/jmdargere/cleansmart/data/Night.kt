@@ -86,7 +86,16 @@ object Night {
         }
         var spams = 0
         val mc = MailCleaner(ctx)
-        if (mc.account().ready) spams = runCatching { mc.trash(MailCriteria.Spam) }.getOrDefault(0)
+        if (mc.account().ready) {
+            spams = runCatching { mc.trash(MailCriteria.Spam) }.getOrDefault(0)
+            // 2.2 : aussi les pubs, newsletters, notifications et doublons (jamais les importants ; corbeille 30 jours)
+            spams += runCatching {
+                val r = mc.scan(3000, s) { _, _ -> }
+                val surs = r.senders.filter { (it.newsletter || it.notif) && !it.important }.map { it.email }
+                if (surs.isEmpty() && r.doublons.isEmpty()) 0
+                else mc.trash(MailCriteria.Tous(listOf(MailCriteria.From(surs), MailCriteria.Uids(r.doublons))))
+            }.getOrDefault(0)
+        }
         val compteur = ctx.getSharedPreferences("compteur", Context.MODE_PRIVATE)
         compteur.edit().putLong("freed", compteur.getLong("freed", 0) + libere).apply()
         val photos = runCatching {
@@ -95,7 +104,7 @@ object Night {
         }.getOrDefault(0)
         notify(ctx, 7, Tr.t("✨ Ménage du dimanche"),
             Tr.t("%1 libérés sur le téléphone", fmtBytes(libere)) +
-                    (if (spams > 0) Tr.t(" · %1 à la corbeille", plural(spams, "spam")) else "") +
+                    (if (spams > 0) Tr.t(" · %1 à la corbeille", plural(spams, "mail")) else "") +
                     (if (photos > 0) Tr.t(". %1 en double ou en rafale à trier : touche ici.", plural(photos, "photo")) else "."))
     }
 

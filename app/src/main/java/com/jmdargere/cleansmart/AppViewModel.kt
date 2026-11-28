@@ -113,6 +113,18 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** Nom de la nouvelle version disponible sur GitHub (null = a jour). */
     var nouvelleVersion by mutableStateOf<String?>(null); private set
 
+    /** Telecharge la nouvelle version et lance l'installation (sans passer par le navigateur). */
+    fun installerMiseAJour(ouvrirLien: () -> Unit) = run(Tr.t("Mise à jour"), bandeau = false) {
+        if (demo) { demoAttente(Tr.t("Mise à jour")); return@run }
+        val ok = withContext(Dispatchers.IO) {
+            runCatching {
+                val f = com.jmdargere.cleansmart.data.MiseAJour.telecharger(ctx, progress(Tr.t("Mise à jour")))
+                com.jmdargere.cleansmart.data.MiseAJour.installer(ctx, f)
+            }.isSuccess
+        }
+        if (!ok) { say(Tr.t("Le téléchargement n'a pas marché : on essaie avec le navigateur.")); ouvrirLien() }
+    }
+
     fun verifierMiseAJour(forcer: Boolean) {
         viewModelScope.launch {
             val v = withContext(Dispatchers.IO) { com.jmdargere.cleansmart.data.MiseAJour.verifier(ctx, forcer) }
@@ -157,7 +169,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** Bandeau vert « TERMINÉ » affiche a la fin d'un travail long. */
     var done by mutableStateOf<String?>(null)
 
-    private fun run(title: String, block: suspend () -> Unit) {
+    private fun run(title: String, bandeau: Boolean = true, apres: () -> Unit = {}, block: suspend () -> Unit) {
         if (busy != null) return
         busy = Busy(title)
         viewModelScope.launch {
@@ -167,8 +179,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             finally {
                 busy = null
                 refreshStorage()
-                if (ok && System.currentTimeMillis() - start > 2500) done = title
+                if (ok && bandeau && System.currentTimeMillis() - start > 2500) done = title
             }
+            if (ok) apres()
         }
     }
 
@@ -249,7 +262,11 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val bytes = pendingTrash.sumOf { it.size }
         val pendingTrashDone = pendingTrash
         pendingTrash = emptyList()
-        if (!ok) { say(Tr.t("Rien n'a été supprimé.")); return }
+        // Menage complet : apres les photos surs, on passe a l'etape 3
+        val suiteParcours = pcAttendPhotos
+        pcAttendPhotos = false
+        if (!ok) { say(Tr.t("Rien n'a été supprimé.")); if (suiteParcours) parcoursEtape = 3; return }
+        if (parcoursEtape in 1..4) { pcPhotos += pendingTrashDone.map { it.uri }; sauverParcours() }
         media = media?.let { r ->
             fun List<MediaItem>.clean() = filter { it.key !in gone }
             fun List<MediaGroup>.cleanG() = map { g -> g.copy(items = g.items.clean()) }
@@ -266,10 +283,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
         swipeTrash = swipeTrash.filter { it.key !in gone }
         if (pendingGuideStep != 0) { guideDone = guideDone + pendingGuideStep; pendingGuideStep = 0 }
+        if (parcoursEtape in 1..4) pcPhotosOctets += bytes
         addFreed(bytes)
         refreshStorage()
         refreshTrash()
         say(Tr.t("✨ %1 libérés (récupérables 30 jours dans la corbeille de la Galerie)", fmtBytes(bytes)))
+        if (suiteParcours) parcoursEtape = 3
     }
 
     // ------------------------------------------------------------------ "J'ai fait une betise" (annuler)
@@ -644,22 +663,22 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun junkAcces() = inutiles.acces()
 
     fun junkChercher() = run(Tr.t("Fichiers inutiles")) {
-        if (demo) {
-            demoAttente(Tr.t("Fichiers inutiles"))
-            val f = java.io.File("demo")
-            junk = listOf(
-                com.jmdargere.cleansmart.data.GroupeInutile("temp", "🗒️", Tr.t("Fichiers temporaires"), Tr.t("Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus."), List(214) { f }, 412L shl 20, true),
-                com.jmdargere.cleansmart.data.GroupeInutile("mini", "🖼️", Tr.t("Miniatures"), Tr.t("Petites copies des photos pour l'affichage. Elles se recréent toutes seules."), List(3120) { f }, 690L shl 20, true),
-                com.jmdargere.cleansmart.data.GroupeInutile("vides", "📂", Tr.t("Dossiers vides"), Tr.t("Ils ne contiennent rien."), List(37) { f }, 0, true),
-                com.jmdargere.cleansmart.data.GroupeInutile("apk", "📦", Tr.t("Autres fichiers d'installation (.apk)"), Tr.t("Des applis téléchargées mais pas installées. À vérifier."), List(4) { f }, 180L shl 20, false),
-            )
-            junkChoix = junk!!.filter { it.sur }.map { it.cle }.toSet()
-            return@run
-        }
+        if (demo) { demoAttente(Tr.t("Fichiers inutiles")); junkChercherDemo(); return@run }
         val r = withContext(Dispatchers.IO) { inutiles.chercher(progress(Tr.t("Fichiers inutiles"))) }
         junk = r
         junkChoix = r.filter { it.sur }.map { it.cle }.toSet()
         junkCorbeille = withContext(Dispatchers.IO) { inutiles.tailleCorbeille() }
+    }
+
+    private fun junkChercherDemo() {
+        val f = java.io.File("demo")
+        junk = listOf(
+            com.jmdargere.cleansmart.data.GroupeInutile("temp", "🗒️", Tr.t("Fichiers temporaires"), Tr.t("Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus."), List(214) { f }, 412L shl 20, true),
+            com.jmdargere.cleansmart.data.GroupeInutile("mini", "🖼️", Tr.t("Miniatures"), Tr.t("Petites copies des photos pour l'affichage. Elles se recréent toutes seules."), List(3120) { f }, 690L shl 20, true),
+            com.jmdargere.cleansmart.data.GroupeInutile("vides", "📂", Tr.t("Dossiers vides"), Tr.t("Ils ne contiennent rien."), List(37) { f }, 0, true),
+            com.jmdargere.cleansmart.data.GroupeInutile("apk", "📦", Tr.t("Autres fichiers d'installation (.apk)"), Tr.t("Des applis téléchargées mais pas installées. À vérifier."), List(4) { f }, 180L shl 20, false),
+        )
+        junkChoix = junk!!.filter { it.sur }.map { it.cle }.toSet()
     }
 
     fun junkNettoyer() = run(Tr.t("Nettoyage des fichiers inutiles")) {
@@ -782,6 +801,200 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         google.remettreAZero()
         gpTotal = google.total(); gpTaille = 0; gpDest = google.nomDestination(); gpDestOk = false; gpDernier = null
         gpNb = 0; gpDemande = false; gpTermine = false; gpEtats = emptyMap()
+    }
+
+    // ------------------------------------------------------------------ Menage complet : parcours en 5 ecrans (2.2)
+    //  1 je regarde tout · 2 ce que je nettoie tout seul (sans risque) · 3 a toi de decider · 4 je mets a l'abri · 5 bilan
+
+    /** L'ecran du parcours ou l'on est (1 a 5). */
+    var parcoursEtape by mutableIntStateOf(1)
+    /** Mails surs trouves a l'etape 1 (pubs, newsletters, notifications, doublons) et nombre de spams. */
+    var pcMailsSurs by mutableStateOf<List<com.jmdargere.cleansmart.data.BigMail>?>(null); private set
+    var pcSpams by mutableIntStateOf(0); private set
+    /** Mails surs que l'utilisateur a decide de garder (touches dans la liste « voir »). */
+    var pcMailsGardes by mutableStateOf(setOf<Long>())
+    fun pcMailBasculer(uid: Long) { pcMailsGardes = if (uid in pcMailsGardes) pcMailsGardes - uid else pcMailsGardes + uid }
+    /** Les mails surs qui vont partir (sans ceux que l'utilisateur garde). */
+    val pcMailsAJeter: List<com.jmdargere.cleansmart.data.BigMail> get() = pcMailsSurs.orEmpty().filter { it.uid !in pcMailsGardes }
+    /** L'analyse de la boite mail a echoue (pas de reseau...). */
+    var pcMailErreur by mutableStateOf(false); private set
+    /** Ce que le parcours a deja fait (pour le bilan et pour « annuler le menage d'aujourd'hui »). */
+    var pcLibereTel by mutableLongStateOf(0L); private set
+    var pcPhotosOctets by mutableLongStateOf(0L); private set
+    var pcMails by mutableIntStateOf(0); private set
+    var pcMailsOctets by mutableLongStateOf(0L); private set
+    private val pcPhotos = ArrayList<android.net.Uri>()
+    private val pcMailIds = ArrayList<String>()
+    private var pcAttendPhotos = false
+    /** Date du dernier menage complet termine (feu tricolore de l'accueil). */
+    var dernierMenage by mutableLongStateOf(prefs.getLong("dernierMenage", 0)); private set
+    /** Le menage d'aujourd'hui peut etre annule (photos remises, mails remis). */
+    val peutAnnulerParcours: Boolean get() = pcPhotos.isNotEmpty() || pcMailIds.isNotEmpty()
+
+    private fun sauverParcours() {
+        prefs.edit().putString("pcPhotos", pcPhotos.joinToString("\n")).putString("pcMails", pcMailIds.joinToString("\n")).apply()
+    }
+
+    init {
+        prefs.getString("pcPhotos", null)?.split("\n")?.filter { it.isNotBlank() }?.forEach { pcPhotos += android.net.Uri.parse(it) }
+        prefs.getString("pcMails", null)?.split("\n")?.filter { it.isNotBlank() }?.forEach { pcMailIds += it }
+    }
+
+    /** Le sablier : 3 parties (photos, telephone, mails) sur une seule jauge. */
+    private fun pcEtape(n: Int, nom: String): (String, Int) -> Unit = { step, pct ->
+        viewModelScope.launch(Dispatchers.Main) {
+            upd(Tr.t("Je regarde tout"), if (step.isBlank()) nom else "$nom · $step", (n * 100 + pct.coerceIn(0, 100)) / 3)
+        }
+    }
+
+    /** Recommence le parcours au debut (nouveau menage). */
+    fun parcoursNouveau() {
+        parcoursEtape = 1
+        pcMailsSurs = null; pcSpams = 0; pcMailErreur = false; pcMailsGardes = emptySet()
+        pcLibereTel = 0; pcPhotosOctets = 0; pcMails = 0; pcMailsOctets = 0
+        pcPhotos.clear(); pcMailIds.clear(); sauverParcours()
+        guideDone = emptySet(); mailGuideDone = emptySet(); safeGardees = emptySet()
+    }
+
+    /** Etape 1 : je regarde tout (photos, fichiers inutiles, boite mail). Rien n'est touche. */
+    fun parcoursAnalyser(photosOk: Boolean, contactsOk: Boolean) = run(Tr.t("Je regarde tout"), bandeau = false,
+        apres = { parcoursEtape = 2 }) {
+        // 1. les photos
+        if (photosOk) {
+            val p = pcEtape(0, Tr.t("📸 Photos"))
+            p("", 0)
+            if (demo) {
+                demoAttente(Tr.t("Je regarde tout"))
+                media = com.jmdargere.cleansmart.data.Demo.media()
+                contacts = com.jmdargere.cleansmart.data.Demo.contacts()
+            } else {
+                val r = withContext(Dispatchers.IO) { scanner.scan(settings, p) }
+                media = r
+                selected = (r.duplicates + r.similar).flatMap { g -> g.items.filter { it.key != g.keep }.map { it.key } }.toSet()
+                if (contactsOk) contacts = withContext(Dispatchers.IO) { runCatching { contactsCleaner.scan() }.getOrNull() }
+                trash = withContext(Dispatchers.IO) { runCatching { scanner.trashed() }.getOrDefault(emptyList()) }
+                saveExcluded(discardKeys())
+            }
+        }
+        // 2. le telephone : fichiers inutiles (rien n'est efface ici)
+        if (demo) junkChercherDemo()
+        else if (inutiles.acces()) runCatching {
+            val p = pcEtape(1, Tr.t("🧹 Téléphone"))
+            p("", 0)
+            val r = withContext(Dispatchers.IO) { inutiles.chercher(p) }
+            junk = r
+            junkChoix = r.filter { it.sur }.map { it.cle }.toSet()
+            junkCorbeille = withContext(Dispatchers.IO) { inutiles.tailleCorbeille() }
+        }
+        // 3. les mails : on regarde seulement
+        pcMailsSurs = null; pcSpams = 0; pcMailErreur = false
+        if (mailAccount.ready) {
+            val p = pcEtape(2, Tr.t("✉️ Mails"))
+            p("", 0)
+            try {
+                if (demo) {
+                    mailResult = com.jmdargere.cleansmart.data.Demo.mails()
+                    pcMailsSurs = com.jmdargere.cleansmart.data.Demo.revue(); pcSpams = 23
+                } else {
+                    val r = withContext(Dispatchers.IO) { mail.scan(3000, settings, p) }
+                    mailResult = r
+                    pcMailsSurs = withContext(Dispatchers.IO) { mail.apercu(critereMailsSurs(r)) }
+                    pcSpams = withContext(Dispatchers.IO) { runCatching { mail.apercu(MailCriteria.Spam).size }.getOrDefault(0) }
+                }
+            } catch (e: Exception) { pcMailErreur = true }
+        }
+    }
+
+    /** Les mails sans risque : pubs, newsletters, notifications automatiques, doublons (jamais les importants). */
+    private fun critereMailsSurs(r: MailResult) = MailCriteria.Tous(listOf(
+        MailCriteria.From(r.senders.filter { (it.newsletter || it.notif) && !it.important }.map { it.email }),
+        MailCriteria.Uids(r.doublons)))
+
+    /** Ce que l'etape 2 va nettoyer tout seul. */
+    val pcJunkSurs: List<com.jmdargere.cleansmart.data.GroupeInutile> get() = junk.orEmpty().filter { it.sur }
+
+    /**
+     * Etape 2 : je nettoie tout seul ce qui est sans risque. Fichiers inutiles surs, mails surs + spam (corbeille de la
+     * messagerie, 30 jours), puis les photos sures (Android demande une seule confirmation : [onPhotos]).
+     */
+    fun parcoursNettoyerSur(onPhotos: (IntentSender) -> Unit) = run(Tr.t("Nettoyage sans risque"), bandeau = false,
+        apres = {
+            if (safeItems.isEmpty()) parcoursEtape = 3
+            else { pcAttendPhotos = true; pendingGuideStep = 1; trashItems(safeItems, onPhotos) }
+        }) {
+        val titre = Tr.t("Nettoyage sans risque")
+        // 1. les fichiers inutiles surs
+        val surs = pcJunkSurs
+        if (surs.isNotEmpty()) {
+            upd(titre, Tr.t("🧹 Téléphone"), 10)
+            if (demo) { demoAttente(titre); pcLibereTel += surs.sumOf { it.taille } }
+            else {
+                val (_, octets) = withContext(Dispatchers.IO) { inutiles.nettoyer(surs, progress(titre)) }
+                val lib = surs.sumOf { it.taille }.coerceAtMost(octets)
+                addFreed(lib); pcLibereTel += lib
+                junkCorbeille = withContext(Dispatchers.IO) { inutiles.tailleCorbeille() }
+            }
+            junk = junk.orEmpty() - surs.toSet()
+        }
+        // 2. les mails surs et le spam
+        val r = mailResult
+        if (mailAccount.ready && r != null && !pcMailErreur) {
+            upd(titre, Tr.t("✉️ Mails"), 60)
+            if (demo) { pcMails += pcMailsAJeter.size + pcSpams }
+            else {
+                val uids = pcMailsAJeter.map { it.uid }
+                val n = if (uids.isEmpty()) 0 else jeterMails(MailCriteria.Uids(uids))
+                pcMails += n; pcMailsOctets += mail.derniersOctets
+                pcMailIds += mail.derniersIds
+                if (pcSpams > 0) runCatching {
+                    pcMails += jeterMails(MailCriteria.Spam, dansSpam = true); pcMailsOctets += mail.derniersOctets
+                }
+                sauverParcours()
+                mailResult = withContext(Dispatchers.IO) { runCatching { mail.scan(3000, settings, progress(titre)) }.getOrDefault(r) }
+            }
+            pcMailsSurs = emptyList(); pcSpams = 0; pcMailsGardes = emptySet()
+            mailGuideDone = mailGuideDone + 1
+        }
+    }
+
+    /** Passer a l'etape suivante. A la fin : le menage est date (feu tricolore de l'accueil). */
+    fun parcoursSuivant() {
+        parcoursEtape = (parcoursEtape + 1).coerceAtMost(5)
+        if (parcoursEtape == 5) {
+            dernierMenage = System.currentTimeMillis()
+            prefs.edit().putLong("dernierMenage", dernierMenage).apply()
+        }
+    }
+
+    /** Place liberee sur le telephone pendant ce menage (fichiers inutiles + photos). */
+    val pcLibereTotal: Long get() = pcLibereTel + pcPhotosOctets
+
+    /** « Annuler le menage d'aujourd'hui » : les mails reviennent dans la boite, puis les photos ([onPhotos], confirme par Android). */
+    fun parcoursAnnuler(onPhotos: (IntentSender) -> Unit) = run(Tr.t("Annuler le ménage d'aujourd'hui"), bandeau = false) {
+        if (pcMailIds.isNotEmpty() && !demo) {
+            val n = withContext(Dispatchers.IO) { runCatching { mail.restoreIds(pcMailIds.toList()) }.getOrDefault(-1) }
+            if (n >= 0) { pcMailIds.clear(); sauverParcours(); say(Tr.t("↩️ %1 dans la boîte de réception", plural(n, Tr.t("mail remis"), Tr.t("mails remis")))) }
+            else say(Tr.t("La boîte mail n'a pas répondu : réessaie plus tard."))
+        }
+        if (demo) { pcMailIds.clear(); pcPhotos.clear(); oublierDerniers(); say(Tr.t("↩️ Ménage annulé (démonstration)")); return@run }
+        if (pcPhotos.isNotEmpty()) {
+            runCatching { MediaStore.createTrashRequest(ctx.contentResolver, pcPhotos.toList(), false) }
+                .onSuccess { onPhotos(it.intentSender) }
+                .onFailure { say(Tr.t("Impossible d'annuler : les fichiers ont peut-être déjà été supprimés définitivement.")) }
+        }
+    }
+
+    fun onParcoursAnnule(ok: Boolean) {
+        if (!ok) return
+        say(Tr.t("↩️ %1 remis dans la galerie", plural(pcPhotos.size, "fichier")))
+        pcPhotos.clear(); sauverParcours(); oublierDerniers()
+        refreshTrash(); refreshStorage()
+    }
+
+    /** Les photos sont deja remises : « J'ai fait une betise » n'a plus rien a remettre. */
+    private fun oublierDerniers() {
+        lastTrashed = emptyList()
+        prefs.edit().remove("lastTrashed").apply()
     }
 
     // ------------------------------------------------------------------ menage guide des mails (4 etapes)

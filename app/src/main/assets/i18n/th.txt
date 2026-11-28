@@ -17,8 +17,10 @@
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  ทิ้ง %3
 %1 : %2 %	%1: %2 %
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: จดหมายข่าวและโฆษณา (ผู้ส่ง %2 ราย) การแจ้งเตือน อีเมลซ้ำ
+%1 : pubs, newsletters, notifications, doublons.	%1: โฆษณา จดหมายข่าว การแจ้งเตือน รายการซ้ำ
 %1 Go · prévois %2	%1 GB · เตรียม %2
 %1 analysées	วิเคราะห์แล้ว %1
+%1 attendent ta décision	%1 รอการตัดสินใจของคุณ
 %1 avec pièces jointes (dont %2 avec PDF)	%1 มีไฟล์แนบ (%2 มี PDF)
 %1 avec succès. En mettant les originaux à la corbeille, tu gagnes %2.	%1 สำเร็จ ทิ้งต้นฉบับลงถังขยะจะได้พื้นที่ %2
 %1 ce mois-ci. 	เดือนนี้ %1
@@ -51,7 +53,11 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: รูปซ้ำ รูปถ่ายต่อเนื่องเกิน รูปดำหรือขาว ภาพหน้าจอเก่ากว่าหนึ่งเดือน รูปที่ดีที่สุดจะถูกเก็บไว้
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	รวม %1 · %2 แตะแอปเพื่อถอนการติดตั้งหรือล้างแคช
 %1 à jeter	ทิ้ง %1
+%1 à nettoyer sans risque	%1 ล้างได้โดยไม่มีความเสี่ยง
+%1 à nettoyer sans risque · %2 attendent ta décision	%1 ล้างได้โดยไม่มีความเสี่ยง · %2 รอการตัดสินใจของคุณ
+%1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 ให้ดู: เบลอเล็กน้อย ได้รับจาก WhatsApp ภาพหน้าจอล่าสุด
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	ดู %1 ทีละรูป ปัดซ้ายเพื่อทิ้ง ปัดขวาเพื่อเก็บ (เป็นรายการโปรด ⭐)
+%1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 ให้คัด: เก็บหรือทิ้งอีเมลทั้งหมดของพวกเขา
 %1, %2, %3 copiés · %4 et %5 écartés.	คัดลอก %1, %2, %3 · คัดออก %4 และ %5
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1อีเมลที่เก่ากว่า %2 ปีจะไปที่ถังขยะ (ยกเว้นอีเมลสำคัญ)
 (sans objet)	(ไม่มีหัวเรื่อง)
@@ -80,7 +86,10 @@ Analyse du téléphone	กำลังวิเคราะห์โทรศั
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	วิเคราะห์กล่องจดหมาย «%1»: จดหมายข่าว อีเมลขนาดใหญ่ อีเมลเก่า อีเมลสำคัญจะถูกเก็บไว้เสมอ
 Analyser ma boîte mail	วิเคราะห์กล่องจดหมายของฉัน
 Analyser mon téléphone	วิเคราะห์โทรศัพท์ของฉัน
+Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Android จะขอให้ยืนยันสำหรับรูปภาพ: ตอบ “อนุญาต”
 Annuler	ยกเลิก
+Annuler le ménage d'aujourd'hui	ยกเลิกการล้างวันนี้
+Annuler le ménage d'aujourd'hui ?	ยกเลิกการล้างวันนี้ไหม?
 Annuler, ne rien jeter	ยกเลิก ไม่ทิ้งอะไร
 Appeler	โทร
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple จะตรวจสอบคำขอแล้วส่งอีเมล ปกติภายใน 3 ถึง 7 วัน จากนั้นดาวน์โหลดไฟล์ที่ privacy.apple.com (ลงชื่อเข้าใช้จากโทรศัพท์)
@@ -98,6 +107,7 @@ Aucun fichier inutile.	ไม่มีไฟล์ไม่จำเป็น
 Aucune boîte mail connectée.	ยังไม่ได้เชื่อมต่อกล่องจดหมาย
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	ไม่พบแฟลชไดรฟ์หรือดิสก์ เสียบเข้า (อะแดปเตอร์ USB-C) แล้วเปิดขั้นตอนนี้อีกครั้ง
 Aucune vidéo n'a pu être réduite davantage.	ไม่มีวิดีโอที่ย่อเล็กลงได้อีก
+Autoriser	อนุญาต
 Autre	อื่นๆ
 Autres fichiers d'installation (.apk)	ไฟล์ติดตั้งอื่นๆ (.apk)
 Avant tout : analyser	ก่อนอื่น: วิเคราะห์
@@ -106,11 +116,14 @@ BOÎTE MAIL	กล่องจดหมาย
 Banque	ธนาคาร
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC.	ธนาคาร หน่วยงานราชการ สุขภาพ ใบแจ้งหนี้ และอีเมลทั้งหมดที่มี PDF: สำรองแล้ว รวม PDF ไว้ด้วยกัน มีไฟล์เก็บ index.html สำหรับคอมพิวเตอร์
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	ธนาคาร หน่วยงานราชการ สุขภาพ ใบแจ้งหนี้ และอีเมลทั้งหมดที่มี PDF: สำรองแล้ว รวม PDF ไว้ด้วยกัน มีไฟล์เก็บ index.html สำหรับคอมพิวเตอร์ ในกล่องจดหมายจะถูกจัดไว้ใน «ได้รับการปกป้อง»
+Banque, impôts, santé, factures et tous les mails avec un PDF.	ธนาคาร ภาษี สุขภาพ ใบแจ้งหนี้ และอีเมลทุกฉบับที่มี PDF
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	ธนาคาร ภาษี สุขภาพ บ้าน ครอบครัว (รายชื่อติดต่อของคุณ): แยกเก็บ ไม่ทิ้งเด็ดขาด
 Batterie faible (%1 %)	แบตเตอรี่ต่ำ (%1 %)
+Bilan	สรุป
 Bonjour	สวัสดี
 Boutique Mode	ร้านแฟชั่น
 Boîte mail en ordre !	กล่องจดหมายเรียบร้อย!
+Boîte mail pas encore connectée	ยังไม่ได้เชื่อมต่อกล่องอีเมล
 Boîte mail remplie à %1 % (%2 / %3)	กล่องจดหมายใช้ไป %1 % (%2 / %3)
 Boîte protégée	กล่องจดหมายที่ได้รับการปกป้อง
 Boîte remplie à %1 % (%2 / %3). 	ใช้ไป %1 % (%2 / %3)
@@ -128,12 +141,16 @@ Carte SD, clé USB, Drive… choisis où tu veux	การ์ด SD, แฟล�
 Carte SD, clé USB, Google Drive…	การ์ด SD, แฟลชไดรฟ์ USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	ไฟล์นี้คัดลอกและตรวจแล้ว ทำซ้ำจะไม่เกิดรูปซ้ำ แต่ไม่จำเป็น\n\nคุณน่าจะต้องการไฟล์ถัดไป (%1)
 Ce mois-ci	เดือนนี้
+Ce que je nettoie tout seul	สิ่งที่ฉันล้างเองได้
 Cette année	ปีนี้
+Changer	เปลี่ยน
 Changer de compte	เปลี่ยนบัญชี
 Changer de dossier	เปลี่ยนโฟลเดอร์
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	ทุกวันอาทิตย์ ไฟล์ไม่จำเป็นที่ปลอดภัยและสแปมจะถูกล้างเอง การแจ้งเตือนจะบอกว่าได้พื้นที่เท่าไรและมีรูปให้จัดการหรือไม่
+Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	ทุกวันอาทิตย์ ไฟล์ขยะที่ปลอดภัย สแปม โฆษณา และจดหมายข่าวจะถูกลบเอง (กู้คืนได้ 30 วัน) การแจ้งเตือนจะบอกพื้นที่ที่ได้คืนและมีรูปให้จัดหรือไม่
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	อีเมลที่เลือกแต่ละฉบับจะถูกบันทึกในโฟลเดอร์สำรองข้อมูล:
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	วิดีโอแต่ละไฟล์จะถูกสร้างใหม่ที่ 720p มักเล็กลง 3 ถึง 5 เท่า และบันทึกใน ภาพยนตร์ / Clean Smart
+Choisir	เลือก
 Choisir le dossier sur le disque	เลือกโฟลเดอร์บนดิสก์
 Choisir un dossier	เลือกโฟลเดอร์
 Choisis d'abord le dossier sur ta clé ou ton disque (étape 2).	เลือกโฟลเดอร์บนแฟลชไดรฟ์หรือดิสก์ก่อน (ขั้นตอนที่ 2)
@@ -149,6 +166,7 @@ Choix des plus belles photos…	กำลังเลือกรูปที่
 Clean Smart : copie automatique	Clean Smart: คัดลอกอัตโนมัติ
 Clean Smart attend les fichiers dans Download…	Clean Smart กำลังรอไฟล์ใน Download…
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart อ่านอีเมลล่าสุด 3,000 ฉบับ (ไม่ลบอะไร)
+Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart ตรวจดูโทรศัพท์ รูป และกล่องอีเมลของคุณ ขั้นนี้ไม่มีอะไรถูกลบ
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart ดูรูปทั้งหมดของคุณ (ไม่ลบอะไร)
 Clean Smart trouve en un clic :	Clean Smart หาเจอในแตะเดียว:
 Clé USB (démonstration)	แฟลชไดรฟ์ USB (สาธิต)
@@ -188,6 +206,7 @@ Demander une copie de tes données	ขอสำเนาข้อมูลขอ
 Demandée · attends le mail de %1	ขอแล้ว · รออีเมลจาก %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	ตั้งแต่ Android 11 แอปทำความสะอาดไม่สามารถล้างแคชของแอปอื่นหรือไฟล์ระบบได้ Android ทำเอง: ปุ่มนี้เปิดหน้าจอ «เพิ่มพื้นที่ว่าง»
 Depuis l'installation	ตั้งแต่ติดตั้ง
+Dernier ménage il y a %1	ล้างครั้งล่าสุดเมื่อ %1 ที่แล้ว
 Dernière vérification	ตรวจล่าสุด
 Des applis téléchargées mais pas installées. À vérifier.	แอปที่ดาวน์โหลดแต่ไม่ได้ติดตั้ง ต้องตรวจ
 Disque	ดิสก์
@@ -207,6 +226,7 @@ Doublons	รูปซ้ำ
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	รูปซ้ำและรูปถ่ายต่อเนื่องเกิน (เก็บรูปที่ดีที่สุด) รูปดำหรือขาว ภาพหน้าจอเก่า แตะรูปเพื่อเก็บไว้ ทั้งหมดไปที่ถังขยะของแกลเลอรี (30 วัน)
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	รูปซ้ำ รูปถ่ายต่อเนื่องเกิน รูปดำหรือขาว ภาพหน้าจอเก่า
 Doublons, rafales, floues	รูปซ้ำ ถ่ายต่อเนื่อง เบลอ
+Doublons, rafales, photos ratées, captures	รูปซ้ำ ภาพถ่ายต่อเนื่อง รูปเสีย ภาพหน้าจอ
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	ยกเลิกเครื่องหมายอีเมลที่ต้องการเก็บ อีเมลจากธนาคาร ภาษี สุขภาพ และผู้ส่ง «เก็บเสมอ» จะไม่อยู่ในรายการนี้ ทั้งหมดไปที่ถังขยะอีเมล (กู้คืนได้)
 Démonstration…	สาธิต…
 Déplacement vers la corbeille…	กำลังย้ายไปถังขยะ…
@@ -221,6 +241,7 @@ Erreur inattendue	ข้อผิดพลาดที่ไม่คาดค�
 Espace libéré	พื้นที่ที่ได้คืน
 Espace libéré depuis le début : %1. Une petite analyse ?	พื้นที่ที่ได้คืนตั้งแต่เริ่ม: %1 วิเคราะห์สักหน่อยไหม?
 Espace à récupérer	พื้นที่ที่จะได้คืน
+Et %1 dans le dossier Spam.	และ %1 ในโฟลเดอร์สแปม
 Et tes mails	และอีเมลของคุณ
 Factures et papiers	ใบแจ้งหนี้และเอกสาร
 Faire le ménage sûr ?	ล้างแบบปลอดภัยไหม?
@@ -241,6 +262,7 @@ Floue	เบลอ
 Floues, trop sombres ou trop claires — vérifie avant de cocher	เบลอ มืดหรือสว่างเกินไป — ตรวจก่อนเลือก
 GARDÉE	เก็บไว้
 Garder sur le téléphone les photos des derniers…	เก็บรูปในโทรศัพท์ของช่วงล่าสุด…
+Gardé ✔	เก็บไว้ ✔
 Gardés	เก็บไว้
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail ต้องใช้รหัสผ่านสำหรับแอป (16 ตัวอักษร):\n1. เปิดการยืนยันแบบ 2 ขั้นตอนในบัญชี Google\n2. เปิด myaccount.google.com/apppasswords\n3. สร้างรหัสผ่านชื่อ «Clean Smart» แล้ววางที่นี่
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	Google จะส่งอีเมลเมื่อพร้อม: ภายในไม่กี่ชั่วโมงหรือไม่กี่วัน ระหว่างนี้ปิดแอปได้
@@ -248,8 +270,11 @@ Gros	ใหญ่
 Gros mails (+ 5 Mo)	อีเมลขนาดใหญ่ (5 MB ขึ้นไป)
 Grosses vidéos	วิดีโอขนาดใหญ่
 Groupe %1 · %2 photos	กลุ่ม %1 · รูป %2 รูป
+Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	ส่วนนี้เป็นเรื่องส่วนตัว คุณเป็นคนเลือก ทีละอย่าง: ปัดซ้ายเพื่อทิ้ง ปัดขวาเพื่อเก็บ
+Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	ตรงนี้ไม่มีความเสี่ยง คุณไม่ต้องคัดอะไร ทุกอย่างไปที่ถังขยะ กู้คืนได้ 30 วัน
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	การเข้าสู่ระบบถูกปฏิเสธ Gmail, Yahoo และ iCloud ต้องใช้รหัสผ่านสำหรับแอป ไม่ใช่รหัสผ่านปกติของคุณ
 Il a besoin d'un bon ménage	ต้องการการล้างครั้งใหญ่
+Il faut donner une fois l'accès aux fichiers pour les nettoyer.	ต้องอนุญาตการเข้าถึงไฟล์หนึ่งครั้งเพื่อล้าง
 Il ne reste que %1. Ouvre Clean Smart pour libérer de la place en un clic.	เหลือเพียง %1 เปิด Clean Smart เพื่อเพิ่มพื้นที่ในแตะเดียว
 Ils ne contiennent rien.	ไม่มีอะไรข้างใน
 Ils prennent encore de la place pendant 30 jours	ยังใช้พื้นที่อยู่อีก 30 วัน
@@ -268,7 +293,10 @@ Jamais jetés, rangés dans « Protégés »	ไม่ทิ้งเด็ด�
 Je libère la boîte	ฉันล้างกล่องจดหมาย
 Je libère la place	ฉันเพิ่มพื้นที่ว่าง
 Je mets l'important à l'abri	ฉันเก็บของสำคัญให้ปลอดภัย
+Je mets à l'abri	ฉันสำรองไว้
 Je mets à l'abri les bonnes	ฉันเก็บรูปดีให้ปลอดภัย
+Je regarde	ตรวจดู
+Je regarde tout	ฉันตรวจดูทั้งหมด
 Je trie par expéditeur	ฉันจัดตามผู้ส่ง
 Je vérifie le douteux	ฉันตรวจรูปที่ไม่แน่ใจ
 Jeter %1 ?	ทิ้ง %1 ไหม?
@@ -284,6 +312,7 @@ L'important est à l'abri, le reste est parti	ของสำคัญปลอ�
 L'original n'est pas touché : je te proposerai ensuite de le mettre à la corbeille.\n\nCela peut prendre quelques minutes.	ต้นฉบับจะไม่ถูกแตะ: จากนั้นจะถามว่าจะทิ้งลงถังขยะไหม\n\nอาจใช้เวลาสองสามนาที
 LA NUIT	ตอนกลางคืน
 LIBÉRER LA PLACE	เพิ่มพื้นที่ว่าง
+La boîte mail n'a pas répondu : réessaie plus tard.	กล่องอีเมลไม่ตอบสนอง ลองใหม่ภายหลัง
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	สำเนาบนดิสก์ถูกลบแล้ว: Clean Smart จะคัดลอกทุกอย่างใหม่ตั้งแต่ต้น
 La corbeille est vide.	ถังขยะว่างเปล่า
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	พื้นที่ของอีเมลจะว่างเมื่อถังขยะอีเมลถูกล้าง (ปกติภายใน 30 วัน)
@@ -303,6 +332,7 @@ Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas
 Le mois dernier	เดือนที่แล้ว
 Le ménage sûr	การล้างแบบปลอดภัย
 Le refaire quand même	ทำซ้ำอยู่ดี
+Le téléchargement n'a pas marché : on essaie avec le navigateur.	ดาวน์โหลดไม่สำเร็จ ลองใช้เบราว์เซอร์แทน
 Le téléphone	โทรศัพท์
 Le téléphone est presque plein (il faut au moins 300 Mo libres pour travailler).\n\n• Vide la corbeille de la Galerie.\n• Supprime les fichiers ZIP déjà traités (Téléchargements).\n• Fais le Ménage guidé de Clean Smart.\n\nRien n'a été touché.	โทรศัพท์ใกล้เต็ม (ต้องมีที่ว่างอย่างน้อย 300 MB เพื่อทำงาน)\n\n• ล้างถังขยะของแกลเลอรี\n• ลบไฟล์ ZIP ที่จัดการแล้ว (ดาวน์โหลด)\n• ใช้การล้างแบบมีคำแนะนำของ Clean Smart\n\nยังไม่ได้แตะอะไร
 Le téléphone s'est éteint ou le disque s'est débranché ? Relance simplement le même ZIP : Clean Smart reprend sans rien perdre ni doubler.	โทรศัพท์ดับหรือดิสก์หลุด? แค่เปิด ZIP เดิมอีกครั้ง: Clean Smart ทำต่อโดยไม่หายและไม่ซ้ำ
@@ -314,15 +344,18 @@ Les .apk d'applis déjà installées : ils ne servent plus.	ไฟล์ .apk �
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	อีเมลล่าสุด 200 ฉบับในถังขยะอีเมล เลือกฉบับที่จะนำกลับไปกล่องจดหมายเข้า
 Les 30 photos et vidéos qui prennent le plus de place	รูปและวิดีโอ 30 รายการที่ใช้พื้นที่มากที่สุด
 Les autres cases : inutile	ช่องอื่นๆ: ไม่จำเป็น
+Les favoris vont aussi dans « Mes meilleures ».	รายการโปรดจะไปที่ “ที่ดีที่สุดของฉัน” ด้วย
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	ไฟล์ของ Apple ดาวน์โหลดได้ประมาณ 2 สัปดาห์ที่ privacy.apple.com: ถ้าเลยแล้ว ให้ขอใหม่ (ไม่มีอะไรหาย ทำต่อโดยไม่ซ้ำ)
 Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	ไฟล์ที่ทิ้งลงถังขยะแล้วยังกู้คืนได้ในแกลเลอรี
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	อีเมลที่เก่ากว่า %1 ปีไปที่ถังขยะอีเมล อีเมลสำคัญถูกเก็บไว้
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	อีเมลที่เก่ากว่า 2 ปีไปที่ถังขยะอีเมล
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	อีเมลที่ใหญ่กว่า 5 MB ไปที่ถังขยะอีเมล
+Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	อีเมลสำคัญ (ธนาคาร ภาษี สุขภาพ…) จะไม่ถูกแตะต้องเลย
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	จดหมายข่าว โฆษณา การแจ้งเตือน และอีเมลซ้ำไปที่ถังขยะอีเมล (ทั้งกล่องจดหมายเข้า)\n\nอีเมลสำคัญไม่ถูกแตะเด็ดขาด
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	รูปก่อน (จัด เก็บรูปที่ดีที่สุด สำรอง เพิ่มพื้นที่) แล้วไฟล์ไม่จำเป็นในโทรศัพท์ แล้วอีเมล
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	รูปที่เก่ากว่า %1 เดือนและสำรองแล้วจะออกจากโทรศัพท์ (ถังขยะ 30 วัน)
 Les photos mises en favori (ou protégées avec le bouton 🛡️) ne sont jamais proposées	รูปโปรด (หรือที่ปกป้องด้วยปุ่ม 🛡️) จะไม่ถูกเสนอให้ลบ
+Les photos reviennent dans la galerie et les mails dans ta boîte de réception. Les fichiers inutiles, eux, ne reviennent pas (ils ne servaient à rien).	รูปกลับไปที่แกลเลอรี และอีเมลกลับไปที่กล่องจดหมาย ส่วนไฟล์ขยะจะไม่กลับมา (เพราะไม่มีประโยชน์)
 Les photos un peu floues, WhatsApp, captures récentes : c'est toi qui décides.	รูปเบลอเล็กน้อย WhatsApp ภาพหน้าจอล่าสุด: คุณตัดสินใจเอง
 Les photos, vidéos et musiques ne sont jamais touchées.	รูป วิดีโอ และเพลงไม่ถูกแตะเด็ดขาด
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	รูปเก่าจะถูกเสนอให้ทิ้งก็ต่อเมื่ออยู่ในสำรองข้อมูลแล้ว
@@ -350,6 +383,8 @@ Maison	บ้าน
 Me prévenir	แจ้งฉัน
 Merci d'avoir essayé Clean Smart ! Installe la version complète pour continuer à nettoyer ton téléphone. 	ขอบคุณที่ลองใช้ Clean Smart! ติดตั้งเวอร์ชันเต็มเพื่อล้างโทรศัพท์ต่อ
 Mes applis	แอปของฉัน
+Mes bonnes photos	รูปดีๆ ของฉัน
+Mes mails importants	อีเมลสำคัญของฉัน
 Mes plus gros fichiers	ไฟล์ใหญ่ที่สุดของฉัน
 Mes règles	กฎของฉัน
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	ทิ้งรูปที่เก่ากว่า %1 เดือนซึ่งสำรองแล้วลงถังขยะ
@@ -367,6 +402,8 @@ Mot de passe (vide = garder l'actuel)	รหัสผ่าน (เว้นว�
 Mot de passe d'application	รหัสผ่านสำหรับแอป
 Médias WhatsApp	สื่อ WhatsApp
 Ménage complet	ล้างทั้งหมด
+Ménage fait aujourd'hui	ล้างแล้ววันนี้
+Ménage fait il y a %1	ล้างเมื่อ %1 ที่แล้ว
 Ménage guidé	ล้างแบบมีคำแนะนำ
 Ménage guidé des mails	ล้างอีเมลแบบมีคำแนะนำ
 Ménage sûr de la boîte mail	ล้างกล่องจดหมายแบบปลอดภัย
@@ -374,6 +411,7 @@ Ménage terminé !	ล้างเสร็จแล้ว!
 NOUVEAU	ใหม่
 Nettoyage de la boîte mail	กำลังล้างกล่องจดหมาย
 Nettoyage des fichiers inutiles	กำลังล้างไฟล์ไม่จำเป็น
+Nettoyage sans risque	ล้างแบบไม่มีความเสี่ยง
 Nettoyer	ล้าง
 Nettoyer %1 ?	ล้าง %1 ไหม?
 Nettoyer le téléphone	ล้างโทรศัพท์
@@ -387,6 +425,7 @@ Nouvelle version %1 disponible	มีเวอร์ชันใหม่ %1
 Oublier	ลบบัญชี
 Oublier ce compte ?	ลบบัญชีนี้ไหม?
 Oui, c'est fini	ใช่ เสร็จแล้ว
+Oui, chaque dimanche	ใช่ ทุกวันอาทิตย์
 Ouverte aujourd'hui	เปิดวันนี้
 Ouverte il y a %1	เปิดเมื่อ %1 ที่แล้ว
 Ouverture de %1…	กำลังเปิด %1…
@@ -404,8 +443,11 @@ PDF souvenir	PDF ความทรงจำ
 PHOTOS ET VIDÉOS	รูปและวิดีโอ
 PROTECTION	การปกป้อง
 Pas de photos pour cette période.	ไม่มีรูปในช่วงเวลานี้
+Pas encore de ménage : touche ici pour commencer	ยังไม่เคยล้าง: แตะที่นี่เพื่อเริ่ม
+Pas encore regardé	ยังไม่ได้ตรวจ
 Pas ouverte depuis plus d'un an	ไม่ได้เปิดมากกว่าหนึ่งปี
 Passer	ข้าม
+Passer cette étape ›	ข้ามขั้นนี้ ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	สำเนาขนาดเล็กของรูปสำหรับแสดงผล สร้างใหม่เองได้
 Photos	รูป
 Photos : %1 · vidéos : %2 · doublons écartés : %3	รูป: %1 · วิดีโอ: %2 · คัดรูปซ้ำออก: %3
@@ -419,6 +461,7 @@ Photos, téléphone et mails, étape par étape	รูป โทรศัพท�
 Place prise : %1	พื้นที่ที่ใช้: %1
 Plus d'outils	เครื่องมือเพิ่มเติม
 Plus de 100 Mo chacune	แต่ละไฟล์มากกว่า 100 MB
+Plus tard · Suivant ›	ไว้ทีหลัง · ถัดไป ›
 Pour gagner des points : %1.	เพิ่มคะแนน: %1
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	หากต้องการเวอร์ชันเต็มของ Clean Smart หรือมีคำถาม เขียนถึงฉัน:
 Pour obtenir la version complète, écris-moi :	หากต้องการเวอร์ชันเต็ม เขียนถึงฉัน:
@@ -453,6 +496,7 @@ Rechercher une mise à jour	ตรวจหาอัปเดต
 Recommencer	เริ่มใหม่
 Recommencer avec un autre compte	เริ่มใหม่ด้วยบัญชีอื่น
 Recommencer depuis le début ?	เริ่มใหม่ตั้งแต่ต้นไหม?
+Regarder	ตรวจดู
 Regarder la taille de %1	ดูขนาดของ %1
 Relance l'analyse après un changement.	วิเคราะห์ใหม่หลังจากเปลี่ยนการตั้งค่า
 Remettre des mails	นำอีเมลกลับ
@@ -466,6 +510,9 @@ Rien n'a été supprimé.	ไม่ได้ลบอะไร
 Rien n'est perdu	ไม่มีอะไรหาย
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	ไม่มีอะไรถูกลบโดยไม่ได้รับความยินยอม: ทุกอย่างผ่านถังขยะ
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	ไม่มีอะไรให้เพิ่มพื้นที่: ยังไม่มีรูปเก่าในสำรองข้อมูล เรียกใช้ «สำรองรูปทั้งหมดของฉัน» ก่อน
+Rien à nettoyer	ไม่มีอะไรต้องล้าง
+Rien à nettoyer · Suivant ›	ไม่มีอะไรต้องล้าง · ถัดไป ›
+Rien à trier	ไม่มีอะไรต้องคัด
 RÉSULTAT	ผลลัพธ์
 Règle retirée	ยกเลิกกฎแล้ว
 Récupère des mails mis à la corbeille de ta messagerie	กู้อีเมลที่ทิ้งลงถังขยะอีเมล
@@ -475,6 +522,7 @@ Réglages avancés	การตั้งค่าขั้นสูง
 Réglages de stockage Android	การตั้งค่าพื้นที่เก็บข้อมูล Android
 SAUVEGARDE	สำรองข้อมูล
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	ถ้าไม่มีสิทธิ์เข้าถึงรูป Clean Smart วิเคราะห์อะไรไม่ได้
+Sans risque	ไม่มีความเสี่ยง
 Santé	สุขภาพ
 Sauvegarde %1 / %2	สำรองข้อมูล %1 / %2
 Sauvegarde automatique chaque nuit	สำรองข้อมูลอัตโนมัติทุกคืน
@@ -483,6 +531,7 @@ Sauvegarde de mes bonnes photos	กำลังสำรองรูปดีข
 Sauvegarde des mails	กำลังสำรองอีเมล
 Sauvegarde des mails importants	กำลังสำรองอีเมลสำคัญ
 Sauvegarde du mail %1 / %2	กำลังบันทึกอีเมล %1 / %2
+Sauvegarder	สำรอง
 Sauvegarder avant de supprimer	สำรองก่อนลบ
 Sauvegarder des mails	บันทึกอีเมล
 Sauvegarder mes bonnes photos	สำรองรูปดีของฉัน
@@ -490,6 +539,7 @@ Se connecter avec ton identifiant Apple	ลงชื่อเข้าใช้�
 Serveur IMAP	เซิร์ฟเวอร์ IMAP
 Serveur introuvable : vérifie internet et le nom du serveur.	ไม่พบเซิร์ฟเวอร์: ตรวจอินเทอร์เน็ตและชื่อเซิร์ฟเวอร์
 Ses mails partent à la corbeille chaque nuit, tout seuls	อีเมลของผู้ส่งนี้ไปที่ถังขยะเองทุกคืน
+Seulement ce qui est sans risque (fichiers inutiles, spam, pubs). Tu reçois une petite notification avec la place gagnée.	เฉพาะสิ่งที่ไม่มีความเสี่ยง (ไฟล์ขยะ สแปม โฆษณา) คุณจะได้รับการแจ้งเตือนพื้นที่ที่ได้คืน
 Seulement les bonnes photos : jamais les doublons, rafales en trop ou ratées. Les favoris vont aussi dans « Mes meilleures ».	เฉพาะรูปดี: ไม่มีรูปซ้ำ รูปถ่ายต่อเนื่องเกิน หรือรูปเสีย รูปโปรดจะอยู่ใน «Mes meilleures» (รูปที่ดีที่สุดของฉัน) ด้วย
 Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google Drive. Même Google Photos peut être rapatrié.	สำรองเฉพาะรูปดี ไปที่แฟลชไดรฟ์ ดิสก์ หรือ Google Drive แม้แต่ Google Photos ก็นำกลับมาได้
 Seules les nouvelles photos sont copiées à chaque fois.	แต่ละครั้งคัดลอกเฉพาะรูปใหม่
@@ -502,6 +552,7 @@ Souvent inutiles après coup	มักไม่มีประโยชน์ภ
 Stockage du téléphone	พื้นที่เก็บข้อมูลโทรศัพท์
 Stricte	เข้มงวด
 Suivant	ถัดไป
+Suivant ›	ถัดไป ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	ลบไฟล์นี้เองในดาวน์โหลดเพื่อเพิ่มพื้นที่
 Supprimer	ลบ
 Supprimer %1 ?	ลบ %1 ไหม?
@@ -528,6 +579,7 @@ Taille du texte	ขนาดตัวอักษร
 Taille maximale des fichiers : 1 Go ou 2 Go	ขนาดไฟล์สูงสุด: 1 GB หรือ 2 GB
 Temps passé	เวลาที่ผ่านไป
 Temps restant	เวลาที่เหลือ
+Terminer	เสร็จสิ้น
 Terminer la demande	ส่งคำขอให้เสร็จ
 Terminé	เสร็จแล้ว
 Tes photos d'iPhone sur une clé ou un disque, par année, sans doublon	รูปจาก iPhone ของคุณบนแฟลชไดรฟ์หรือดิสก์ แยกตามปี ไม่ซ้ำ
@@ -538,11 +590,13 @@ Tes réglages et ta boîte mail seront conservés.	การตั้งค่�
 Ton téléphone est plein ?	โทรศัพท์ของคุณเต็มหรือเปล่า?
 Ton téléphone est propre et tes photos sont à l'abri	โทรศัพท์สะอาดแล้ว และรูปของคุณปลอดภัย
 Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	โทรศัพท์และกล่องจดหมายสะอาดแล้ว รูปของคุณปลอดภัย
+Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	แตะที่นี่: ระบบจะดาวน์โหลดและติดตั้งเอง (Android จะถามแค่ “อัปเดต”)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	แตะที่นี่เพื่อดาวน์โหลด แล้วเปิดไฟล์เพื่อติดตั้ง
 Touche ici pour la version complète ou une question	แตะที่นี่เพื่อเวอร์ชันเต็มหรือถามคำถาม
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	แค่แตะลิงก์ «ดาวน์โหลด» ในอีเมลของ Google Clean Smart จะคัดลอกแต่ละไฟล์ไปที่ดิสก์ทันทีที่มาถึง Download แม้ไฟล์อื่นยังดาวน์โหลดอยู่
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	แตะผู้ส่ง: ทิ้งเสมอ เก็บเสมอ แจ้งฉัน ยกเลิกการติดตาม
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	แตะผู้ส่งใน «ใครส่งอีเมลถึงคุณมากที่สุด» เพื่อเลือก
+Touche un mail pour le garder.	แตะอีเมลเพื่อเก็บไว้
 Touche une image pour la cocher · appui long pour la voir en grand	แตะรูปเพื่อเลือก · กดค้างเพื่อดูขนาดใหญ่
 Toucher pour analyser	แตะเพื่อวิเคราะห์
 Toucher pour voir	แตะเพื่อดู
@@ -551,14 +605,17 @@ Toujours jeter	ทิ้งเสมอ
 Tous les fichiers sont traités ?	จัดการไฟล์ครบแล้วหรือยัง?
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	อีเมลทั้งหมดของ %1 (อย่างน้อย %2 ฉบับ) ไปที่ถังขยะอีเมล
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	อีเมลทั้งหมดจากผู้ส่งจดหมายข่าว %1 ราย ไปที่ถังขยะอีเมล (ทั้งกล่องจดหมายเข้า ไม่ใช่แค่ที่วิเคราะห์)\n\nกู้คืนได้จากถังขยะ
+Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	ทุกอย่างที่ลบไปอยู่ในถังขยะ 30 วัน คุณคืนทั้งหมดได้ในแตะเดียว
 Tout cocher	เลือกทั้งหมด
 Tout décocher	ยกเลิกเลือกทั้งหมด
 Tout désélectionner	ยกเลิกการเลือกทั้งหมด
+Tout est propre	ทุกอย่างสะอาดแล้ว
 Tout mettre à la corbeille	ทิ้งทั้งหมดลงถังขยะ
 Tout nettoyer	ล้างทั้งหมด
 Tout passe par la corbeille : 30 jours pour récupérer. Et « J'ai fait une bêtise » annule en un geste.	ทุกอย่างผ่านถังขยะ: กู้คืนได้ 30 วัน และ «ฉันพลาด» ยกเลิกได้ในแตะเดียว
 Tout recommencer	เริ่มใหม่ทั้งหมด
 Tout recommencer ?	เริ่มใหม่ทั้งหมดไหม?
+Tout remettre	คืนทั้งหมด
 Tout son contenu est copié et vérifié sur le disque. Le supprimer fait de la place pour le suivant.\n\nTes photos restent aussi dans Google Photos.	เนื้อหาทั้งหมดถูกคัดลอกและตรวจบนดิสก์แล้ว การลบจะได้พื้นที่สำหรับไฟล์ถัดไป\n\nรูปของคุณยังอยู่ใน Google Photos ด้วย
 Tout va bien, continue comme ça !	ทุกอย่างดี ทำแบบนี้ต่อไป!
 Tout était déjà sauvegardé 👍	ทุกอย่างสำรองไว้แล้ว 👍
@@ -567,6 +624,7 @@ Tri avant la sauvegarde	จัดก่อนสำรอง
 Tri des expéditeurs	กำลังจัดผู้ส่ง
 Tri rapide	จัดอย่างรวดเร็ว
 Tri terminé !	จัดเสร็จแล้ว!
+Trier	คัด
 Trier d'abord, garder le meilleur, sauvegarder seulement les bonnes photos, libérer la place, puis faire le ménage des mails.	จัดก่อน เก็บสิ่งที่ดีที่สุด สำรองเฉพาะรูปดี เพิ่มพื้นที่ แล้วค่อยล้างอีเมล
 Trier d'abord, garder le meilleur, sauvegarder seulement les bonnes photos, puis libérer la place.	จัดก่อน เก็บสิ่งที่ดีที่สุด สำรองเฉพาะรูปดี แล้วค่อยเพิ่มพื้นที่
 Trier d'abord, mettre l'important à l'abri, puis vider la boîte. Les mails de ta banque, de l'administration ou de santé ne sont jamais jetés.	จัดก่อน เก็บของสำคัญให้ปลอดภัย แล้วค่อยล้างกล่องจดหมาย อีเมลจากธนาคาร หน่วยงานราชการ หรือสุขภาพ ไม่ถูกทิ้งเด็ดขาด
@@ -585,10 +643,13 @@ Tu peux quitter l'appli pour toucher les liens : la copie continue (notification
 Type : .zip   ·   Taille : 2 Go	ชนิด: .zip   ·   ขนาด: 2 GB
 Télécharge UN seul ZIP à la fois, en Wi-Fi. Traite-le, supprime-le, puis télécharge le suivant.	ดาวน์โหลด ZIP ครั้งละไฟล์เดียว ผ่าน Wi-Fi จัดการ ลบ แล้วดาวน์โหลดไฟล์ถัดไป
 Télécharge simplement les fichiers sur privacy.apple.com. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download.	แค่ดาวน์โหลดไฟล์ที่ privacy.apple.com Clean Smart จะคัดลอกแต่ละไฟล์ไปที่ดิสก์ทันทีที่มาถึง Download
+Téléchargement : %1 sur %2	กำลังดาวน์โหลด: %1 จาก %2
 Téléphone	โทรศัพท์
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	โทรศัพท์เต็ม: ล้างถังขยะของแกลเลอรี ลบ ZIP ที่จัดการแล้ว ใช้การล้างแบบมีคำแนะนำ ต้องมีที่ว่างอย่างน้อย 300 MB
+Téléphone, photos et mails : je te guide, un écran après l'autre	โทรศัพท์ รูป และอีเมล: ฉันพาทำทีละหน้าจอ
 Un bouton, et c'est trié	ปุ่มเดียว จัดเรียบร้อย
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	หนึ่งการ์ดต่อผู้ส่ง: ปัดซ้ายเพื่อทิ้งอีเมลทั้งหมดของเขา ปัดขวาเพื่อเก็บ
+Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	สำเนาของสิ่งสำคัญ บนการ์ด SD แฟลชไดรฟ์ หรือ Google Drive เฉพาะรูปที่ดี ไม่เอารูปซ้ำหรือรูปเสีย
 Une notification quand il t'écrit	แจ้งเตือนเมื่อเขาส่งอีเมลถึงคุณ
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	ทีละรูป: ปัดซ้ายเพื่อทิ้ง ปัดขวาเพื่อเก็บ
 Une question, un souci, la version complète ? Écris-moi :	มีคำถาม ปัญหา หรือต้องการเวอร์ชันเต็ม? เขียนถึงฉัน:
@@ -607,6 +668,7 @@ Vider la corbeille maintenant	ล้างถังขยะตอนนี้
 Vider maintenant	ล้างตอนนี้
 Vieux mails vers la corbeille…	ย้ายอีเมลเก่าไปถังขยะ…
 Vieux téléchargements (plus de 6 mois)	ไฟล์ดาวน์โหลดเก่า (มากกว่า 6 เดือน)
+Voir	ดู
 Voir la liste et jeter	ดูรายการแล้วทิ้ง
 Voir la liste et libérer	ดูรายการแล้วเพิ่มพื้นที่
 Voir le courrier indésirable puis le mettre à la corbeille	ดูอีเมลขยะ แล้วทิ้งลงถังขยะ
@@ -658,6 +720,7 @@ mail	อีเมล
 mail remis	อีเมลที่นำกลับ
 mails	อีเมล
 mails remis	อีเมลที่นำกลับ
+mails à la corbeille	อีเมลในถังขยะ
 nettoie les fichiers inutiles du téléphone	ล้างไฟล์ไม่จำเป็นในโทรศัพท์
 nouveau fichier	ไฟล์ใหม่
 nouveaux fichiers	ไฟล์ใหม่
@@ -693,10 +756,14 @@ vieux mails	อีเมลเก่า
 À GARDER	เก็บ
 À JETER	ทิ้ง
 À RETROUVER VITE	หาได้เร็ว
+À l'abri	สำรองไว้
 À nettoyer	ที่จะล้าง
+À toi	คุณเลือก
+À toi de décider	คุณเป็นคนตัดสินใจ
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	ใช้เมื่อคุณลบสำเนาบนดิสก์: Clean Smart จะลืมสิ่งที่คัดลอกแล้ว และไฟล์ ZIP ถัดไปจะถูกคัดลอกใหม่ทั้งหมด\n\nดิสก์ที่เลือกและการตั้งค่าของคุณยังอยู่ ไม่มีอะไรถูกลบบนดิสก์หรือที่ %1
 Écriture impossible	เขียนไม่ได้
 Électricité	ค่าไฟ
+Étape %1 sur %2	ขั้นที่ %1 จาก %2
 à jeter	ที่จะทิ้ง
 élément	รายการ
 éléments	รายการ
@@ -706,8 +773,10 @@ vieux mails	อีเมลเก่า
 ↩️ %1 dans la boîte de réception	↩️ %1 ในกล่องจดหมายเข้า
 ↩️ %1 remis dans la galerie	↩️ นำ %1 กลับไปที่แกลเลอรีแล้ว
 ↩️ %1 remis à leur place	↩️ นำ %1 กลับที่เดิมแล้ว
+↩️ Annuler le ménage d'aujourd'hui	↩️ ยกเลิกการล้างวันนี้
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ ฉันพลาด: นำ %1 กลับ
 ↩️ Mails remis (démonstration)	↩️ นำอีเมลกลับแล้ว (สาธิต)
+↩️ Ménage annulé (démonstration)	↩️ ยกเลิกการล้างแล้ว (สาธิต)
 ↩️ Remettre %1 dans ma boîte	↩️ นำ %1 กลับเข้ากล่องจดหมาย
 ↩️ Remettre des mails	↩️ นำอีเมลกลับ
 ↩️ Tout remettre à sa place	↩️ นำทุกอย่างกลับที่เดิม
@@ -759,7 +828,9 @@ vieux mails	อีเมลเก่า
 ✉️ Boîte mail	✉️ กล่องจดหมาย
 ✉️ Mails	✉️ อีเมล
 ✉️ Mails de %1	✉️ อีเมลจาก %1
+✉️ Mails sans risque	✉️ อีเมลที่ไม่มีความเสี่ยง
 ✓ %1 choisi	✓ เลือก %1
+✓ C'est bon	✓ เรียบร้อย
 ✨ %1 libérés (récupérables 30 jours dans la corbeille de la Galerie)	✨ ได้พื้นที่คืน %1 (กู้คืนได้ 30 วันในถังขยะของแกลเลอรี)
 ✨ %1 mails mis à la corbeille	✨ ย้ายอีเมล %1 ฉบับไปถังขยะ
 ✨ %1 mis à la corbeille (démonstration)	✨ ย้าย %1 ไปถังขยะ (สาธิต)
@@ -769,8 +840,12 @@ vieux mails	อีเมลเก่า
 ✨ 1 249 mails mis à la corbeille (démonstration)	✨ ย้ายอีเมล 1,249 ฉบับไปถังขยะ (สาธิต)
 ✨ 1,1 Go libérés (démonstration)	✨ ได้พื้นที่คืน 1.1 GB (สาธิต)
 ✨ 6,4 Go libérés (démonstration)	✨ ได้พื้นที่คืน 6.4 GB (สาธิต)
+✨ C'est noté : chaque dimanche, le ménage sans risque se fera tout seul.	✨ รับทราบ: ทุกวันอาทิตย์ การล้างแบบไม่มีความเสี่ยงจะทำเอง
+✨ Et chaque dimanche, je le fais tout seul ?	✨ ให้ฉันทำเองทุกวันอาทิตย์ไหม?
 ✨ Mails mis à la corbeille (démonstration)	✨ ย้ายอีเมลไปถังขยะ (สาธิต)
 ✨ Ménage automatique du dimanche	✨ ล้างอัตโนมัติวันอาทิตย์
+✨ Ménage complet	✨ ล้างครบทุกอย่าง
+✨ Ménage complet guidé	✨ ล้างครบแบบมีคำแนะนำ
 ✨ Ménage du dimanche	✨ ล้างวันอาทิตย์
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ ย้ายอีเมลเก่าไปถังขยะ (สาธิต)
 ❤️ Santé du téléphone : %1 / 100	❤️ สุขภาพโทรศัพท์: %1 / 100
@@ -844,6 +919,7 @@ vieux mails	อีเมลเก่า
 🔍 Analyser ma boîte mail	🔍 วิเคราะห์กล่องจดหมายของฉัน
 🔍 Analyser mon téléphone	🔍 วิเคราะห์โทรศัพท์ของฉัน
 🔍 Chercher les mails avec pièces jointes	🔍 หาอีเมลที่มีไฟล์แนบ
+🔍 Commencer	🔍 เริ่ม
 🔎 Vérifier le disque (relit chaque photo)	🔎 ตรวจดิสก์ (อ่านรูปทุกรูปใหม่)
 🔒 Ton mot de passe reste chiffré sur ton téléphone. Il n'est envoyé qu'au serveur de ta messagerie.	🔒 รหัสผ่านของคุณเข้ารหัสอยู่ในโทรศัพท์ ส่งไปที่เซิร์ฟเวอร์อีเมลของคุณเท่านั้น
 🔓 Autoriser	🔓 อนุญาต
@@ -867,6 +943,7 @@ vieux mails	อีเมลเก่า
 🗜️ Compresser (%1)	🗜️ บีบอัด (%1)
 😴 Pas ouvertes depuis 3 mois	😴 ไม่ได้เปิดมา 3 เดือน
 🚫 Se désabonner	🚫 ยกเลิกการติดตาม
+🛟 Rien n'est perdu	🛟 ไม่มีอะไรหาย
 🛡️ %1 (mises en favori)	🛡️ %1 (ตั้งเป็นรายการโปรดแล้ว)
 🛡️ %1 rangés dans le dossier « Protégés » de ta messagerie	🛡️ จัด %1 ไว้ในโฟลเดอร์ «ได้รับการปกป้อง» ของกล่องจดหมาย
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ ผู้ส่งสำคัญ (ธนาคาร หน่วยงานราชการ สุขภาพ…): อีเมลของเขาไม่ถูกทิ้งเด็ดขาด
@@ -892,5 +969,7 @@ vieux mails	อีเมลเก่า
 🧹 Mettre %1 à la corbeille	🧹 ทิ้ง %1 ลงถังขยะ
 🧹 Ménage sûr	🧹 ล้างแบบปลอดภัย
 🧹 Ménage sûr : newsletters, notifications, doublons	🧹 ล้างแบบปลอดภัย: จดหมายข่าว การแจ้งเตือน รายการซ้ำ
+🧹 Nettoyer tout ça	🧹 ล้างทั้งหมดนี้
 🧹 Nettoyer · %1	🧹 ล้าง · %1
 🧹 Nettoyer · %1 · %2	🧹 ล้าง · %1 · %2
+🧹 Téléphone	🧹 โทรศัพท์

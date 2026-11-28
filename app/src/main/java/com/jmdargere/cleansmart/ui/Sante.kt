@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -70,11 +71,11 @@ fun NoteSante(vm: AppViewModel, openGuide: () -> Unit) {
  * Menage sur des photos : on VOIT les photos avant de les jeter (2.0). Toucher une photo la garde.
  */
 @Composable
-fun PhotoRevueDialog(vm: AppViewModel, fermer: () -> Unit, valider: () -> Unit) {
+fun PhotoRevueDialog(vm: AppViewModel, fermer: () -> Unit, bouton: String? = null, valider: () -> Unit) {
     val toutes = vm.safeTous
     val jetees = toutes.filter { it.key !in vm.safeGardees }
     Dialog(onDismissRequest = fermer, properties = DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.fillMaxSize().background(Fond)) {
+        Column(Modifier.fillMaxSize().background(Fond).navigationBarsPadding()) {
             Column(Modifier.fillMaxWidth().background(Bleu).padding(16.dp, 14.dp)) {
                 Text(Tr.t("🧹 Le ménage sûr"), color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
                 Text(Tr.t("%1 sur %2 · %3", fmtNum(jetees.size), fmtNum(toutes.size), fmtBytes(jetees.sumOf { it.size })),
@@ -89,7 +90,8 @@ fun PhotoRevueDialog(vm: AppViewModel, fermer: () -> Unit, valider: () -> Unit) 
                 }
             }
             Column(Modifier.fillMaxWidth().background(Carte).padding(16.dp, 10.dp)) {
-                BigButton(Tr.t("🗑️ Mettre %1 à la corbeille", plural(jetees.size, "photo")), color = Rouge, enabled = jetees.isNotEmpty(), onClick = valider)
+                if (bouton != null) BigButton(bouton, color = Vert, onClick = valider)
+                else BigButton(Tr.t("🗑️ Mettre %1 à la corbeille", plural(jetees.size, "photo")), color = Rouge, enabled = jetees.isNotEmpty(), onClick = valider)
                 TextButton(onClick = fermer, modifier = Modifier.fillMaxWidth()) { Text(Tr.t("Annuler, ne rien jeter"), color = Gris) }
             }
         }
