@@ -53,6 +53,7 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: διπλότυπα, περιττές ριπές, μαύρες ή λευκές φωτογραφίες, στιγμιότυπα πάνω από έναν μήνα. Κρατιούνται οι καλύτερες.
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	%1 · %2 συνολικά. Πάτησε μια εφαρμογή για να την απεγκαταστήσεις ή να αδειάσεις την προσωρινή μνήμη της.
 %1 à jeter	%1 για πέταμα
+%1 à libérer sans risque	%1 για ακίνδυνη απελευθέρωση
 %1 à nettoyer sans risque	%1 για ακίνδυνο καθάρισμα
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 για ακίνδυνο καθάρισμα · %2 περιμένουν την απόφασή σου
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 για έλεγχο: λίγο θολές, από WhatsApp, πρόσφατα στιγμιότυπα.
@@ -458,6 +459,7 @@ Photos floues ou ratées	Θολές ή αποτυχημένες φωτογραφ
 Photos iCloud	Φωτογραφίες iCloud
 Photos similaires	Παρόμοιες φωτογραφίες
 Photos, téléphone et mails, étape par étape	Φωτογραφίες, τηλέφωνο και email, βήμα βήμα
+Photos, téléphone, mails, sauvegarde, Google Photos…	Φωτογραφίες, κινητό, email, αντίγραφα, Google Photos…
 Place prise : %1	Χώρος που πιάνει: %1
 Plus d'outils	Περισσότερα εργαλεία
 Plus de 100 Mo chacune	Πάνω από 100 MB το καθένα
@@ -594,6 +596,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Το �
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Πάτα εδώ: κατεβαίνει και εγκαθίσταται μόνη της (το Android ζητά μόνο «Ενημέρωση»)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Πάτα εδώ για λήψη, μετά άνοιξε το αρχείο για εγκατάσταση
 Touche ici pour la version complète ou une question	Πάτα εδώ για την πλήρη έκδοση ή για ερώτηση
+Touche pour vérifier à nouveau	Πάτα για νέο έλεγχο
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Απλώς πάτα τους συνδέσμους «Λήψη» στο email της Google. Το Clean Smart αντιγράφει κάθε αρχείο στον δίσκο μόλις φτάσει στο Download, ακόμα και ενώ κατεβαίνουν τα άλλα.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Πάτα έναν αποστολέα: πάντα πέταμα, πάντα κράτημα, ειδοποίησέ με, κατάργηση εγγραφής.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Πάτα έναν αποστολέα στο «Ποιος σου γράφει πιο συχνά» για να διαλέξεις
@@ -774,6 +777,7 @@ vieux mails	παλιά email
 ↩️ %1 dans la boîte de réception	↩️ %1 στα εισερχόμενα
 ↩️ %1 remis dans la galerie	↩️ %1 επέστρεψαν στη συλλογή
 ↩️ %1 remis à leur place	↩️ %1 επέστρεψαν στη θέση τους
+↩️ Annuler	↩️ Αναίρεση
 ↩️ Annuler le ménage d'aujourd'hui	↩️ Αναίρεση του σημερινού καθαρισμού
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ Έκανα λάθος: επαναφορά των %1
 ↩️ Mails remis (démonstration)	↩️ Τα email επανήλθαν (επίδειξη)
@@ -943,6 +947,7 @@ vieux mails	παλιά email
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Τα email του θα πηγαίνουν στον κάδο κάθε νύχτα
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Διαγραφή αυτού του ZIP από το τηλέφωνο (προτείνεται)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Πάντα πέταμα: %1   🛡️ Πάντα κράτημα: %2   🔔 Ειδοποίησέ με: %3
+🗑️ Vider la corbeille (%1)	🗑️ Άδειασμα κάδου (%1)
 🗜️ Compresser (%1)	🗜️ Συμπίεση (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Δεν άνοιξαν εδώ και 3 μήνες
 🚫 Se désabonner	🚫 Κατάργηση εγγραφής

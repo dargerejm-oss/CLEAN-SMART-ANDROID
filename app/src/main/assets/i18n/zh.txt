@@ -53,6 +53,7 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2：重复、多余连拍、全黑或全白照片、超过一个月的截图。最好的会保留。
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	共 %1 · %2。点一下应用即可卸载或清除缓存。
 %1 à jeter	待删除 %1
+%1 à libérer sans risque	%1 可无风险释放
 %1 à nettoyer sans risque	%1 可无风险清理
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 可无风险清理 · %2 等你决定
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 待查看：有点模糊、WhatsApp 收到的、最近的截图。
@@ -459,6 +460,7 @@ Photos floues ou ratées	模糊或失败的照片
 Photos iCloud	iCloud 照片
 Photos similaires	相似照片
 Photos, téléphone et mails, étape par étape	照片、手机和邮件，一步一步来
+Photos, téléphone, mails, sauvegarde, Google Photos…	照片、手机、邮件、备份、Google 相册…
 Place prise : %1	占用空间：%1
 Plus d'outils	更多工具
 Plus de 100 Mo chacune	每个超过 100 MB
@@ -595,6 +597,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	手机
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	点这里：会自动下载并安装（Android 只会让你点“更新”）
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	点这里下载，然后打开文件进行安装
 Touche ici pour la version complète ou une question	点这里获取完整版或提问
+Touche pour vérifier à nouveau	点击重新检查
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	只需点 Google 邮件中的「下载」链接。文件一到 Download，Clean Smart 就会复制到磁盘，即使其他文件还在下载。
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	点一个发件人：总是删除、总是保留、提醒我、退订。
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	在「给你发邮件最多的人」中点一个发件人进行选择
@@ -775,6 +778,7 @@ vieux mails	封旧邮件
 ↩️ %1 dans la boîte de réception	↩️ %1 已回到收件箱
 ↩️ %1 remis dans la galerie	↩️ %1 已放回相册
 ↩️ %1 remis à leur place	↩️ %1 已放回原处
+↩️ Annuler	↩️ 撤销
 ↩️ Annuler le ménage d'aujourd'hui	↩️ 撤销今天的清理
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ 我弄错了：放回 %1
 ↩️ Mails remis (démonstration)	↩️ 邮件已恢复（演示）
@@ -944,6 +948,7 @@ vieux mails	封旧邮件
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ 此人的邮件每晚都会进入回收站
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ 从手机删除这个 ZIP（推荐）
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 总是删除：%1   🛡️ 总是保留：%2   🔔 提醒我：%3
+🗑️ Vider la corbeille (%1)	🗑️ 清空回收站（%1）
 🗜️ Compresser (%1)	🗜️ 压缩（%1）
 😴 Pas ouvertes depuis 3 mois	😴 3 个月未打开
 🚫 Se désabonner	🚫 退订

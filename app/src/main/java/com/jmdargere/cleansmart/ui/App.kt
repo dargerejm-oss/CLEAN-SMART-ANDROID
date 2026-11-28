@@ -468,92 +468,102 @@ private fun Accueil(
             }
         }
         if (Essai.actif) item {
-            // bandeau de l'essai : le toucher ouvre les coordonnees pour obtenir la version complete
+            // l'essai : une simple ligne fine (la toucher ouvre les coordonnees pour la version complete)
             var contact by remember { mutableStateOf(false) }
-            Column(Modifier.fillMaxWidth().padding(vertical = 4.dp)
-                .background(if (joursEssai <= 5) Rouge else Violet, RoundedCornerShape(12.dp))
-                .clickable { contact = true }.padding(10.dp),
-                horizontalAlignment = Alignment.CenterHorizontally) {
-                Text(Tr.t("🎁 Version d'essai · %1", plural(joursEssai, Tr.t("jour restant"), Tr.t("jours restants"))),
-                    color = Color.White, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center)
-                Text(Tr.t("Touche ici pour la version complète ou une question"), color = Color(0xE6FFFFFF), fontSize = 12.sp,
-                    textAlign = TextAlign.Center)
-            }
+            Text(Tr.t("🎁 Version d'essai · %1", plural(joursEssai, Tr.t("jour restant"), Tr.t("jours restants"))) + "  ›",
+                color = if (joursEssai <= 5) Rouge else Violet, fontWeight = FontWeight.Bold, fontSize = 13.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().clickable { contact = true }.padding(vertical = 6.dp))
             if (contact) ContactDialog(Tr.t("Version complète"),
                 Tr.t("Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :")) { contact = false }
         }
+        // 2.3 : l'accueil = 3 choses seulement (mon telephone, le gros bouton, plus d'outils)
         item {
-            BoxCard {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    StorageRing(vm.storage.ratio)
-                    RowGap(16)
-                    Column(Modifier.weight(1f)) {
-                        Text(Tr.t("Stockage du téléphone"), color = Gris, fontSize = 13.sp)
-                        Text("${fmtBytes(vm.storage.used)} / ${fmtBytes(vm.storage.total)}", fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
-                        Text(Tr.t("%1 libres sur %2", fmtBytes(vm.storage.free), fmtBytes(vm.storage.total)), color = Gris, fontSize = 13.sp)
-                        if (vm.freed > 0) Text(Tr.t("🎉 %1 libérés au total", fmtBytes(vm.freed)), color = Vert, fontSize = 13.sp, fontWeight = FontWeight.Bold)
-                        if (vm.mailJetes > 0) Text(Tr.t("✉️ %1 jetés · %2 libérés sur ta boîte mail", plural(vm.mailJetes, "mail"), fmtBytes(vm.mailLibere)),
-                            color = Violet, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+            MonTelephone(vm, toutFaire)
+            Gap(10)
+            GrosBouton(vm, toutFaire)
+            // seulement apres un menage : annuler / vider la corbeille, sur une petite ligne
+            if (vm.lastTrashed.isNotEmpty() || vm.trash.isNotEmpty()) {
+                Row(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
+                    if (vm.lastTrashed.isNotEmpty()) TextButton(onClick = annuler) {
+                        Text(Tr.t("↩️ Annuler"), color = Rouge, fontWeight = FontWeight.Bold)
+                    }
+                    if (vm.trash.isNotEmpty()) TextButton(onClick = viderCorbeille) {
+                        Text(Tr.t("🗑️ Vider la corbeille (%1)", fmtBytes(vm.trash.sumOf { it.size })), color = Gris, fontWeight = FontWeight.Bold)
                     }
                 }
             }
-            NoteSante(vm, openGuide)
-            if (vm.lastTrashed.isNotEmpty()) {
-                OutlinedButton(onClick = annuler, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp),
-                    shape = RoundedCornerShape(14.dp)) {
-                    Text(Tr.t("↩️ J'ai fait une bêtise : remettre les %1", plural(vm.lastTrashed.size, Tr.t("derniers fichiers"), Tr.t("derniers fichiers"))),
-                        color = Rouge, fontWeight = FontWeight.Bold)
-                }
-            }
-            if (vm.trash.isNotEmpty()) {
-                BoxCard {
-                    InfoRow("🗑️", Tr.t("Corbeille : %1", plural(vm.trash.size, Tr.t("élément"))),
-                        Tr.t("Ils prennent encore de la place pendant 30 jours"), fmtBytes(vm.trash.sumOf { it.size }))
-                    Gap(4)
-                    BigButton(Tr.t("Vider la corbeille maintenant"), color = Carte2, onClick = viderCorbeille)
-                }
-            }
-            Gap()
-            // le Menage complet : telephone, photos et mails, 5 tableaux l'un apres l'autre (le plus simple)
-            FeuMenage(vm, toutFaire)
-            Gap(4)
-            CatTile("✨", Tr.t("Ménage complet"), Tr.t("Téléphone, photos et mails : je te guide, un écran après l'autre"),
-                Tr.t("le plus simple"), Tr.t("CONSEILLÉ"), Vert, Modifier.fillMaxWidth(), onClick = toutFaire)
-            Gap(10)
-            // ou une seule partie : 3 portes
-            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                Porte("📸", Tr.t("Photos"), if (m == null) Tr.t("Doublons, rafales, floues") else Tr.t("%1 analysées", fmtNum(m.photoCount)),
-                    Violet, Modifier.weight(1f), openPhotos)
-                Porte("🧹", Tr.t("Téléphone"), Tr.t("Fichiers inutiles"), Turquoise, Modifier.weight(1f), openInutiles)
-                Porte("✉️", Tr.t("Mails"), if (vm.mailAccount.ready) Tr.t("Trier, protéger") else Tr.t("Connecter"),
-                    Pourpre, Modifier.weight(1f), openMail)
-            }
             Gap(6)
+            // tout le reste, replie
+            var ouvert by rememberSaveable { mutableStateOf(false) }
             BoxCard {
-                InfoRow("📦", Tr.t("Quitter Google Photos"), Tr.t("Toutes tes photos sur une clé ou un disque, par année, sans doublon"), onClick = openGoogle)
-                InfoRow("🍏", Tr.t("Récupérer mes photos iCloud (ancien iPhone)"), Tr.t("Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque"), onClick = openIcloud)
+                InfoRow("🧰", Tr.t("Plus d'outils"), if (ouvert) "" else Tr.t("Photos, téléphone, mails, sauvegarde, Google Photos…"),
+                    onClick = { ouvert = !ouvert })
+                if (ouvert) {
+                    InfoRow("📸", Tr.t("Photos"), if (m == null) Tr.t("Doublons, rafales, floues") else Tr.t("%1 analysées", fmtNum(m.photoCount)), onClick = openPhotos)
+                    InfoRow("🧹", Tr.t("Téléphone"), Tr.t("Fichiers inutiles"), onClick = openInutiles)
+                    InfoRow("✉️", Tr.t("Mails"), if (vm.mailAccount.ready) Tr.t("Trier, protéger") else Tr.t("Connecter"), onClick = openMail)
+                    val ok = vm.backupReady()
+                    InfoRow("💾", if (ok) Tr.t("💾 Sauvegarder toutes mes photos") else Tr.t("Aucun dossier de sauvegarde"),
+                        if (ok) vm.backupFolderLabel() else Tr.t("Choisis une carte SD, une clé USB ou Google Drive"),
+                        onClick = { if (ok) vm.backupEverything() else chooseFolder() })
+                    InfoRow("📦", Tr.t("Quitter Google Photos"), Tr.t("Toutes tes photos sur une clé ou un disque, par année, sans doublon"), onClick = openGoogle)
+                    InfoRow("🍏", Tr.t("Récupérer mes photos iCloud (ancien iPhone)"), Tr.t("Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque"), onClick = openIcloud)
+                    InfoRow("📖", Tr.t("Mode d'emploi"), "", onClick = openManual)
+                }
             }
         }
+    }
+}
 
-        // Sauvegarde
-        item {
-            SectionTitle(Tr.t("SAUVEGARDE"))
-            BoxCard {
-                val ok = vm.backupReady()
-                InfoRow("💾", if (ok) vm.backupFolderLabel() else Tr.t("Aucun dossier de sauvegarde"),
-                    if (ok) Tr.t("Carte SD, clé USB, Drive… choisis où tu veux") else Tr.t("Choisis une carte SD, une clé USB ou Google Drive"))
-                Gap()
-                if (ok) BigButton(Tr.t("💾 Sauvegarder toutes mes photos")) { vm.backupEverything() }
-                else BigButton(Tr.t("📁 Choisir un dossier"), onClick = chooseFolder)
+/** La carte « mon telephone » : la note de sante dans le cercle, la place libre, ce qui a deja ete libere. */
+@Composable
+private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit) {
+    val s = vm.sante
+    val couleur = sableCouleur(s.note / 100f)
+    BoxCard(onClick = onClick) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(104.dp), contentAlignment = Alignment.Center) {
+                androidx.compose.foundation.Canvas(Modifier.size(104.dp)) {
+                    drawArc(Carte2, 0f, 360f, false, style = androidx.compose.ui.graphics.drawscope.Stroke(11.dp.toPx()))
+                    drawArc(couleur, -90f, 360f * s.note / 100f, false,
+                        style = androidx.compose.ui.graphics.drawscope.Stroke(11.dp.toPx(), cap = androidx.compose.ui.graphics.StrokeCap.Round))
+                }
+                Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text("${s.note}", fontWeight = FontWeight.Black, fontSize = 32.sp, color = couleur)
+                    Text("/ 100", color = Gris, fontSize = 11.sp)
+                }
+            }
+            RowGap(16)
+            Column(Modifier.weight(1f)) {
+                Text(when {
+                    s.note >= 80 -> Tr.t("En pleine forme")
+                    s.note >= 55 -> Tr.t("Correct, mais peut mieux faire")
+                    else -> Tr.t("Il a besoin d'un bon ménage")
+                }, color = couleur, fontWeight = FontWeight.ExtraBold, fontSize = 17.sp)
+                Gap(2)
+                Text(Tr.t("%1 libres sur %2", fmtBytes(vm.storage.free), fmtBytes(vm.storage.total)), color = Texte, fontWeight = FontWeight.Bold, fontSize = 15.sp)
+                if (vm.freed > 0) Text(Tr.t("🎉 %1 libérés au total", fmtBytes(vm.freed)), color = Vert, fontSize = 13.sp, fontWeight = FontWeight.Bold)
             }
         }
+    }
+}
 
-        item {
-            Gap()
-            OutlinedButton(onClick = openManual, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp)) {
-                Text(Tr.t("📖 Mode d'emploi"), color = Texte)
-            }
-        }
+/** Le seul gros bouton : il dit ce qu'il va faire (place a liberer, ou « tout est propre »). */
+@Composable
+private fun GrosBouton(vm: AppViewModel, onClick: () -> Unit) {
+    val m = vm.media
+    val sur = vm.safeItems.sumOf { it.size } + vm.pcJunkSurs.sumOf { it.taille }
+    val propre = m != null && sur == 0L && vm.reviewItems.isEmpty()
+    val (titre, sous) = when {
+        propre -> ("✓ " + Tr.t("Tout est propre")) to Tr.t("Touche pour vérifier à nouveau")
+        m != null && sur > 0 -> Tr.t("✨ Ménage complet") to Tr.t("%1 à libérer sans risque", fmtBytes(sur))
+        else -> Tr.t("✨ Ménage complet") to Tr.t("Téléphone, photos et mails : je te guide, un écran après l'autre")
+    }
+    Column(Modifier.fillMaxWidth().background(Vert, RoundedCornerShape(22.dp)).clickable(onClick = onClick).padding(20.dp, 22.dp),
+        horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(titre, color = Color.White, fontWeight = FontWeight.Black, fontSize = 24.sp, textAlign = TextAlign.Center)
+        Gap(4)
+        Text(sous, color = Color(0xEEFFFFFF), fontSize = 15.sp, textAlign = TextAlign.Center, lineHeight = 20.sp)
     }
 }
 

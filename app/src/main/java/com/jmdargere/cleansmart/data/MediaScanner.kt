@@ -60,6 +60,7 @@ class MediaScanner(ctx: Context) {
 
     fun scan(s: Settings, progress: (String, Int) -> Unit): MediaResult {
         progress(Tr.t("Lecture de la galerie"), 2)
+        memoire.charger()
         val all = ArrayList<MediaItem>()
         load(MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL), false, all)
         progress(Tr.t("Lecture des vidéos"), 8)
@@ -143,6 +144,7 @@ class MediaScanner(ctx: Context) {
             candidates.filter { !it.video && it.key !in screenKeys && it.key !in dupRemovable }, s,
         ) { pct -> progress(Tr.t("Recherche des photos floues"), 55 + 43 * pct / 100) }
 
+        memoire.enregistrer(all)
         progress(Tr.t("Terminé"), 100)
         return MediaResult(
             photoCount = all.count { !it.video },
@@ -208,7 +210,11 @@ class MediaScanner(ctx: Context) {
     }
 
     /** [0] = nettete (variance du laplacien), [1] = luminosite moyenne (0-255). */
-    private fun quality(it: MediaItem): DoubleArray? {
+    private fun quality(it: MediaItem): DoubleArray? =
+        memoire.obtenir("q", it) { qualityCalcul(it)?.joinToString(",") }
+            ?.split(",")?.mapNotNull { v -> v.toDoubleOrNull() }?.takeIf { it.size == 2 }?.toDoubleArray()
+
+    private fun qualityCalcul(it: MediaItem): DoubleArray? {
         var bmp: Bitmap? = null
         return try {
             bmp = software(cr.loadThumbnail(it.uri, Size(320, 320), null))
@@ -302,7 +308,9 @@ class MediaScanner(ctx: Context) {
     }
 
     /** Empreinte rapide : debut + fin du fichier + taille. */
-    private fun contentHash(it: MediaItem): String? = try {
+    private fun contentHash(it: MediaItem): String? = memoire.obtenir("h", it) { contentHashCalcul(it) }
+
+    private fun contentHashCalcul(it: MediaItem): String? = try {
         cr.openInputStream(it.uri)?.use { input ->
             val md = MessageDigest.getInstance("MD5")
             val buf = ByteArray(64 * 1024)
@@ -324,7 +332,10 @@ class MediaScanner(ctx: Context) {
     } catch (e: Exception) { null }
 
     /** Visages aux yeux fermes (sur une miniature de 640 px, suffisant pour les visages). */
-    private fun yeuxFermes(it: MediaItem): Int? {
+    private fun yeuxFermes(it: MediaItem): Int? =
+        memoire.obtenir("y", it) { yeuxFermesCalcul(it)?.toString() }?.toIntOrNull()
+
+    private fun yeuxFermesCalcul(it: MediaItem): Int? {
         var bmp: Bitmap? = null
         return try {
             bmp = software(cr.loadThumbnail(it.uri, Size(640, 640), null))
@@ -333,7 +344,11 @@ class MediaScanner(ctx: Context) {
     }
 
     /** [0] = empreinte visuelle (dHash 64 bits), [1] = nettete (variance du laplacien). */
-    private fun signature(it: MediaItem): LongArray? {
+    private fun signature(it: MediaItem): LongArray? =
+        memoire.obtenir("s", it) { signatureCalcul(it)?.joinToString(",") }
+            ?.split(",")?.mapNotNull { v -> v.toLongOrNull() }?.takeIf { it.size == 2 }?.toLongArray()
+
+    private fun signatureCalcul(it: MediaItem): LongArray? {
         var bmp: Bitmap? = null
         return try {
             bmp = software(cr.loadThumbnail(it.uri, Size(256, 256), null))
@@ -369,4 +384,49 @@ class MediaScanner(ctx: Context) {
 
     private fun gray(c: Int): Int =
         (((c shr 16) and 0xff) * 299 + ((c shr 8) and 0xff) * 587 + (c and 0xff) * 114) / 1000
+
+    private val memoire = Memoire(java.io.File(ctx.filesDir, "mesures_photos.txt"))
+
+    /**
+     * 2.3 : memoire des mesures (empreintes, nettete, yeux fermes). Une photo deja mesuree et non modifiee
+     * (meme cle, meme taille, meme date) n'est plus relue : la 2e analyse ne regarde que les nouvelles photos.
+     */
+    private class Memoire(private val fichier: java.io.File) {
+        private val valeurs = java.util.concurrent.ConcurrentHashMap<String, String>()
+        @Volatile private var chargee = false
+
+        private fun id(type: String, it: MediaItem) = "$type|${it.key}|${it.size}|${it.date}"
+
+        fun charger() {
+            if (chargee) return
+            runCatching {
+                if (fichier.exists()) fichier.forEachLine { l ->
+                    val i = l.indexOf('\t')
+                    if (i > 0) valeurs[l.substring(0, i)] = l.substring(i + 1)
+                }
+            }
+            chargee = true
+        }
+
+        /** La valeur memorisee, sinon calculee puis memorisee (une mesure impossible n'est pas gardee). */
+        fun obtenir(type: String, it: MediaItem, calcul: () -> String?): String? {
+            val k = id(type, it)
+            valeurs[k]?.let { v -> return v }
+            val v = calcul() ?: return null
+            valeurs[k] = v
+            return v
+        }
+
+        /** Garde seulement les photos encore presentes (les photos supprimees sont oubliees). */
+        fun enregistrer(presentes: List<MediaItem>) {
+            val ok = HashSet<String>()
+            presentes.forEach { m -> listOf("h", "y", "s", "q").forEach { t -> ok += id(t, m) } }
+            valeurs.keys.retainAll(ok)
+            runCatching {
+                val tmp = java.io.File(fichier.path + ".tmp")
+                tmp.bufferedWriter().use { w -> valeurs.forEach { (k, v) -> w.write(k); w.write("\t"); w.write(v); w.write("\n") } }
+                tmp.renameTo(fichier)
+            }
+        }
+    }
 }

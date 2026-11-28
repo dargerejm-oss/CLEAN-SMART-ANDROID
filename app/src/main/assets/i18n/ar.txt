@@ -53,6 +53,7 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: مكررات، متتابعات زائدة، صور سوداء أو بيضاء، لقطات شاشة أقدم من شهر. يُحتفظ بأفضل صورة.
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	المجموع %1 · %2. المس تطبيقًا لإلغاء تثبيته أو مسح ذاكرته المؤقتة.
 %1 à jeter	احذف %1
+%1 à libérer sans risque	%1 يمكن تحريرها بلا مخاطر
 %1 à nettoyer sans risque	%1 للتنظيف بلا مخاطر
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 للتنظيف بلا مخاطر · %2 بانتظار قرارك
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 للمراجعة: ضبابية قليلًا، مستلمة عبر WhatsApp، لقطات شاشة حديثة.
@@ -458,6 +459,7 @@ Photos floues ou ratées	صور ضبابية أو فاشلة
 Photos iCloud	صور iCloud
 Photos similaires	صور متشابهة
 Photos, téléphone et mails, étape par étape	الصور، الهاتف والرسائل، خطوة بخطوة.
+Photos, téléphone, mails, sauvegarde, Google Photos…	الصور، الهاتف، البريد، النسخ الاحتياطي، صور Google…
 Place prise : %1	المساحة المستخدمة: %1
 Plus d'outils	أدوات إضافية
 Plus de 100 Mo chacune	كل ملف أكبر من 100 MB
@@ -594,6 +596,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	هات
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	المس هنا: يتم التنزيل والتثبيت تلقائيًا (يطلب منك Android فقط «تحديث»)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	المس هنا للتنزيل، ثم افتح الملف للتثبيت
 Touche ici pour la version complète ou une question	المس هنا للنسخة الكاملة أو لطرح سؤال
+Touche pour vérifier à nouveau	المس للفحص من جديد
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	فقط المس روابط «تنزيل» في رسالة Google. ينسخ Clean Smart كل ملف إلى القرص فور وصوله إلى Download، حتى أثناء تنزيل الملفات الأخرى.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	المس مرسلًا: احذف دائمًا، احتفظ دائمًا، نبّهني، إلغاء الاشتراك.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	المس مرسلًا في «من يراسلك أكثر» للاختيار.
@@ -774,6 +777,7 @@ vieux mails	رسائل قديمة
 ↩️ %1 dans la boîte de réception	↩️ %1 في صندوق الوارد
 ↩️ %1 remis dans la galerie	↩️ أُعيدت %1 إلى المعرض
 ↩️ %1 remis à leur place	↩️ أُعيدت %1 إلى مكانها
+↩️ Annuler	↩️ تراجع
 ↩️ Annuler le ménage d'aujourd'hui	↩️ إلغاء تنظيف اليوم
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ أخطأت: استرجاع %1
 ↩️ Mails remis (démonstration)	↩️ تم استرجاع الرسائل (عرض)
@@ -943,6 +947,7 @@ vieux mails	رسائل قديمة
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ رسائله ستذهب إلى السلة كل ليلة
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ احذف ملف ZIP هذا من الهاتف (يُنصح)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ احذف دائمًا: %1   🛡️ احتفظ دائمًا: %2   🔔 نبّهني: %3
+🗑️ Vider la corbeille (%1)	🗑️ إفراغ سلة المهملات (%1)
 🗜️ Compresser (%1)	🗜️ ضغط (%1)
 😴 Pas ouvertes depuis 3 mois	😴 لم يُفتح منذ 3 أشهر
 🚫 Se désabonner	🚫 إلغاء الاشتراك

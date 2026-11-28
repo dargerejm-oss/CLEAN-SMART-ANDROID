@@ -53,6 +53,7 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: ảnh trùng, ảnh liên tiếp thừa, ảnh đen hoặc trắng, ảnh chụp màn hình quá một tháng. Những ảnh đẹp nhất được giữ lại.
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	Tổng cộng %1 · %2. Chạm vào một ứng dụng để gỡ cài đặt hoặc xóa bộ nhớ đệm.
 %1 à jeter	%1 cần bỏ
+%1 à libérer sans risque	%1 có thể giải phóng không rủi ro
 %1 à nettoyer sans risque	%1 có thể dọn không rủi ro
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 có thể dọn không rủi ro · %2 chờ bạn quyết định
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 cần xem: hơi mờ, nhận qua WhatsApp, ảnh chụp màn hình gần đây.
@@ -459,6 +460,7 @@ Photos floues ou ratées	Ảnh mờ hoặc hỏng
 Photos iCloud	Ảnh iCloud
 Photos similaires	Ảnh giống nhau
 Photos, téléphone et mails, étape par étape	Ảnh, điện thoại và email, từng bước một
+Photos, téléphone, mails, sauvegarde, Google Photos…	Ảnh, điện thoại, thư, sao lưu, Google Photos…
 Place prise : %1	Dung lượng chiếm: %1
 Plus d'outils	Thêm công cụ
 Plus de 100 Mo chacune	Mỗi tệp trên 100 MB
@@ -595,6 +597,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Điệ
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Chạm vào đây: tự tải và cài đặt (Android chỉ hỏi “Cập nhật”)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Chạm vào đây để tải xuống, rồi mở tệp để cài đặt
 Touche ici pour la version complète ou une question	Chạm vào đây để có bản đầy đủ hoặc đặt câu hỏi
+Touche pour vérifier à nouveau	Chạm để kiểm tra lại
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Chỉ cần chạm vào các liên kết «Tải xuống» trong email của Google. Clean Smart sao chép từng tệp vào ổ đĩa ngay khi nó vào Download, kể cả khi các tệp khác đang tải.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Chạm vào người gửi: luôn bỏ, luôn giữ, báo cho tôi, hủy đăng ký.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Chạm vào người gửi trong «Ai gửi email cho bạn nhiều nhất» để chọn
@@ -775,6 +778,7 @@ vieux mails	email cũ
 ↩️ %1 dans la boîte de réception	↩️ %1 trong hộp thư đến
 ↩️ %1 remis dans la galerie	↩️ Đã đưa %1 về thư viện
 ↩️ %1 remis à leur place	↩️ Đã đưa %1 về chỗ cũ
+↩️ Annuler	↩️ Hoàn tác
 ↩️ Annuler le ménage d'aujourd'hui	↩️ Hoàn tác dọn dẹp hôm nay
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ Tôi nhầm rồi: đưa %1 về
 ↩️ Mails remis (démonstration)	↩️ Đã khôi phục email (minh họa)
@@ -944,6 +948,7 @@ vieux mails	email cũ
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Email của người này sẽ vào thùng rác mỗi đêm
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Xóa ZIP này khỏi điện thoại (nên làm)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Luôn bỏ: %1   🛡️ Luôn giữ: %2   🔔 Báo cho tôi: %3
+🗑️ Vider la corbeille (%1)	🗑️ Dọn thùng rác (%1)
 🗜️ Compresser (%1)	🗜️ Nén (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Chưa mở 3 tháng
 🚫 Se désabonner	🚫 Hủy đăng ký

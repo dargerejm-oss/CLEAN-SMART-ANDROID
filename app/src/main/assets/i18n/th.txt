@@ -53,6 +53,7 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: รูปซ้ำ รูปถ่ายต่อเนื่องเกิน รูปดำหรือขาว ภาพหน้าจอเก่ากว่าหนึ่งเดือน รูปที่ดีที่สุดจะถูกเก็บไว้
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	รวม %1 · %2 แตะแอปเพื่อถอนการติดตั้งหรือล้างแคช
 %1 à jeter	ทิ้ง %1
+%1 à libérer sans risque	%1 ที่คืนพื้นที่ได้โดยไม่มีความเสี่ยง
 %1 à nettoyer sans risque	%1 ล้างได้โดยไม่มีความเสี่ยง
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 ล้างได้โดยไม่มีความเสี่ยง · %2 รอการตัดสินใจของคุณ
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 ให้ดู: เบลอเล็กน้อย ได้รับจาก WhatsApp ภาพหน้าจอล่าสุด
@@ -458,6 +459,7 @@ Photos floues ou ratées	รูปเบลอหรือรูปเสีย
 Photos iCloud	รูปภาพ iCloud
 Photos similaires	รูปที่คล้ายกัน
 Photos, téléphone et mails, étape par étape	รูป โทรศัพท์ และอีเมล ทีละขั้นตอน
+Photos, téléphone, mails, sauvegarde, Google Photos…	รูป โทรศัพท์ อีเมล สำรองข้อมูล Google Photos…
 Place prise : %1	พื้นที่ที่ใช้: %1
 Plus d'outils	เครื่องมือเพิ่มเติม
 Plus de 100 Mo chacune	แต่ละไฟล์มากกว่า 100 MB
@@ -594,6 +596,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	โท
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	แตะที่นี่: ระบบจะดาวน์โหลดและติดตั้งเอง (Android จะถามแค่ “อัปเดต”)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	แตะที่นี่เพื่อดาวน์โหลด แล้วเปิดไฟล์เพื่อติดตั้ง
 Touche ici pour la version complète ou une question	แตะที่นี่เพื่อเวอร์ชันเต็มหรือถามคำถาม
+Touche pour vérifier à nouveau	แตะเพื่อตรวจอีกครั้ง
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	แค่แตะลิงก์ «ดาวน์โหลด» ในอีเมลของ Google Clean Smart จะคัดลอกแต่ละไฟล์ไปที่ดิสก์ทันทีที่มาถึง Download แม้ไฟล์อื่นยังดาวน์โหลดอยู่
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	แตะผู้ส่ง: ทิ้งเสมอ เก็บเสมอ แจ้งฉัน ยกเลิกการติดตาม
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	แตะผู้ส่งใน «ใครส่งอีเมลถึงคุณมากที่สุด» เพื่อเลือก
@@ -774,6 +777,7 @@ vieux mails	อีเมลเก่า
 ↩️ %1 dans la boîte de réception	↩️ %1 ในกล่องจดหมายเข้า
 ↩️ %1 remis dans la galerie	↩️ นำ %1 กลับไปที่แกลเลอรีแล้ว
 ↩️ %1 remis à leur place	↩️ นำ %1 กลับที่เดิมแล้ว
+↩️ Annuler	↩️ ยกเลิก
 ↩️ Annuler le ménage d'aujourd'hui	↩️ ยกเลิกการล้างวันนี้
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ ฉันพลาด: นำ %1 กลับ
 ↩️ Mails remis (démonstration)	↩️ นำอีเมลกลับแล้ว (สาธิต)
@@ -943,6 +947,7 @@ vieux mails	อีเมลเก่า
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ อีเมลของเขาจะไปที่ถังขยะทุกคืน
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ ลบ ZIP นี้ออกจากโทรศัพท์ (แนะนำ)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ ทิ้งเสมอ: %1   🛡️ เก็บเสมอ: %2   🔔 แจ้งฉัน: %3
+🗑️ Vider la corbeille (%1)	🗑️ ล้างถังขยะ (%1)
 🗜️ Compresser (%1)	🗜️ บีบอัด (%1)
 😴 Pas ouvertes depuis 3 mois	😴 ไม่ได้เปิดมา 3 เดือน
 🚫 Se désabonner	🚫 ยกเลิกการติดตาม

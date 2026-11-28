@@ -11,6 +11,14 @@
   mails → corbeille du compte (IMAP MOVE), contacts → export .vcf avant suppression si la sauvegarde est active.
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
+## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- Accueil (`Accueil` dans `ui/App.kt`) : carte « mon téléphone » (`MonTelephone` : note de santé dans le cercle + place libre),
+  un seul gros bouton vert (`GrosBouton`, dit ce qu'il va faire), « Plus d'outils » replié (Photos, Téléphone, Mails, sauvegarde,
+  Google/iCloud, mode d'emploi). Annuler / vider la corbeille sur une petite ligne seulement si utile.
+- `MediaScanner.Memoire` : empreintes, netteté, yeux fermés gardés dans `files/mesures_photos.txt` (clé + taille + date) ;
+  une 2e analyse ne mesure que les nouvelles photos.
+- Sablier (`BusyDialog`) : temps restant d'après la vitesse récente, lissé et arrondi.
+
 ## Version 2.2 : Ménage complet en 5 écrans (`ui/Parcours.kt`, `vm.parcours*`)
 - La tuile verte de l'accueil (et le widget, la note de santé) ouvre le parcours : 1 Je regarde tout (rien n'est touché)
   → 2 Sans risque, vert (fichiers inutiles sûrs + photos sûres + pubs/newsletters/notifications/doublons + spam, un seul bouton)

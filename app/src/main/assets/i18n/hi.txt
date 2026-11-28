@@ -53,6 +53,7 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: डुप्लिकेट, अतिरिक्त बर्स्ट, काली या सफ़ेद फ़ोटो, एक महीने से पुराने स्क्रीनशॉट। सबसे अच्छी फ़ोटो रखी जाती है।
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	कुल %1 · %2। किसी ऐप को अनइंस्टॉल करने या उसका कैश साफ़ करने के लिए टैप करें।
 %1 à jeter	%1 फेंकें
+%1 à libérer sans risque	%1 बिना जोखिम खाली करने को
 %1 à nettoyer sans risque	%1 बिना जोखिम साफ़ करने को
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 बिना जोखिम साफ़ करने को · %2 आपके फ़ैसले का इंतज़ार कर रही हैं
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 देखने के लिए: थोड़ी धुंधली, WhatsApp पर मिली, हाल के स्क्रीनशॉट।
@@ -458,6 +459,7 @@ Photos floues ou ratées	धुंधली या खराब फ़ोटो
 Photos iCloud	iCloud फ़ोटो
 Photos similaires	मिलती-जुलती फ़ोटो
 Photos, téléphone et mails, étape par étape	फ़ोटो, फ़ोन और ईमेल, चरण दर चरण।
+Photos, téléphone, mails, sauvegarde, Google Photos…	फ़ोटो, फ़ोन, मेल, बैकअप, Google Photos…
 Place prise : %1	इस्तेमाल जगह: %1
 Plus d'outils	और औज़ार
 Plus de 100 Mo chacune	हर फ़ाइल 100 MB से ज़्यादा
@@ -594,6 +596,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	आप
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	यहाँ टैप करें: यह अपने आप डाउनलोड और इंस्टॉल होगा (Android बस “अपडेट” पूछेगा)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	डाउनलोड के लिए यहाँ टैप करें, फिर इंस्टॉल के लिए फ़ाइल खोलें
 Touche ici pour la version complète ou une question	पूरा संस्करण या सवाल पूछने के लिए यहाँ टैप करें
+Touche pour vérifier à nouveau	फिर से जाँचने के लिए टैप करें
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	बस Google के ईमेल में «डाउनलोड» लिंक पर टैप करें। Clean Smart हर फ़ाइल Download में आते ही डिस्क पर कॉपी कर देता है, भले बाकी अभी डाउनलोड हो रही हों।
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	किसी प्रेषक पर टैप करें: हमेशा फेंकें, हमेशा रखें, मुझे बताएँ, सदस्यता छोड़ें।
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	चुनने के लिए «कौन आपको सबसे ज़्यादा लिखता है» में किसी प्रेषक पर टैप करें।
@@ -774,6 +777,7 @@ vieux mails	पुराने ईमेल
 ↩️ %1 dans la boîte de réception	↩️ इनबॉक्स में %1
 ↩️ %1 remis dans la galerie	↩️ %1 गैलरी में वापस
 ↩️ %1 remis à leur place	↩️ %1 वापस रखी गईं
+↩️ Annuler	↩️ रद्द करें
 ↩️ Annuler le ménage d'aujourd'hui	↩️ आज की सफ़ाई रद्द करें
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ मुझसे गलती हुई: %1 वापस लाएँ
 ↩️ Mails remis (démonstration)	↩️ ईमेल वापस लाए गए (डेमो)
@@ -943,6 +947,7 @@ vieux mails	पुराने ईमेल
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ उसके ईमेल हर रात कूड़ेदान में जाएँगे
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ यह ZIP फ़ोन से हटाएँ (सुझाव)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ हमेशा फेंकें: %1   🛡️ हमेशा रखें: %2   🔔 मुझे बताएँ: %3
+🗑️ Vider la corbeille (%1)	🗑️ रीसायकल बिन खाली करें (%1)
 🗜️ Compresser (%1)	🗜️ कंप्रेस करें (%1)
 😴 Pas ouvertes depuis 3 mois	😴 3 महीने से नहीं खोला
 🚫 Se désabonner	🚫 सदस्यता छोड़ें

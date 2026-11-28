@@ -1006,5 +1006,10 @@ object TrEn {
         put("🔑 Ta messagerie refuse le mot de passe enregistré", "🔑 Your mail service refuses the saved password")
         put("🔑 Changer le mot de passe", "🔑 Change the password")
         put("Réponse du serveur : %1", "Server reply: %1")
+        put("↩️ Annuler", "↩️ Undo")
+        put("🗑️ Vider la corbeille (%1)", "🗑️ Empty the bin (%1)")
+        put("Photos, téléphone, mails, sauvegarde, Google Photos…", "Photos, phone, emails, backup, Google Photos…")
+        put("Touche pour vérifier à nouveau", "Tap to check again")
+        put("%1 à libérer sans risque", "%1 to free up risk-free")
     } }
 }

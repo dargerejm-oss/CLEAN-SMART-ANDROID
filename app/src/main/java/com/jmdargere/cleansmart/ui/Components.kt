@@ -231,9 +231,36 @@ private fun duree(ms: Long): String {
 @Composable
 fun BusyDialog(b: Busy) {
     var now by remember { mutableStateOf(System.currentTimeMillis()) }
-    LaunchedEffect(Unit) { while (true) { now = System.currentTimeMillis(); kotlinx.coroutines.delay(500) } }
+    // 2.3 : temps restant « intelligent ». Il suit la vitesse RECENTE (les etapes n'avancent pas toutes au meme
+    // rythme), il continue de baisser entre deux mises a jour, il est lisse (pas de sauts) et arrondi.
+    val mesures = remember(b.start) { ArrayDeque<Pair<Long, Int>>() }
+    var lisse by remember(b.start) { mutableStateOf(-1.0) }
+    LaunchedEffect(b.pct) {
+        val t = System.currentTimeMillis()
+        if (mesures.isNotEmpty() && b.pct < mesures.last().second) { mesures.clear(); lisse = -1.0 }
+        mesures.addLast(t to b.pct)
+        while (mesures.size > 2 && t - mesures.first().first > 30_000) mesures.removeFirst()
+    }
+    LaunchedEffect(b.start) {
+        while (true) {
+            kotlinx.coroutines.delay(500)
+            now = System.currentTimeMillis()
+            val passeMs = now - b.start
+            val (tDer, pDer) = mesures.lastOrNull() ?: continue
+            if (passeMs < 4000 || pDer < 2 || pDer >= 100) { lisse = -1.0; continue }
+            val global = pDer / passeMs.toDouble()                       // % par ms depuis le debut
+            val (t0, p0) = mesures.first()
+            val recent = if (tDer - t0 >= 3000 && pDer > p0) (pDer - p0) / (tDer - t0).toDouble() else global
+            val vitesse = 0.65 * recent + 0.35 * global
+            val brut = ((100 - pDer) / vitesse - (now - tDer)).coerceAtLeast(0.0)
+            lisse = if (lisse < 0) brut else ((lisse - 500).coerceAtLeast(0.0) * 0.85 + brut * 0.15)
+        }
+    }
     val passe = now - b.start
-    val reste = if (b.pct in 3..99) passe * (100 - b.pct) / b.pct else -1L
+    // arrondi lisible : 10 s pres sous 2 min, 1 min pres au-dela
+    val reste = if (lisse < 0) -1L else lisse.toLong().let { r ->
+        if (r < 120_000) ((r + 9_999) / 10_000) * 10_000 else ((r + 30_000) / 60_000) * 60_000
+    }
     // l'ecran reste allume pendant le travail (le telephone ne se met pas en veille)
     val vue = androidx.compose.ui.platform.LocalView.current
     androidx.compose.runtime.DisposableEffect(Unit) {

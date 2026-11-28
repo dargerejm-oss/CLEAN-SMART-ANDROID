@@ -53,6 +53,7 @@
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: 중복, 남는 연속 촬영, 검거나 흰 사진, 한 달 넘은 스크린샷. 가장 좋은 사진은 남깁니다.
 %1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.	총 %1 · %2. 앱을 탭하면 제거하거나 캐시를 지울 수 있습니다.
 %1 à jeter	버릴 항목 %1
+%1 à libérer sans risque	위험 없이 확보할 %1
 %1 à nettoyer sans risque	위험 없이 정리할 %1
 %1 à nettoyer sans risque · %2 attendent ta décision	위험 없이 정리할 %1 · %2이(가) 결정을 기다려요
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	볼 것 %1: 조금 흐린 사진, WhatsApp으로 받은 사진, 최근 스크린샷.
@@ -459,6 +460,7 @@ Photos floues ou ratées	흐리거나 실패한 사진
 Photos iCloud	iCloud 사진
 Photos similaires	비슷한 사진
 Photos, téléphone et mails, étape par étape	사진, 휴대폰, 메일을 단계별로
+Photos, téléphone, mails, sauvegarde, Google Photos…	사진, 휴대폰, 메일, 백업, Google 포토…
 Place prise : %1	사용 공간: %1
 Plus d'outils	도구 더 보기
 Plus de 100 Mo chacune	각 100MB 이상
@@ -595,6 +597,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	휴대
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	여기를 누르세요: 자동으로 다운로드되고 설치돼요 (Android가 “업데이트”만 물어봐요)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	여기를 탭해 다운로드한 후 파일을 열어 설치하세요
 Touche ici pour la version complète ou une question	정식 버전이나 문의는 여기를 탭하세요
+Touche pour vérifier à nouveau	다시 확인하려면 누르세요
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Google 메일의 「다운로드」 링크를 탭하기만 하세요. Clean Smart가 Download에 도착한 파일을 바로 디스크로 복사합니다. 다른 파일이 다운로드 중이어도 괜찮습니다.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	보낸 사람 탭: 항상 버리기, 항상 보관, 알림 받기, 구독 취소.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	「나에게 가장 많이 보내는 사람」에서 보낸 사람을 탭해 선택하세요
@@ -775,6 +778,7 @@ vieux mails	통 오래된 메일
 ↩️ %1 dans la boîte de réception	↩️ 받은편지함에 %1
 ↩️ %1 remis dans la galerie	↩️ %1 갤러리로 되돌림
 ↩️ %1 remis à leur place	↩️ %1 제자리로 되돌림
+↩️ Annuler	↩️ 되돌리기
 ↩️ Annuler le ménage d'aujourd'hui	↩️ 오늘 정리 되돌리기
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ 실수했어요: %1 되돌리기
 ↩️ Mails remis (démonstration)	↩️ 메일 되돌림(데모)
@@ -944,6 +948,7 @@ vieux mails	통 오래된 메일
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ 이 사람의 메일은 매일 밤 휴지통으로 갑니다
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ 이 ZIP을 휴대폰에서 삭제(권장)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 항상 버리기: %1   🛡️ 항상 보관: %2   🔔 알림 받기: %3
+🗑️ Vider la corbeille (%1)	🗑️ 휴지통 비우기 (%1)
 🗜️ Compresser (%1)	🗜️ 압축(%1)
 😴 Pas ouvertes depuis 3 mois	😴 3개월 동안 열지 않음
 🚫 Se désabonner	🚫 구독 취소
