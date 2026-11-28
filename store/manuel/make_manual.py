@@ -96,7 +96,7 @@ def wrap(c, text, font, size, width):
     return lines
 
 
-def text_block(c, text, x, y, width, font="UI", size=14.5, color=ENCRE, lead=1.32):
+def text_block(c, text, x, y, width, font="UI", size=16.5, color=ENCRE, lead=1.32):
     """Ecrit un paragraphe et renvoie la nouvelle position y (sous le texte)."""
     c.setFillColor(color)
     c.setFont(font, size)
@@ -166,7 +166,7 @@ class Doc:
             ty -= 21
         self.y -= h + 16
 
-    def para(self, text, size=14.5, color=ENCRE, font="UI"):
+    def para(self, text, size=16.5, color=ENCRE, font="UI"):
         lines = wrap(self.c, text, font, size, W - 2 * M)
         self.need(len(lines) * size * 1.32 + 6)
         self.y = text_block(self.c, text, M, self.y, W - 2 * M, font, size, color) - 8
@@ -174,7 +174,7 @@ class Doc:
     def step(self, n, text, color):
         """Etape numerotee : rond de couleur + texte en gros."""
         c = self.c
-        size = 14.5
+        size = 16.5
         lines = wrap(c, text, "UI", size, W - 2 * M - 40)
         h = len(lines) * size * 1.32
         self.need(h + 12)
@@ -188,43 +188,43 @@ class Doc:
     def item(self, e, title, text):
         """Ligne avec icone : un titre en gras et une explication."""
         c = self.c
-        tl = wrap(c, title, "UIB", 14.5, W - 2 * M - 44)
-        bl = wrap(c, text, "UI", 13, W - 2 * M - 44)
-        h = len(tl) * 19 + len(bl) * 17 + 8
+        tl = wrap(c, title, "UIB", 16, W - 2 * M - 44)
+        bl = wrap(c, text, "UI", 15, W - 2 * M - 44)
+        h = len(tl) * 21 + len(bl) * 19.5 + 8
         self.need(h + 6)
         icon_round(c, e, M + 15, self.y - 15, 15, FOND)
-        y = text_block(c, title, M + 42, self.y, W - 2 * M - 44, "UIB", 14.5, lead=1.3)
-        y = text_block(c, text, M + 42, y, W - 2 * M - 44, "UI", 13, GRIS, lead=1.3)
+        y = text_block(c, title, M + 42, self.y, W - 2 * M - 44, "UIB", 16, lead=1.3)
+        y = text_block(c, text, M + 42, y, W - 2 * M - 44, "UI", 15, GRIS, lead=1.3)
         self.y = y - 10
 
     def option(self, e, title, text, know):
         """Annexe des options : bandeau bleu + explication + « A savoir »."""
         c = self.c
-        bl = wrap(c, text, "UI", 12.5, W - 2 * M - 8)
-        kl = wrap(c, know, "UI", 12, W - 2 * M - 8)
-        self.need(34 + len(bl) * 16.5 + len(kl) * 16 + 14)
+        bl = wrap(c, text, "UI", 14.5, W - 2 * M - 8)
+        kl = wrap(c, know, "UI", 14, W - 2 * M - 8)
+        self.need(34 + len(bl) * 19 + len(kl) * 18.5 + 14)
         c.setFillColor(COUL["bleu"])
         c.roundRect(M, self.y - 28, W - 2 * M, 28, 9, stroke=0, fill=1)
         icon(c, e, M + 8, self.y - 23, 18)
         c.setFillColor(white)
-        c.setFont("UIB", 13)
-        c.drawString(M + 34, self.y - 19, title)
-        y = text_block(c, text, M + 4, self.y - 34, W - 2 * M - 8, "UI", 12.5, lead=1.3)
-        y = text_block(c, know, M + 4, y, W - 2 * M - 8, "UI", 12, VERT_TXT, lead=1.3)
+        c.setFont("UIB", 14.5)
+        c.drawString(M + 34, self.y - 19.5, title)
+        y = text_block(c, text, M + 4, self.y - 34, W - 2 * M - 8, "UI", 14.5, lead=1.3)
+        y = text_block(c, know, M + 4, y, W - 2 * M - 8, "UI", 14, VERT_TXT, lead=1.3)
         self.y = y - 12
 
     def card(self, e, title, text, color):
         """Carte de couleur de la page « Comment ca marche ? »."""
         c = self.c
-        tl = wrap(c, title, "UIB", 15, W - 2 * M - 78)
-        bl = wrap(c, text, "UI", 12.5, W - 2 * M - 78)
-        h = max(70, 18 + len(tl) * 19 + len(bl) * 16.5)
+        tl = wrap(c, title, "UIB", 16.5, W - 2 * M - 78)
+        bl = wrap(c, text, "UI", 14.5, W - 2 * M - 78)
+        h = max(70, 18 + len(tl) * 21 + len(bl) * 19.2)
         self.need(h + 8)
         c.setFillColor(COUL[color])
         c.roundRect(M, self.y - h, W - 2 * M, h, 14, stroke=0, fill=1)
         icon_round(c, e, M + 32, self.y - h / 2, 22)
-        y = text_block(c, title, M + 64, self.y - 8, W - 2 * M - 78, "UIB", 15, white, 1.27)
-        text_block(c, text, M + 64, y, W - 2 * M - 78, "UI", 12.5, white, 1.32)
+        y = text_block(c, title, M + 64, self.y - 8, W - 2 * M - 78, "UIB", 16.5, white, 1.27)
+        text_block(c, text, M + 64, y, W - 2 * M - 78, "UI", 14.5, white, 1.32)
         self.y -= h + 9
 
     def save(self):
@@ -501,18 +501,18 @@ def build(lang, path):
     c.drawString(M, d.y - 20, t["faq_title"])
     d.y -= 40
     for q, a in t["faq"]:
-        lines = wrap(c, q, "UIB", 16, W - 2 * M)
-        d.need(len(lines) * 21 + 60)
-        d.y = text_block(c, q, M, d.y, W - 2 * M, "UIB", 16, COUL["orange"], 1.28) - 2
-        d.y = text_block(c, a, M, d.y, W - 2 * M, "UI", 14, ENCRE, 1.32) - 16
+        lines = wrap(c, q, "UIB", 17.5, W - 2 * M)
+        d.need(len(lines) * 23 + 64)
+        d.y = text_block(c, q, M, d.y, W - 2 * M, "UIB", 17.5, COUL["orange"], 1.28) - 2
+        d.y = text_block(c, a, M, d.y, W - 2 * M, "UI", 15.5, ENCRE, 1.32) - 16
     # encadre vert « Une question ? Ecris-moi » (comme dans Mail Simple / Photo Simple)
     contact = t["contact"]
-    lignes = wrap(c, contact, "UI", 14, W - 2 * M - 32)
-    h = 26 + len(lignes) * 19
+    lignes = wrap(c, contact, "UI", 15, W - 2 * M - 32)
+    h = 26 + len(lignes) * 20.5
     d.need(h + 10)
     c.setFillColor(COUL["vert"])
     c.roundRect(M, d.y - h, W - 2 * M, h, 14, stroke=0, fill=1)
-    text_block(c, contact, M + 16, d.y - 12, W - 2 * M - 32, "UI", 14, white, 1.35)
+    text_block(c, contact, M + 16, d.y - 12, W - 2 * M - 32, "UI", 15, white, 1.35)
     d.y -= h + 10
     d.save()
 

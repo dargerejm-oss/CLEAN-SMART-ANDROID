@@ -30,7 +30,7 @@ POLICE = {"th": "'Leelawadee UI'", "hi": "'Nirmala UI'", "zh": "'Microsoft YaHei
 CSS = """
 @page { size: 148mm 210mm; margin: 0 }
 * { box-sizing: border-box }
-body { margin:0; font-family: FONT, 'Segoe UI', sans-serif; color:#1E1E2E; font-size:13.5pt; line-height:1.35 }
+body { margin:0; font-family: FONT, 'Segoe UI', sans-serif; color:#1E1E2E; font-size:16pt; line-height:1.35 }
 .ei { height:1.05em; vertical-align:-0.15em }
 .big { width:22mm; margin-top:6.5mm } .cov { width:11mm; margin:0 2.5mm } .ri { width:60%; vertical-align:middle } .bi { width:11mm; flex:none }
 .cover { height:210mm; background:#0F0F1E; color:#fff; text-align:center; padding-top:30mm; overflow:hidden }
@@ -45,7 +45,7 @@ body { margin:0; font-family: FONT, 'Segoe UI', sans-serif; color:#1E1E2E; font-
 h2 { font-size:19pt; margin:0 0 4mm }
 .card { border-radius:5mm; color:#fff; padding:3.5mm 4mm; margin-bottom:3mm; display:flex; gap:4mm; align-items:center; break-inside:avoid }
 .rond { flex:none; width:15mm; height:15mm; border-radius:50%; background:#fff; text-align:center; font-size:8.5mm; line-height:15mm }
-.card b { display:block; font-size:13.5pt } .card span { font-size:11.5pt }
+.card b { display:block; font-size:15.5pt } .card span { font-size:14.5pt; line-height:1.3 }
 .ban { border-radius:5mm; color:#fff; padding:4mm; display:flex; gap:4mm; align-items:center; font-weight:700; font-size:15pt; margin-bottom:5mm; text-transform:uppercase; break-inside:avoid }
 .ban .e { font-size:11mm }
 .intro { margin:0 0 4mm }
@@ -53,11 +53,11 @@ h2 { font-size:19pt; margin:0 0 4mm }
 .num { flex:none; width:10mm; height:10mm; border-radius:50%; color:#fff; font-weight:700; text-align:center; line-height:10mm }
 .it { display:flex; gap:4mm; margin-bottom:3.5mm; break-inside:avoid }
 .it .rond { width:11mm; height:11mm; line-height:11mm; font-size:6.5mm; background:#F6F5FF }
-.it b { display:block } .it span { color:#6B6B80; font-size:12pt }
+.it b { display:block } .it span { color:#6B6B80; font-size:14.5pt }
 .opt { margin-bottom:4mm; break-inside:avoid }
-.opt .bar { background:#1E4FB4; color:#fff; font-weight:700; border-radius:3mm; padding:1.5mm 3mm; font-size:12pt }
-.opt p { margin:1.5mm 1mm 0; font-size:11.5pt } .opt .k { color:#1F7A4D }
-.q { color:#EF6C00; font-weight:700; font-size:14pt; margin-top:4mm }
+.opt .bar { background:#1E4FB4; color:#fff; font-weight:700; border-radius:3mm; padding:1.5mm 3mm; font-size:14pt }
+.opt p { margin:1.5mm 1mm 0; font-size:14pt } .opt .k { color:#1F7A4D }
+.q { color:#EF6C00; font-weight:700; font-size:16pt; margin-top:4mm }
 .contact { background:#2E7D32; color:#fff; border-radius:5mm; padding:4mm 5mm; margin-top:6mm; break-inside:avoid }
 """
 
@@ -130,6 +130,10 @@ def construire(code):
     subtitle, tag, credit, _footer, how_title = T(), T(), T(), T(), T()
     rtl = code == "ar"
     css = CSS.replace("FONT", POLICE.get(code, "'Segoe UI'"))
+    if code in ("th", "hi"):
+        # ces ecritures paraissent plus petites a taille egale : un peu plus gros pour la meme lisibilite
+        css += ("body { font-size:18pt } .card span, .it span { font-size:16.5pt } .card b { font-size:17pt }"
+                " .opt p { font-size:15.5pt } .opt .bar { font-size:15.5pt } .q { font-size:17.5pt }")
     h = [f'<!doctype html><html lang="{code}" dir="{"rtl" if rtl else "ltr"}"><head><meta charset="utf-8">'
          f'<style>{css}</style></head><body>']
     h.append(f'<div class="cover"><div class="logo">{img("✨", "big")}</div><h1 dir="ltr">CLEAN SMART</h1><div class="sub">{e(subtitle)}</div>'
