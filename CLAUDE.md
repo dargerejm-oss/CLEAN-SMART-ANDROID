@@ -17,7 +17,9 @@
   Google/iCloud, mode d'emploi). Annuler / vider la corbeille sur une petite ligne seulement si utile.
 - `MediaScanner.Memoire` : empreintes, netteté, yeux fermés gardés dans `files/mesures_photos.txt` (clé + taille + date) ;
   une 2e analyse ne mesure que les nouvelles photos.
-- Sablier (`BusyDialog`) : temps restant d'après la vitesse récente, lissé et arrondi.
+- Sablier (`BusyDialog`) : temps restant d'après la vitesse récente, lissé ; l'avancement affiché glisse entre deux nouvelles (2.3.1).
+- Mode d'emploi refait en 2.3.2 (accueil 3 blocs + Ménage complet en 5 écrans), 103 textes ; l'écran propose les 16 langues.
+  Pas d'emoji au milieu d'une étape dans make_manual.py (reportlab les dessine en carrés).
 
 ## Version 2.2 : Ménage complet en 5 écrans (`ui/Parcours.kt`, `vm.parcours*`)
 - La tuile verte de l'accueil (et le widget, la note de santé) ouvre le parcours : 1 Je regarde tout (rien n'est touché)
