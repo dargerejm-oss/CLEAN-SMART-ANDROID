@@ -12,8 +12,10 @@ android {
         applicationId "com.jmdargere.cleansmart"
         minSdk 30
         targetSdk 35
-        versionCode 12
-        versionName "2.1"
+        versionCode 13
+        versionName "2.1.1"
+        // seulement les processeurs des telephones (ARM) : l'APK est bien plus leger
+        ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' }
     }
 
     // Cle de signature PRIVEE : fournie par GitHub (secrets KEYSTORE_B64 et KEYSTORE_PASSWORD), jamais dans le depot.
@@ -51,7 +53,10 @@ android {
             signingConfig signingConfigs.fixe
         }
         release {
-            minifyEnabled false
+            // APK allege : code inutilise retire (R8) et ressources inutiles enlevees
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             signingConfig signingConfigs.fixe
         }
     }

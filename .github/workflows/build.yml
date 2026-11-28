@@ -33,12 +33,12 @@ jobs:
       - name: Construire l'APK et l'AAB (Google Play)
         env:
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-        run: gradle assembleCompletDebug assembleEssaiDebug bundleCompletRelease --no-daemon
+        run: gradle assembleCompletRelease assembleEssaiRelease bundleCompletRelease --no-daemon
 
       - name: Renommer l'APK, l'APK d'essai et l'AAB
         run: |
-          cp app/build/outputs/apk/complet/debug/app-complet-debug.apk CLEAN_SMART.apk
-          cp app/build/outputs/apk/essai/debug/app-essai-debug.apk CLEAN_SMART_TEST_30_JOURS.apk
+          cp app/build/outputs/apk/complet/release/app-complet-release.apk CLEAN_SMART.apk
+          cp app/build/outputs/apk/essai/release/app-essai-release.apk CLEAN_SMART_TEST_30_JOURS.apk
           cp app/build/outputs/bundle/completRelease/app-complet-release.aab CLEAN_SMART.aab
 
       - name: Fichier de version (pour la mise a jour depuis l'appli)
