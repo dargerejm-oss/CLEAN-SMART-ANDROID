@@ -51,6 +51,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.asImageBitmap
@@ -174,7 +175,9 @@ fun BigButton(text: String, modifier: Modifier = Modifier, color: Color = Violet
         onClick = onClick, enabled = enabled,
         modifier = modifier.fillMaxWidth().height(58.dp),
         shape = RoundedCornerShape(16.dp),
-        colors = ButtonDefaults.buttonColors(containerColor = color, contentColor = Color.White),
+        // fond clair (gris pale) : texte fonce, sinon le texte blanc est illisible
+        colors = ButtonDefaults.buttonColors(containerColor = color,
+            contentColor = if (color.luminance() > 0.6f) Texte else Color.White),
     ) { Text(text, fontSize = 18.sp, fontWeight = FontWeight.Bold) }
 }
 
