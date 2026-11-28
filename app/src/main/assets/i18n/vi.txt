@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1 và %2 đã sao chép và kiểm tra.
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 và %2 đã an toàn. Bạn có thể xóa nó và tải tệp tiếp theo.
 %1 fichier(s) sauvegardé(s)	Đã sao lưu %1 tệp
+%1 gardés	Giữ %1
 %1 jetés	Đã bỏ %1
 %1 libres sur %2	Còn trống %1 trên %2
 %1 libérés sur le téléphone	Đã giải phóng %1 trên điện thoại
@@ -214,6 +215,7 @@ Disque	Ổ đĩa
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Không nhận ổ đĩa: hãy dùng bộ chuyển USB-C (OTG). USB định dạng exFAT dùng được ở mọi nơi (FAT32 không nhận tệp trên 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Ổ đĩa đầy: cắm ổ lớn hơn và chọn nó ở bước «Ổ đĩa». Ta tiếp tục từ chỗ đang dở, không trùng lặp.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Tài liệu trong Tải xuống không đụng tới đã 6 tháng. Cần kiểm tra.
+Dossier	Thư mục
 Dossier Corbeille introuvable sur ce compte.	Không tìm thấy thư mục Thùng rác trong tài khoản này.
 Dossier Corbeille introuvable.	Không tìm thấy thư mục Thùng rác.
 Dossier Spam introuvable sur ce compte.	Không tìm thấy thư mục Thư rác trong tài khoản này.
@@ -265,6 +267,7 @@ GARDÉE	ĐÃ GIỮ
 Garder sur le téléphone les photos des derniers…	Giữ trên điện thoại ảnh của … gần nhất
 Gardé ✔	Đã giữ ✔
 Gardés	Đã giữ
+Gardés : %1	Đã giữ: %1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail yêu cầu MẬT KHẨU ỨNG DỤNG (16 chữ cái):\n1. Bật Xác minh 2 bước trên tài khoản Google.\n2. Mở myaccount.google.com/apppasswords\n3. Tạo mật khẩu tên «Clean Smart» và dán vào đây.
 Google Photos	Google Ảnh
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	Google gửi email khi sẵn sàng: trong vài giờ hoặc vài ngày. Bạn có thể đóng ứng dụng trong lúc chờ.
@@ -602,6 +605,7 @@ Touche pour vérifier à nouveau	Chạm để kiểm tra lại
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Chỉ cần chạm vào các liên kết «Tải xuống» trong email của Google. Clean Smart sao chép từng tệp vào ổ đĩa ngay khi nó vào Download, kể cả khi các tệp khác đang tải.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Chạm vào người gửi: luôn bỏ, luôn giữ, báo cho tôi, hủy đăng ký.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Chạm vào người gửi trong «Ai gửi email cho bạn nhiều nhất» để chọn
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Chạm vào tệp để mở. Bỏ chọn những tệp muốn giữ.
 Touche un mail pour le garder.	Chạm vào thư để giữ lại.
 Touche une image pour la cocher · appui long pour la voir en grand	Chạm vào ảnh để chọn · nhấn giữ để xem lớn
 Toucher pour analyser	Chạm để phân tích
@@ -679,6 +683,7 @@ Voir la liste et jeter	Xem danh sách rồi bỏ
 Voir la liste et libérer	Xem danh sách rồi giải phóng
 Voir le courrier indésirable puis le mettre à la corbeille	Xem thư rác, rồi bỏ vào thùng rác
 Voir les conseils	Xem mẹo
+Voir les fichiers ›	Xem tệp ›
 Voir ma place Google	Xem dung lượng Google của tôi
 Voir ma place iCloud	Xem dung lượng iCloud của tôi
 Votre facture	Hóa đơn của bạn

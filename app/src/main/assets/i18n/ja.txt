@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1 と %2 をコピーして確認しました。
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 と %2 は安全です。削除して次のファイルをダウンロードできます。
 %1 fichier(s) sauvegardé(s)	%1 件のファイルをバックアップ
+%1 gardés	%1 を残す
 %1 jetés	%1 件削除
 %1 libres sur %2	空き %1 / %2
 %1 libérés sur le téléphone	スマホで %1 空きました
@@ -214,6 +215,7 @@ Disque	ディスク
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	ディスクが認識されません：USB-C（OTG）アダプタを使ってください。exFAT でフォーマットしたメモリはどこでも使えます（FAT32 は 4 GB を超えるファイル不可）。
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	ディスクがいっぱい：もっと大きなディスクをつなぎ、手順「ディスク」で選んでください。重複なしで続きから再開します。
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	ダウンロード内の 6 か月間触れていない書類。要確認。
+Dossier	フォルダ
 Dossier Corbeille introuvable sur ce compte.	このアカウントにごみ箱フォルダが見つかりません。
 Dossier Corbeille introuvable.	ごみ箱フォルダが見つかりません。
 Dossier Spam introuvable sur ce compte.	このアカウントに迷惑メールフォルダが見つかりません。
@@ -265,6 +267,7 @@ GARDÉE	保存
 Garder sur le téléphone les photos des derniers…	スマホに残す写真：直近…
 Gardé ✔	残す ✔
 Gardés	残す
+Gardés : %1	残す：%1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail には アプリ パスワード（16 文字）が必要です：\n1. Google アカウントで 2 段階認証プロセスをオンにします。\n2. myaccount.google.com/apppasswords を開きます\n3. 「Clean Smart」という名前のパスワードを作り、ここに貼り付けます。
 Google Photos	Google フォト
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	準備ができると Google からメールが届きます：数時間〜数日。その間アプリを閉じてもかまいません。
@@ -602,6 +605,7 @@ Touche pour vérifier à nouveau	タップしてもう一度確認
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Google のメールの「ダウンロード」リンクをタップするだけ。Clean Smart は Download に届いたファイルからすぐにディスクへコピーします。ほかがダウンロード中でも大丈夫。
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	送信者をタップ：常に削除、常に残す、知らせる、配信停止。
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	「よくメールを送ってくる人」で送信者をタップして選ぶ
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	ファイルをタップすると開きます。残したいものはチェックを外してください。
 Touche un mail pour le garder.	残すメールをタップしてください。
 Touche une image pour la cocher · appui long pour la voir en grand	画像をタップしてチェック · 長押しで大きく表示
 Toucher pour analyser	タップして分析
@@ -679,6 +683,7 @@ Voir la liste et jeter	一覧を見て削除
 Voir la liste et libérer	一覧を見て空ける
 Voir le courrier indésirable puis le mettre à la corbeille	迷惑メールを見てからごみ箱へ
 Voir les conseils	ヒントを見る
+Voir les fichiers ›	ファイルを見る ›
 Voir ma place Google	Google の容量を見る
 Voir ma place iCloud	iCloud の容量を見る
 Votre facture	ご請求書

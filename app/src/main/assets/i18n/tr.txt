@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1 ve %2 kopyalandı ve doğrulandı.
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 ve %2 güvende. Silebilir ve sonrakini indirebilirsin.
 %1 fichier(s) sauvegardé(s)	%1 dosya yedeklendi
+%1 gardés	%1 saklandı
 %1 jetés	%1 atıldı
 %1 libres sur %2	%1 boş / %2
 %1 libérés sur le téléphone	Telefonda %1 açıldı
@@ -214,6 +215,7 @@ Disque	Disk
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disk tanınmadı: USB-C (OTG) adaptör kullan. exFAT biçimli bir bellek her yerde çalışır (FAT32 4 GB üzeri dosyaları reddeder).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disk dolu: daha büyük bir disk tak ve «Disk» adımında seç. Kaldığımız yerden kopyasız devam ederiz.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	İndirilenler'de 6 aydır dokunulmamış belgeler. Kontrol edilecek.
+Dossier	Klasör
 Dossier Corbeille introuvable sur ce compte.	Bu hesapta Çöp kutusu klasörü bulunamadı.
 Dossier Corbeille introuvable.	Çöp kutusu klasörü bulunamadı.
 Dossier Spam introuvable sur ce compte.	Bu hesapta Spam klasörü bulunamadı.
@@ -265,6 +267,7 @@ GARDÉE	TUTULDU
 Garder sur le téléphone les photos des derniers…	Telefonda son … içindeki fotoğrafları tut
 Gardé ✔	Saklandı ✔
 Gardés	Tutulanlar
+Gardés : %1	Saklanan: %1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail bir UYGULAMA ŞİFRESİ ister (16 harf):\n1. Google hesabında 2 Adımlı Doğrulama'yı aç.\n2. myaccount.google.com/apppasswords adresini aç\n3. «Clean Smart» adlı bir şifre oluştur ve buraya yapıştır.
 Google Photos	Google Fotoğraflar
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	Google hazır olduğunda e-posta gönderir: birkaç saat veya birkaç gün içinde. Bu arada uygulamayı kapatabilirsin.
@@ -602,6 +605,7 @@ Touche pour vérifier à nouveau	Tekrar kontrol için dokun
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Google e-postasındaki «İndir» bağlantılarına dokunman yeterli. Clean Smart her dosyayı Download'a ulaşır ulaşmaz diske kopyalar, diğerleri inerken bile.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Bir gönderene dokun: her zaman at, her zaman tut, bana haber ver, abonelikten çık.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Seçmek için «Sana en çok kim yazıyor» bölümünde bir gönderene dokun
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Açmak için bir dosyaya dokun. Saklamak istediklerinin işaretini kaldır.
 Touche un mail pour le garder.	Saklamak için bir e-postaya dokun.
 Touche une image pour la cocher · appui long pour la voir en grand	İşaretlemek için bir resme dokun · büyük görmek için uzun bas
 Toucher pour analyser	İncelemek için dokun
@@ -679,6 +683,7 @@ Voir la liste et jeter	Listeyi gör ve at
 Voir la liste et libérer	Listeyi gör ve yer aç
 Voir le courrier indésirable puis le mettre à la corbeille	İstenmeyen e-postaları gör, sonra çöp kutusuna at
 Voir les conseils	İpuçlarını gör
+Voir les fichiers ›	Dosyaları gör ›
 Voir ma place Google	Google alanımı gör
 Voir ma place iCloud	iCloud alanımı gör
 Votre facture	Faturanız

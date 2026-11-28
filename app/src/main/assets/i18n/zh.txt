@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1 和 %2 已复制并核对。
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 和 %2 已安全保存。你可以删除它并下载下一个。
 %1 fichier(s) sauvegardé(s)	已备份 %1 个文件
+%1 gardés	已保留 %1
 %1 jetés	已删除 %1
 %1 libres sur %2	%2 中剩余 %1
 %1 libérés sur le téléphone	手机上已释放 %1
@@ -214,6 +215,7 @@ Disque	磁盘
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	无法识别磁盘：请使用 USB-C（OTG）转接头。exFAT 格式的 U 盘到处可用（FAT32 不支持超过 4 GB 的文件）。
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	磁盘已满：插上更大的磁盘并在「磁盘」步骤中选择。我们会从中断处继续，不会重复。
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	下载中 6 个月未动过的文件。待检查。
+Dossier	文件夹
 Dossier Corbeille introuvable sur ce compte.	此账号中找不到回收站文件夹。
 Dossier Corbeille introuvable.	找不到回收站文件夹。
 Dossier Spam introuvable sur ce compte.	此账号中找不到垃圾邮件文件夹。
@@ -265,6 +267,7 @@ GARDÉE	已保留
 Garder sur le téléphone les photos des derniers…	手机上保留最近…的照片
 Gardé ✔	已保留 ✔
 Gardés	已保留
+Gardés : %1	已保留：%1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail 需要应用专用密码（16 个字母）：\n1. 在 Google 账号中开启两步验证。\n2. 打开 myaccount.google.com/apppasswords\n3. 创建一个名为「Clean Smart」的密码并粘贴到这里。
 Google Photos	Google 相册
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	准备好后 Google 会发送邮件：几小时或几天内。期间你可以关闭应用。
@@ -602,6 +605,7 @@ Touche pour vérifier à nouveau	点击重新检查
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	只需点 Google 邮件中的「下载」链接。文件一到 Download，Clean Smart 就会复制到磁盘，即使其他文件还在下载。
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	点一个发件人：总是删除、总是保留、提醒我、退订。
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	在「给你发邮件最多的人」中点一个发件人进行选择
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	点一个文件即可打开。取消勾选要保留的文件。
 Touche un mail pour le garder.	点一封邮件即可保留。
 Touche une image pour la cocher · appui long pour la voir en grand	点图片勾选 · 长按查看大图
 Toucher pour analyser	点击分析
@@ -679,6 +683,7 @@ Voir la liste et jeter	查看列表并删除
 Voir la liste et libérer	查看列表并释放
 Voir le courrier indésirable puis le mettre à la corbeille	查看垃圾邮件，再放入回收站
 Voir les conseils	查看建议
+Voir les fichiers ›	查看文件 ›
 Voir ma place Google	查看我的 Google 空间
 Voir ma place iCloud	查看我的 iCloud 空间
 Votre facture	您的账单

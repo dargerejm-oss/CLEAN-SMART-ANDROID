@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 2.3.4 : ouvrir un fichier inutile dans une autre appli (lecture seule), pour le regarder avant de le supprimer -->
+<paths>
+    <external-path name="stockage" path="." />
+</paths>

@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	คัดลอกและตรวจ %1 และ %2 แล้ว
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 และ %2 ปลอดภัยแล้ว ลบได้และดาวน์โหลดไฟล์ถัดไป
 %1 fichier(s) sauvegardé(s)	สำรองแล้ว %1 ไฟล์
+%1 gardés	เก็บไว้ %1
 %1 jetés	ทิ้งแล้ว %1
 %1 libres sur %2	ว่าง %1 จาก %2
 %1 libérés sur le téléphone	ได้พื้นที่บนโทรศัพท์ %1
@@ -214,6 +215,7 @@ Disque	ดิสก์
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	ไม่รู้จักดิสก์: ใช้อะแดปเตอร์ USB-C (OTG) แฟลชไดรฟ์ที่ฟอร์แมตเป็น exFAT ใช้ได้ทุกที่ (FAT32 ไม่รับไฟล์เกิน 4 GB)
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	ดิสก์เต็ม: เสียบดิสก์ที่ใหญ่กว่าแล้วเลือกในขั้นตอน «ดิสก์» เราทำต่อจากจุดเดิมโดยไม่ซ้ำ
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	เอกสารในดาวน์โหลดที่ไม่ได้แตะมา 6 เดือน ต้องตรวจ
+Dossier	โฟลเดอร์
 Dossier Corbeille introuvable sur ce compte.	ไม่พบโฟลเดอร์ถังขยะในบัญชีนี้
 Dossier Corbeille introuvable.	ไม่พบโฟลเดอร์ถังขยะ
 Dossier Spam introuvable sur ce compte.	ไม่พบโฟลเดอร์สแปมในบัญชีนี้
@@ -265,6 +267,7 @@ GARDÉE	เก็บไว้
 Garder sur le téléphone les photos des derniers…	เก็บรูปในโทรศัพท์ของช่วงล่าสุด…
 Gardé ✔	เก็บไว้ ✔
 Gardés	เก็บไว้
+Gardés : %1	เก็บไว้: %1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail ต้องใช้รหัสผ่านสำหรับแอป (16 ตัวอักษร):\n1. เปิดการยืนยันแบบ 2 ขั้นตอนในบัญชี Google\n2. เปิด myaccount.google.com/apppasswords\n3. สร้างรหัสผ่านชื่อ «Clean Smart» แล้ววางที่นี่
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	Google จะส่งอีเมลเมื่อพร้อม: ภายในไม่กี่ชั่วโมงหรือไม่กี่วัน ระหว่างนี้ปิดแอปได้
 Gros	ใหญ่
@@ -601,6 +604,7 @@ Touche pour vérifier à nouveau	แตะเพื่อตรวจอีก�
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	แค่แตะลิงก์ «ดาวน์โหลด» ในอีเมลของ Google Clean Smart จะคัดลอกแต่ละไฟล์ไปที่ดิสก์ทันทีที่มาถึง Download แม้ไฟล์อื่นยังดาวน์โหลดอยู่
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	แตะผู้ส่ง: ทิ้งเสมอ เก็บเสมอ แจ้งฉัน ยกเลิกการติดตาม
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	แตะผู้ส่งใน «ใครส่งอีเมลถึงคุณมากที่สุด» เพื่อเลือก
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	แตะไฟล์เพื่อเปิด เอาเครื่องหมายออกจากไฟล์ที่จะเก็บไว้
 Touche un mail pour le garder.	แตะอีเมลเพื่อเก็บไว้
 Touche une image pour la cocher · appui long pour la voir en grand	แตะรูปเพื่อเลือก · กดค้างเพื่อดูขนาดใหญ่
 Toucher pour analyser	แตะเพื่อวิเคราะห์
@@ -678,6 +682,7 @@ Voir la liste et jeter	ดูรายการแล้วทิ้ง
 Voir la liste et libérer	ดูรายการแล้วเพิ่มพื้นที่
 Voir le courrier indésirable puis le mettre à la corbeille	ดูอีเมลขยะ แล้วทิ้งลงถังขยะ
 Voir les conseils	ดูคำแนะนำ
+Voir les fichiers ›	ดูไฟล์ ›
 Voir ma place Google	ดูพื้นที่ Google ของฉัน
 Voir ma place iCloud	ดูพื้นที่ iCloud ของฉัน
 Votre facture	ใบแจ้งหนี้ของคุณ

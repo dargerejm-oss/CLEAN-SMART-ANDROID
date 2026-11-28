@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1 και %2 αντιγράφηκαν και ελέγχθηκαν.
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 και %2 ασφαλή. Μπορείς να το διαγράψεις και να κατεβάσεις το επόμενο.
 %1 fichier(s) sauvegardé(s)	%1 αρχείο(α) αποθηκεύτηκαν
+%1 gardés	%1 κρατήθηκαν
 %1 jetés	%1 πετάχτηκαν
 %1 libres sur %2	%1 ελεύθερα από %2
 %1 libérés sur le téléphone	%1 ελευθερώθηκαν στο τηλέφωνο
@@ -214,6 +215,7 @@ Disque	Δίσκος
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Ο δίσκος δεν αναγνωρίζεται: χρησιμοποίησε αντάπτορα USB-C (OTG). Ένα στικάκι σε exFAT δουλεύει παντού (το FAT32 δεν δέχεται αρχεία πάνω από 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Ο δίσκος γέμισε: σύνδεσε μεγαλύτερο δίσκο και διάλεξέ τον στο βήμα «Ο δίσκος». Συνεχίζουμε από εκεί που ήμασταν, χωρίς διπλότυπα.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Έγγραφα στις Λήψεις που δεν άλλαξαν εδώ και 6 μήνες. Για έλεγχο.
+Dossier	Φάκελος
 Dossier Corbeille introuvable sur ce compte.	Ο φάκελος Κάδου δεν βρέθηκε σε αυτόν τον λογαριασμό.
 Dossier Corbeille introuvable.	Ο φάκελος Κάδου δεν βρέθηκε.
 Dossier Spam introuvable sur ce compte.	Ο φάκελος Spam δεν βρέθηκε σε αυτόν τον λογαριασμό.
@@ -265,6 +267,7 @@ GARDÉE	ΚΡΑΤΗΘΗΚΕ
 Garder sur le téléphone les photos des derniers…	Κράτα στο τηλέφωνο τις φωτογραφίες των τελευταίων…
 Gardé ✔	Κρατήθηκε ✔
 Gardés	Κρατημένα
+Gardés : %1	Κρατήθηκαν: %1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Το Gmail απαιτεί ΚΩΔΙΚΟ ΕΦΑΡΜΟΓΗΣ (16 γράμματα):\n1. Ενεργοποίησε την επαλήθευση 2 βημάτων στον λογαριασμό Google.\n2. Άνοιξε το myaccount.google.com/apppasswords\n3. Φτιάξε έναν κωδικό με όνομα «Clean Smart» και επικόλλησέ τον εδώ.
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	Η Google στέλνει email όταν είναι έτοιμο: σε λίγες ώρες ή λίγες μέρες. Μπορείς να κλείσεις την εφαρμογή στο μεταξύ.
 Gros	Μεγάλα
@@ -601,6 +604,7 @@ Touche pour vérifier à nouveau	Πάτα για νέο έλεγχο
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Απλώς πάτα τους συνδέσμους «Λήψη» στο email της Google. Το Clean Smart αντιγράφει κάθε αρχείο στον δίσκο μόλις φτάσει στο Download, ακόμα και ενώ κατεβαίνουν τα άλλα.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Πάτα έναν αποστολέα: πάντα πέταμα, πάντα κράτημα, ειδοποίησέ με, κατάργηση εγγραφής.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Πάτα έναν αποστολέα στο «Ποιος σου γράφει πιο συχνά» για να διαλέξεις
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Πάτα ένα αρχείο για να το ανοίξεις. Ξετσέκαρε όσα θέλεις να κρατήσεις.
 Touche un mail pour le garder.	Πάτα ένα email για να το κρατήσεις.
 Touche une image pour la cocher · appui long pour la voir en grand	Πάτα μια εικόνα για να την επιλέξεις · παρατεταμένο πάτημα για μεγάλη προβολή
 Toucher pour analyser	Πάτα για ανάλυση
@@ -678,6 +682,7 @@ Voir la liste et jeter	Δες τη λίστα και πέτα
 Voir la liste et libérer	Δες τη λίστα και ελευθέρωσε
 Voir le courrier indésirable puis le mettre à la corbeille	Δες την ανεπιθύμητη αλληλογραφία και στείλ' την στον κάδο
 Voir les conseils	Δες τις συμβουλές
+Voir les fichiers ›	Δες τα αρχεία ›
 Voir ma place Google	Δες τον χώρο μου στη Google
 Voir ma place iCloud	Δες τον χώρο μου στο iCloud
 Votre facture	Ο λογαριασμός σας

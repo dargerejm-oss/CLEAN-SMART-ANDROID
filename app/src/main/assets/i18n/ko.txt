@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1과(와) %2 복사 및 확인 완료.
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1과(와) %2 안전합니다. 삭제하고 다음 파일을 다운로드해도 됩니다.
 %1 fichier(s) sauvegardé(s)	파일 %1개 백업됨
+%1 gardés	%1 보관
 %1 jetés	%1 버림
 %1 libres sur %2	%2 중 %1 남음
 %1 libérés sur le téléphone	휴대폰에서 %1 확보
@@ -214,6 +215,7 @@ Disque	디스크
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	디스크를 인식하지 못합니다: USB-C(OTG) 어댑터를 사용하세요. exFAT로 포맷한 메모리는 어디서나 작동합니다(FAT32는 4GB 넘는 파일 불가).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	디스크가 가득 참: 더 큰 디스크를 연결하고 「디스크」 단계에서 선택하세요. 중복 없이 이어서 진행합니다.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	다운로드 폴더에서 6개월 동안 손대지 않은 문서. 확인 필요.
+Dossier	폴더
 Dossier Corbeille introuvable sur ce compte.	이 계정에서 휴지통 폴더를 찾을 수 없습니다.
 Dossier Corbeille introuvable.	휴지통 폴더를 찾을 수 없습니다.
 Dossier Spam introuvable sur ce compte.	이 계정에서 스팸 폴더를 찾을 수 없습니다.
@@ -265,6 +267,7 @@ GARDÉE	보관됨
 Garder sur le téléphone les photos des derniers…	휴대폰에 보관할 사진: 최근…
 Gardé ✔	보관 ✔
 Gardés	보관
+Gardés : %1	보관: %1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail은 앱 비밀번호(16자)가 필요합니다:\n1. Google 계정에서 2단계 인증을 켜세요.\n2. myaccount.google.com/apppasswords 를 여세요\n3. 「Clean Smart」라는 비밀번호를 만들어 여기에 붙여 넣으세요.
 Google Photos	Google 포토
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	준비되면 Google이 메일을 보냅니다: 몇 시간에서 며칠 걸립니다. 그동안 앱을 닫아도 됩니다.
@@ -602,6 +605,7 @@ Touche pour vérifier à nouveau	다시 확인하려면 누르세요
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Google 메일의 「다운로드」 링크를 탭하기만 하세요. Clean Smart가 Download에 도착한 파일을 바로 디스크로 복사합니다. 다른 파일이 다운로드 중이어도 괜찮습니다.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	보낸 사람 탭: 항상 버리기, 항상 보관, 알림 받기, 구독 취소.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	「나에게 가장 많이 보내는 사람」에서 보낸 사람을 탭해 선택하세요
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	파일을 누르면 열려요. 남길 파일은 체크를 해제하세요.
 Touche un mail pour le garder.	남길 메일을 누르세요.
 Touche une image pour la cocher · appui long pour la voir en grand	이미지를 탭해 체크 · 길게 눌러 크게 보기
 Toucher pour analyser	탭해서 분석
@@ -679,6 +683,7 @@ Voir la liste et jeter	목록 보고 버리기
 Voir la liste et libérer	목록 보고 확보
 Voir le courrier indésirable puis le mettre à la corbeille	스팸 메일을 보고 휴지통으로 보내기
 Voir les conseils	팁 보기
+Voir les fichiers ›	파일 보기 ›
 Voir ma place Google	내 Google 공간 보기
 Voir ma place iCloud	내 iCloud 공간 보기
 Votre facture	청구서

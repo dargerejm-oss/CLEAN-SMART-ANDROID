@@ -32,954 +32,959 @@
 31	%1 und %2 kopiert und geprüft.
 32	%1 und %2 in Sicherheit. Du kannst sie löschen und die nächste herunterladen.
 33	%1 Datei(en) gesichert
-34	%1 weggeworfen
-35	%1 frei von %2
-36	%1 auf dem Handy freigegeben
-37	%1 Mails im Postfach · %2 analysiert
-38	%1 min %2 s
-39	%1 Newsletter · %2 große Mails
-40	%1 Newsletter, %2 große Mails (%3).
-41	%1 Fotos gefunden
-42	%1 Fotos · %2 Videos analysiert
-43	%1 Fotos · %2 Videos · %3 Duplikate und Serien aussortiert
-44	%1 erstellt eine Kopie all deiner Fotos. Mach es genau wie in diesem Muster:
-45	%1 werden gelöscht: Sie werden nicht mehr gebraucht oder entstehen von selbst neu.
-46	%1 werden endgültig gelöscht.
-47	%1 von %2 ausgewählt · %3
-48	%1 von %2 Dateien erledigt
-49	%1 von %2 · %3
-50	%1 kommen in den Papierkorb der Galerie (30 Tage wiederherstellbar).
+34	%1 behalten
+35	%1 weggeworfen
+36	%1 frei von %2
+37	%1 auf dem Handy freigegeben
+38	%1 Mails im Postfach · %2 analysiert
+39	%1 min %2 s
+40	%1 Newsletter · %2 große Mails
+41	%1 Newsletter, %2 große Mails (%3).
+42	%1 Fotos gefunden
+43	%1 Fotos · %2 Videos analysiert
+44	%1 Fotos · %2 Videos · %3 Duplikate und Serien aussortiert
+45	%1 erstellt eine Kopie all deiner Fotos. Mach es genau wie in diesem Muster:
+46	%1 werden gelöscht: Sie werden nicht mehr gebraucht oder entstehen von selbst neu.
+47	%1 werden endgültig gelöscht.
+48	%1 von %2 ausgewählt · %3
+49	%1 von %2 Dateien erledigt
+50	%1 von %2 · %3
 51	%1 kommen in den Papierkorb der Galerie (30 Tage wiederherstellbar).
-53	%1 · %2: Duplikate, überzählige Serienbilder, schwarze oder weiße Fotos, Screenshots älter als ein Monat. Die besten bleiben.
-54	%1 · %2 insgesamt. Tippe auf eine App, um sie zu deinstallieren oder ihren Cache zu leeren.
-55	%1 zum Wegwerfen
-56	%1 risikolos freizugeben
-57	%1 risikolos zu reinigen
-58	%1 risikolos zu reinigen · %2 warten auf deine Entscheidung
-59	%1 zum Anschauen: etwas unscharf, per WhatsApp erhalten, neue Screenshots.
-60	%1 einzeln ansehen. Nach links wischen zum Wegwerfen, nach rechts zum Behalten (wird Favorit ⭐).
-61	%1 zu sortieren: Du behältst oder wirfst alle ihre Mails weg.
-62	%1, %2, %3 kopiert · %4 und %5 aussortiert.
-63	%1Mails älter als %2 Jahre kommen in den Papierkorb (außer wichtige).
-64	(kein Betreff)
-65	. %1 Duplikate oder Serienbilder zu sortieren: hier tippen.
-66	1 Taste
-67	1 Monat
-68	1. Ich habe die Sicherung ausgeschaltet: Google-Fotos-App › dein Foto oben rechts › Fotos-Einstellungen › Sicherung › aus.
-69	1. Auf dem iPhone habe ich „iCloud-Fotos“ ausgeschaltet (Einstellungen › dein Name › iCloud › Fotos).
-70	12 Monate
-71	2. Ich habe den Datenträger am PC geöffnet und sehe meine Fotos, Jahr für Jahr.
-72	3 Monate
-73	3. Empfohlen: Ich habe eine 2. Kopie gemacht (anderer Datenträger oder PC).
-74	4 Schritte
-75	6 Monate
-76	ANZEIGE
-77	AUTOMATISCH
-78	SONSTIGES
-79	E-Mail-Adresse
-80	Adresse, Server und Passwort sind Pflicht.
-81	Benachrichtigung entfernt
-82	Warnungen und Monatsbericht
-83	Postfach wird analysiert
-84	Analyse der 3.000 neuesten Mails im Posteingang.
-85	Mails werden analysiert (%1 / %2)
-86	Handy wird analysiert
-87	Analysiere dein Postfach „%1“: Newsletter, große Mails, alte Mails. Wichtige bleiben immer erhalten.
-88	Mein Postfach analysieren
-89	Mein Handy analysieren
-90	Android fragt dich bei den Fotos nach einer Bestätigung: Antworte „Erlauben“.
-91	Abbrechen
-92	Heutige Reinigung rückgängig machen
-93	Heutige Reinigung rückgängig machen?
-94	Abbrechen, nichts wegwerfen
-95	Anrufen
-97	Apple prüft die Anfrage und schickt dann eine Mail, meist innerhalb von 3 bis 7 Tagen. Die Dateien werden dann auf privacy.apple.com heruntergeladen (melde dich vom Handy aus an).
-98	Apple · Daten und Datenschutz
-99	„Immer wegwerfen“ jetzt anwenden
-100	Stopp nach der aktuellen Datei…
-101	Stoppen
-102	Automatikmodus stoppen?
-103	Gestoppt. Bereits kopierte Dateien sind sicher; die anderen beim nächsten Mal, ohne Duplikate.
-104	Tipp: Unter Einstellungen › Apps eine App antippen (Chrome, Facebook…) › Speicher › „Cache leeren“.
-105	Keine doppelten Kontakte
-106	Kein Ordner gewählt
-107	Kein Sicherungsordner
-108	Keine unnötigen Dateien.
-109	Kein Postfach verbunden.
-110	Kein USB-Stick und kein Datenträger erkannt. Schließe ihn an (USB-C-Adapter) und öffne diesen Schritt erneut.
-111	Kein Video konnte weiter verkleinert werden.
-112	Erlauben
-113	Andere
-114	Andere Installationsdateien (.apk)
-115	Zuerst: analysieren
-116	Mit „Zugriff auf Nutzungsdaten“ sieht Clean Smart den echten Platzbedarf jeder App und seit wann du sie nicht geöffnet hast. Nichts wird irgendwohin gesendet.
-117	POSTFACH
-118	Bank
-119	Bank, Behörden, Gesundheit, Rechnungen und alle Mails mit PDF: gesichert, PDFs gesammelt, Archiv index.html am PC.
-120	Bank, Behörden, Gesundheit, Rechnungen und alle Mails mit PDF: gesichert, PDFs gesammelt, Archiv index.html am PC. In deinem Postfach liegen sie unter „Geschützt“.
-121	Bank, Steuern, Gesundheit, Rechnungen und alle Mails mit PDF.
-122	Bank, Steuern, Gesundheit, Haushalt, Familie (deine Kontakte): getrennt abgelegt, nie weggeworfen
-123	Akku schwach (%1 %)
-124	Bilanz
-125	Hallo
-126	Modegeschäft
-127	Postfach in Ordnung!
-128	Postfach noch nicht verbunden
-129	Postfach zu %1 % voll (%2 / %3)
-130	Geschütztes Postfach
-131	Postfach zu %1 % voll (%2 / %3).
-132	Schließe das Ladegerät an: Eine Datei kann 10 bis 30 Minuten dauern.\n\nWenn das Handy ausgeht, geht nichts verloren: Starte einfach dieselbe Datei erneut.
-133	Schließe während der Verarbeitung das Ladegerät an: Eine große Datei kann 10 bis 30 Minuten dauern. Der Bildschirm bleibt an.
-134	Schließe deinen USB-Stick oder Datenträger an das Handy an und wähle (oder erstelle) einen Ordner darauf.
-135	USB-Stick oder Datenträger anschließen
-136	Erledigt: Die nächste Datei wird komplett neu kopiert.
-137	Notiert
-139	EMPFOHLEN
-140	KONTAKT
-141	KONTAKTE
-142	Screenshots
-143	SD-Karte, USB-Stick, Drive… wähle, wo du willst
-144	SD-Karte, USB-Stick, Google Drive…
-145	Diese Datei ist schon kopiert und geprüft. Wiederholen erzeugt keine Duplikate, ist aber unnötig.\n\nDu wolltest wohl die nächste (%1).
-146	Diesen Monat
-147	Was ich allein reinige
-148	Dieses Jahr
-149	Ändern
-150	Konto wechseln
-151	Ordner wechseln
-152	Jeden Sonntag verschwinden sichere unnötige Dateien und Spam von selbst. Eine Benachrichtigung sagt dir, wie viel Platz frei wurde und ob Fotos zu sortieren sind.
-153	Jeden Sonntag verschwinden sichere unnütze Dateien, Spam, Werbung und Newsletter von selbst (30 Tage wiederherstellbar). Eine Benachrichtigung sagt dir, wie viel Platz frei wurde und ob Fotos zu sortieren sind.
-154	Jede gewählte Mail wird in deinem Sicherungsordner gespeichert:
-155	Jedes Video wird in 720p neu erstellt, oft 3- bis 5-mal kleiner, und unter Filme / Clean Smart gespeichert.
-156	Wählen
-157	Ordner auf dem Datenträger wählen
-158	Ordner wählen
-159	Wähle zuerst den Ordner auf deinem USB-Stick oder Datenträger (Schritt 2).
-160	Wähle zuerst den Ordner auf deinem USB-Stick oder Datenträger (Schritt „Der Datenträger“).
-161	Wähle zuerst einen Ordner: SD-Karte, USB-Stick oder Google Drive.
-162	Wähle zuerst einen Sicherungsordner (Optionen).
-163	Wähle zuerst einen Sicherungsordner (SD-Karte, USB-Stick, Drive).
-164	Wähle zuerst einen Sicherungsordner und mach eine Sicherung.
-165	Wähle zuerst einen Sicherungsordner.
-166	Wähle deine Mails: Sie werden mit ihren Anhängen gespeichert, die PDFs in einem eigenen Ordner
-167	Wähle eine SD-Karte, einen USB-Stick oder Google Drive
-168	Die schönsten Fotos werden ausgewählt…
-171	Clean Smart: automatische Kopie
-172	Clean Smart wartet auf die Dateien in Download…
-173	Clean Smart liest die letzten 3.000 Mails (nichts wird gelöscht).
-174	Clean Smart schaut sich dein Telefon, deine Fotos und dein Postfach an. In diesem Schritt wird nichts gelöscht.
-175	Clean Smart schaut sich alle deine Fotos an (nichts wird gelöscht).
-176	Clean Smart findet mit einem Tipp:
-177	USB-Stick (Demo)
-178	USB-Stick oder Festplatte, mit einem USB-C-Adapter
-179	Pakete und Lieferungen
-180	Wie viel Platz wird gebraucht?
-181	Wie das Handy
-182	Loslegen
-183	Komprimieren
-184	%1 komprimieren?
-185	Videos werden komprimiert
-186	Verstanden
-187	Verbinde dein Postfach (Gmail, Outlook, Yahoo, Orange, Free…): Newsletter, große und alte Mails zum Sortieren, wichtige bleiben immer erhalten.
-188	Verbinden
-189	Mein Postfach verbinden
-190	Verbindung zum Server
-191	Verbindung nicht möglich:
-192	Verbindung zum Mailanbieter
-193	Empfohlen: Ich habe eine 2. Kopie gemacht (anderer Datenträger oder PC).
-194	Doppelte Kontakte
-195	Trotzdem fortfahren
-196	Automatische Kopie
-197	Die Dateien einzeln kopieren
-198	Identische Kopien — das Original bleibt
-199	Papierkorb
-200	Papierkorb: %1
-201	Clean-Smart-Papierkorb
-202	Papierkorb des Postfachs
-203	Okay, aber ausbaufähig
-204	Export erstellen
-205	In Google Fotos: lange auf ein Foto drücken, ganze Tage markieren, dann „Löschen“. Der Google-Papierkorb hebt alles 60 Tage auf.
-206	Wähle in Google Takeout 2-GB-Dateien: Wir verarbeiten sie einzeln, das Handy braucht nie viel Platz.
-207	Wähle in der Apple-Anfrage Dateien mit 1 oder 2 GB: Wir verarbeiten sie einzeln, das Handy braucht nie viel Platz.
-208	Zähle in der Google-Mail die Schaltflächen „Herunterladen“: Das ist die Anzahl der Dateien.
-209	Kopie bei %1 anfordern
-210	Kopie deiner Daten anfordern
-211	Angefordert · warte auf die Mail von %1
-212	Seit Android 11 darf keine Reinigungs-App den Cache anderer Apps oder Systemdateien leeren. Android macht das selbst: Diese Schaltfläche öffnet den Bildschirm „Speicherplatz freigeben“.
-213	Seit der Installation
-214	Letzte Reinigung vor %1
-215	Letzte Prüfung
-216	Heruntergeladene, aber nicht installierte Apps. Zu prüfen.
-217	Datenträger
-218	Datenträger nicht erkannt: Verwende einen USB-C-(OTG-)Adapter. Ein exFAT-formatierter Stick funktioniert überall (FAT32 lehnt Dateien über 4 GB ab).
-219	Datenträger voll: Schließe einen größeren an und wähle ihn im Schritt „Der Datenträger“. Wir machen ohne Duplikate weiter.
-220	Dokumente in Downloads, seit 6 Monaten unverändert. Zu prüfen.
-221	Papierkorb-Ordner in diesem Konto nicht gefunden.
-222	Papierkorb-Ordner nicht gefunden.
-223	Spam-Ordner in diesem Konto nicht gefunden.
-224	Sicherungsordner
-225	Sicherungsordner nicht gefunden.
-226	Cache-Ordner
-227	Ordner von Apps, die nicht mehr auf dem Handy sind. Zu prüfen.
-228	Leere Ordner
-229	Leere Ordner…
-230	Duplikate
-231	Überzählige Duplikate und Serienbilder (das beste Foto bleibt), schwarze oder weiße Fotos, alte Screenshots. Tippe auf ein Foto, um es zu behalten. Alles kommt in den Papierkorb der Galerie (30 Tage).
-232	Duplikate, überzählige Serienbilder, schwarze oder weiße Fotos, alte Screenshots.
-233	Duplikate, Serien, unscharf
-234	Duplikate, Serien, misslungene Fotos, Screenshots
-236	Entferne das Häkchen bei Mails, die du behalten willst. Mails von deiner Bank, vom Finanzamt, zur Gesundheit und von „immer behalten“-Absendern sind nie in dieser Liste. Alles kommt in den Papierkorb deines Postfachs (wiederherstellbar).
-237	Demo…
-238	In den Papierkorb verschieben…
-239	Standardmäßig aus. Wenn du es einschaltest, werden Fotos (und Kontakte als .vcf) vor jeder Reinigung sicherheitshalber in den Ordner kopiert.
-240	Sie sind schon alle Favoriten 👍
-241	Im Demomodus wird keine Datei verarbeitet. Beende den Demomodus (Optionen), um es wirklich zu tun.
-242	Topfit
-243	%1 senden
-244	Das Erinnerungs-PDF senden
-245	Downloadlink per E-Mail senden · Einmal exportieren
-246	Unerwarteter Fehler
-247	Freigegebener Platz
-248	Seit Beginn freigegebener Platz: %1. Eine kleine Analyse?
-249	Platz zum Zurückgewinnen
-250	Und %1 im Spam-Ordner.
-251	Und deine Mails
-252	Rechnungen und Unterlagen
-253	Sichere Reinigung durchführen?
-254	Erledigt ✔
-255	Familie
-256	Schließen
-257	Datei %1
-258	Datei %1 schon erledigt
-259	Datei nicht lesbar
-260	Installationsdateien bereits installierter Apps
-261	Arbeitsdateien von Apps im Handyspeicher. Sie entstehen bei Bedarf neu.
-262	Unnötige Dateien
-263	Beiseitegelegte Dateien, wird nach 7 Tagen automatisch geleert
-264	Temporäre Dateien
-265	Temporäre Dateien, Vorschaubilder, leere Ordner, App-Reste
-266	Temporäre Dateien, Vorschaubilder, leere Ordner, App-Reste. Fotos und Musik werden nie angerührt.
-267	Unscharf
-268	Unscharf, zu dunkel oder zu hell — vor dem Ankreuzen prüfen
-271	BEHALTEN
-272	Auf dem Handy die Fotos der letzten … behalten
-273	Behalten ✔
-274	Behalten
-276	Gmail verlangt ein APP-PASSWORT (16 Buchstaben):\n1. Aktiviere die Bestätigung in zwei Schritten in deinem Google-Konto.\n2. Öffne myaccount.google.com/apppasswords\n3. Erstelle ein Passwort namens „Clean Smart“ und füge es hier ein.
-279	Google Fotos
-281	Google schickt eine Mail, wenn alles bereit ist: in ein paar Stunden oder Tagen. Du kannst die App solange schließen.
-282	Groß
-283	Große Mails (über 5 MB)
-284	Große Videos
-285	Gruppe %1 · %2 Fotos
-286	Hier ist es persönlich: Du wählst. Eins nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten.
-287	Hier gibt es kein Risiko: Du musst nichts sortieren. Alles kommt in einen Papierkorb, 30 Tage wiederherstellbar.
-288	Anmeldung abgelehnt. Gmail, Yahoo und iCloud brauchen ein APP-PASSWORT, nicht dein normales Passwort.
-289	Es braucht eine gründliche Reinigung
-290	Du musst einmal den Dateizugriff erlauben, um sie zu reinigen.
-291	Nur noch %1 frei. Öffne Clean Smart, um mit einem Tipp Platz zu schaffen.
-292	Sie enthalten nichts.
-293	Sie belegen noch 30 Tage lang Platz
-294	Sie liegen im Ordner „Geschützt“ deines Postfachs. Jede Nacht erneut.
-295	Rückgängig nicht möglich: Die Dateien wurden vielleicht schon endgültig gelöscht.
-296	Ordner %1 kann nicht erstellt werden
-297	Diese Fotos können nicht geschützt werden
-298	Papierkorb kann nicht geleert werden
-299	Steuern
-300	Steuern - Behörden
-301	Gib den IMAP-Server deines Mailanbieters an (Port 993, SSL).
-302	Ich habe die Kopie angefordert
-303	Ich habe den Datenträger am PC geöffnet und sehe meine Fotos, Jahr für Jahr.
-304	Ich habe alle Dateien verarbeitet
-305	Nie weggeworfen, abgelegt unter „Geschützt“
-306	Ich leere das Postfach
-307	Ich gebe Platz frei
-308	Ich bringe das Wichtige in Sicherheit
-309	Ich sichere
-310	Ich bringe die guten in Sicherheit
-311	Ich schaue
-312	Ich schaue mir alles an
-313	Ich sortiere nach Absender
-314	Ich prüfe das Zweifelhafte
-315	%1 wegwerfen?
-316	Diese Mails wegwerfen?
-317	Die Kopien wegwerfen?
-318	Die großen Mails wegwerfen?
-319	Die Newsletter wegwerfen?
-320	Die Originale wegwerfen?
-321	Die alten Mails wegwerfen?
-322	Protokolle, temporäre Sicherungen, abgebrochene Downloads. Werden nicht mehr gebraucht.
-323	Adresse und Passwort werden vom Handy gelöscht.
-324	Das Wichtige ist sicher, der Rest ist weg
-325	Das Original wird nicht angerührt: Danach schlage ich dir vor, es in den Papierkorb zu legen.\n\nDas kann ein paar Minuten dauern.
-326	IN DER NACHT
-327	PLATZ FREIGEBEN
-329	Das Postfach hat nicht geantwortet: Versuch es später noch einmal.
-330	Die Kopie auf dem Datenträger wurde gelöscht: Clean Smart kopiert alles von vorne.
-331	Der Papierkorb ist leer.
-332	Der Platz der Mails wird frei, wenn der Papierkorb deines Postfachs geleert wird (meist innerhalb von 30 Tagen).
-333	Die Sicherung konnte nicht durchgeführt werden. Öffne Clean Smart, um den Ordner zu prüfen.
-334	Sprache
-335	Die geführte Reinigung erledigt alles in der richtigen Reihenfolge. Die grüne Taste ist immer der nächste Schritt.
-336	Die Bilanz, und wie du dein %1-Konto freiräumst
-337	Der ursprüngliche Kontakt bleibt erhalten.
-338	Der Datenträger (oder das Handy) ist voll: Die Kopie wurde sauber gestoppt.\n\nSchließe einen größeren Datenträger an, wähle ihn in Schritt 2 und starte den Automatikmodus neu: Wir machen ohne Duplikate weiter.
-339	Auf dem Datenträger ist nicht genug Platz: noch %1 frei, für diese Datei werden etwa %2 gebraucht.\n\n• Gib Platz auf dem Datenträger frei, oder\n• schließe einen größeren an und wähle ihn im Schritt „Der Datenträger“ (wir machen dort weiter, wo wir sind).\n\nNichts wurde angerührt.
-340	Der Datenträger ist nicht erreichbar.\n\n• Prüfe, ob er richtig angeschlossen ist (USB-C-Adapter).\n• Wähle im Schritt „Der Datenträger“ den Ordner erneut.
-341	Der Sicherungsordner ist nicht erreichbar. Öffne Clean Smart > Optionen, um ihn zu wählen.
-342	Der Sicherungsordner ist nicht mehr erreichbar. Wähle ihn erneut.
-343	Der Ordner „%1“ ist auf dem Datenträger nicht zu finden. Prüfe, ob der Datenträger angeschlossen ist (Schritt 2).
-344	Die aktuelle Datei wird zuerst fertig. Bereits kopierte Dateien sind sicher; die anderen beim nächsten Mal, ohne Duplikate.
-345	Der Link in der Google-Mail läuft nach etwa einer Woche ab: Fordere dann einen neuen Export an (nichts geht verloren, wir machen ohne Duplikate weiter).
-346	Letzten Monat
-347	Die sichere Reinigung
-348	Trotzdem wiederholen
-349	Der Download hat nicht geklappt: Wir versuchen es mit dem Browser.
-350	Das Handy
-351	Das Handy ist fast voll (mindestens 300 MB frei werden zum Arbeiten gebraucht).\n\n• Leere den Papierkorb der Galerie.\n• Lösche bereits verarbeitete ZIP-Dateien (Downloads).\n• Mach die geführte Reinigung von Clean Smart.\n\nNichts wurde angerührt.
-352	Das Handy ging aus oder der Datenträger wurde getrennt? Starte einfach dieselbe ZIP erneut: Clean Smart macht weiter, ohne etwas zu verlieren oder zu verdoppeln.
-353	Galerie wird gelesen
-354	Aufnahmedaten werden gelesen…
-355	Videos werden gelesen
-356	Lesen nicht möglich: %1
-357	Die .apk bereits installierter Apps: werden nicht mehr gebraucht.
-358	Die letzten 200 Mails im Papierkorb deines Postfachs. Hake die an, die zurück in den Posteingang sollen.
-359	Die 30 Fotos und Videos, die am meisten Platz belegen
-360	Die anderen Felder: nicht nötig
-361	Favoriten kommen auch in „Meine besten“.
-362	Apples Dateien sind etwa 2 Wochen auf privacy.apple.com verfügbar: Ist das vorbei, stelle eine neue Anfrage (nichts geht verloren, wir machen ohne Duplikate weiter).
-363	Bereits gelöschte Dateien lassen sich in der Galerie wiederherstellen.
-364	Mails älter als %1 Jahre kommen in den Papierkorb deines Postfachs. Wichtige bleiben erhalten.
-365	Mails älter als 2 Jahre kommen in den Papierkorb deines Postfachs.
-366	Mails über 5 MB kommen in den Papierkorb deines Postfachs.
-367	Wichtige Mails (Bank, Steuern, Gesundheit…) werden nie angerührt.
-368	Newsletter, Werbung, Benachrichtigungen und doppelte Mails kommen in den Papierkorb deines Postfachs (der ganze Posteingang).\n\nWichtige Mails werden nie angerührt.
-369	Zuerst die Fotos (sortieren, das Beste behalten, sichern, freigeben), dann die unnötigen Dateien des Handys, dann die Mails.
-370	Bereits gesicherte Fotos älter als %1 Monate verlassen das Handy (Papierkorb, 30 Tage).
-371	Favoriten (oder mit 🛡️ geschützte Fotos) werden nie vorgeschlagen
-372	Die Fotos kommen zurück in die Galerie und die Mails in deinen Posteingang. Unnütze Dateien kommen nicht zurück (sie waren nutzlos).
-373	Leicht unscharfe Fotos, WhatsApp, neue Screenshots: Du entscheidest.
-374	Fotos, Videos und Musik werden nie angerührt.
-375	Ältere werden nur zum Löschen vorgeschlagen, wenn sie schon in deiner Sicherung sind.
-376	Die schönsten Fotos des Monats oder Jahres, für einen lieben Menschen
-377	Die größten und die, die du nicht mehr öffnest: mit einem Tipp deinstallieren
-378	Spam kommt in den Papierkorb deines Postfachs. Entferne das Häkchen, wenn eine Mail kein Spam ist.
-379	Freigeben
-380	%1 freigeben?
-381	%1 freizuräumen ist freiwillig. %2 erlaubt keiner App, deine Fotos zu löschen: Das machst du selbst, wenn du sicher bist.
-382	Postfach leeren
-383	Postfach wird geleert
-384	Postfach leeren?
-385	Platz freigeben
-386	Platz freigeben, Erinnerungs-PDF…
-387	Fotos auf dem Datenträger werden aufgelistet…
-388	JETZT
-389	Mail (optional, für deine Mails)
-390	Mails
-391	Gmail-Mails: %1
-392	Mails mit Anhängen
-393	Mails älter als 2 Jahre
-394	Doppelte Mails
-395	Doppelte Mails…
-396	Haushalt
-397	Benachrichtigen
-398	Danke, dass du Clean Smart ausprobiert hast! Installiere die Vollversion, um dein Handy weiter zu reinigen.
-399	Meine Apps
-400	Meine guten Fotos
-401	Meine wichtigen Mails
-402	Meine größten Dateien
-403	Meine Regeln
-404	Legt bereits gesicherte Fotos älter als %1 Monate in den Papierkorb
-405	In Sicherheit bringen
-406	Das Wichtige wird in Sicherheit gebracht
-407	Vorschaubilder
-408	Aktualisierung
-409	In den Papierkorb…
-410	Anleitung
-411	Anleitung nicht gefunden.
-412	Demomodus beendet
-413	Ändern ▼
-414	Zeigt die App mit falschen Fotos, Mails und Kontakten. Am Handy wird nichts angerührt: ideal, um Clean Smart vorzuführen.
-415	Passwort (leer = aktuelles behalten)
-416	App-Passwort
-417	WhatsApp-Medien
-418	Komplette Reinigung
-419	Heute gereinigt
-420	Vor %1 gereinigt
-421	Geführte Reinigung
-422	Geführte Postfach-Reinigung
-423	Sichere Postfach-Reinigung
-424	Reinigung fertig!
-425	NEU
-426	Postfach wird gereinigt
-427	Unnötige Dateien werden gereinigt
-428	Risikolose Reinigung
-429	Reinigen
-430	%1 reinigen?
-431	Handy reinigen
-432	Unnötige Dateien reinigen?
-433	Newsletter und Benachrichtigungen…
-434	Newsletter und Werbung
-435	Newsletter, Werbung, Benachrichtigungen und doppelte Mails.
-436	Anzahl der Dateien in der Mail
-437	Normal
-438	Neue Version %1 verfügbar
-440	Vergessen
-441	Dieses Konto vergessen?
-442	Ja, fertig
-443	Ja, jeden Sonntag
-445	Heute geöffnet
-446	Vor %1 geöffnet
-447	%1 wird geöffnet…
-448	Öffne Clean Smart, um zu sehen, was zu tun ist. Nichts geht verloren.
-449	Öffne deine Google-Seite und sieh nach, wie viel Platz Google Fotos belegt. Trag es hier ein (in GB).
-450	Öffne „Große Videos“, hake sie an, dann „Komprimieren“
-451	Öffnen
-452	Google Fotos öffnen
-453	Google Takeout öffnen
-454	iCloud-Fotos öffnen
-455	Seite für das App-Passwort öffnen
-456	privacy.apple.com öffnen
-457	„Speicherplatz freigeben“ von Android öffnen
-458	Erinnerungs-PDF
-459	FOTOS UND VIDEOS
-460	SCHUTZ
-461	Keine Fotos für diesen Zeitraum.
-462	Noch keine Reinigung: Hier tippen zum Starten
-463	Noch nicht angeschaut
-464	Seit über einem Jahr nicht geöffnet
-465	Überspringen
-466	Diesen Schritt überspringen ›
-468	Kleine Kopien der Fotos für die Anzeige. Sie entstehen von selbst neu.
-469	Fotos
-470	Fotos: %1 · Videos: %2 · aussortierte Duplikate: %3
-471	Fotos vom Wochenende
-472	Doppelte Fotos, Serienbilder, misslungene Fotos, große Videos, unnötige Mails… alles braucht Platz.
-473	Empfangene oder gesendete Fotos und Videos
-474	Unscharfe oder misslungene Fotos
-475	iCloud-Fotos
-476	Ähnliche Fotos
-477	Fotos, Handy und Mails, Schritt für Schritt
-478	Fotos, Telefon, Mails, Sicherung, Google Fotos…
-479	Belegter Platz: %1
-480	Mehr Werkzeuge
-481	Jeweils über 100 MB
-482	Später · Weiter ›
-483	Um Punkte zu gewinnen: %1.
-484	Für die Vollversion von Clean Smart oder bei Fragen schreib mir:
-485	Für die Vollversion schreib mir:
-486	Um unnötige Dateien zu finden, muss Clean Smart den Speicher des Handys sehen: Erlaube „Zugriff auf alle Dateien“. Nichts wird irgendwohin gesendet.
-487	Für ein anderes Konto oder einen anderen Datenträger. Bereits kopierte Dateien werden nicht angerührt.
-488	Meine Favoriten schützen
-489	Vorsichtig
-490	Vorsichtig: weniger Fotos vorgeschlagen. Streng: mehr.
-491	Vorbereitung
-492	Vorbereitung…
-493	Warne mich, wenn das Handy fast voll ist (unter 1 GB), und eine kleine Bilanz am 1. des Monats.
-494	Plane mindestens %1 auf dem Stick oder Datenträger ein (10 % Reserve).
-495	WER DIR AM MEISTEN SCHREIBT
-496	Wenn die Mail von %1 angekommen ist
-497	Beenden
-498	Google Fotos verlassen
-499	iCloud-Fotos verlassen
-500	SUCHE NACH MISSLUNGENEN FOTOS
-501	Serien: Wir behalten das beste…
-502	Serien — das schärfste bleibt
-503	Ablage: %1
-504	Suche nach Duplikaten
-505	Suche nach unnötigen Dateien…
-506	Suche nach Mails
-507	Suche nach Mails mit PDF
-508	Suche nach wichtigen Mails (%1 / %2)
-509	Suche nach unscharfen Fotos
-510	Suche nach misslungenen Fotos
-511	Suche nach ähnlichen Fotos
-512	Suche nach Anhängen (%1 / %2)
-513	Nach Updates suchen
-514	Neu beginnen
-515	Mit einem anderen Konto neu beginnen
-516	Ganz von vorne beginnen?
-517	Ansehen
-518	Größe von %1 ansehen
-519	Nach einer Änderung neu analysieren.
-520	Mails zurückholen
-521	Zähler zurücksetzen
-522	Dateien werden zurückgelegt
-523	Einklappen ▲
-524	Reste deinstallierter Apps
-525	Reste deinstallierter Apps…
-526	Mehrfach im Sekundenabstand erhalten: %1
-527	Nichts
-528	Nichts wurde gelöscht.
-529	Nichts geht verloren
-530	Nichts wird ohne deine Zustimmung gelöscht: Alles geht über den Papierkorb.
-531	Nichts freizugeben: Noch kein altes Foto ist in der Sicherung. Starte zuerst „Alle meine Fotos sichern“.
-532	Nichts zu reinigen
-533	Nichts zu reinigen · Weiter ›
-534	Nichts zu sortieren
-535	ERGEBNIS
-536	Regel entfernt
-537	Hol Mails aus dem Papierkorb deines Postfachs zurück
-538	Meine iCloud-Fotos holen (früheres iPhone)
-539	Meine Videos verkleinern
-540	Erweiterte Einstellungen
-541	Android-Speichereinstellungen
-542	Antwort des Servers: %1
-543	SICHERUNG
-545	Ohne Zugriff auf die Fotos kann Clean Smart nichts analysieren.
-546	Risikolos
-547	Gesundheit
-548	Sicherung %1 / %2
-549	Automatische Sicherung jede Nacht
-550	Sicherung vor dem Löschen
-551	Meine guten Fotos werden gesichert
-552	Mails werden gesichert
-553	Wichtige Mails werden gesichert
-554	Mail %1 / %2 wird gesichert
-555	Sichern
-556	Vor dem Löschen sichern
-557	Mails sichern
-558	Meine guten Fotos sichern
-559	Mit deiner Apple-ID anmelden
-560	IMAP-Server
-561	Server nicht gefunden: Prüfe das Internet und den Servernamen.
-562	Seine Mails kommen jede Nacht von selbst in den Papierkorb
-563	Nur Risikoloses (unnütze Dateien, Spam, Werbung). Du bekommst eine kleine Benachrichtigung mit dem gewonnenen Platz.
-564	Nur die guten Fotos: nie Duplikate, überzählige Serienbilder oder misslungene. Favoriten kommen auch nach „Mes meilleures“ (Meine besten).
-565	Nur die guten Fotos werden gesichert, auf einem Stick, einer Festplatte oder Google Drive. Sogar Google Fotos lässt sich zurückholen.
-566	Jedes Mal werden nur die neuen Fotos kopiert.
-567	Nur die ersten 20 Dateien werden gesendet.
-568	Wird die Anmeldung abgelehnt, erstelle ein App-Passwort in der Sicherheit deines Microsoft-Kontos (Bestätigung in zwei Schritten nötig).
-569	Sonst schickt das iPhone die Fotos wieder an iCloud, und Löschen in iCloud kann sie auch vom iPhone löschen.
-570	Sonst schickt das Handy die Fotos wieder an Google, und Löschen bei Google kann sie auch von diesem Handy löschen.
-571	Winterschlussverkauf
-572	Danach oft nutzlos
-574	Handyspeicher
-575	Streng
-576	Weiter
-577	Weiter ›
-578	Lösche diese Datei selbst in Downloads, um Platz zu schaffen.
-579	Löschen
-580	%1 löschen?
-581	Diese Datei vom Handy löschen?
-582	Jede Datei nach Kopie und Prüfung vom Handy löschen (empfohlen: hält Platz frei)
-583	Duplikate löschen
-584	Bei Gmail bleiben sie im Posteingang und bekommen das Label „Geschützt“. Jede Nacht erneut.
-585	Bei Google Takeout, in 1 Minute
-586	Auf account.apple.com → App-spezifische Passwörter → eins erstellen.
-587	Auf dem iPhone: Einstellungen › dein Name › iCloud: Der von „Fotos“ belegte Platz wird angezeigt. Oder sieh auf icloud.com nach. Trag ihn hier ein (in GB).
-588	Auf dem iPhone oder auf icloud.com/photos: Fotos auswählen, dann „Löschen“. Das Album „Zuletzt gelöscht“ hebt sie 30 Tage auf.
-589	Auf der Seite, die sich öffnet: Speicher › „Cache leeren“. Android verlangt das, Clean Smart kann es nicht für dich tun.
-590	Auf dem Handy reichen 2 bis 3 GB frei: immer nur eine Datei. Jetzt frei: %1.
-591	Auf privacy.apple.com, in 2 Minuten
-592	Auf privacy.apple.com heißen die Dateien „iCloud Photos Part 1 of 12“: Die letzte Zahl (hier 12) ist die Anzahl der Dateien. Clean Smart liest sie auch selbst.
-593	Kontosicherheit → App-Passwort erstellen, dann hier einfügen.
-594	Sicherheit, misslungene Fotos, Demo…
-595	Strenge
-596	FERTIG
-597	Dein Mailanbieter
-598	Deine 30-tägige Testphase ist zu Ende.
-599	Größe von %1 (GB)
-600	Textgröße
-601	Maximale Dateigröße: 1 GB oder 2 GB
-602	Vergangene Zeit
-603	Verbleibende Zeit
-604	Fertig
-605	Anfrage abschließen
-606	Fertig
-607	Deine iPhone-Fotos auf einem Stick oder Datenträger, nach Jahr, ohne Duplikate
-608	Deine Fotos der letzten 2 Monate sind noch nicht auf dem Datenträger. Fordere bei Google Takeout eine neue Kopie an, dann fügt der Automatikmodus nur die neuen Fotos hinzu, ohne Duplikate.
-609	Deine Fotos der letzten 2 Monate sind noch nicht auf dem Datenträger. Fordere bei Apple eine neue Kopie an: Clean Smart fügt nur die neuen Fotos hinzu, ohne Duplikate.
-610	Deine Fotos in Sicherheit
-611	Deine Einstellungen und dein Postfach bleiben erhalten.
-612	Dein Handy ist voll?
-613	Dein Handy ist sauber und deine Fotos sind sicher
-614	Dein Handy und dein Postfach sind sauber, deine Fotos sind sicher
-615	Hier tippen: Sie wird von selbst geladen und installiert (Android fragt nur nach „Aktualisieren“)
-616	Hier tippen zum Herunterladen, dann die Datei öffnen, um sie zu installieren
-617	Hier tippen für die Vollversion oder eine Frage
-618	Tippen, um erneut zu prüfen
-619	Tippe einfach auf die Links „Herunterladen“ in der Google-Mail. Clean Smart kopiert jede Datei auf den Datenträger, sobald sie in Download ankommt, auch während die anderen noch laden.
-620	Tippe auf einen Absender: immer wegwerfen, immer behalten, benachrichtigen, abmelden.
-621	Tippe auf einen Absender in „Wer dir am meisten schreibt“, um zu wählen
-622	Tippe auf eine Mail, um sie zu behalten.
-623	Tippe auf ein Bild zum Ankreuzen · lange drücken für die große Ansicht
-624	Tippen zum Analysieren
-625	Tippen zum Ansehen
-626	Immer behalten
-627	Immer wegwerfen
-628	Sind alle Dateien verarbeitet?
-629	Alle Mails von %1 (mindestens %2 Mails) kommen in den Papierkorb deines Postfachs.
-630	Alle Mails von %1 Newsletter-Absender(n) kommen in den Papierkorb deines Postfachs (der ganze Posteingang, nicht nur die analysierten Mails).\n\nDu kannst sie aus dem Papierkorb zurückholen.
-631	Alles, was weg ist, liegt 30 Tage im Papierkorb. Du kannst alles mit einem Tipp zurückholen.
-632	Alle ankreuzen
-633	Alle abwählen
-634	Auswahl aufheben
-635	Alles ist sauber
-636	Alles in den Papierkorb
-637	Alles reinigen
-638	Alles geht über den Papierkorb: 30 Tage zum Zurückholen. Und „Ich habe mich vertan“ macht es mit einem Tipp rückgängig.
-639	Alles neu beginnen
-640	Alles neu beginnen?
-641	Alles zurückholen
-642	Der ganze Inhalt ist auf dem Datenträger kopiert und geprüft. Löschen schafft Platz für die nächste.\n\nDeine Fotos bleiben auch in Google Fotos.
-643	Alles gut, mach weiter so!
-644	Alles war schon gesichert 👍
-645	Alle deine Fotos auf einem Stick oder Datenträger, nach Jahr, ohne Duplikate
-646	Sortieren vor der Sicherung
-647	Absender sortieren
-648	Schnell sortieren
-649	Sortieren fertig!
-650	Sortieren
-651	Zuerst sortieren, das Beste behalten, nur gute Fotos sichern, Platz freigeben, dann die Mails aufräumen.
-652	Zuerst sortieren, das Beste behalten, nur gute Fotos sichern, dann Platz freigeben.
-653	Zuerst sortieren, das Wichtige in Sicherheit bringen, dann das Postfach leeren. Mails von Bank, Behörden oder zur Gesundheit werden nie weggeworfen.
-654	Durch Wischen sortieren
-655	Absender sortieren
-656	Sortieren, behalten, sichern, freigeben
-657	Sortieren, das Wichtige sichern, das Postfach leeren
-658	Sortieren, schützen
-659	Zu hell
-660	Zu klein
-661	Zu dunkel
-662	Sehr groß
-663	Du hast deine Kopie auf dem Datenträger gelöscht und nichts wird mehr kopiert? Tippe unten auf „Alles neu beginnen (ich habe meine Kopie gelöscht)“ und starte deine ZIP-Dateien erneut.
-664	Hattest du ein iPhone? Deine iCloud-Fotos auf einem Stick oder Datenträger
-665	Du kannst die App verlassen, um auf die Links zu tippen: Die Kopie läuft weiter (Benachrichtigung „Automatische Kopie“).
-666	Typ: .zip   ·   Größe: 2 GB
-667	Lade immer nur EINE ZIP herunter, im WLAN. Verarbeite sie, lösche sie, dann lade die nächste.
-668	Lade die Dateien einfach auf privacy.apple.com herunter. Clean Smart kopiert jede Datei auf den Datenträger, sobald sie in Download ankommt.
-669	Download: %1 von %2
-670	Handy
-671	Handy voll: Leere den Papierkorb der Galerie, lösche bereits verarbeitete ZIPs, mach die geführte Reinigung. Mindestens 300 MB frei nötig.
-672	Telefon, Fotos und Mails: Ich führe dich, ein Bildschirm nach dem anderen
-673	Eine Taste, und es ist sortiert
-674	Eine Karte pro Absender: nach links wischen, um ALLE seine Mails wegzuwerfen, nach rechts, um ihn zu behalten.
-675	Eine Kopie dessen, was zählt, auf SD-Karte, USB-Stick oder Google Drive. Nur die guten Fotos: nie Duplikate oder misslungene.
-676	Eine Benachrichtigung, wenn er dir schreibt
-677	Ein Foto nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten
-678	Eine Frage, ein Problem, die Vollversion? Schreib mir:
-679	Verwende deine Free-Adresse und dein Passwort.
-680	Verwende deine La-Poste-Adresse und dein Passwort.
-681	Verwende deine Orange-Adresse und dein Passwort.
-682	Verwende deine SFR-Adresse und dein Passwort.
-683	Gegen 2 Uhr werden neue Fotos in deinen Sicherungsordner kopiert. Eine Benachrichtigung sagt dir, wenn es nicht geklappt hat.
-684	Vollversion
-685	Installierte Version: %1
-686	Leeren
-687	Papierkorb leeren?
-688	Clean-Smart-Papierkorb leeren
-689	Clean-Smart-Papierkorb leeren?
-690	Papierkorb jetzt leeren
-691	Jetzt leeren
-692	Alte Mails in den Papierkorb…
-693	Alte Downloads (über 6 Monate)
-694	Ansehen
-695	Liste ansehen und wegwerfen
-696	Liste ansehen und freigeben
-697	Die Spam-Mails ansehen und in den Papierkorb legen
-698	Die Tipps ansehen
-699	Meinen Google-Speicher ansehen
-700	Meinen iCloud-Speicher ansehen
-701	Deine Rechnung
-702	Reisen und Buchungen
-703	Sicherung wird geprüft
-704	Datenträger wird geprüft
-705	Prüfe in der Google-Mail, dass jede Datei (001, 002, 003…) verarbeitet wurde.
-706	Prüfen, dann %1 freiräumen (wenn du willst)
-708	Augen geschlossen
-709	App
-710	Apps
-711	wird berechnet…
-712	Komprimieren nicht möglich
-713	doppelter Kontakt
-714	doppelte Kontakte
-715	Kopie
-716	Kopien
-717	deiner Fotomediathek sind sicher
-718	letzte Dateien
-719	Duplikat
-720	Duplikate
-721	Fehler
-722	Fehler
-723	Absender
-724	Absender
-725	räume dein Postfach auf
-726	Datei
-727	Datei kopiert
-728	Datei kopiert und geprüft
-729	Datei wurde nicht
-730	Dateien
-731	Dateien kopiert
-732	Dateien kopiert und geprüft
-733	Dateien wurden nicht
-734	iCloud-Fotos
-735	Tag
-736	Tag übrig
-737	Tage
-738	Tage übrig
-739	am einfachsten
-740	frei · %1 % belegt
-741	gib mit der Kompletten Reinigung Platz frei
-742	freigegeben
-743	Mail
-744	Mail zurückgeholt
-745	Mails
-746	Mails zurückgeholt
-747	Mails im Papierkorb
-748	reinige die unnötigen Dateien des Handys
-749	neue Datei
-750	neue Dateien
-751	Schritt für Schritt
-752	Foto
-753	behaltenes Foto
-754	Foto oder Video
-755	aufgenommenes Foto oder Video
-756	geschütztes Foto
-757	Fotos
-758	behaltene Fotos
-759	Fotos oder Videos
-760	aufgenommene Fotos oder Videos
-761	geschützte Fotos
-762	dann „Nächster Schritt“:
-763	Serie
-764	Serien
-765	sichere deine Fotos auf einem Stick oder einer SD-Karte
-766	sind schon in deiner Sicherung (gleicher Name, gleiche Größe).\n\nSie kommen in den Papierkorb der Galerie (30 Tage wiederherstellbar). Die neuesten bleiben auf dem Handy.
-769	von %1 Kontakten
-770	sortiere deine Fotos (Duplikate, Serien, unscharf)
-771	Download
-772	Downloads
-773	belegt
-774	Video
-775	komprimiertes Video
-776	Videos
-777	komprimierte Videos
-778	alte Mail
-779	alte Mails
-780	„Beschädigte Datei“: Der Download wurde unterbrochen. Lade diese ZIP erneut aus der Google-Mail und starte sie neu: Bereits Kopiertes wird nicht erneut kopiert.
-781	„Platz freigeben“: auf dem Handy die Fotos der letzten … behalten
-782	BEHALTEN
-783	WEGWERFEN
-784	SCHNELL WIEDERFINDEN
-785	Sichern
-786	Zu reinigen
-787	Du entscheidest
-788	Du entscheidest
-789	Verwende das, wenn du deine Kopie auf dem Datenträger gelöscht hast: Clean Smart vergisst, was schon kopiert wurde, und die nächste ZIP-Datei wird komplett neu kopiert.\n\nDer gewählte Datenträger und deine Einstellungen bleiben. Nichts wird auf dem Datenträger oder bei %1 gelöscht.
-790	Schreiben nicht möglich
-791	Strom
-792	Schritt %1 von %2
-793	zum Wegwerfen
-794	Element
-795	Elemente
-796	… und %1 weitere Mails dieser Art (angekreuzt).
-797	‹ Zurück
-798	ℹ️ %1 ohne Fehler gelesen. Die Fingerabdrücke der Kopie sind nicht mehr auf diesem Handy: Vergleich nicht möglich.
-799	↩️ %1 im Posteingang
-800	↩️ %1 zurück in der Galerie
-801	↩️ %1 zurückgelegt
-802	↩️ Rückgängig
-803	↩️ Heutige Reinigung rückgängig machen
-804	↩️ Ich habe mich vertan: die %1 zurücklegen
-805	↩️ Mails zurückgeholt (Demo)
-806	↩️ Reinigung rückgängig gemacht (Demo)
-807	↩️ %1 in meinen Posteingang zurück
-808	↩️ Mails zurückholen
-809	↩️ Alles zurücklegen
-810	⏳ Warten auf die nächste Datei in Download. Tippe auf die Links „Herunterladen“ in der Mail.
-811	⏳ Warten auf die nächste Datei in Download…
-812	⏳ wird kopiert…
-813	⏳ später
-814	⏹ Stoppen
-815	☑️ Alle ankreuzen
-816	⚙️ App-Cache und Systemdateien
-817	⚙️ Optionen
-818	⚠️ %1: neu starten.\n
-819	⚠️ %1 mit Fehler: Starte die als „neu starten“ markierten ZIPs neu, bevor du weitermachst.
-820	⚠️ %1 auf dem Datenträger ist nicht mehr identisch oder nicht lesbar:\n
-821	⚠️ Keine Sicherung heute Nacht
-822	⚠️ Datei %1 neu starten
-823	⚠️ Es werden etwa %1 gebraucht, %2 sind frei. Du kannst anfangen: Wenn er voll ist, schließt du einen anderen Datenträger an, und wir machen ohne Duplikate weiter.
-824	⚠️ Die Kopie wurde gestoppt: %1\n\nNichts geht verloren: Starte den Automatikmodus neu, wir machen ohne Duplikate weiter.
-825	⚠️ Wir fangen nicht an
-826	⚠️ Nächtliche Sicherung
-827	⚠️ beschädigt: lade sie erneut aus der Mail, sie wird von selbst kopiert
-828	⚠️ Datenträger voll
-829	⚠️ nicht begonnen
-830	⚠️ neu starten
-831	⚠️ neu starten (%1)
-832	⛔ Die Kopie ist nicht vollständig (Datei beschädigt, neu zu starten oder noch nicht kopiert). Schließe zuerst die Kopie ab: Lösche nichts bei %1.
-833	✅ %1: fertig und geprüft.\n
-834	✅ %1 Duplikat(e) gelöscht
-835	✅ %1 Mail(s) gesichert · %2 PDF · Archiv CleanSmart/Mails/index.html aktuell
-836	✅ %1 wichtige Mails sicher · %2 PDFs gesammelt · Archiv index.html aktuell
-837	✅ %1 neue(s) Foto(s) gesichert
-838	✅ %1 · seit %2
-839	✅ %1 in Sicherheit
-840	✅ 312 wichtige Mails sicher (Demo)
-841	✅ 7.958 gute Fotos gesichert (Demo)
-842	✅ Genug Platz auf „%1“.
-843	✅ Postfach verbunden
-844	✅ Datenträger geprüft: %1 neu gelesen, keins beschädigt.
-845	✅ Duplikate gelöscht (Demo)
-846	✅ Datei %1 fertig
-847	✅ Die Kopie auf dem Datenträger ist vollständig und geprüft.
-848	✅ Mails gesichert (Demo)
-849	✅ Kopie vollständig und geprüft\n✅ Sicherung am Handy ausgeschaltet\n✅ Fotos auf dem Datenträger angesehen\n\n%1 öffnen? Du entscheidest selbst, was du löschst.
-850	✅ kopiert und geprüft
-851	✅ kopiert, geprüft, vom Handy gelöscht
-852	✉️ %1 weggeworfen · %2 in deinem Postfach freigegeben
-853	✉️ %1 Mails
-854	✉️ %1 Mails (Ordner „Mails Gmail“, öffne index.html)\n
-855	✉️ Postfach
-856	✉️ Mails
-857	✉️ Mails von %1
-858	✉️ Risikolose Mails
-859	✓ %1 gewählt
-860	✓ Passt
-861	✨ %1 freigegeben (30 Tage im Papierkorb der Galerie wiederherstellbar)
-862	✨ %1 Mails in den Papierkorb gelegt
-863	✨ %1 in den Papierkorb gelegt (Demo)
-864	✨ %1 in den Papierkorb deines Postfachs gelegt (zurückholbar mit „Mails zurückholen“)
-865	✨ %1 gereinigt · %2 freigegeben
-866	✨ %1 alte Mails in den Papierkorb (wichtige bleiben)
-867	✨ 1.249 Mails in den Papierkorb (Demo)
-868	✨ 1,1 GB freigegeben (Demo)
-869	✨ 6,4 GB freigegeben (Demo)
-870	✨ Notiert: Jeden Sonntag erledigt sich die risikolose Reinigung von selbst.
-871	✨ Und soll ich das jeden Sonntag allein machen?
-872	✨ Mails in den Papierkorb (Demo)
-873	✨ Automatische Sonntagsreinigung
-874	✨ Komplette Reinigung
-875	✨ Geführte Komplettreinigung
-876	✨ Sonntagsreinigung
-877	✨ Alte Mails in den Papierkorb (Demo)
-878	❤️ Handy-Gesundheit: %1 / 100
-879	⬅ Nach links: alle seine Mails in den Papierkorb   ·   Nach rechts: behalten ➡
-880	⬅ Nach links wischen zum Wegwerfen   ·   Nach rechts zum Behalten ➡
-881	⬇️ %1 läuft: Die Kopie beginnt, sobald es fertig ist.
-882	⬜ Alle abwählen
-883	⭐ Meine %1 schützen
-886	🍏 Meine iCloud-Fotos
-887	🍏 Zeit für eine neue iCloud-Kopie
-888	🍏 iCloud-Fotos verlassen
-889	🎁 Testversion · %1
-890	🎉 %1 insgesamt freigegeben
-891	🎉 Keine unnötigen Dateien: Das Handy ist sauber!
-892	🎉 Hier gibt es keine Mails zum Wegwerfen.
-893	🎉 Keine vergessene App: Du nutzt sie alle!
-894	🎉 Hier ist nichts mehr.
-895	🎉 Nichts zu reinigen, alles ist sauber!
-896	🎉 Fertig: %1 kopiert und geprüft. Insgesamt auf dem Datenträger: %2 und %3.
-897	🎉 Alle Dateien sind erledigt
-898	🎬 Demo
-899	🎬 DEMOMODUS: Am Handy wird nichts angerührt
-900	🎬 Demomodus: Am Handy wird nichts angerührt
-901	👀 Jede Taste zeigt zuerst die Liste der Mails: Entferne das Häkchen bei denen, die du behalten willst, dann bestätige.
-902	👀 Seine Mails jetzt ansehen und wegwerfen
-903	👆 Die Absender, die du weggeworfen hast
-904	👆 Absender sortieren
-905	👆 Schnell sortieren
-906	👉 Jetzt: In der Google-Mail die Datei %1 herunterladen (im WLAN). Dann auf die grüne Taste tippen und sie in Downloads wählen.
-907	👉 Jetzt: Auf privacy.apple.com „Part %1“ herunterladen (im WLAN). Dann auf die grüne Taste tippen und sie in Downloads wählen.
-908	👉 Jetzt zu tun
-909	👉 herunterladen, dann verarbeiten
-910	👍 Du hast schon die neueste Version (%1)
-911	👯 Doppelte Mails
-912	💡 Hilfe
-913	💡 Tipp: Melde dich ab, um sie nicht mehr zu bekommen (Taste in der Liste „Wer dir am meisten schreibt“).
-914	💡 Wenn es hakt
-915	💡 Wenn es hakt: alle Tipps
-916	💾 %1 auf „%2“
-917	💾 Nächtliche Sicherung
-918	💾 %1 sichern
-919	💾 Alle meine Fotos sichern
-920	💾 Mails sichern
-921	📁 Sicherungsordner wählen
-922	📁 Ordner wählen
-923	📁 CleanSmart / Mails: die ganze Mail (.eml)\n📕 CleanSmart / PDF: alle PDFs gesammelt\n📎 CleanSmart / Pieces jointes: die anderen Dateien
-924	📁 Sicherungsordner gespeichert
-925	📂 ZIP-Datei verarbeiten
-926	📂 ZIP-Datei von Hand verarbeiten
-927	📅 Dein Monatsbericht
-928	📎 Große Mails
-929	📕 Die PDFs ankreuzen
-930	📕 PDF gespeichert in Downloads / Clean Smart
-931	📕 Erinnerungs-PDF erstellt (Demo)
-932	📖 Anleitung
-933	📤 Senden (%1)
-934	📦 Die größten
-935	📦 Google Fotos verlassen
-936	📦 Deine neue Google-Kopie ist vielleicht fertig
-937	📧 Die Google-Mail öffnen
-938	📰 Newsletter und Werbung
-939	📱 Meine Apps
-940	📱 Die Google-Fotos-App öffnen
-941	📱 Handy
-942	📱 Handy fast voll
-943	📸 %1 Fotos und %2 Videos kopiert und geprüft, nach Jahr geordnet\n
-944	📸 Fotos
-945	🔄 Neu analysieren
-946	🔄 Neu suchen
-947	🔄 Alles neu beginnen (ich habe meine Kopie gelöscht)
-948	🔍 Mein Postfach analysieren
-949	🔍 Mein Handy analysieren
-950	🔍 Mails mit Anhängen suchen
-951	🔍 Los geht's
-952	🔎 Datenträger prüfen (liest jedes Foto neu)
-953	🔑 Passwort ändern
-954	🔑 Dein Mailanbieter lehnt das gespeicherte Passwort ab
-955	🔒 Dein Passwort bleibt verschlüsselt auf deinem Handy. Es wird nur an den Server deines Mailanbieters gesendet.
-956	🔓 Erlauben
-957	🔓 Zugriff auf Dateien erlauben
-958	🔓 Eine Berechtigung für mehr Infos
-959	🔓 Eine Berechtigung, nur einmal
-960	🔓 Nur einmal: Erlaube „Zugriff auf alle Dateien“, damit Clean Smart den Ordner Download sieht. Es liest nur die Dateien von %1.
-961	🔔 Mail von %1
-962	🔔 Du wirst benachrichtigt, wenn er dir schreibt
-963	🕰️ Alte Mails
-964	🕰️ Alte Mails (wichtige bleiben)
-965	🗑️ Papierkorb geleert: %1 endgültig zurückgewonnen
-966	🗑️ Deinstallieren
-967	🗑️ Datei vom Handy gelöscht: Platz für die nächste
-968	🗑️ Meine „immer wegwerfen“-Absender
-969	🗑️ %1 in den Papierkorb
-970	🗑️ %1 zum Löschen öffnen
-971	🗑️ Seine Mails kommen jede Nacht in den Papierkorb
-972	🗑️ Diese ZIP vom Handy löschen (empfohlen)
-973	🗑️ Immer wegwerfen: %1   🛡️ Immer behalten: %2   🔔 Benachrichtigen: %3
-974	🗑️ Papierkorb leeren (%1)
-975	🗜️ Komprimieren (%1)
-976	😴 Seit 3 Monaten nicht geöffnet
-977	🚫 Abmelden
-979	🛟 Nichts ist verloren
-980	🛡️ %1 (als Favorit markiert)
-981	🛡️ %1 im Ordner „Geschützt“ deines Postfachs abgelegt
-982	🛡️ Wichtiger Absender (Bank, Behörde, Gesundheit…): Seine Mails werden nie weggeworfen.
-983	🛡️ Die Löschtaste erscheint, wenn die Kopie vollständig ist und die Felder 1 und 2 angekreuzt sind.
-984	🛡️ Mails von deiner Bank, von Behörden oder zur Gesundheit kommen nie in den Papierkorb.
-985	🛡️ %1 wird nie freigeräumt, bevor die Kopie geprüft ist: Kreuze zuerst das erste Feld an.
-986	🛡️ Schützen (%1)
-987	🛡️ Meine wichtigen Mails ablegen
-988	🛡️ Seine Mails werden nie weggeworfen
-989	🤖 Automatische Kopie deiner Fotos
-990	🤖 Automatikmodus starten
-991	🤖 Ganz automatisch (am einfachsten)
-992	🧊 Cache leeren
-993	🧬 %1 Duplikate und 🎞️ %2 Serienfotos aussortiert\n
-994	🧬 Duplikate   🎞️ misslungene Serienbilder\n📱 Screenshots   🎬 große Videos\n💬 WhatsApp-Medien   👥 doppelte Kontakte\n✉️ Newsletter und große Mails
-995	🧭 Reinigung
-996	🧭 Postfach-Reinigung
-997	🧭 Geführte Reinigung
-998	🧹 Unnötige Dateien
-999	🧹 Die Mails von %1 wegwerfen
-1000	🧹 Die sichere Reinigung
-1001	🧹 Mails heute Nacht sortiert
-1002	🧹 %1 in den Papierkorb
-1003	🧹 Sichere Reinigung
-1004	🧹 Sichere Reinigung: Newsletter, Benachrichtigungen, Duplikate
-1005	🧹 Das alles reinigen
-1006	🧹 Reinigen · %1
-1007	🧹 Reinigen · %1 · %2
-1008	🧹 Telefon
+52	%1 kommen in den Papierkorb der Galerie (30 Tage wiederherstellbar).
+54	%1 · %2: Duplikate, überzählige Serienbilder, schwarze oder weiße Fotos, Screenshots älter als ein Monat. Die besten bleiben.
+55	%1 · %2 insgesamt. Tippe auf eine App, um sie zu deinstallieren oder ihren Cache zu leeren.
+56	%1 zum Wegwerfen
+57	%1 risikolos freizugeben
+58	%1 risikolos zu reinigen
+59	%1 risikolos zu reinigen · %2 warten auf deine Entscheidung
+60	%1 zum Anschauen: etwas unscharf, per WhatsApp erhalten, neue Screenshots.
+61	%1 einzeln ansehen. Nach links wischen zum Wegwerfen, nach rechts zum Behalten (wird Favorit ⭐).
+62	%1 zu sortieren: Du behältst oder wirfst alle ihre Mails weg.
+63	%1, %2, %3 kopiert · %4 und %5 aussortiert.
+64	%1Mails älter als %2 Jahre kommen in den Papierkorb (außer wichtige).
+65	(kein Betreff)
+66	. %1 Duplikate oder Serienbilder zu sortieren: hier tippen.
+67	1 Taste
+68	1 Monat
+69	1. Ich habe die Sicherung ausgeschaltet: Google-Fotos-App › dein Foto oben rechts › Fotos-Einstellungen › Sicherung › aus.
+70	1. Auf dem iPhone habe ich „iCloud-Fotos“ ausgeschaltet (Einstellungen › dein Name › iCloud › Fotos).
+71	12 Monate
+72	2. Ich habe den Datenträger am PC geöffnet und sehe meine Fotos, Jahr für Jahr.
+73	3 Monate
+74	3. Empfohlen: Ich habe eine 2. Kopie gemacht (anderer Datenträger oder PC).
+75	4 Schritte
+76	6 Monate
+77	ANZEIGE
+78	AUTOMATISCH
+79	SONSTIGES
+80	E-Mail-Adresse
+81	Adresse, Server und Passwort sind Pflicht.
+82	Benachrichtigung entfernt
+83	Warnungen und Monatsbericht
+84	Postfach wird analysiert
+85	Analyse der 3.000 neuesten Mails im Posteingang.
+86	Mails werden analysiert (%1 / %2)
+87	Handy wird analysiert
+88	Analysiere dein Postfach „%1“: Newsletter, große Mails, alte Mails. Wichtige bleiben immer erhalten.
+89	Mein Postfach analysieren
+90	Mein Handy analysieren
+91	Android fragt dich bei den Fotos nach einer Bestätigung: Antworte „Erlauben“.
+92	Abbrechen
+93	Heutige Reinigung rückgängig machen
+94	Heutige Reinigung rückgängig machen?
+95	Abbrechen, nichts wegwerfen
+96	Anrufen
+98	Apple prüft die Anfrage und schickt dann eine Mail, meist innerhalb von 3 bis 7 Tagen. Die Dateien werden dann auf privacy.apple.com heruntergeladen (melde dich vom Handy aus an).
+99	Apple · Daten und Datenschutz
+100	„Immer wegwerfen“ jetzt anwenden
+101	Stopp nach der aktuellen Datei…
+102	Stoppen
+103	Automatikmodus stoppen?
+104	Gestoppt. Bereits kopierte Dateien sind sicher; die anderen beim nächsten Mal, ohne Duplikate.
+105	Tipp: Unter Einstellungen › Apps eine App antippen (Chrome, Facebook…) › Speicher › „Cache leeren“.
+106	Keine doppelten Kontakte
+107	Kein Ordner gewählt
+108	Kein Sicherungsordner
+109	Keine unnötigen Dateien.
+110	Kein Postfach verbunden.
+111	Kein USB-Stick und kein Datenträger erkannt. Schließe ihn an (USB-C-Adapter) und öffne diesen Schritt erneut.
+112	Kein Video konnte weiter verkleinert werden.
+113	Erlauben
+114	Andere
+115	Andere Installationsdateien (.apk)
+116	Zuerst: analysieren
+117	Mit „Zugriff auf Nutzungsdaten“ sieht Clean Smart den echten Platzbedarf jeder App und seit wann du sie nicht geöffnet hast. Nichts wird irgendwohin gesendet.
+118	POSTFACH
+119	Bank
+120	Bank, Behörden, Gesundheit, Rechnungen und alle Mails mit PDF: gesichert, PDFs gesammelt, Archiv index.html am PC.
+121	Bank, Behörden, Gesundheit, Rechnungen und alle Mails mit PDF: gesichert, PDFs gesammelt, Archiv index.html am PC. In deinem Postfach liegen sie unter „Geschützt“.
+122	Bank, Steuern, Gesundheit, Rechnungen und alle Mails mit PDF.
+123	Bank, Steuern, Gesundheit, Haushalt, Familie (deine Kontakte): getrennt abgelegt, nie weggeworfen
+124	Akku schwach (%1 %)
+125	Bilanz
+126	Hallo
+127	Modegeschäft
+128	Postfach in Ordnung!
+129	Postfach noch nicht verbunden
+130	Postfach zu %1 % voll (%2 / %3)
+131	Geschütztes Postfach
+132	Postfach zu %1 % voll (%2 / %3).
+133	Schließe das Ladegerät an: Eine Datei kann 10 bis 30 Minuten dauern.\n\nWenn das Handy ausgeht, geht nichts verloren: Starte einfach dieselbe Datei erneut.
+134	Schließe während der Verarbeitung das Ladegerät an: Eine große Datei kann 10 bis 30 Minuten dauern. Der Bildschirm bleibt an.
+135	Schließe deinen USB-Stick oder Datenträger an das Handy an und wähle (oder erstelle) einen Ordner darauf.
+136	USB-Stick oder Datenträger anschließen
+137	Erledigt: Die nächste Datei wird komplett neu kopiert.
+138	Notiert
+140	EMPFOHLEN
+141	KONTAKT
+142	KONTAKTE
+143	Screenshots
+144	SD-Karte, USB-Stick, Drive… wähle, wo du willst
+145	SD-Karte, USB-Stick, Google Drive…
+146	Diese Datei ist schon kopiert und geprüft. Wiederholen erzeugt keine Duplikate, ist aber unnötig.\n\nDu wolltest wohl die nächste (%1).
+147	Diesen Monat
+148	Was ich allein reinige
+149	Dieses Jahr
+150	Ändern
+151	Konto wechseln
+152	Ordner wechseln
+153	Jeden Sonntag verschwinden sichere unnötige Dateien und Spam von selbst. Eine Benachrichtigung sagt dir, wie viel Platz frei wurde und ob Fotos zu sortieren sind.
+154	Jeden Sonntag verschwinden sichere unnütze Dateien, Spam, Werbung und Newsletter von selbst (30 Tage wiederherstellbar). Eine Benachrichtigung sagt dir, wie viel Platz frei wurde und ob Fotos zu sortieren sind.
+155	Jede gewählte Mail wird in deinem Sicherungsordner gespeichert:
+156	Jedes Video wird in 720p neu erstellt, oft 3- bis 5-mal kleiner, und unter Filme / Clean Smart gespeichert.
+157	Wählen
+158	Ordner auf dem Datenträger wählen
+159	Ordner wählen
+160	Wähle zuerst den Ordner auf deinem USB-Stick oder Datenträger (Schritt 2).
+161	Wähle zuerst den Ordner auf deinem USB-Stick oder Datenträger (Schritt „Der Datenträger“).
+162	Wähle zuerst einen Ordner: SD-Karte, USB-Stick oder Google Drive.
+163	Wähle zuerst einen Sicherungsordner (Optionen).
+164	Wähle zuerst einen Sicherungsordner (SD-Karte, USB-Stick, Drive).
+165	Wähle zuerst einen Sicherungsordner und mach eine Sicherung.
+166	Wähle zuerst einen Sicherungsordner.
+167	Wähle deine Mails: Sie werden mit ihren Anhängen gespeichert, die PDFs in einem eigenen Ordner
+168	Wähle eine SD-Karte, einen USB-Stick oder Google Drive
+169	Die schönsten Fotos werden ausgewählt…
+172	Clean Smart: automatische Kopie
+173	Clean Smart wartet auf die Dateien in Download…
+174	Clean Smart liest die letzten 3.000 Mails (nichts wird gelöscht).
+175	Clean Smart schaut sich dein Telefon, deine Fotos und dein Postfach an. In diesem Schritt wird nichts gelöscht.
+176	Clean Smart schaut sich alle deine Fotos an (nichts wird gelöscht).
+177	Clean Smart findet mit einem Tipp:
+178	USB-Stick (Demo)
+179	USB-Stick oder Festplatte, mit einem USB-C-Adapter
+180	Pakete und Lieferungen
+181	Wie viel Platz wird gebraucht?
+182	Wie das Handy
+183	Loslegen
+184	Komprimieren
+185	%1 komprimieren?
+186	Videos werden komprimiert
+187	Verstanden
+188	Verbinde dein Postfach (Gmail, Outlook, Yahoo, Orange, Free…): Newsletter, große und alte Mails zum Sortieren, wichtige bleiben immer erhalten.
+189	Verbinden
+190	Mein Postfach verbinden
+191	Verbindung zum Server
+192	Verbindung nicht möglich:
+193	Verbindung zum Mailanbieter
+194	Empfohlen: Ich habe eine 2. Kopie gemacht (anderer Datenträger oder PC).
+195	Doppelte Kontakte
+196	Trotzdem fortfahren
+197	Automatische Kopie
+198	Die Dateien einzeln kopieren
+199	Identische Kopien — das Original bleibt
+200	Papierkorb
+201	Papierkorb: %1
+202	Clean-Smart-Papierkorb
+203	Papierkorb des Postfachs
+204	Okay, aber ausbaufähig
+205	Export erstellen
+206	In Google Fotos: lange auf ein Foto drücken, ganze Tage markieren, dann „Löschen“. Der Google-Papierkorb hebt alles 60 Tage auf.
+207	Wähle in Google Takeout 2-GB-Dateien: Wir verarbeiten sie einzeln, das Handy braucht nie viel Platz.
+208	Wähle in der Apple-Anfrage Dateien mit 1 oder 2 GB: Wir verarbeiten sie einzeln, das Handy braucht nie viel Platz.
+209	Zähle in der Google-Mail die Schaltflächen „Herunterladen“: Das ist die Anzahl der Dateien.
+210	Kopie bei %1 anfordern
+211	Kopie deiner Daten anfordern
+212	Angefordert · warte auf die Mail von %1
+213	Seit Android 11 darf keine Reinigungs-App den Cache anderer Apps oder Systemdateien leeren. Android macht das selbst: Diese Schaltfläche öffnet den Bildschirm „Speicherplatz freigeben“.
+214	Seit der Installation
+215	Letzte Reinigung vor %1
+216	Letzte Prüfung
+217	Heruntergeladene, aber nicht installierte Apps. Zu prüfen.
+218	Datenträger
+219	Datenträger nicht erkannt: Verwende einen USB-C-(OTG-)Adapter. Ein exFAT-formatierter Stick funktioniert überall (FAT32 lehnt Dateien über 4 GB ab).
+220	Datenträger voll: Schließe einen größeren an und wähle ihn im Schritt „Der Datenträger“. Wir machen ohne Duplikate weiter.
+221	Dokumente in Downloads, seit 6 Monaten unverändert. Zu prüfen.
+222	Ordner
+223	Papierkorb-Ordner in diesem Konto nicht gefunden.
+224	Papierkorb-Ordner nicht gefunden.
+225	Spam-Ordner in diesem Konto nicht gefunden.
+226	Sicherungsordner
+227	Sicherungsordner nicht gefunden.
+228	Cache-Ordner
+229	Ordner von Apps, die nicht mehr auf dem Handy sind. Zu prüfen.
+230	Leere Ordner
+231	Leere Ordner…
+232	Duplikate
+233	Überzählige Duplikate und Serienbilder (das beste Foto bleibt), schwarze oder weiße Fotos, alte Screenshots. Tippe auf ein Foto, um es zu behalten. Alles kommt in den Papierkorb der Galerie (30 Tage).
+234	Duplikate, überzählige Serienbilder, schwarze oder weiße Fotos, alte Screenshots.
+235	Duplikate, Serien, unscharf
+236	Duplikate, Serien, misslungene Fotos, Screenshots
+238	Entferne das Häkchen bei Mails, die du behalten willst. Mails von deiner Bank, vom Finanzamt, zur Gesundheit und von „immer behalten“-Absendern sind nie in dieser Liste. Alles kommt in den Papierkorb deines Postfachs (wiederherstellbar).
+239	Demo…
+240	In den Papierkorb verschieben…
+241	Standardmäßig aus. Wenn du es einschaltest, werden Fotos (und Kontakte als .vcf) vor jeder Reinigung sicherheitshalber in den Ordner kopiert.
+242	Sie sind schon alle Favoriten 👍
+243	Im Demomodus wird keine Datei verarbeitet. Beende den Demomodus (Optionen), um es wirklich zu tun.
+244	Topfit
+245	%1 senden
+246	Das Erinnerungs-PDF senden
+247	Downloadlink per E-Mail senden · Einmal exportieren
+248	Unerwarteter Fehler
+249	Freigegebener Platz
+250	Seit Beginn freigegebener Platz: %1. Eine kleine Analyse?
+251	Platz zum Zurückgewinnen
+252	Und %1 im Spam-Ordner.
+253	Und deine Mails
+254	Rechnungen und Unterlagen
+255	Sichere Reinigung durchführen?
+256	Erledigt ✔
+257	Familie
+258	Schließen
+259	Datei %1
+260	Datei %1 schon erledigt
+261	Datei nicht lesbar
+262	Installationsdateien bereits installierter Apps
+263	Arbeitsdateien von Apps im Handyspeicher. Sie entstehen bei Bedarf neu.
+264	Unnötige Dateien
+265	Beiseitegelegte Dateien, wird nach 7 Tagen automatisch geleert
+266	Temporäre Dateien
+267	Temporäre Dateien, Vorschaubilder, leere Ordner, App-Reste
+268	Temporäre Dateien, Vorschaubilder, leere Ordner, App-Reste. Fotos und Musik werden nie angerührt.
+269	Unscharf
+270	Unscharf, zu dunkel oder zu hell — vor dem Ankreuzen prüfen
+273	BEHALTEN
+274	Auf dem Handy die Fotos der letzten … behalten
+275	Behalten ✔
+276	Behalten
+277	Behalten: %1
+279	Gmail verlangt ein APP-PASSWORT (16 Buchstaben):\n1. Aktiviere die Bestätigung in zwei Schritten in deinem Google-Konto.\n2. Öffne myaccount.google.com/apppasswords\n3. Erstelle ein Passwort namens „Clean Smart“ und füge es hier ein.
+282	Google Fotos
+284	Google schickt eine Mail, wenn alles bereit ist: in ein paar Stunden oder Tagen. Du kannst die App solange schließen.
+285	Groß
+286	Große Mails (über 5 MB)
+287	Große Videos
+288	Gruppe %1 · %2 Fotos
+289	Hier ist es persönlich: Du wählst. Eins nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten.
+290	Hier gibt es kein Risiko: Du musst nichts sortieren. Alles kommt in einen Papierkorb, 30 Tage wiederherstellbar.
+291	Anmeldung abgelehnt. Gmail, Yahoo und iCloud brauchen ein APP-PASSWORT, nicht dein normales Passwort.
+292	Es braucht eine gründliche Reinigung
+293	Du musst einmal den Dateizugriff erlauben, um sie zu reinigen.
+294	Nur noch %1 frei. Öffne Clean Smart, um mit einem Tipp Platz zu schaffen.
+295	Sie enthalten nichts.
+296	Sie belegen noch 30 Tage lang Platz
+297	Sie liegen im Ordner „Geschützt“ deines Postfachs. Jede Nacht erneut.
+298	Rückgängig nicht möglich: Die Dateien wurden vielleicht schon endgültig gelöscht.
+299	Ordner %1 kann nicht erstellt werden
+300	Diese Fotos können nicht geschützt werden
+301	Papierkorb kann nicht geleert werden
+302	Steuern
+303	Steuern - Behörden
+304	Gib den IMAP-Server deines Mailanbieters an (Port 993, SSL).
+305	Ich habe die Kopie angefordert
+306	Ich habe den Datenträger am PC geöffnet und sehe meine Fotos, Jahr für Jahr.
+307	Ich habe alle Dateien verarbeitet
+308	Nie weggeworfen, abgelegt unter „Geschützt“
+309	Ich leere das Postfach
+310	Ich gebe Platz frei
+311	Ich bringe das Wichtige in Sicherheit
+312	Ich sichere
+313	Ich bringe die guten in Sicherheit
+314	Ich schaue
+315	Ich schaue mir alles an
+316	Ich sortiere nach Absender
+317	Ich prüfe das Zweifelhafte
+318	%1 wegwerfen?
+319	Diese Mails wegwerfen?
+320	Die Kopien wegwerfen?
+321	Die großen Mails wegwerfen?
+322	Die Newsletter wegwerfen?
+323	Die Originale wegwerfen?
+324	Die alten Mails wegwerfen?
+325	Protokolle, temporäre Sicherungen, abgebrochene Downloads. Werden nicht mehr gebraucht.
+326	Adresse und Passwort werden vom Handy gelöscht.
+327	Das Wichtige ist sicher, der Rest ist weg
+328	Das Original wird nicht angerührt: Danach schlage ich dir vor, es in den Papierkorb zu legen.\n\nDas kann ein paar Minuten dauern.
+329	IN DER NACHT
+330	PLATZ FREIGEBEN
+332	Das Postfach hat nicht geantwortet: Versuch es später noch einmal.
+333	Die Kopie auf dem Datenträger wurde gelöscht: Clean Smart kopiert alles von vorne.
+334	Der Papierkorb ist leer.
+335	Der Platz der Mails wird frei, wenn der Papierkorb deines Postfachs geleert wird (meist innerhalb von 30 Tagen).
+336	Die Sicherung konnte nicht durchgeführt werden. Öffne Clean Smart, um den Ordner zu prüfen.
+337	Sprache
+338	Die geführte Reinigung erledigt alles in der richtigen Reihenfolge. Die grüne Taste ist immer der nächste Schritt.
+339	Die Bilanz, und wie du dein %1-Konto freiräumst
+340	Der ursprüngliche Kontakt bleibt erhalten.
+341	Der Datenträger (oder das Handy) ist voll: Die Kopie wurde sauber gestoppt.\n\nSchließe einen größeren Datenträger an, wähle ihn in Schritt 2 und starte den Automatikmodus neu: Wir machen ohne Duplikate weiter.
+342	Auf dem Datenträger ist nicht genug Platz: noch %1 frei, für diese Datei werden etwa %2 gebraucht.\n\n• Gib Platz auf dem Datenträger frei, oder\n• schließe einen größeren an und wähle ihn im Schritt „Der Datenträger“ (wir machen dort weiter, wo wir sind).\n\nNichts wurde angerührt.
+343	Der Datenträger ist nicht erreichbar.\n\n• Prüfe, ob er richtig angeschlossen ist (USB-C-Adapter).\n• Wähle im Schritt „Der Datenträger“ den Ordner erneut.
+344	Der Sicherungsordner ist nicht erreichbar. Öffne Clean Smart > Optionen, um ihn zu wählen.
+345	Der Sicherungsordner ist nicht mehr erreichbar. Wähle ihn erneut.
+346	Der Ordner „%1“ ist auf dem Datenträger nicht zu finden. Prüfe, ob der Datenträger angeschlossen ist (Schritt 2).
+347	Die aktuelle Datei wird zuerst fertig. Bereits kopierte Dateien sind sicher; die anderen beim nächsten Mal, ohne Duplikate.
+348	Der Link in der Google-Mail läuft nach etwa einer Woche ab: Fordere dann einen neuen Export an (nichts geht verloren, wir machen ohne Duplikate weiter).
+349	Letzten Monat
+350	Die sichere Reinigung
+351	Trotzdem wiederholen
+352	Der Download hat nicht geklappt: Wir versuchen es mit dem Browser.
+353	Das Handy
+354	Das Handy ist fast voll (mindestens 300 MB frei werden zum Arbeiten gebraucht).\n\n• Leere den Papierkorb der Galerie.\n• Lösche bereits verarbeitete ZIP-Dateien (Downloads).\n• Mach die geführte Reinigung von Clean Smart.\n\nNichts wurde angerührt.
+355	Das Handy ging aus oder der Datenträger wurde getrennt? Starte einfach dieselbe ZIP erneut: Clean Smart macht weiter, ohne etwas zu verlieren oder zu verdoppeln.
+356	Galerie wird gelesen
+357	Aufnahmedaten werden gelesen…
+358	Videos werden gelesen
+359	Lesen nicht möglich: %1
+360	Die .apk bereits installierter Apps: werden nicht mehr gebraucht.
+361	Die letzten 200 Mails im Papierkorb deines Postfachs. Hake die an, die zurück in den Posteingang sollen.
+362	Die 30 Fotos und Videos, die am meisten Platz belegen
+363	Die anderen Felder: nicht nötig
+364	Favoriten kommen auch in „Meine besten“.
+365	Apples Dateien sind etwa 2 Wochen auf privacy.apple.com verfügbar: Ist das vorbei, stelle eine neue Anfrage (nichts geht verloren, wir machen ohne Duplikate weiter).
+366	Bereits gelöschte Dateien lassen sich in der Galerie wiederherstellen.
+367	Mails älter als %1 Jahre kommen in den Papierkorb deines Postfachs. Wichtige bleiben erhalten.
+368	Mails älter als 2 Jahre kommen in den Papierkorb deines Postfachs.
+369	Mails über 5 MB kommen in den Papierkorb deines Postfachs.
+370	Wichtige Mails (Bank, Steuern, Gesundheit…) werden nie angerührt.
+371	Newsletter, Werbung, Benachrichtigungen und doppelte Mails kommen in den Papierkorb deines Postfachs (der ganze Posteingang).\n\nWichtige Mails werden nie angerührt.
+372	Zuerst die Fotos (sortieren, das Beste behalten, sichern, freigeben), dann die unnötigen Dateien des Handys, dann die Mails.
+373	Bereits gesicherte Fotos älter als %1 Monate verlassen das Handy (Papierkorb, 30 Tage).
+374	Favoriten (oder mit 🛡️ geschützte Fotos) werden nie vorgeschlagen
+375	Die Fotos kommen zurück in die Galerie und die Mails in deinen Posteingang. Unnütze Dateien kommen nicht zurück (sie waren nutzlos).
+376	Leicht unscharfe Fotos, WhatsApp, neue Screenshots: Du entscheidest.
+377	Fotos, Videos und Musik werden nie angerührt.
+378	Ältere werden nur zum Löschen vorgeschlagen, wenn sie schon in deiner Sicherung sind.
+379	Die schönsten Fotos des Monats oder Jahres, für einen lieben Menschen
+380	Die größten und die, die du nicht mehr öffnest: mit einem Tipp deinstallieren
+381	Spam kommt in den Papierkorb deines Postfachs. Entferne das Häkchen, wenn eine Mail kein Spam ist.
+382	Freigeben
+383	%1 freigeben?
+384	%1 freizuräumen ist freiwillig. %2 erlaubt keiner App, deine Fotos zu löschen: Das machst du selbst, wenn du sicher bist.
+385	Postfach leeren
+386	Postfach wird geleert
+387	Postfach leeren?
+388	Platz freigeben
+389	Platz freigeben, Erinnerungs-PDF…
+390	Fotos auf dem Datenträger werden aufgelistet…
+391	JETZT
+392	Mail (optional, für deine Mails)
+393	Mails
+394	Gmail-Mails: %1
+395	Mails mit Anhängen
+396	Mails älter als 2 Jahre
+397	Doppelte Mails
+398	Doppelte Mails…
+399	Haushalt
+400	Benachrichtigen
+401	Danke, dass du Clean Smart ausprobiert hast! Installiere die Vollversion, um dein Handy weiter zu reinigen.
+402	Meine Apps
+403	Meine guten Fotos
+404	Meine wichtigen Mails
+405	Meine größten Dateien
+406	Meine Regeln
+407	Legt bereits gesicherte Fotos älter als %1 Monate in den Papierkorb
+408	In Sicherheit bringen
+409	Das Wichtige wird in Sicherheit gebracht
+410	Vorschaubilder
+411	Aktualisierung
+412	In den Papierkorb…
+413	Anleitung
+414	Anleitung nicht gefunden.
+415	Demomodus beendet
+416	Ändern ▼
+417	Zeigt die App mit falschen Fotos, Mails und Kontakten. Am Handy wird nichts angerührt: ideal, um Clean Smart vorzuführen.
+418	Passwort (leer = aktuelles behalten)
+419	App-Passwort
+420	WhatsApp-Medien
+421	Komplette Reinigung
+422	Heute gereinigt
+423	Vor %1 gereinigt
+424	Geführte Reinigung
+425	Geführte Postfach-Reinigung
+426	Sichere Postfach-Reinigung
+427	Reinigung fertig!
+428	NEU
+429	Postfach wird gereinigt
+430	Unnötige Dateien werden gereinigt
+431	Risikolose Reinigung
+432	Reinigen
+433	%1 reinigen?
+434	Handy reinigen
+435	Unnötige Dateien reinigen?
+436	Newsletter und Benachrichtigungen…
+437	Newsletter und Werbung
+438	Newsletter, Werbung, Benachrichtigungen und doppelte Mails.
+439	Anzahl der Dateien in der Mail
+440	Normal
+441	Neue Version %1 verfügbar
+443	Vergessen
+444	Dieses Konto vergessen?
+445	Ja, fertig
+446	Ja, jeden Sonntag
+448	Heute geöffnet
+449	Vor %1 geöffnet
+450	%1 wird geöffnet…
+451	Öffne Clean Smart, um zu sehen, was zu tun ist. Nichts geht verloren.
+452	Öffne deine Google-Seite und sieh nach, wie viel Platz Google Fotos belegt. Trag es hier ein (in GB).
+453	Öffne „Große Videos“, hake sie an, dann „Komprimieren“
+454	Öffnen
+455	Google Fotos öffnen
+456	Google Takeout öffnen
+457	iCloud-Fotos öffnen
+458	Seite für das App-Passwort öffnen
+459	privacy.apple.com öffnen
+460	„Speicherplatz freigeben“ von Android öffnen
+461	Erinnerungs-PDF
+462	FOTOS UND VIDEOS
+463	SCHUTZ
+464	Keine Fotos für diesen Zeitraum.
+465	Noch keine Reinigung: Hier tippen zum Starten
+466	Noch nicht angeschaut
+467	Seit über einem Jahr nicht geöffnet
+468	Überspringen
+469	Diesen Schritt überspringen ›
+471	Kleine Kopien der Fotos für die Anzeige. Sie entstehen von selbst neu.
+472	Fotos
+473	Fotos: %1 · Videos: %2 · aussortierte Duplikate: %3
+474	Fotos vom Wochenende
+475	Doppelte Fotos, Serienbilder, misslungene Fotos, große Videos, unnötige Mails… alles braucht Platz.
+476	Empfangene oder gesendete Fotos und Videos
+477	Unscharfe oder misslungene Fotos
+478	iCloud-Fotos
+479	Ähnliche Fotos
+480	Fotos, Handy und Mails, Schritt für Schritt
+481	Fotos, Telefon, Mails, Sicherung, Google Fotos…
+482	Belegter Platz: %1
+483	Mehr Werkzeuge
+484	Jeweils über 100 MB
+485	Später · Weiter ›
+486	Um Punkte zu gewinnen: %1.
+487	Für die Vollversion von Clean Smart oder bei Fragen schreib mir:
+488	Für die Vollversion schreib mir:
+489	Um unnötige Dateien zu finden, muss Clean Smart den Speicher des Handys sehen: Erlaube „Zugriff auf alle Dateien“. Nichts wird irgendwohin gesendet.
+490	Für ein anderes Konto oder einen anderen Datenträger. Bereits kopierte Dateien werden nicht angerührt.
+491	Meine Favoriten schützen
+492	Vorsichtig
+493	Vorsichtig: weniger Fotos vorgeschlagen. Streng: mehr.
+494	Vorbereitung
+495	Vorbereitung…
+496	Warne mich, wenn das Handy fast voll ist (unter 1 GB), und eine kleine Bilanz am 1. des Monats.
+497	Plane mindestens %1 auf dem Stick oder Datenträger ein (10 % Reserve).
+498	WER DIR AM MEISTEN SCHREIBT
+499	Wenn die Mail von %1 angekommen ist
+500	Beenden
+501	Google Fotos verlassen
+502	iCloud-Fotos verlassen
+503	SUCHE NACH MISSLUNGENEN FOTOS
+504	Serien: Wir behalten das beste…
+505	Serien — das schärfste bleibt
+506	Ablage: %1
+507	Suche nach Duplikaten
+508	Suche nach unnötigen Dateien…
+509	Suche nach Mails
+510	Suche nach Mails mit PDF
+511	Suche nach wichtigen Mails (%1 / %2)
+512	Suche nach unscharfen Fotos
+513	Suche nach misslungenen Fotos
+514	Suche nach ähnlichen Fotos
+515	Suche nach Anhängen (%1 / %2)
+516	Nach Updates suchen
+517	Neu beginnen
+518	Mit einem anderen Konto neu beginnen
+519	Ganz von vorne beginnen?
+520	Ansehen
+521	Größe von %1 ansehen
+522	Nach einer Änderung neu analysieren.
+523	Mails zurückholen
+524	Zähler zurücksetzen
+525	Dateien werden zurückgelegt
+526	Einklappen ▲
+527	Reste deinstallierter Apps
+528	Reste deinstallierter Apps…
+529	Mehrfach im Sekundenabstand erhalten: %1
+530	Nichts
+531	Nichts wurde gelöscht.
+532	Nichts geht verloren
+533	Nichts wird ohne deine Zustimmung gelöscht: Alles geht über den Papierkorb.
+534	Nichts freizugeben: Noch kein altes Foto ist in der Sicherung. Starte zuerst „Alle meine Fotos sichern“.
+535	Nichts zu reinigen
+536	Nichts zu reinigen · Weiter ›
+537	Nichts zu sortieren
+538	ERGEBNIS
+539	Regel entfernt
+540	Hol Mails aus dem Papierkorb deines Postfachs zurück
+541	Meine iCloud-Fotos holen (früheres iPhone)
+542	Meine Videos verkleinern
+543	Erweiterte Einstellungen
+544	Android-Speichereinstellungen
+545	Antwort des Servers: %1
+546	SICHERUNG
+548	Ohne Zugriff auf die Fotos kann Clean Smart nichts analysieren.
+549	Risikolos
+550	Gesundheit
+551	Sicherung %1 / %2
+552	Automatische Sicherung jede Nacht
+553	Sicherung vor dem Löschen
+554	Meine guten Fotos werden gesichert
+555	Mails werden gesichert
+556	Wichtige Mails werden gesichert
+557	Mail %1 / %2 wird gesichert
+558	Sichern
+559	Vor dem Löschen sichern
+560	Mails sichern
+561	Meine guten Fotos sichern
+562	Mit deiner Apple-ID anmelden
+563	IMAP-Server
+564	Server nicht gefunden: Prüfe das Internet und den Servernamen.
+565	Seine Mails kommen jede Nacht von selbst in den Papierkorb
+566	Nur Risikoloses (unnütze Dateien, Spam, Werbung). Du bekommst eine kleine Benachrichtigung mit dem gewonnenen Platz.
+567	Nur die guten Fotos: nie Duplikate, überzählige Serienbilder oder misslungene. Favoriten kommen auch nach „Mes meilleures“ (Meine besten).
+568	Nur die guten Fotos werden gesichert, auf einem Stick, einer Festplatte oder Google Drive. Sogar Google Fotos lässt sich zurückholen.
+569	Jedes Mal werden nur die neuen Fotos kopiert.
+570	Nur die ersten 20 Dateien werden gesendet.
+571	Wird die Anmeldung abgelehnt, erstelle ein App-Passwort in der Sicherheit deines Microsoft-Kontos (Bestätigung in zwei Schritten nötig).
+572	Sonst schickt das iPhone die Fotos wieder an iCloud, und Löschen in iCloud kann sie auch vom iPhone löschen.
+573	Sonst schickt das Handy die Fotos wieder an Google, und Löschen bei Google kann sie auch von diesem Handy löschen.
+574	Winterschlussverkauf
+575	Danach oft nutzlos
+577	Handyspeicher
+578	Streng
+579	Weiter
+580	Weiter ›
+581	Lösche diese Datei selbst in Downloads, um Platz zu schaffen.
+582	Löschen
+583	%1 löschen?
+584	Diese Datei vom Handy löschen?
+585	Jede Datei nach Kopie und Prüfung vom Handy löschen (empfohlen: hält Platz frei)
+586	Duplikate löschen
+587	Bei Gmail bleiben sie im Posteingang und bekommen das Label „Geschützt“. Jede Nacht erneut.
+588	Bei Google Takeout, in 1 Minute
+589	Auf account.apple.com → App-spezifische Passwörter → eins erstellen.
+590	Auf dem iPhone: Einstellungen › dein Name › iCloud: Der von „Fotos“ belegte Platz wird angezeigt. Oder sieh auf icloud.com nach. Trag ihn hier ein (in GB).
+591	Auf dem iPhone oder auf icloud.com/photos: Fotos auswählen, dann „Löschen“. Das Album „Zuletzt gelöscht“ hebt sie 30 Tage auf.
+592	Auf der Seite, die sich öffnet: Speicher › „Cache leeren“. Android verlangt das, Clean Smart kann es nicht für dich tun.
+593	Auf dem Handy reichen 2 bis 3 GB frei: immer nur eine Datei. Jetzt frei: %1.
+594	Auf privacy.apple.com, in 2 Minuten
+595	Auf privacy.apple.com heißen die Dateien „iCloud Photos Part 1 of 12“: Die letzte Zahl (hier 12) ist die Anzahl der Dateien. Clean Smart liest sie auch selbst.
+596	Kontosicherheit → App-Passwort erstellen, dann hier einfügen.
+597	Sicherheit, misslungene Fotos, Demo…
+598	Strenge
+599	FERTIG
+600	Dein Mailanbieter
+601	Deine 30-tägige Testphase ist zu Ende.
+602	Größe von %1 (GB)
+603	Textgröße
+604	Maximale Dateigröße: 1 GB oder 2 GB
+605	Vergangene Zeit
+606	Verbleibende Zeit
+607	Fertig
+608	Anfrage abschließen
+609	Fertig
+610	Deine iPhone-Fotos auf einem Stick oder Datenträger, nach Jahr, ohne Duplikate
+611	Deine Fotos der letzten 2 Monate sind noch nicht auf dem Datenträger. Fordere bei Google Takeout eine neue Kopie an, dann fügt der Automatikmodus nur die neuen Fotos hinzu, ohne Duplikate.
+612	Deine Fotos der letzten 2 Monate sind noch nicht auf dem Datenträger. Fordere bei Apple eine neue Kopie an: Clean Smart fügt nur die neuen Fotos hinzu, ohne Duplikate.
+613	Deine Fotos in Sicherheit
+614	Deine Einstellungen und dein Postfach bleiben erhalten.
+615	Dein Handy ist voll?
+616	Dein Handy ist sauber und deine Fotos sind sicher
+617	Dein Handy und dein Postfach sind sauber, deine Fotos sind sicher
+618	Hier tippen: Sie wird von selbst geladen und installiert (Android fragt nur nach „Aktualisieren“)
+619	Hier tippen zum Herunterladen, dann die Datei öffnen, um sie zu installieren
+620	Hier tippen für die Vollversion oder eine Frage
+621	Tippen, um erneut zu prüfen
+622	Tippe einfach auf die Links „Herunterladen“ in der Google-Mail. Clean Smart kopiert jede Datei auf den Datenträger, sobald sie in Download ankommt, auch während die anderen noch laden.
+623	Tippe auf einen Absender: immer wegwerfen, immer behalten, benachrichtigen, abmelden.
+624	Tippe auf einen Absender in „Wer dir am meisten schreibt“, um zu wählen
+625	Tippe auf eine Datei, um sie zu öffnen. Entferne den Haken bei denen, die du behältst.
+626	Tippe auf eine Mail, um sie zu behalten.
+627	Tippe auf ein Bild zum Ankreuzen · lange drücken für die große Ansicht
+628	Tippen zum Analysieren
+629	Tippen zum Ansehen
+630	Immer behalten
+631	Immer wegwerfen
+632	Sind alle Dateien verarbeitet?
+633	Alle Mails von %1 (mindestens %2 Mails) kommen in den Papierkorb deines Postfachs.
+634	Alle Mails von %1 Newsletter-Absender(n) kommen in den Papierkorb deines Postfachs (der ganze Posteingang, nicht nur die analysierten Mails).\n\nDu kannst sie aus dem Papierkorb zurückholen.
+635	Alles, was weg ist, liegt 30 Tage im Papierkorb. Du kannst alles mit einem Tipp zurückholen.
+636	Alle ankreuzen
+637	Alle abwählen
+638	Auswahl aufheben
+639	Alles ist sauber
+640	Alles in den Papierkorb
+641	Alles reinigen
+642	Alles geht über den Papierkorb: 30 Tage zum Zurückholen. Und „Ich habe mich vertan“ macht es mit einem Tipp rückgängig.
+643	Alles neu beginnen
+644	Alles neu beginnen?
+645	Alles zurückholen
+646	Der ganze Inhalt ist auf dem Datenträger kopiert und geprüft. Löschen schafft Platz für die nächste.\n\nDeine Fotos bleiben auch in Google Fotos.
+647	Alles gut, mach weiter so!
+648	Alles war schon gesichert 👍
+649	Alle deine Fotos auf einem Stick oder Datenträger, nach Jahr, ohne Duplikate
+650	Sortieren vor der Sicherung
+651	Absender sortieren
+652	Schnell sortieren
+653	Sortieren fertig!
+654	Sortieren
+655	Zuerst sortieren, das Beste behalten, nur gute Fotos sichern, Platz freigeben, dann die Mails aufräumen.
+656	Zuerst sortieren, das Beste behalten, nur gute Fotos sichern, dann Platz freigeben.
+657	Zuerst sortieren, das Wichtige in Sicherheit bringen, dann das Postfach leeren. Mails von Bank, Behörden oder zur Gesundheit werden nie weggeworfen.
+658	Durch Wischen sortieren
+659	Absender sortieren
+660	Sortieren, behalten, sichern, freigeben
+661	Sortieren, das Wichtige sichern, das Postfach leeren
+662	Sortieren, schützen
+663	Zu hell
+664	Zu klein
+665	Zu dunkel
+666	Sehr groß
+667	Du hast deine Kopie auf dem Datenträger gelöscht und nichts wird mehr kopiert? Tippe unten auf „Alles neu beginnen (ich habe meine Kopie gelöscht)“ und starte deine ZIP-Dateien erneut.
+668	Hattest du ein iPhone? Deine iCloud-Fotos auf einem Stick oder Datenträger
+669	Du kannst die App verlassen, um auf die Links zu tippen: Die Kopie läuft weiter (Benachrichtigung „Automatische Kopie“).
+670	Typ: .zip   ·   Größe: 2 GB
+671	Lade immer nur EINE ZIP herunter, im WLAN. Verarbeite sie, lösche sie, dann lade die nächste.
+672	Lade die Dateien einfach auf privacy.apple.com herunter. Clean Smart kopiert jede Datei auf den Datenträger, sobald sie in Download ankommt.
+673	Download: %1 von %2
+674	Handy
+675	Handy voll: Leere den Papierkorb der Galerie, lösche bereits verarbeitete ZIPs, mach die geführte Reinigung. Mindestens 300 MB frei nötig.
+676	Telefon, Fotos und Mails: Ich führe dich, ein Bildschirm nach dem anderen
+677	Eine Taste, und es ist sortiert
+678	Eine Karte pro Absender: nach links wischen, um ALLE seine Mails wegzuwerfen, nach rechts, um ihn zu behalten.
+679	Eine Kopie dessen, was zählt, auf SD-Karte, USB-Stick oder Google Drive. Nur die guten Fotos: nie Duplikate oder misslungene.
+680	Eine Benachrichtigung, wenn er dir schreibt
+681	Ein Foto nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten
+682	Eine Frage, ein Problem, die Vollversion? Schreib mir:
+683	Verwende deine Free-Adresse und dein Passwort.
+684	Verwende deine La-Poste-Adresse und dein Passwort.
+685	Verwende deine Orange-Adresse und dein Passwort.
+686	Verwende deine SFR-Adresse und dein Passwort.
+687	Gegen 2 Uhr werden neue Fotos in deinen Sicherungsordner kopiert. Eine Benachrichtigung sagt dir, wenn es nicht geklappt hat.
+688	Vollversion
+689	Installierte Version: %1
+690	Leeren
+691	Papierkorb leeren?
+692	Clean-Smart-Papierkorb leeren
+693	Clean-Smart-Papierkorb leeren?
+694	Papierkorb jetzt leeren
+695	Jetzt leeren
+696	Alte Mails in den Papierkorb…
+697	Alte Downloads (über 6 Monate)
+698	Ansehen
+699	Liste ansehen und wegwerfen
+700	Liste ansehen und freigeben
+701	Die Spam-Mails ansehen und in den Papierkorb legen
+702	Die Tipps ansehen
+703	Dateien ansehen ›
+704	Meinen Google-Speicher ansehen
+705	Meinen iCloud-Speicher ansehen
+706	Deine Rechnung
+707	Reisen und Buchungen
+708	Sicherung wird geprüft
+709	Datenträger wird geprüft
+710	Prüfe in der Google-Mail, dass jede Datei (001, 002, 003…) verarbeitet wurde.
+711	Prüfen, dann %1 freiräumen (wenn du willst)
+713	Augen geschlossen
+714	App
+715	Apps
+716	wird berechnet…
+717	Komprimieren nicht möglich
+718	doppelter Kontakt
+719	doppelte Kontakte
+720	Kopie
+721	Kopien
+722	deiner Fotomediathek sind sicher
+723	letzte Dateien
+724	Duplikat
+725	Duplikate
+726	Fehler
+727	Fehler
+728	Absender
+729	Absender
+730	räume dein Postfach auf
+731	Datei
+732	Datei kopiert
+733	Datei kopiert und geprüft
+734	Datei wurde nicht
+735	Dateien
+736	Dateien kopiert
+737	Dateien kopiert und geprüft
+738	Dateien wurden nicht
+739	iCloud-Fotos
+740	Tag
+741	Tag übrig
+742	Tage
+743	Tage übrig
+744	am einfachsten
+745	frei · %1 % belegt
+746	gib mit der Kompletten Reinigung Platz frei
+747	freigegeben
+748	Mail
+749	Mail zurückgeholt
+750	Mails
+751	Mails zurückgeholt
+752	Mails im Papierkorb
+753	reinige die unnötigen Dateien des Handys
+754	neue Datei
+755	neue Dateien
+756	Schritt für Schritt
+757	Foto
+758	behaltenes Foto
+759	Foto oder Video
+760	aufgenommenes Foto oder Video
+761	geschütztes Foto
+762	Fotos
+763	behaltene Fotos
+764	Fotos oder Videos
+765	aufgenommene Fotos oder Videos
+766	geschützte Fotos
+767	dann „Nächster Schritt“:
+768	Serie
+769	Serien
+770	sichere deine Fotos auf einem Stick oder einer SD-Karte
+771	sind schon in deiner Sicherung (gleicher Name, gleiche Größe).\n\nSie kommen in den Papierkorb der Galerie (30 Tage wiederherstellbar). Die neuesten bleiben auf dem Handy.
+774	von %1 Kontakten
+775	sortiere deine Fotos (Duplikate, Serien, unscharf)
+776	Download
+777	Downloads
+778	belegt
+779	Video
+780	komprimiertes Video
+781	Videos
+782	komprimierte Videos
+783	alte Mail
+784	alte Mails
+785	„Beschädigte Datei“: Der Download wurde unterbrochen. Lade diese ZIP erneut aus der Google-Mail und starte sie neu: Bereits Kopiertes wird nicht erneut kopiert.
+786	„Platz freigeben“: auf dem Handy die Fotos der letzten … behalten
+787	BEHALTEN
+788	WEGWERFEN
+789	SCHNELL WIEDERFINDEN
+790	Sichern
+791	Zu reinigen
+792	Du entscheidest
+793	Du entscheidest
+794	Verwende das, wenn du deine Kopie auf dem Datenträger gelöscht hast: Clean Smart vergisst, was schon kopiert wurde, und die nächste ZIP-Datei wird komplett neu kopiert.\n\nDer gewählte Datenträger und deine Einstellungen bleiben. Nichts wird auf dem Datenträger oder bei %1 gelöscht.
+795	Schreiben nicht möglich
+796	Strom
+797	Schritt %1 von %2
+798	zum Wegwerfen
+799	Element
+800	Elemente
+801	… und %1 weitere Mails dieser Art (angekreuzt).
+802	‹ Zurück
+803	ℹ️ %1 ohne Fehler gelesen. Die Fingerabdrücke der Kopie sind nicht mehr auf diesem Handy: Vergleich nicht möglich.
+804	↩️ %1 im Posteingang
+805	↩️ %1 zurück in der Galerie
+806	↩️ %1 zurückgelegt
+807	↩️ Rückgängig
+808	↩️ Heutige Reinigung rückgängig machen
+809	↩️ Ich habe mich vertan: die %1 zurücklegen
+810	↩️ Mails zurückgeholt (Demo)
+811	↩️ Reinigung rückgängig gemacht (Demo)
+812	↩️ %1 in meinen Posteingang zurück
+813	↩️ Mails zurückholen
+814	↩️ Alles zurücklegen
+815	⏳ Warten auf die nächste Datei in Download. Tippe auf die Links „Herunterladen“ in der Mail.
+816	⏳ Warten auf die nächste Datei in Download…
+817	⏳ wird kopiert…
+818	⏳ später
+819	⏹ Stoppen
+820	☑️ Alle ankreuzen
+821	⚙️ App-Cache und Systemdateien
+822	⚙️ Optionen
+823	⚠️ %1: neu starten.\n
+824	⚠️ %1 mit Fehler: Starte die als „neu starten“ markierten ZIPs neu, bevor du weitermachst.
+825	⚠️ %1 auf dem Datenträger ist nicht mehr identisch oder nicht lesbar:\n
+826	⚠️ Keine Sicherung heute Nacht
+827	⚠️ Datei %1 neu starten
+828	⚠️ Es werden etwa %1 gebraucht, %2 sind frei. Du kannst anfangen: Wenn er voll ist, schließt du einen anderen Datenträger an, und wir machen ohne Duplikate weiter.
+829	⚠️ Die Kopie wurde gestoppt: %1\n\nNichts geht verloren: Starte den Automatikmodus neu, wir machen ohne Duplikate weiter.
+830	⚠️ Wir fangen nicht an
+831	⚠️ Nächtliche Sicherung
+832	⚠️ beschädigt: lade sie erneut aus der Mail, sie wird von selbst kopiert
+833	⚠️ Datenträger voll
+834	⚠️ nicht begonnen
+835	⚠️ neu starten
+836	⚠️ neu starten (%1)
+837	⛔ Die Kopie ist nicht vollständig (Datei beschädigt, neu zu starten oder noch nicht kopiert). Schließe zuerst die Kopie ab: Lösche nichts bei %1.
+838	✅ %1: fertig und geprüft.\n
+839	✅ %1 Duplikat(e) gelöscht
+840	✅ %1 Mail(s) gesichert · %2 PDF · Archiv CleanSmart/Mails/index.html aktuell
+841	✅ %1 wichtige Mails sicher · %2 PDFs gesammelt · Archiv index.html aktuell
+842	✅ %1 neue(s) Foto(s) gesichert
+843	✅ %1 · seit %2
+844	✅ %1 in Sicherheit
+845	✅ 312 wichtige Mails sicher (Demo)
+846	✅ 7.958 gute Fotos gesichert (Demo)
+847	✅ Genug Platz auf „%1“.
+848	✅ Postfach verbunden
+849	✅ Datenträger geprüft: %1 neu gelesen, keins beschädigt.
+850	✅ Duplikate gelöscht (Demo)
+851	✅ Datei %1 fertig
+852	✅ Die Kopie auf dem Datenträger ist vollständig und geprüft.
+853	✅ Mails gesichert (Demo)
+854	✅ Kopie vollständig und geprüft\n✅ Sicherung am Handy ausgeschaltet\n✅ Fotos auf dem Datenträger angesehen\n\n%1 öffnen? Du entscheidest selbst, was du löschst.
+855	✅ kopiert und geprüft
+856	✅ kopiert, geprüft, vom Handy gelöscht
+857	✉️ %1 weggeworfen · %2 in deinem Postfach freigegeben
+858	✉️ %1 Mails
+859	✉️ %1 Mails (Ordner „Mails Gmail“, öffne index.html)\n
+860	✉️ Postfach
+861	✉️ Mails
+862	✉️ Mails von %1
+863	✉️ Risikolose Mails
+864	✓ %1 gewählt
+865	✓ Passt
+866	✨ %1 freigegeben (30 Tage im Papierkorb der Galerie wiederherstellbar)
+867	✨ %1 Mails in den Papierkorb gelegt
+868	✨ %1 in den Papierkorb gelegt (Demo)
+869	✨ %1 in den Papierkorb deines Postfachs gelegt (zurückholbar mit „Mails zurückholen“)
+870	✨ %1 gereinigt · %2 freigegeben
+871	✨ %1 alte Mails in den Papierkorb (wichtige bleiben)
+872	✨ 1.249 Mails in den Papierkorb (Demo)
+873	✨ 1,1 GB freigegeben (Demo)
+874	✨ 6,4 GB freigegeben (Demo)
+875	✨ Notiert: Jeden Sonntag erledigt sich die risikolose Reinigung von selbst.
+876	✨ Und soll ich das jeden Sonntag allein machen?
+877	✨ Mails in den Papierkorb (Demo)
+878	✨ Automatische Sonntagsreinigung
+879	✨ Komplette Reinigung
+880	✨ Geführte Komplettreinigung
+881	✨ Sonntagsreinigung
+882	✨ Alte Mails in den Papierkorb (Demo)
+883	❤️ Handy-Gesundheit: %1 / 100
+884	⬅ Nach links: alle seine Mails in den Papierkorb   ·   Nach rechts: behalten ➡
+885	⬅ Nach links wischen zum Wegwerfen   ·   Nach rechts zum Behalten ➡
+886	⬇️ %1 läuft: Die Kopie beginnt, sobald es fertig ist.
+887	⬜ Alle abwählen
+888	⭐ Meine %1 schützen
+891	🍏 Meine iCloud-Fotos
+892	🍏 Zeit für eine neue iCloud-Kopie
+893	🍏 iCloud-Fotos verlassen
+894	🎁 Testversion · %1
+895	🎉 %1 insgesamt freigegeben
+896	🎉 Keine unnötigen Dateien: Das Handy ist sauber!
+897	🎉 Hier gibt es keine Mails zum Wegwerfen.
+898	🎉 Keine vergessene App: Du nutzt sie alle!
+899	🎉 Hier ist nichts mehr.
+900	🎉 Nichts zu reinigen, alles ist sauber!
+901	🎉 Fertig: %1 kopiert und geprüft. Insgesamt auf dem Datenträger: %2 und %3.
+902	🎉 Alle Dateien sind erledigt
+903	🎬 Demo
+904	🎬 DEMOMODUS: Am Handy wird nichts angerührt
+905	🎬 Demomodus: Am Handy wird nichts angerührt
+906	👀 Jede Taste zeigt zuerst die Liste der Mails: Entferne das Häkchen bei denen, die du behalten willst, dann bestätige.
+907	👀 Seine Mails jetzt ansehen und wegwerfen
+908	👆 Die Absender, die du weggeworfen hast
+909	👆 Absender sortieren
+910	👆 Schnell sortieren
+911	👉 Jetzt: In der Google-Mail die Datei %1 herunterladen (im WLAN). Dann auf die grüne Taste tippen und sie in Downloads wählen.
+912	👉 Jetzt: Auf privacy.apple.com „Part %1“ herunterladen (im WLAN). Dann auf die grüne Taste tippen und sie in Downloads wählen.
+913	👉 Jetzt zu tun
+914	👉 herunterladen, dann verarbeiten
+915	👍 Du hast schon die neueste Version (%1)
+916	👯 Doppelte Mails
+917	💡 Hilfe
+918	💡 Tipp: Melde dich ab, um sie nicht mehr zu bekommen (Taste in der Liste „Wer dir am meisten schreibt“).
+919	💡 Wenn es hakt
+920	💡 Wenn es hakt: alle Tipps
+921	💾 %1 auf „%2“
+922	💾 Nächtliche Sicherung
+923	💾 %1 sichern
+924	💾 Alle meine Fotos sichern
+925	💾 Mails sichern
+926	📁 Sicherungsordner wählen
+927	📁 Ordner wählen
+928	📁 CleanSmart / Mails: die ganze Mail (.eml)\n📕 CleanSmart / PDF: alle PDFs gesammelt\n📎 CleanSmart / Pieces jointes: die anderen Dateien
+929	📁 Sicherungsordner gespeichert
+930	📂 ZIP-Datei verarbeiten
+931	📂 ZIP-Datei von Hand verarbeiten
+932	📅 Dein Monatsbericht
+933	📎 Große Mails
+934	📕 Die PDFs ankreuzen
+935	📕 PDF gespeichert in Downloads / Clean Smart
+936	📕 Erinnerungs-PDF erstellt (Demo)
+937	📖 Anleitung
+938	📤 Senden (%1)
+939	📦 Die größten
+940	📦 Google Fotos verlassen
+941	📦 Deine neue Google-Kopie ist vielleicht fertig
+942	📧 Die Google-Mail öffnen
+943	📰 Newsletter und Werbung
+944	📱 Meine Apps
+945	📱 Die Google-Fotos-App öffnen
+946	📱 Handy
+947	📱 Handy fast voll
+948	📸 %1 Fotos und %2 Videos kopiert und geprüft, nach Jahr geordnet\n
+949	📸 Fotos
+950	🔄 Neu analysieren
+951	🔄 Neu suchen
+952	🔄 Alles neu beginnen (ich habe meine Kopie gelöscht)
+953	🔍 Mein Postfach analysieren
+954	🔍 Mein Handy analysieren
+955	🔍 Mails mit Anhängen suchen
+956	🔍 Los geht's
+957	🔎 Datenträger prüfen (liest jedes Foto neu)
+958	🔑 Passwort ändern
+959	🔑 Dein Mailanbieter lehnt das gespeicherte Passwort ab
+960	🔒 Dein Passwort bleibt verschlüsselt auf deinem Handy. Es wird nur an den Server deines Mailanbieters gesendet.
+961	🔓 Erlauben
+962	🔓 Zugriff auf Dateien erlauben
+963	🔓 Eine Berechtigung für mehr Infos
+964	🔓 Eine Berechtigung, nur einmal
+965	🔓 Nur einmal: Erlaube „Zugriff auf alle Dateien“, damit Clean Smart den Ordner Download sieht. Es liest nur die Dateien von %1.
+966	🔔 Mail von %1
+967	🔔 Du wirst benachrichtigt, wenn er dir schreibt
+968	🕰️ Alte Mails
+969	🕰️ Alte Mails (wichtige bleiben)
+970	🗑️ Papierkorb geleert: %1 endgültig zurückgewonnen
+971	🗑️ Deinstallieren
+972	🗑️ Datei vom Handy gelöscht: Platz für die nächste
+973	🗑️ Meine „immer wegwerfen“-Absender
+974	🗑️ %1 in den Papierkorb
+975	🗑️ %1 zum Löschen öffnen
+976	🗑️ Seine Mails kommen jede Nacht in den Papierkorb
+977	🗑️ Diese ZIP vom Handy löschen (empfohlen)
+978	🗑️ Immer wegwerfen: %1   🛡️ Immer behalten: %2   🔔 Benachrichtigen: %3
+979	🗑️ Papierkorb leeren (%1)
+980	🗜️ Komprimieren (%1)
+981	😴 Seit 3 Monaten nicht geöffnet
+982	🚫 Abmelden
+984	🛟 Nichts ist verloren
+985	🛡️ %1 (als Favorit markiert)
+986	🛡️ %1 im Ordner „Geschützt“ deines Postfachs abgelegt
+987	🛡️ Wichtiger Absender (Bank, Behörde, Gesundheit…): Seine Mails werden nie weggeworfen.
+988	🛡️ Die Löschtaste erscheint, wenn die Kopie vollständig ist und die Felder 1 und 2 angekreuzt sind.
+989	🛡️ Mails von deiner Bank, von Behörden oder zur Gesundheit kommen nie in den Papierkorb.
+990	🛡️ %1 wird nie freigeräumt, bevor die Kopie geprüft ist: Kreuze zuerst das erste Feld an.
+991	🛡️ Schützen (%1)
+992	🛡️ Meine wichtigen Mails ablegen
+993	🛡️ Seine Mails werden nie weggeworfen
+994	🤖 Automatische Kopie deiner Fotos
+995	🤖 Automatikmodus starten
+996	🤖 Ganz automatisch (am einfachsten)
+997	🧊 Cache leeren
+998	🧬 %1 Duplikate und 🎞️ %2 Serienfotos aussortiert\n
+999	🧬 Duplikate   🎞️ misslungene Serienbilder\n📱 Screenshots   🎬 große Videos\n💬 WhatsApp-Medien   👥 doppelte Kontakte\n✉️ Newsletter und große Mails
+1000	🧭 Reinigung
+1001	🧭 Postfach-Reinigung
+1002	🧭 Geführte Reinigung
+1003	🧹 Unnötige Dateien
+1004	🧹 Die Mails von %1 wegwerfen
+1005	🧹 Die sichere Reinigung
+1006	🧹 Mails heute Nacht sortiert
+1007	🧹 %1 in den Papierkorb
+1008	🧹 Sichere Reinigung
+1009	🧹 Sichere Reinigung: Newsletter, Benachrichtigungen, Duplikate
+1010	🧹 Das alles reinigen
+1011	🧹 Reinigen · %1
+1012	🧹 Reinigen · %1 · %2
+1013	🧹 Telefon

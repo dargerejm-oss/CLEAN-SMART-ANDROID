@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1 और %2 कॉपी और जाँच हो गईं
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 और %2 सुरक्षित हैं। आप इसे हटाकर अगली फ़ाइल डाउनलोड कर सकते हैं।
 %1 fichier(s) sauvegardé(s)	%1 फ़ाइलों का बैकअप हुआ
+%1 gardés	%1 रखी गईं
 %1 jetés	%1 फेंकी गईं
 %1 libres sur %2	%2 में से %1 खाली
 %1 libérés sur le téléphone	फ़ोन पर %1 जगह बनी
@@ -214,6 +215,7 @@ Disque	डिस्क
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	डिस्क पहचानी नहीं गई: USB-C (OTG) एडेप्टर इस्तेमाल करें। exFAT में फ़ॉर्मेट की USB हर जगह काम करती है (FAT32 में 4 GB से बड़ी फ़ाइलें नहीं जातीं)।
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	डिस्क भरी है: बड़ी डिस्क लगाएँ और «डिस्क» चरण में चुनें। हम वहीं से बिना दोहराव के आगे बढ़ते हैं।
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Download में 6 महीने से न छुए दस्तावेज़, जाँचने योग्य।
+Dossier	फ़ोल्डर
 Dossier Corbeille introuvable sur ce compte.	इस खाते में कूड़ेदान फ़ोल्डर नहीं मिला
 Dossier Corbeille introuvable.	कूड़ेदान फ़ोल्डर नहीं मिला
 Dossier Spam introuvable sur ce compte.	इस खाते में स्पैम फ़ोल्डर नहीं मिला
@@ -265,6 +267,7 @@ GARDÉE	रखें
 Garder sur le téléphone les photos des derniers…	हाल की फ़ोटो फ़ोन पर रखें…
 Gardé ✔	रखा गया ✔
 Gardés	रखें
+Gardés : %1	रखी गईं: %1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail को ऐप पासवर्ड (16 अक्षर) चाहिए:\n1. Google खाते में 2-चरणीय सत्यापन चालू करें\n2. myaccount.google.com/apppasswords खोलें\n3. «Clean Smart» नाम का पासवर्ड बनाएँ और यहाँ चिपकाएँ
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	तैयार होने पर Google ईमेल भेजता है: कुछ घंटों से कुछ दिनों में। तब तक ऐप बंद कर सकते हैं।
 Gros	बड़ा
@@ -601,6 +604,7 @@ Touche pour vérifier à nouveau	फिर से जाँचने के ल�
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	बस Google के ईमेल में «डाउनलोड» लिंक पर टैप करें। Clean Smart हर फ़ाइल Download में आते ही डिस्क पर कॉपी कर देता है, भले बाकी अभी डाउनलोड हो रही हों।
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	किसी प्रेषक पर टैप करें: हमेशा फेंकें, हमेशा रखें, मुझे बताएँ, सदस्यता छोड़ें।
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	चुनने के लिए «कौन आपको सबसे ज़्यादा लिखता है» में किसी प्रेषक पर टैप करें।
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	फ़ाइल खोलने के लिए टैप करें। जिन्हें रखना है उनका निशान हटाएँ।
 Touche un mail pour le garder.	रखने के लिए मेल पर टैप करें।
 Touche une image pour la cocher · appui long pour la voir en grand	चुनने के लिए फ़ोटो पर टैप करें · बड़ा देखने के लिए दबाकर रखें
 Toucher pour analyser	विश्लेषण के लिए टैप करें
@@ -678,6 +682,7 @@ Voir la liste et jeter	सूची देखें और फेंकें
 Voir la liste et libérer	सूची देखें और जगह बनाएँ
 Voir le courrier indésirable puis le mettre à la corbeille	स्पैम ईमेल देखें, फिर कूड़ेदान में डालें।
 Voir les conseils	गाइड देखें
+Voir les fichiers ›	फ़ाइलें देखें ›
 Voir ma place Google	मेरी Google जगह देखें
 Voir ma place iCloud	मेरी iCloud जगह देखें
 Votre facture	आपका बिल

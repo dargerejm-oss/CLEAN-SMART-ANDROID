@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1 und %2 kopiert und geprüft.
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 und %2 in Sicherheit. Du kannst sie löschen und die nächste herunterladen.
 %1 fichier(s) sauvegardé(s)	%1 Datei(en) gesichert
+%1 gardés	%1 behalten
 %1 jetés	%1 weggeworfen
 %1 libres sur %2	%1 frei von %2
 %1 libérés sur le téléphone	%1 auf dem Handy freigegeben
@@ -214,6 +215,7 @@ Disque	Datenträger
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Datenträger nicht erkannt: Verwende einen USB-C-(OTG-)Adapter. Ein exFAT-formatierter Stick funktioniert überall (FAT32 lehnt Dateien über 4 GB ab).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Datenträger voll: Schließe einen größeren an und wähle ihn im Schritt „Der Datenträger“. Wir machen ohne Duplikate weiter.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Dokumente in Downloads, seit 6 Monaten unverändert. Zu prüfen.
+Dossier	Ordner
 Dossier Corbeille introuvable sur ce compte.	Papierkorb-Ordner in diesem Konto nicht gefunden.
 Dossier Corbeille introuvable.	Papierkorb-Ordner nicht gefunden.
 Dossier Spam introuvable sur ce compte.	Spam-Ordner in diesem Konto nicht gefunden.
@@ -265,6 +267,7 @@ GARDÉE	BEHALTEN
 Garder sur le téléphone les photos des derniers…	Auf dem Handy die Fotos der letzten … behalten
 Gardé ✔	Behalten ✔
 Gardés	Behalten
+Gardés : %1	Behalten: %1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail verlangt ein APP-PASSWORT (16 Buchstaben):\n1. Aktiviere die Bestätigung in zwei Schritten in deinem Google-Konto.\n2. Öffne myaccount.google.com/apppasswords\n3. Erstelle ein Passwort namens „Clean Smart“ und füge es hier ein.
 Google Photos	Google Fotos
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	Google schickt eine Mail, wenn alles bereit ist: in ein paar Stunden oder Tagen. Du kannst die App solange schließen.
@@ -602,6 +605,7 @@ Touche pour vérifier à nouveau	Tippen, um erneut zu prüfen
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Tippe einfach auf die Links „Herunterladen“ in der Google-Mail. Clean Smart kopiert jede Datei auf den Datenträger, sobald sie in Download ankommt, auch während die anderen noch laden.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Tippe auf einen Absender: immer wegwerfen, immer behalten, benachrichtigen, abmelden.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Tippe auf einen Absender in „Wer dir am meisten schreibt“, um zu wählen
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Tippe auf eine Datei, um sie zu öffnen. Entferne den Haken bei denen, die du behältst.
 Touche un mail pour le garder.	Tippe auf eine Mail, um sie zu behalten.
 Touche une image pour la cocher · appui long pour la voir en grand	Tippe auf ein Bild zum Ankreuzen · lange drücken für die große Ansicht
 Toucher pour analyser	Tippen zum Analysieren
@@ -679,6 +683,7 @@ Voir la liste et jeter	Liste ansehen und wegwerfen
 Voir la liste et libérer	Liste ansehen und freigeben
 Voir le courrier indésirable puis le mettre à la corbeille	Die Spam-Mails ansehen und in den Papierkorb legen
 Voir les conseils	Die Tipps ansehen
+Voir les fichiers ›	Dateien ansehen ›
 Voir ma place Google	Meinen Google-Speicher ansehen
 Voir ma place iCloud	Meinen iCloud-Speicher ansehen
 Votre facture	Deine Rechnung

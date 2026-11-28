@@ -32,6 +32,7 @@
 %1 et %2 copiées et vérifiées.	%1 e %2 copiate e verificate.
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 e %2 al sicuro. Puoi eliminarlo e scaricare il successivo.
 %1 fichier(s) sauvegardé(s)	%1 file salvato/i
+%1 gardés	%1 tenuti
 %1 jetés	%1 buttati
 %1 libres sur %2	%1 liberi su %2
 %1 libérés sur le téléphone	%1 liberati sul telefono
@@ -214,6 +215,7 @@ Disque	Disco
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disco non riconosciuto: usa un adattatore USB-C (OTG). Una chiavetta in exFAT funziona ovunque (FAT32 rifiuta i file oltre 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disco pieno: collega un disco più grande e sceglilo al passo «Il disco». Riprendiamo da dove eravamo, senza doppioni.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Documenti in Download non toccati da 6 mesi. Da controllare.
+Dossier	Cartella
 Dossier Corbeille introuvable sur ce compte.	Cartella Cestino non trovata su questo account.
 Dossier Corbeille introuvable.	Cartella Cestino non trovata.
 Dossier Spam introuvable sur ce compte.	Cartella Spam non trovata su questo account.
@@ -265,6 +267,7 @@ GARDÉE	TENUTA
 Garder sur le téléphone les photos des derniers…	Tieni sul telefono le foto degli ultimi…
 Gardé ✔	Tenuto ✔
 Gardés	Tenute
+Gardés : %1	Tenuti: %1
 Gmail exige un MOT DE PASSE D'APPLICATION (16 lettres) :\n1. Active la validation en 2 étapes sur ton compte Google.\n2. Ouvre myaccount.google.com/apppasswords\n3. Crée un mot de passe nommé « Clean Smart » et colle-le ici.	Gmail richiede una PASSWORD PER LE APP (16 lettere):\n1. Attiva la verifica in 2 passaggi sul tuo account Google.\n2. Apri myaccount.google.com/apppasswords\n3. Crea una password chiamata «Clean Smart» e incollala qui.
 Google Photos	Google Foto
 Google envoie un mail quand c'est prêt : en quelques heures ou quelques jours. Tu peux fermer l'appli en attendant.	Google invia un'email quando è pronto: in poche ore o pochi giorni. Nel frattempo puoi chiudere l'app.
@@ -602,6 +605,7 @@ Touche pour vérifier à nouveau	Tocca per controllare di nuovo
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Tocca semplicemente i link «Scarica» dell'email di Google. Clean Smart copia ogni file sul disco appena arriva in Download, anche mentre gli altri si scaricano.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Tocca un mittente: butta sempre, tieni sempre, avvisami, annulla l'iscrizione.
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Tocca un mittente in «Chi ti scrive di più» per scegliere
+Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Tocca un file per aprirlo. Togli la spunta a quelli da tenere.
 Touche un mail pour le garder.	Tocca un'email per tenerla.
 Touche une image pour la cocher · appui long pour la voir en grand	Tocca un'immagine per spuntarla · pressione lunga per vederla in grande
 Toucher pour analyser	Tocca per analizzare
@@ -679,6 +683,7 @@ Voir la liste et jeter	Vedi l'elenco e butta
 Voir la liste et libérer	Vedi l'elenco e libera
 Voir le courrier indésirable puis le mettre à la corbeille	Vedi la posta indesiderata, poi mettila nel cestino
 Voir les conseils	Vedi i consigli
+Voir les fichiers ›	Vedi i file ›
 Voir ma place Google	Vedi il mio spazio Google
 Voir ma place iCloud	Vedi il mio spazio iCloud
 Votre facture	La tua fattura

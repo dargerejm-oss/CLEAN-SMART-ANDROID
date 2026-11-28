@@ -678,6 +678,18 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     fun junkAcces() = inutiles.acces()
 
+    /** 2.3.4 : fichiers inutiles que l'utilisateur a regardes et decide de GARDER (chemins). */
+    var junkGardes by mutableStateOf(setOf<String>())
+    fun junkBasculer(f: java.io.File) { junkGardes = if (f.path in junkGardes) junkGardes - f.path else junkGardes + f.path }
+
+    /** Le groupe sans les fichiers gardes (et sa taille recalculee). */
+    fun sansGardes(g: com.jmdargere.cleansmart.data.GroupeInutile): com.jmdargere.cleansmart.data.GroupeInutile {
+        if (junkGardes.isEmpty() || g.fichiers.none { it.path in junkGardes }) return g
+        val gardes = g.fichiers.filter { it.path in junkGardes }
+        val moins = gardes.sumOf { f -> if (f.isDirectory) f.walk().filter { it.isFile }.sumOf { it.length() } else f.length() }
+        return g.copy(fichiers = g.fichiers - gardes.toSet(), taille = (g.taille - moins).coerceAtLeast(0))
+    }
+
     fun junkChercher() = run(Tr.t("Fichiers inutiles")) {
         if (demo) { demoAttente(Tr.t("Fichiers inutiles")); junkChercherDemo(); return@run }
         val r = withContext(Dispatchers.IO) { inutiles.chercher(progress(Tr.t("Fichiers inutiles"))) }
@@ -698,13 +710,13 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun junkNettoyer() = run(Tr.t("Nettoyage des fichiers inutiles")) {
-        val choisis = junk.orEmpty().filter { it.cle in junkChoix }
-        if (demo) { demoAttente(Tr.t("Nettoyage des fichiers inutiles")); junk = junk.orEmpty() - choisis.toSet(); say(Tr.t("✨ 1,1 Go libérés (démonstration)")); return@run }
+        val choisis = junk.orEmpty().filter { it.cle in junkChoix }.map { sansGardes(it) }.filter { it.fichiers.isNotEmpty() }
+        if (demo) { demoAttente(Tr.t("Nettoyage des fichiers inutiles")); junk = junk.orEmpty().filter { g -> choisis.none { it.cle == g.cle } }; say(Tr.t("✨ 1,1 Go libérés (démonstration)")); return@run }
         val (n, octets) = withContext(Dispatchers.IO) { inutiles.nettoyer(choisis, progress(Tr.t("Nettoyage des fichiers inutiles"))) }
         val libere = choisis.filter { it.sur }.sumOf { it.taille }.coerceAtMost(octets)
         addFreed(libere)
         junkCorbeille = withContext(Dispatchers.IO) { inutiles.tailleCorbeille() }
-        junk = junk.orEmpty() - choisis.toSet()
+        junk = junk.orEmpty().filter { g -> choisis.none { it.cle == g.cle } }
         say(Tr.t("✨ %1 nettoyés · %2 libérés", plural(n, Tr.t("élément")), fmtBytes(libere)) +
             if (choisis.any { !it.sur }) Tr.t(" · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)") else "")
     }
@@ -930,7 +942,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         MailCriteria.Uids(r.doublons)))
 
     /** Ce que l'etape 2 va nettoyer tout seul. */
-    val pcJunkSurs: List<com.jmdargere.cleansmart.data.GroupeInutile> get() = junk.orEmpty().filter { it.sur }
+    val pcJunkSurs: List<com.jmdargere.cleansmart.data.GroupeInutile> get() = junk.orEmpty().filter { it.sur }.map { sansGardes(it) }.filter { it.fichiers.isNotEmpty() }
 
     /**
      * Etape 2 : je nettoie tout seul ce qui est sans risque. Fichiers inutiles surs, mails surs + spam (corbeille de la
@@ -953,7 +965,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 addFreed(lib); pcLibereTel += lib
                 junkCorbeille = withContext(Dispatchers.IO) { inutiles.tailleCorbeille() }
             }
-            junk = junk.orEmpty() - surs.toSet()
+            junk = junk.orEmpty().filter { g -> surs.none { it.cle == g.cle } }
         }
         // 2. les mails surs et le spam
         val r = mailResult

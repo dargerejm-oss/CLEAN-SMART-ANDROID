@@ -224,7 +224,7 @@ private fun MailsSursDialog(vm: AppViewModel, fermer: () -> Unit) {
                     }
                 }
             }
-            Column(Modifier.padding(12.dp)) {
+            Column(Modifier.padding(start = 12.dp, top = 12.dp, end = 12.dp, bottom = 34.dp)) {
                 BigButton(Tr.t("✓ C'est bon"), color = Vert, onClick = fermer)
             }
         }

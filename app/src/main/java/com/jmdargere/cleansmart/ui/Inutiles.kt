@@ -51,6 +51,8 @@ import com.jmdargere.cleansmart.data.fmtNum
 @Composable
 fun Inutiles(vm: AppViewModel, ask: (Confirm) -> Unit, openApplis: () -> Unit) {
     val ctx = LocalContext.current
+    var voir by remember { mutableStateOf<com.jmdargere.cleansmart.data.GroupeInutile?>(null) }
+    voir?.let { g -> FichiersInutilesDialog(vm, g) { voir = null } }
     var acces by remember { mutableStateOf(vm.demo || vm.junkAcces()) }
     val vie = LocalLifecycleOwner.current
     DisposableEffect(vie) {
@@ -86,7 +88,7 @@ fun Inutiles(vm: AppViewModel, ask: (Confirm) -> Unit, openApplis: () -> Unit) {
         val groupes = vm.junk
         if (acces && groupes != null) {
             item {
-                val choisis = groupes.filter { it.cle in vm.junkChoix }
+                val choisis = groupes.filter { it.cle in vm.junkChoix }.map { vm.sansGardes(it) }
                 BoxCard {
                     Text(Tr.t("À nettoyer"), color = Gris, fontSize = 13.sp, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
                     Text(fmtBytes(choisis.sumOf { it.taille }), fontSize = 36.sp, fontWeight = FontWeight.Black, color = Violet2,
@@ -111,16 +113,23 @@ fun Inutiles(vm: AppViewModel, ask: (Confirm) -> Unit, openApplis: () -> Unit) {
                         Column(Modifier.weight(1f)) {
                             Text(g.titre, fontWeight = FontWeight.Bold, color = Texte, fontSize = 15.sp)
                             Text(g.aide, color = Gris, fontSize = 12.sp, lineHeight = 16.sp)
-                            Text(Tr.t("%1 · %2", plural(g.fichiers.size, Tr.t("élément")), fmtBytes(g.taille)) +
+                            Text(Tr.t("%1 · %2", plural(vm.sansGardes(g).fichiers.size, Tr.t("élément")), fmtBytes(vm.sansGardes(g).taille)) +
                                     (if (!g.sur) Tr.t(" · va dans la corbeille Clean Smart") else ""),
                                 color = if (g.sur) Vert else Orange, fontSize = 12.sp, fontWeight = FontWeight.Bold)
                             if (!g.sur && !vm.demo) Text(g.fichiers.take(4).joinToString("\n") { "• " + it.name }, color = Gris, fontSize = 11.sp)
+                            // 2.3.4 : voir (et ouvrir) les fichiers avant d'accepter, et en garder certains
+                            if (!vm.demo) {
+                                val gardes = g.fichiers.count { it.path in vm.junkGardes }
+                                Text(Tr.t("Voir les fichiers ›") + (if (gardes > 0) "  (" + Tr.t("Gardés : %1", plural(gardes, Tr.t("fichier"))) + ")" else ""),
+                                    color = Violet, fontWeight = FontWeight.Bold, fontSize = 14.sp,
+                                    modifier = Modifier.clickable { voir = g }.padding(top = 4.dp, bottom = 2.dp))
+                            }
                         }
                     }
                 }
             }
             item {
-                val choisis = groupes.filter { it.cle in vm.junkChoix }
+                val choisis = groupes.filter { it.cle in vm.junkChoix }.map { vm.sansGardes(it) }
                 Gap(6)
                 if (choisis.isNotEmpty()) BigButton(Tr.t("🧹 Nettoyer · %1", fmtBytes(choisis.sumOf { it.taille })), color = Rouge) {
                     val aVerifier = choisis.filter { !it.sur }

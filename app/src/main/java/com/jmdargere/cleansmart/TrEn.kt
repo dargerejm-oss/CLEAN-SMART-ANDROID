@@ -1012,5 +1012,10 @@ object TrEn {
         put("Touche pour vérifier à nouveau", "Tap to check again")
         put("%1 à libérer sans risque", "%1 to free up risk-free")
         put("Replier ▲", "Fold ▲")
+        put("Touche un fichier pour l'ouvrir. Décoche ceux à garder.", "Tap a file to open it. Untick the ones to keep.")
+        put("%1 gardés", "%1 kept")
+        put("Dossier", "Folder")
+        put("Voir les fichiers ›", "See the files ›")
+        put("Gardés : %1", "Kept: %1")
     } }
 }

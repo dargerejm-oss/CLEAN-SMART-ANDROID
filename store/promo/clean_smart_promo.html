@@ -1,0 +1,425 @@
+<title>Clean Smart</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Mise en page : une affiche d'appli — un gros titre, un telephone dessine, puis « 4 applis en 1 » en quatre bandes et un comparatif. */
+:root {
+  --bg: #F3F6FC;          /* fond, legerement bleute */
+  --surface: #FFFFFF;
+  --ink: #14213D;         /* texte */
+  --muted: #56627A;
+  --line: #D9E1F0;
+  --blue: #0D47A1;        /* le bleu de l'appli */
+  --blue-soft: #E3ECFB;
+  --green: #2E7D32;       /* le gros bouton vert */
+  --green-soft: #E4F3E6;
+  --orange: #E8660C;
+  --orange-soft: #FDEEDF;
+  --violet: #5B3FD0;
+  --violet-soft: #ECE8FD;
+  --gold: #F4B400;
+  --hero-ink: #FFFFFF;
+  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+  --radius: 18px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0E1524; --surface: #162036; --ink: #EAF0FB; --muted: #A7B3CB; --line: #26324D;
+    --blue: #5B8FE6; --blue-soft: #1A2A4C; --green: #4CB860; --green-soft: #17301E;
+    --orange: #F48A3C; --orange-soft: #3A2515; --violet: #9C87F5; --violet-soft: #251E45;
+    --gold: #F6C643; --hero-ink: #FFFFFF; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0E1524; --surface: #162036; --ink: #EAF0FB; --muted: #A7B3CB; --line: #26324D;
+  --blue: #5B8FE6; --blue-soft: #1A2A4C; --green: #4CB860; --green-soft: #17301E;
+  --orange: #F48A3C; --orange-soft: #3A2515; --violet: #9C87F5; --violet-soft: #251E45;
+  --gold: #F6C643; --hero-ink: #FFFFFF; color-scheme: dark;
+}
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.55; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.08; margin: 0; text-wrap: balance; letter-spacing: -0.01em }
+p { margin: 0 }
+a { color: inherit }
+.wrap { max-width: 1080px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+.eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted) }
+
+/* ---------- hero */
+.hero { background: linear-gradient(160deg, #0B3D91 0%, #0D47A1 55%, #1565C0 100%); color: var(--hero-ink);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 3.2rem); padding-bottom: 3.2rem; overflow: hidden }
+.hero .wrap { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 3rem; align-items: center }
+.hero .eyebrow { color: #BFD3F7 }
+.hero h1 { font-size: clamp(2.5rem, 6.2vw, 4.4rem); font-weight: 800; margin: 0.6rem 0 1.1rem }
+.hero h1 .quatre { color: var(--gold) }
+.hero .lead { font-size: 1.18rem; color: #DCE7FB; max-width: 34em }
+.ctas { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.8rem }
+.btn { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 700; text-decoration: none; border-radius: 14px; padding: 0.95rem 1.4rem; font-size: 1rem; transition: transform .15s ease }
+.btn:hover { transform: translateY(-2px) }
+.btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px }
+.btn-green { background: #2E9D3F; color: #fff; box-shadow: 0 8px 22px rgba(0,0,0,.22) }
+.btn-ghost { background: rgba(255,255,255,0.12); color: #fff; border: 1.5px solid rgba(255,255,255,0.45) }
+.hero .note { margin-top: 1rem; font-size: 0.88rem; color: #BFD3F7 }
+
+/* le telephone dessine */
+.phone { justify-self: center; width: min(280px, 100%); aspect-ratio: 9 / 18.5; max-width: 100%; background: #10182B; border-radius: 38px; padding: 10px; box-shadow: 0 30px 60px rgba(0,0,0,.35); transform: rotate(3deg) }
+.screen { height: 100%; background: #F4F6FB; border-radius: 30px; overflow: hidden; display: flex; flex-direction: column; color: #14213D }
+.screen .bar { background: #0D47A1; color: #fff; text-align: center; font: 800 0.95rem/1 var(--font-display); padding: 1.1rem 0 0.9rem; letter-spacing: .03em }
+.screen .body { padding: 12px; display: flex; flex-direction: column; gap: 10px; flex: 1 }
+.mini-card { background: #fff; border-radius: 16px; padding: 12px; display: flex; gap: 12px; align-items: center }
+.ring { width: 70px; height: 70px; flex: none; border-radius: 50%; display: grid; place-items: center;
+  background: conic-gradient(#2E7D32 0 82%, #E6EBF5 82% 100%); position: relative }
+.ring::after { content: ""; position: absolute; inset: 8px; background: #fff; border-radius: 50% }
+.ring b { position: relative; z-index: 1; font: 800 1.35rem/1 var(--font-display); color: #2E7D32 }
+.mini-card .t1 { font-weight: 700; color: #2E7D32; font-size: 0.8rem }
+.mini-card .t2 { font-weight: 700; font-size: 0.78rem }
+.mini-card .t3 { font-size: 0.7rem; color: #2E7D32; font-weight: 600 }
+.mini-btn { background: #2E7D32; color: #fff; border-radius: 16px; padding: 16px 10px; text-align: center }
+.mini-btn b { display: block; font: 800 1.05rem/1.1 var(--font-display) }
+.mini-btn span { font-size: 0.68rem; opacity: .92 }
+.mini-tools { background: #fff; border-radius: 14px; padding: 11px 12px; font-size: 0.75rem; font-weight: 700; color: #14213D }
+.mini-tools span { display: block; font-weight: 500; color: #56627A; font-size: 0.66rem }
+
+/* ---------- sections */
+section { padding-block: 4.2rem }
+.head { max-width: 46em; margin-bottom: 2.2rem }
+.head h2 { font-size: clamp(1.9rem, 4.2vw, 2.8rem); font-weight: 800; margin: 0.5rem 0 0.8rem }
+.head p { color: var(--muted); font-size: 1.08rem }
+
+/* 4 applis en 1 */
+.apps { display: grid; gap: 1.1rem }
+.app { display: grid; grid-template-columns: 64px 1fr; gap: 1.2rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem 1.6rem }
+.app .pic { width: 64px; height: 64px; border-radius: 18px; display: grid; place-items: center }
+.app .pic svg { width: 34px; height: 34px }
+.app h3 { font-size: 1.45rem; font-weight: 800; margin-bottom: 0.35rem }
+.app .rep { font-size: 0.85rem; font-weight: 600; color: var(--muted); margin-bottom: 0.7rem }
+.app ul { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.3rem }
+.app li { min-width: 0 }
+.c-blue .pic { background: var(--blue-soft); color: var(--blue) }
+.c-violet .pic { background: var(--violet-soft); color: var(--violet) }
+.c-green .pic { background: var(--green-soft); color: var(--green) }
+.app.star { border: 2px solid var(--orange); background: linear-gradient(0deg, var(--surface), var(--surface)), var(--orange-soft) }
+.c-orange .pic { background: var(--orange-soft); color: var(--orange) }
+.badge { display: inline-block; background: var(--orange); color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 0.28rem 0.6rem; border-radius: 99px; margin-bottom: 0.6rem }
+
+/* comparatif */
+.compare-box { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius) }
+table { width: 100%; border-collapse: collapse; min-width: 540px }
+th, td { text-align: left; padding: 1rem 1.2rem; border-bottom: 1px solid var(--line); vertical-align: middle }
+th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700 }
+tr:last-child td { border-bottom: 0 }
+td.cs { text-align: center; font-weight: 800; color: var(--green); font-size: 1.2rem; width: 140px }
+th.cs { text-align: center; color: var(--blue) }
+td .sub { display: block; color: var(--muted); font-size: 0.88rem }
+tfoot td { font-weight: 800; background: var(--green-soft) }
+
+/* les 5 ecrans */
+.steps { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.9rem; counter-reset: s }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; min-width: 0 }
+.step .n { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; color: #fff; font: 800 1.05rem/1 var(--font-display); margin-bottom: 0.8rem }
+.step h3 { font-size: 1.15rem; font-weight: 800; margin-bottom: 0.4rem }
+.step p { color: var(--muted); font-size: 0.95rem }
+
+/* confiance */
+.trust { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem }
+.trust div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.4rem }
+.trust b { display: block; font-family: var(--font-display); font-size: 1.15rem; margin-bottom: 0.3rem }
+.trust p { color: var(--muted); font-size: 0.95rem }
+.big { font: 800 2.4rem/1 var(--font-display); color: var(--blue); display: block; margin-bottom: 0.4rem }
+
+/* aussi dedans */
+.chips { display: flex; flex-wrap: wrap; gap: 0.6rem }
+.chip { background: var(--surface); border: 1px solid var(--line); border-radius: 99px; padding: 0.55rem 1rem; font-weight: 600; font-size: 0.95rem }
+
+/* fin */
+.final { background: var(--green); color: #fff; border-radius: 26px; padding: 2.6rem 2rem; text-align: center; display: grid; gap: 1rem; justify-items: center }
+.final h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 800 }
+.final p { opacity: .93; max-width: 36em }
+.final .btn-white { background: #fff; color: #1E6A2A }
+.final .btn-ghost { border-color: rgba(255,255,255,.6) }
+.final .how { text-align: left; margin: 0.4rem 0 0; padding-left: 1.3rem; display: grid; gap: 0.35rem; max-width: 34em }
+.final .lien { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: center; background: rgba(255,255,255,.14);
+  border-radius: 12px; padding: 0.7rem 0.9rem; max-width: 100% }
+.final .lien span { font-size: 0.82rem; overflow-wrap: anywhere; user-select: all; min-width: 0 }
+.final .petit { font-size: 0.85rem; opacity: .85 }
+footer { padding-block: 2rem 3rem; color: var(--muted); font-size: 0.9rem; text-align: center }
+
+/* me contacter */
+.contact { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem }
+.card-c { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem 1.4rem; display: grid; gap: 0.5rem; align-content: start; min-width: 0 }
+.card-c .k { font-size: 0.78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted) }
+.card-c .v { font: 700 1.2rem/1.25 var(--font-display); color: var(--ink); user-select: all; overflow-wrap: anywhere }
+.card-c .acts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.3rem }
+.mini { font: 600 0.9rem/1 var(--font-body); border-radius: 10px; padding: 0.6rem 0.9rem; border: 1.5px solid var(--line); background: var(--bg); color: var(--ink); cursor: pointer; text-decoration: none }
+.mini.go { background: var(--blue); border-color: var(--blue); color: #fff }
+.mini:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }
+.contact-note { color: var(--muted); font-size: 0.95rem; margin-top: 1rem }
+@media (max-width: 900px) { .contact { grid-template-columns: 1fr } }
+
+@media (max-width: 900px) {
+  .hero .wrap { grid-template-columns: 1fr; gap: 2.4rem }
+  .phone { transform: none; width: min(240px, 100%) }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+  .trust { grid-template-columns: 1fr }
+}
+@media (max-width: 520px) {
+  body { font-size: 16px }
+  .app { grid-template-columns: 1fr; padding: 1.2rem }
+  .steps { grid-template-columns: 1fr }
+  .ctas .btn { width: 100%; justify-content: center }
+  section { padding-block: 3rem }
+}
+@media (prefers-reduced-motion: reduce) { .btn { transition: none } .btn:hover { transform: none } }
+</style>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Appli Android · créée par JM Dargère</span>
+      <h1>Une seule appli.<br><span class="quatre">Quatre</span> nettoyages.</h1>
+      <p class="lead">Clean Smart remplace quatre applis du Google Play : le nettoyage du téléphone, le tri des photos, le ménage des mails, et ce que presque aucune ne sait faire, récupérer tes photos Google Photos et iCloud sur un disque.</p>
+      <div class="ctas">
+        <a class="btn btn-green" href="https://github.com/dargerejm-oss/CLEAN-SMART-ANDROID/releases/latest/download/CLEAN_SMART_TEST_30_JOURS.apk" target="_blank" rel="noopener">Essayer 30 jours gratuitement</a>
+        <a class="btn btn-ghost" href="#quatre-applis">Voir ce qu'elle fait</a>
+      </div>
+      <p class="note">Android 11 et plus · 29 Mo · en 16 langues</p>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="screen">
+        <div class="bar">CLEAN SMART</div>
+        <div class="body">
+          <div class="mini-card">
+            <div class="ring"><b>82</b></div>
+            <div><div class="t1">En pleine forme</div><div class="t2">48 Go libres sur 128 Go</div><div class="t3">8,3 Go libérés au total</div></div>
+          </div>
+          <div class="mini-btn"><b>Ménage complet</b><span>2,4 Go à libérer sans risque</span></div>
+          <div class="mini-tools">Plus d'outils<span>Photos, téléphone, mails, Google Photos…</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="quatre-applis">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">4 applis en 1</span>
+        <h2>Tout ce qui encombre ton téléphone, au même endroit</h2>
+        <p>D'habitude, il faut installer une appli pour chaque problème. Avec Clean Smart, un seul bouton vert fait le tour de tout, dans le bon ordre.</p>
+      </div>
+      <div class="apps">
+        <article class="app c-blue">
+          <div class="pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 6h4M9.5 12.5l2 2 3.5-4"/></svg></div>
+          <div>
+            <h3>Le nettoyage du téléphone</h3>
+            <p class="rep">Remplace une appli « nettoyeur de stockage »</p>
+            <ul>
+              <li>Fichiers temporaires, miniatures, dossiers vides, restes d'applis désinstallées.</li>
+              <li>Tu peux ouvrir chaque fichier pour le regarder avant d'accepter, et garder ceux que tu veux.</li>
+              <li>Les applis les plus lourdes, et celles que tu n'ouvres plus depuis 3 mois.</li>
+              <li>Tes photos, vidéos et musiques ne sont jamais touchées.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="app c-violet">
+          <div class="pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.8"/><path d="M21 16l-5-5-8 8"/></svg></div>
+          <div>
+            <h3>Le tri des photos</h3>
+            <p class="rep">Remplace une appli « photos en double »</p>
+            <ul>
+              <li>Doublons, rafales en trop : la meilleure est gardée, celle où personne n'a les yeux fermés.</li>
+              <li>Photos floues, trop sombres, trop claires, captures d'écran, médias WhatsApp.</li>
+              <li>Grosses vidéos réduites 3 à 5 fois, sans les perdre.</li>
+              <li>Tri rapide d'une photo à la fois : à gauche je jette, à droite je garde.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="app c-green">
+          <div class="pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg></div>
+          <div>
+            <h3>Le ménage des mails</h3>
+            <p class="rep">Remplace une appli « nettoyeur de boîte mail »</p>
+            <ul>
+              <li>Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste.</li>
+              <li>Pubs, newsletters, notifications et spam partent tout seuls, dans la corbeille de ta messagerie.</li>
+              <li>Les mails de ta banque, des impôts et de santé ne sont jamais touchés.</li>
+              <li>Pour chaque expéditeur : toujours jeter, toujours garder, ou me prévenir quand il écrit.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="app star c-orange">
+          <div class="pic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 01-.6-9 6 6 0 0111.4 1.6A3.8 3.8 0 0117.5 18"/><path d="M12 11v8M9 16l3 3 3-3"/></svg></div>
+          <div>
+            <span class="badge">Exceptionnel</span>
+            <h3>Quitter Google Photos et iCloud</h3>
+            <p class="rep">Ce que les applis de nettoyage habituelles ne font pas</p>
+            <ul>
+              <li>Toutes tes photos Google Photos ou iCloud copiées sur une clé USB ou un disque dur.</li>
+              <li>Rangées par année, sans aucun doublon, chaque photo relue et vérifiée.</li>
+              <li>Le bouton « Libérer » n'apparaît que lorsque tout est bien à l'abri.</li>
+              <li>Tu récupères les 15 Go gratuits de Google, ou tu arrêtes de payer un abonnement iCloud.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Le calcul</span>
+        <h2>Sur Google Play, il te faudrait quatre applis</h2>
+        <p>Quatre applis à installer, quatre façons de faire, souvent quatre abonnements. Ici, une seule.</p>
+      </div>
+      <div class="compare-box">
+        <table>
+          <thead><tr><th>Ce dont tu as besoin</th><th>Sans Clean Smart</th><th class="cs">Clean Smart</th></tr></thead>
+          <tbody>
+            <tr><td><b>Nettoyer le téléphone</b><span class="sub">fichiers inutiles, restes d'applis</span></td><td>Une appli de nettoyage</td><td class="cs">✓</td></tr>
+            <tr><td><b>Trier les photos</b><span class="sub">doublons, rafales, photos ratées</span></td><td>Une appli de photos en double</td><td class="cs">✓</td></tr>
+            <tr><td><b>Vider la boîte mail</b><span class="sub">pubs, newsletters, spam</span></td><td>Une appli de ménage des mails</td><td class="cs">✓</td></tr>
+            <tr><td><b>Sortir de Google Photos ou iCloud</b><span class="sub">tout sur un disque, par année</span></td><td>Un outil d'export à part, souvent sur ordinateur</td><td class="cs">✓</td></tr>
+          </tbody>
+          <tfoot><tr><td>Au total</td><td>4 applis</td><td class="cs">1 appli</td></tr></tfoot>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Le Ménage complet</span>
+        <h2>Cinq écrans, un seul bouton pour avancer</h2>
+        <p>Tu n'as jamais à chercher où aller. Ce qui est sans risque se fait tout seul ; tu ne décides que pour ce qui est personnel.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n" style="background:var(--blue)">1</div><h3>Je regarde tout</h3><p>Téléphone, photos et boîte mail sont analysés. Rien n'est supprimé.</p></div>
+        <div class="step"><div class="n" style="background:var(--green)">2</div><h3>Sans risque</h3><p>Fichiers inutiles, doublons, pubs et spam : un seul bouton.</p></div>
+        <div class="step"><div class="n" style="background:var(--orange)">3</div><h3>À toi</h3><p>Le personnel, une chose à la fois : glisse pour jeter ou garder.</p></div>
+        <div class="step"><div class="n" style="background:var(--violet)">4</div><h3>À l'abri</h3><p>Tes bonnes photos et tes mails importants copiés sur une clé ou Google Drive.</p></div>
+        <div class="step"><div class="n" style="background:var(--green)">5</div><h3>Bilan</h3><p>La place gagnée, et un bouton pour tout annuler si besoin.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Sans risque</span>
+        <h2>Rien n'est perdu, jamais</h2>
+      </div>
+      <div class="trust">
+        <div><span class="big">30 jours</span><b>Tout passe par une corbeille</b><p>Photos et mails restent récupérables 30 jours. « Annuler le ménage d'aujourd'hui » remet tout d'un geste.</p></div>
+        <div><span class="big">0</span><b>Aucune photo envoyée sur Internet</b><p>Tout se passe dans le téléphone. Seule ta sauvegarde va où tu l'as choisie.</p></div>
+        <div><span class="big">16</span><b>Langues</b><p>Français, anglais, espagnol, allemand, italien, portugais, grec, arabe, chinois, japonais, coréen, hindi, thaï, turc, vietnamien, indonésien.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Et aussi</span>
+        <h2>Les petits plus</h2>
+      </div>
+      <div class="chips">
+        <span class="chip">Note de santé du téléphone sur 100</span>
+        <span class="chip">Ménage automatique du dimanche</span>
+        <span class="chip">Sauvegarde des photos chaque nuit</span>
+        <span class="chip">Contacts en double</span>
+        <span class="chip">PDF souvenir des plus belles photos</span>
+        <span class="chip">Widget sur l'écran d'accueil</span>
+        <span class="chip">Gros caractères</span>
+        <span class="chip">Mode démonstration</span>
+        <span class="chip">Mises à jour installées toutes seules</span>
+        <span class="chip">Mode d'emploi en 16 langues</span>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0" id="contact">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Me contacter</span>
+        <h2>Une question, la version complète ? Écris-moi</h2>
+        <p>Je réponds moi-même, en français. Pour la version complète, pour une aide à l'installation ou pour une idée d'amélioration.</p>
+      </div>
+      <div class="contact">
+        <div class="card-c">
+          <span class="k">WhatsApp ou téléphone</span>
+          <span class="v" id="tel">+33 6 13 37 10 42</span>
+          <div class="acts">
+            <a class="mini go" href="https://wa.me/33613371042">Écrire sur WhatsApp</a>
+            <button class="mini" type="button" data-copie="tel">Copier</button>
+          </div>
+        </div>
+        <div class="card-c">
+          <span class="k">E-mail</span>
+          <span class="v" id="mail">dargerejm@gmail.com</span>
+          <div class="acts">
+            <button class="mini" type="button" data-copie="mail">Copier l'adresse</button>
+          </div>
+        </div>
+        <div class="card-c">
+          <span class="k">Instagram</span>
+          <span class="v" id="insta">@jean_michel_dargere</span>
+          <div class="acts">
+            <a class="mini go" href="https://www.instagram.com/jean_michel_dargere/">Voir le profil</a>
+            <button class="mini" type="button" data-copie="insta">Copier</button>
+          </div>
+        </div>
+      </div>
+      <p class="contact-note">Créée par JM Dargère, qui a aussi conçu Photo Simple, Mail Simple et Trace Photo.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="final">
+        <h2>Essaie-la pendant 30 jours</h2>
+        <p>Gratuite pendant 30 jours, sans compte à créer. Tes réglages sont gardés si tu passes ensuite à la version complète.</p>
+        <div class="ctas" style="justify-content:center">
+          <a class="btn btn-white" href="https://github.com/dargerejm-oss/CLEAN-SMART-ANDROID/releases/latest/download/CLEAN_SMART_TEST_30_JOURS.apk" target="_blank" rel="noopener">Télécharger la version d'essai</a>
+          <a class="btn btn-ghost" href="#contact">Version complète : me contacter</a>
+        </div>
+        <ol class="how">
+          <li>Sur ton téléphone Android, touche le bouton ci-dessus : le fichier se télécharge (29 Mo).</li>
+          <li>Ouvre le fichier téléchargé et touche <b>Installer</b>. Si Android le demande, autorise cette source.</li>
+        </ol>
+        <div class="lien">
+          <span id="lienapk">https://github.com/dargerejm-oss/CLEAN-SMART-ANDROID/releases/latest/download/CLEAN_SMART_TEST_30_JOURS.apk</span>
+          <button class="mini" type="button" data-copie="lienapk">Copier le lien</button>
+        </div>
+        <p class="petit">Si le bouton n'ouvre rien, copie le lien et colle-le dans Chrome.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">CLEAN SMART · créée par JM Dargère · Android 11 et plus</div>
+</footer>
+<script>
+  // boutons « Copier » : copie le texte ; si le navigateur refuse, le texte est selectionne pour un copier a la main
+  document.querySelectorAll('[data-copie]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var el = document.getElementById(b.getAttribute('data-copie'));
+      var texte = el.textContent.trim();
+      var avant = b.textContent;
+      function fait(msg) { b.textContent = msg; setTimeout(function () { b.textContent = avant; }, 1600); }
+      function selectionner() {
+        var r = document.createRange(); r.selectNodeContents(el);
+        var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+        fait('Sélectionné');
+      }
+      try {
+        navigator.clipboard.writeText(texte).then(function () { fait('Copié ✓'); }, selectionner);
+      } catch (e) { selectionner(); }
+    });
+  });
+</script>
