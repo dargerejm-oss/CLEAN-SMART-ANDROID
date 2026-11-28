@@ -20,6 +20,8 @@
 - Mode d'emploi : FR/EN par `store/manuel/make_manual.py` ; les 14 autres par `store/manuel/manuel_langues.py`
   (textes dans `store/manuel/textes/<code>.txt`, numérotation = `manuel_langues.py numeros`, PDF imprimé par Edge).
 - Mise à jour : vérifiée toutes les 3 h et à chaque retour dans l'appli (bandeau orange, les deux versions).
+- 2.1.1 : les APK publiés sont des « release » allégés (R8 + `app/proguard-rules.pro`, seulement ARM) : 28 Mo au lieu de 80.
+  Après un changement de bibliothèque, tester l'APK sur l'émulateur (AVD Medium_Phone_API_37.0) avant de publier.
 
 ## Version 2.0 (publiée en apk-33)
 - Accueil : tuile verte « Ménage complet » (photos → téléphone → mails) + 3 portes : 📸 Photos (`Ecran.PHOTOS`),
