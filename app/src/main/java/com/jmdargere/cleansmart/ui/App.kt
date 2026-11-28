@@ -423,7 +423,7 @@ private fun Accueil(
                     Column(Modifier.weight(1f)) {
                         Text(Tr.t("Stockage du téléphone"), color = Gris, fontSize = 13.sp)
                         Text("${fmtBytes(vm.storage.used)} / ${fmtBytes(vm.storage.total)}", fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
-                        Text("${fmtBytes(vm.storage.free)} disponibles", color = Gris, fontSize = 13.sp)
+                        Text(Tr.t("%1 libres sur %2", fmtBytes(vm.storage.free), fmtBytes(vm.storage.total)), color = Gris, fontSize = 13.sp)
                         if (vm.freed > 0) Text(Tr.t("🎉 %1 libérés au total", fmtBytes(vm.freed)), color = Vert, fontSize = 13.sp, fontWeight = FontWeight.Bold)
                         if (vm.mailJetes > 0) Text(Tr.t("✉️ %1 jetés · %2 libérés sur ta boîte mail", plural(vm.mailJetes, "mail"), fmtBytes(vm.mailLibere)),
                             color = Violet, fontSize = 13.sp, fontWeight = FontWeight.Bold)
