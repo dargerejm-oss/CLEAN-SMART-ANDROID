@@ -244,6 +244,7 @@ private fun Etape3(vm: AppViewModel, a: ParcoursActions) {
         else if (photos.isEmpty()) Tr.t("Rien à trier")
         else Tr.t("%1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.", plural(photos.size, "photo")),
         if (photos.isNotEmpty()) Tr.t("Trier") else null, fait = photosFait, onClick = a.trierPhotos)
+    if (photos.isNotEmpty() && !photosFait) PetitLien(Tr.t("✋ Tout garder, ne rien trier ›")) { vm.photosToutGarder() }
     val r = vm.mailResult
     val exp = r?.senders?.filter { !it.important && !it.newsletter && !it.notif }.orEmpty()
     val mailsFait = 2 in vm.mailGuideDone || (r != null && exp.isEmpty())

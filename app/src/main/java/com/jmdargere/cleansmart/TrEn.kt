@@ -1017,5 +1017,7 @@ object TrEn {
         put("Dossier", "Folder")
         put("Voir les fichiers ›", "See the files ›")
         put("Gardés : %1", "Kept: %1")
+        put("✋ Tout garder, ne rien trier (%1)", "✋ Keep everything, don't sort (%1)")
+        put("✋ Tout garder, ne rien trier ›", "✋ Keep everything, don't sort ›")
     } }
 }

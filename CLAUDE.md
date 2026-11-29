@@ -12,6 +12,8 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.5 : « ✋ Tout garder, ne rien trier » dans le tri des photos (`vm.swipeToutGarder`) et à l'étape 3 du Ménage complet
+  (`vm.photosToutGarder`) ; les photos gardées au tri sont notées dans `files/photos_gardees_tri.txt` et ne sont plus reproposées.
 - Accueil (`Accueil` dans `ui/App.kt`) : carte « mon téléphone » (`MonTelephone` : note de santé dans le cercle + place libre),
   un seul gros bouton vert (`GrosBouton`, dit ce qu'il va faire), « Plus d'outils » replié (Photos, Téléphone, Mails, sauvegarde,
   Google/iCloud, mode d'emploi). Annuler / vider la corbeille sur une petite ligne seulement si utile.

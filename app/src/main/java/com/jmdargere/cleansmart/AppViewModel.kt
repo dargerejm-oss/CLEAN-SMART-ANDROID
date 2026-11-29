@@ -388,7 +388,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** jeter = true : la photo part dans la pile "a jeter" ; false : on la garde. */
     fun swipe(jeter: Boolean) {
         val it = swipeList?.getOrNull(swipeIndex) ?: return
-        if (jeter) swipeTrash = swipeTrash + it else swipeKeep = swipeKeep + it
+        if (jeter) swipeTrash = swipeTrash + it else { swipeKeep = swipeKeep + it; memoriserGardees(listOf(it.key)) }
         swipeIndex++
         // menage guide : la verification est faite quand on a tout regarde
         if (pendingGuideStep == 2 && swipeIndex >= (swipeList?.size ?: 0)) guideDone = guideDone + 2
@@ -401,6 +401,31 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val back = l[swipeIndex]
         swipeTrash = swipeTrash.filter { it.key != back.key }
         swipeKeep = swipeKeep.filter { it.key != back.key }
+        if (back.key in triGardees) { triGardees = triGardees - back.key; ecrireGardees() }
+    }
+
+    /** 2.3.5 : photos gardees au tri (une par une ou « Tout garder ») : on ne les repropose plus au tri suivant. */
+    private val fichierGardees get() = java.io.File(ctx.filesDir, "photos_gardees_tri.txt")
+    var triGardees by mutableStateOf<Set<String>>(
+        runCatching { fichierGardees.readLines().filter { it.isNotBlank() }.toSet() }.getOrDefault(emptySet())); private set
+    private fun ecrireGardees() { runCatching { fichierGardees.writeText(triGardees.joinToString("\n")) } }
+    private fun memoriserGardees(keys: Collection<String>) {
+        if (demo || keys.isEmpty()) return
+        triGardees = triGardees + keys; ecrireGardees()
+    }
+
+    /** « Tout garder » : les photos qui restent a trier sont laissees en place, rien n'est jete ni mis en favori. */
+    fun swipeToutGarder() {
+        val l = swipeList ?: return
+        memoriserGardees(l.drop(swipeIndex).map { it.key })
+        swipeIndex = l.size
+        if (pendingGuideStep == 2) guideDone = guideDone + 2
+    }
+
+    /** Depuis le Menage complet, sans ouvrir le tri : toutes les photos a regarder sont gardees. */
+    fun photosToutGarder() {
+        memoriserGardees(reviewItems.map { it.key })
+        guideDone = guideDone + 2
     }
 
     fun prepareSwipeTrash(onReady: (IntentSender) -> Unit) = trashItems(swipeTrash, onReady)
@@ -1219,8 +1244,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         get() {
             val r = media ?: return emptyList()
             val safe = safeItems.map { it.key }.toSet()
+            val gardees = triGardees
             return (r.blurry + r.whatsapp.filter { !it.video } + r.screens)
-                .filter { it.key !in safe }.distinctBy { it.key }.sortedByDescending { it.date }
+                .filter { it.key !in safe && it.key !in gardees }.distinctBy { it.key }.sortedByDescending { it.date }
         }
 
     fun guideClean(onReady: (IntentSender) -> Unit) {

@@ -20,6 +20,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -90,6 +91,14 @@ fun TriRapide(vm: AppViewModel, onKeep: () -> Unit, onTrash: () -> Unit) {
             RoundBtn("✕", Rouge, enabled = item != null) { vm.swipe(true) }
             RoundBtn("↩", Gris, small = true, enabled = vm.swipeIndex > 0) { vm.swipeUndo() }
             RoundBtn("✓", Vert, enabled = item != null) { vm.swipe(false) }
+        }
+        // 2.3.5 : ne pas trier, tout laisser en place
+        if (item != null) {
+            Gap()
+            OutlinedButton(onClick = { vm.swipeToutGarder() }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp)) {
+                Text(Tr.t("✋ Tout garder, ne rien trier (%1)", plural(list.size - vm.swipeIndex, "photo")),
+                    color = Texte, fontWeight = FontWeight.Bold, fontSize = 15.sp, textAlign = TextAlign.Center)
+            }
         }
         // a la fin : proteger les gardees (favori) et jeter les autres
         if (item == null && vm.swipeKeep.any { !it.favorite }) {
