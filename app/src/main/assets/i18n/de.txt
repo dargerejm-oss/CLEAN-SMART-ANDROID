@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · die Dateien „zu prüfen“ liegen im Clean-Smart-Papierkorb (7 Tage)
  · va dans la corbeille Clean Smart	 · kommt in den Clean-Smart-Papierkorb
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1 (%2): überzählige Duplikate und Serienbilder, schwarze oder weiße Fotos, Screenshots älter als ein Monat.\n\nSie kommen in den Papierkorb der Galerie (30 Tage zum Wiederherstellen).
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	%1 (%2), die vor einem Monat in den Papierkorb kamen, werden heute gelöscht.
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	%1 (%2), die vor einem Monat in den Papierkorb kamen, werden in %3 gelöscht.
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) werden ENDGÜLTIG gelöscht, um sofort Platz zu schaffen.\n\nSie können nicht wiederhergestellt werden.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 zum Wegwerfen
 %1 : %2 %	%1: %2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	%1 auf dem Handy freigegeben
 %1 mails dans la boîte · %2 analysés	%1 Mails im Postfach · %2 analysiert
 %1 min %2 s	%1 min %2 s
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1, die Clean Smart in den Papierkorb gelegt hat, werden in %2 gelöscht. Tippe hier, um sie zurückzuholen, wenn du sie behalten willst.
 %1 newsletters · %2 gros mails	%1 Newsletter · %2 große Mails
 %1 newsletters, %2 gros mails (%3).	%1 Newsletter, %2 große Mails (%3).
 %1 photos trouvées	%1 Fotos gefunden
@@ -300,6 +303,7 @@ Je libère la place	Ich gebe Platz frei
 Je mets l'important à l'abri	Ich bringe das Wichtige in Sicherheit
 Je mets à l'abri	Ich sichere
 Je mets à l'abri les bonnes	Ich bringe die guten in Sicherheit
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Ich räume nur auf, was ohne Risiko ist, behalte alles andere und zeige dir die Bilanz. Du kannst alles rückgängig machen.
 Je regarde	Ich schaue
 Je regarde tout	Ich schaue mir alles an
 Je trie par expéditeur	Ich sortiere nach Absender
@@ -322,6 +326,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	Der Papierkorb ist leer.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	Der Platz der Mails wird frei, wenn der Papierkorb deines Postfachs geleert wird (meist innerhalb von 30 Tagen).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Die Sicherung konnte nicht durchgeführt werden. Öffne Clean Smart, um den Ordner zu prüfen.
+Laisser partir	Löschen lassen
 Langue	Sprache
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	Die geführte Reinigung erledigt alles in der richtigen Reihenfolge. Die grüne Taste ist immer der nächste Schritt.
 Le bilan, et comment libérer ton compte %1	Die Bilanz, und wie du dein %1-Konto freiräumst
@@ -601,6 +606,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Dein H
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Hier tippen: Sie wird von selbst geladen und installiert (Android fragt nur nach „Aktualisieren“)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Hier tippen zum Herunterladen, dann die Datei öffnen, um sie zu installieren
 Touche ici pour la version complète ou une question	Hier tippen für die Vollversion oder eine Frage
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Tippe die Fotos an, die weg sollen. Alle anderen bleiben. Lange drücken: groß ansehen.
+Touche pour fermer	Zum Schließen tippen
 Touche pour vérifier à nouveau	Tippen, um erneut zu prüfen
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Tippe einfach auf die Links „Herunterladen“ in der Google-Mail. Clean Smart kopiert jede Datei auf den Datenträger, sobald sie in Download ankommt, auch während die anderen noch laden.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Tippe auf einen Absender: immer wegwerfen, immer behalten, benachrichtigen, abmelden.
@@ -679,6 +686,7 @@ Vider maintenant	Jetzt leeren
 Vieux mails vers la corbeille…	Alte Mails in den Papierkorb…
 Vieux téléchargements (plus de 6 mois)	Alte Downloads (über 6 Monate)
 Voir	Ansehen
+Voir en mosaïque ›	Als Raster ansehen ›
 Voir la liste et jeter	Liste ansehen und wegwerfen
 Voir la liste et libérer	Liste ansehen und freigeben
 Voir le courrier indésirable puis le mettre à la corbeille	Die Spam-Mails ansehen und in den Papierkorb legen
@@ -686,6 +694,7 @@ Voir les conseils	Die Tipps ansehen
 Voir les fichiers ›	Dateien ansehen ›
 Voir ma place Google	Meinen Google-Speicher ansehen
 Voir ma place iCloud	Meinen iCloud-Speicher ansehen
+Voir une par une ›	Einzeln ansehen ›
 Votre facture	Deine Rechnung
 Voyages et réservations	Reisen und Buchungen
 Vérification de la sauvegarde	Sicherung wird geprüft
@@ -787,6 +796,7 @@ vieux mails	alte Mails
 ↩️ Annuler	↩️ Rückgängig
 ↩️ Annuler le ménage d'aujourd'hui	↩️ Heutige Reinigung rückgängig machen
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ Ich habe mich vertan: die %1 zurücklegen
+↩️ Les remettre dans la galerie	↩️ Zurück in die Galerie
 ↩️ Mails remis (démonstration)	↩️ Mails zurückgeholt (Demo)
 ↩️ Ménage annulé (démonstration)	↩️ Reinigung rückgängig gemacht (Demo)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 in meinen Posteingang zurück
@@ -802,11 +812,13 @@ vieux mails	alte Mails
 ⚙️ Options	⚙️ Optionen
 ⚠️ %1 : à relancer.\n	⚠️ %1: neu starten.\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 mit Fehler: Starte die als „neu starten“ markierten ZIPs neu, bevor du weitermachst.
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 konnten nicht gesichert werden: Sie bleiben auf dem Telefon.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 auf dem Datenträger ist nicht mehr identisch oder nicht lesbar:\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ Keine Sicherung heute Nacht
 ⚠️ Fichier %1 à reprendre	⚠️ Datei %1 neu starten
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ Es werden etwa %1 gebraucht, %2 sind frei. Du kannst anfangen: Wenn er voll ist, schließt du einen anderen Datenträger an, und wir machen ohne Duplikate weiter.
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ Die Kopie wurde gestoppt: %1\n\nNichts geht verloren: Starte den Automatikmodus neu, wir machen ohne Duplikate weiter.
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ Der Sicherungsordner ist nicht erreichbar (Stick oder Karte entfernt?): Es wurde nichts gelöscht.
 ⚠️ On ne commence pas	⚠️ Wir fangen nicht an
 ⚠️ Sauvegarde de la nuit	⚠️ Nächtliche Sicherung
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ beschädigt: lade sie erneut aus der Mail, sie wird von selbst kopiert
@@ -814,6 +826,7 @@ vieux mails	alte Mails
 ⚠️ pas commencé	⚠️ nicht begonnen
 ⚠️ à relancer	⚠️ neu starten
 ⚠️ à relancer (%1)	⚠️ neu starten (%1)
+⚡ Fais tout pour moi	⚡ Mach alles für mich
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Die Kopie ist nicht vollständig (Datei beschädigt, neu zu starten oder noch nicht kopiert). Schließe zuerst die Kopie ab: Lösche nichts bei %1.
 ✅ %1 : terminé et vérifié.\n	✅ %1: fertig und geprüft.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 Duplikat(e) gelöscht
@@ -947,12 +960,14 @@ vieux mails	alte Mails
 🔔 Tu seras prévenu quand il t'écrit	🔔 Du wirst benachrichtigt, wenn er dir schreibt
 🕰️ Vieux mails	🕰️ Alte Mails
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Alte Mails (wichtige bleiben)
+🗑️ Bientôt effacées pour de bon	🗑️ Bald endgültig gelöscht
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Papierkorb geleert: %1 endgültig zurückgewonnen
 🗑️ Désinstaller	🗑️ Deinstallieren
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Datei vom Handy gelöscht: Platz für die nächste
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Meine „immer wegwerfen“-Absender
 🗑️ Mettre %1 à la corbeille	🗑️ %1 in den Papierkorb
 🗑️ Ouvrir %1 pour effacer	🗑️ %1 zum Löschen öffnen
+🗑️ Photos bientôt effacées pour de bon	🗑️ Fotos bald endgültig gelöscht
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Seine Mails kommen jede Nacht in den Papierkorb
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Diese ZIP vom Handy löschen (empfohlen)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Immer wegwerfen: %1   🛡️ Immer behalten: %2   🔔 Benachrichtigen: %3
@@ -980,6 +995,7 @@ vieux mails	alte Mails
 🧭 Ménage des mails	🧭 Postfach-Reinigung
 🧭 Ménage guidé	🧭 Geführte Reinigung
 🧹 Fichiers inutiles	🧹 Unnötige Dateien
+🧹 Jeter %1, garder les autres	🧹 %1 löschen, Rest behalten
 🧹 Jeter les mails de %1	🧹 Die Mails von %1 wegwerfen
 🧹 Le ménage sûr	🧹 Die sichere Reinigung
 🧹 Mails triés cette nuit	🧹 Mails heute Nacht sortiert

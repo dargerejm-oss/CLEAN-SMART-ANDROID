@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · ไฟล์ «ต้องตรวจ» อยู่ในถังขยะของ Clean Smart (7 วัน)
  · va dans la corbeille Clean Smart	 · ไปที่ถังขยะของ Clean Smart
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1 (%2): รูปซ้ำเกิน รูปถ่ายต่อเนื่องเกิน รูปดำหรือขาว ภาพหน้าจอเก่ากว่าหนึ่งเดือน\n\nจะไปที่ถังขยะของแกลเลอรี (กู้คืนได้ 30 วัน)
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	%1 (%2) ที่ย้ายไปถังขยะเมื่อเดือนก่อนจะถูกลบวันนี้
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	%1 (%2) ที่ย้ายไปถังขยะเมื่อเดือนก่อนจะถูกลบในอีก %3
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) จะถูกลบถาวรเพื่อเพิ่มพื้นที่ทันที\n\nกู้คืนไม่ได้
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  ทิ้ง %3
 %1 : %2 %	%1: %2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	ได้พื้นที่บนโทรศัพท์ %1
 %1 mails dans la boîte · %2 analysés	%1 อีเมลในกล่องจดหมาย · วิเคราะห์ %2
 %1 min %2 s	%1 นาที %2 วินาที
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 ที่ Clean Smart ย้ายไปถังขยะจะถูกลบในอีก %2 แตะที่นี่เพื่อย้ายกลับถ้าต้องการเก็บไว้
 %1 newsletters · %2 gros mails	%1 จดหมายข่าว · %2 อีเมลขนาดใหญ่
 %1 newsletters, %2 gros mails (%3).	%1 จดหมายข่าว, %2 อีเมลขนาดใหญ่ (%3)
 %1 photos trouvées	พบรูป %1 รูป
@@ -299,6 +302,7 @@ Je libère la place	ฉันเพิ่มพื้นที่ว่าง
 Je mets l'important à l'abri	ฉันเก็บของสำคัญให้ปลอดภัย
 Je mets à l'abri	ฉันสำรองไว้
 Je mets à l'abri les bonnes	ฉันเก็บรูปดีให้ปลอดภัย
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	ฉันจะล้างเฉพาะสิ่งที่ไม่มีความเสี่ยง เก็บที่เหลือไว้ทั้งหมด แล้วแสดงสรุปให้ดู ยกเลิกได้ทั้งหมด
 Je regarde	ตรวจดู
 Je regarde tout	ฉันตรวจดูทั้งหมด
 Je trie par expéditeur	ฉันจัดตามผู้ส่ง
@@ -321,6 +325,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	ถังขยะว่างเปล่า
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	พื้นที่ของอีเมลจะว่างเมื่อถังขยะอีเมลถูกล้าง (ปกติภายใน 30 วัน)
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	สำรองข้อมูลไม่สำเร็จ เปิด Clean Smart เพื่อตรวจโฟลเดอร์
+Laisser partir	ปล่อยให้ลบ
 Langue	ภาษา
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	การล้างแบบมีคำแนะนำทำทุกอย่างตามลำดับที่ถูกต้อง ปุ่มสีเขียวคือขั้นตอนถัดไปเสมอ
 Le bilan, et comment libérer ton compte %1	สรุปผล และวิธีล้างบัญชี %1
@@ -600,6 +605,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	โท
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	แตะที่นี่: ระบบจะดาวน์โหลดและติดตั้งเอง (Android จะถามแค่ “อัปเดต”)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	แตะที่นี่เพื่อดาวน์โหลด แล้วเปิดไฟล์เพื่อติดตั้ง
 Touche ici pour la version complète ou une question	แตะที่นี่เพื่อเวอร์ชันเต็มหรือถามคำถาม
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	แตะรูปที่จะทิ้ง รูปอื่นทั้งหมดจะถูกเก็บไว้ กดค้าง: ดูภาพขนาดใหญ่
+Touche pour fermer	แตะเพื่อปิด
 Touche pour vérifier à nouveau	แตะเพื่อตรวจอีกครั้ง
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	แค่แตะลิงก์ «ดาวน์โหลด» ในอีเมลของ Google Clean Smart จะคัดลอกแต่ละไฟล์ไปที่ดิสก์ทันทีที่มาถึง Download แม้ไฟล์อื่นยังดาวน์โหลดอยู่
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	แตะผู้ส่ง: ทิ้งเสมอ เก็บเสมอ แจ้งฉัน ยกเลิกการติดตาม
@@ -678,6 +685,7 @@ Vider maintenant	ล้างตอนนี้
 Vieux mails vers la corbeille…	ย้ายอีเมลเก่าไปถังขยะ…
 Vieux téléchargements (plus de 6 mois)	ไฟล์ดาวน์โหลดเก่า (มากกว่า 6 เดือน)
 Voir	ดู
+Voir en mosaïque ›	ดูแบบตาราง ›
 Voir la liste et jeter	ดูรายการแล้วทิ้ง
 Voir la liste et libérer	ดูรายการแล้วเพิ่มพื้นที่
 Voir le courrier indésirable puis le mettre à la corbeille	ดูอีเมลขยะ แล้วทิ้งลงถังขยะ
@@ -685,6 +693,7 @@ Voir les conseils	ดูคำแนะนำ
 Voir les fichiers ›	ดูไฟล์ ›
 Voir ma place Google	ดูพื้นที่ Google ของฉัน
 Voir ma place iCloud	ดูพื้นที่ iCloud ของฉัน
+Voir une par une ›	ดูทีละรูป ›
 Votre facture	ใบแจ้งหนี้ของคุณ
 Voyages et réservations	การเดินทางและการจอง
 Vérification de la sauvegarde	กำลังตรวจสำรองข้อมูล
@@ -786,6 +795,7 @@ vieux mails	อีเมลเก่า
 ↩️ Annuler	↩️ ยกเลิก
 ↩️ Annuler le ménage d'aujourd'hui	↩️ ยกเลิกการล้างวันนี้
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ ฉันพลาด: นำ %1 กลับ
+↩️ Les remettre dans la galerie	↩️ ย้ายกลับไปที่แกลเลอรี
 ↩️ Mails remis (démonstration)	↩️ นำอีเมลกลับแล้ว (สาธิต)
 ↩️ Ménage annulé (démonstration)	↩️ ยกเลิกการล้างแล้ว (สาธิต)
 ↩️ Remettre %1 dans ma boîte	↩️ นำ %1 กลับเข้ากล่องจดหมาย
@@ -801,11 +811,13 @@ vieux mails	อีเมลเก่า
 ⚙️ Options	⚙️ ตัวเลือก
 ⚠️ %1 : à relancer.\n	⚠️ %1: ต้องเปิดใหม่\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 มีข้อผิดพลาด: เปิด ZIP ที่ระบุว่า «ต้องเปิดใหม่» อีกครั้งก่อนไปต่อ
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 สำรองไม่ได้ : ยังคงอยู่ในโทรศัพท์
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 บนดิสก์ไม่เหมือนเดิมหรืออ่านไม่ได้แล้ว:\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ คืนนี้ไม่มีการสำรองข้อมูล
 ⚠️ Fichier %1 à reprendre	⚠️ ไฟล์ %1 ต้องทำใหม่
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ ต้องใช้ประมาณ %1 เหลือ %2 เริ่มได้เลย: เมื่อเต็ม ค่อยเสียบดิสก์อื่น แล้วเราทำต่อโดยไม่ซ้ำ
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ การคัดลอกหยุดแล้ว: %1\n\nไม่มีอะไรหาย: เปิดโหมดอัตโนมัติอีกครั้ง เราจะทำต่อโดยไม่ซ้ำ
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ เข้าถึงโฟลเดอร์สำรองไม่ได้ (ถอดแฟลชไดรฟ์หรือการ์ดออก?) : ไม่มีอะไรถูกลบ
 ⚠️ On ne commence pas	⚠️ ยังไม่เริ่ม
 ⚠️ Sauvegarde de la nuit	⚠️ สำรองข้อมูลตอนกลางคืน
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ เสีย: ดาวน์โหลดใหม่จากอีเมล แล้วจะคัดลอกเอง
@@ -813,6 +825,7 @@ vieux mails	อีเมลเก่า
 ⚠️ pas commencé	⚠️ ยังไม่เริ่ม
 ⚠️ à relancer	⚠️ ต้องเปิดใหม่
 ⚠️ à relancer (%1)	⚠️ ต้องเปิดใหม่ (%1)
+⚡ Fais tout pour moi	⚡ ทำทั้งหมดให้ฉัน
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ สำเนายังไม่ครบ (ไฟล์เสีย ต้องเปิดใหม่ หรือยังไม่ได้คัดลอก) ทำการคัดลอกให้เสร็จก่อน: อย่าลบอะไรที่ %1
 ✅ %1 : terminé et vérifié.\n	✅ %1: เสร็จและตรวจแล้ว\n
 ✅ %1 doublon(s) supprimé(s)	✅ ลบรูปซ้ำ %1 แล้ว
@@ -946,12 +959,14 @@ vieux mails	อีเมลเก่า
 🔔 Tu seras prévenu quand il t'écrit	🔔 คุณจะได้รับแจ้งเมื่อเขาส่งอีเมลถึงคุณ
 🕰️ Vieux mails	🕰️ อีเมลเก่า
 🕰️ Vieux mails (les importants sont gardés)	🕰️ อีเมลเก่า (เก็บอีเมลสำคัญไว้)
+🗑️ Bientôt effacées pour de bon	🗑️ ใกล้ถูกลบถาวร
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ ล้างถังขยะแล้ว: ได้คืน %1 ถาวร
 🗑️ Désinstaller	🗑️ ถอนการติดตั้ง
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ ลบไฟล์ออกจากโทรศัพท์แล้ว: มีที่ว่างสำหรับไฟล์ถัดไป
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ ผู้ส่ง «ทิ้งเสมอ» ของฉัน
 🗑️ Mettre %1 à la corbeille	🗑️ ทิ้ง %1 ลงถังขยะ
 🗑️ Ouvrir %1 pour effacer	🗑️ เปิด %1 เพื่อลบ
+🗑️ Photos bientôt effacées pour de bon	🗑️ รูปภาพใกล้ถูกลบถาวร
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ อีเมลของเขาจะไปที่ถังขยะทุกคืน
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ ลบ ZIP นี้ออกจากโทรศัพท์ (แนะนำ)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ ทิ้งเสมอ: %1   🛡️ เก็บเสมอ: %2   🔔 แจ้งฉัน: %3
@@ -979,6 +994,7 @@ vieux mails	อีเมลเก่า
 🧭 Ménage des mails	🧭 ล้างอีเมล
 🧭 Ménage guidé	🧭 ล้างแบบมีคำแนะนำ
 🧹 Fichiers inutiles	🧹 ไฟล์ไม่จำเป็น
+🧹 Jeter %1, garder les autres	🧹 ทิ้ง %1 เก็บที่เหลือ
 🧹 Jeter les mails de %1	🧹 ทิ้งอีเมลของ %1
 🧹 Le ménage sûr	🧹 การล้างแบบปลอดภัย
 🧹 Mails triés cette nuit	🧹 จัดอีเมลแล้วคืนนี้

@@ -141,6 +141,15 @@ fun MailTri(vm: AppViewModel, ask: (Confirm) -> Unit) {
             Rond("↩", Gris, small = true, enabled = vm.mailSwipeIndex > 0) { vm.mailSwipeUndo() }
             Rond("✓", Vert, enabled = s != null) { vm.mailSwipe(false) }
         }
+        // 2.3.6 : ne pas trier, garder tous les expediteurs restants
+        if (s != null) {
+            Gap()
+            androidx.compose.material3.OutlinedButton(onClick = { vm.mailSwipeToutGarder() }, modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(14.dp)) {
+                Text(Tr.t("✋ Tout garder, ne rien trier (%1)", plural(list.size - vm.mailSwipeIndex, Tr.t("expéditeur"))),
+                    color = Texte, fontWeight = FontWeight.Bold, fontSize = 15.sp, textAlign = TextAlign.Center)
+            }
+        }
         if (vm.mailSwipeTrash.isNotEmpty()) {
             Gap()
             BigButton(Tr.t("🧹 Jeter les mails de %1", plural(vm.mailSwipeTrash.size, Tr.t("expéditeur"))), color = Rouge) {

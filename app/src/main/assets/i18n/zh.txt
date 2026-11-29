@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · 「待检查」文件在 Clean Smart 回收站中（7 天）
  · va dans la corbeille Clean Smart	 · 进入 Clean Smart 回收站
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1（%2）：多余的重复、多余的连拍、全黑或全白照片、超过一个月的截图。\n\n它们会进入相册回收站（30 天内可恢复）。
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	一个月前放入回收站的 %1（%2）将在今天被删除。
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	一个月前放入回收站的 %1（%2）将在 %3 后被删除。
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1（%2）将被永久删除，以立即释放空间。\n\n无法恢复。
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  待删除 %3
 %1 : %2 %	%1：%2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	手机上已释放 %1
 %1 mails dans la boîte · %2 analysés	邮箱中有 %1 封邮件 · 已分析 %2
 %1 min %2 s	%1 分 %2 秒
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart 放入回收站的 %1 将在 %2 后被删除。想保留的话，点这里放回。
 %1 newsletters · %2 gros mails	%1 封订阅邮件 · %2 封大邮件
 %1 newsletters, %2 gros mails (%3).	%1 封订阅邮件，%2 封大邮件（%3）。
 %1 photos trouvées	找到 %1 张照片
@@ -300,6 +303,7 @@ Je libère la place	我释放空间
 Je mets l'important à l'abri	我保护重要内容
 Je mets à l'abri	我做好备份
 Je mets à l'abri les bonnes	我保护好照片
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	我只清理没有风险的内容，其余全部保留，然后给你看总结。你可以全部撤销。
 Je regarde	查看
 Je regarde tout	我先全部看一遍
 Je trie par expéditeur	我按发件人整理
@@ -322,6 +326,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	回收站是空的。
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	邮件的空间会在邮箱回收站清空后释放（通常 30 天内）。
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	备份未能完成。打开 Clean Smart 检查文件夹。
+Laisser partir	任其删除
 Langue	语言
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	引导式清理会按正确顺序完成所有步骤。绿色按钮永远是下一步。
 Le bilan, et comment libérer ton compte %1	总结，以及如何清空你的 %1 账号
@@ -601,6 +606,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	手机
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	点这里：会自动下载并安装（Android 只会让你点“更新”）
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	点这里下载，然后打开文件进行安装
 Touche ici pour la version complète ou une question	点这里获取完整版或提问
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	点选要删除的照片，其余全部保留。长按：查看大图。
+Touche pour fermer	点按关闭
 Touche pour vérifier à nouveau	点击重新检查
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	只需点 Google 邮件中的「下载」链接。文件一到 Download，Clean Smart 就会复制到磁盘，即使其他文件还在下载。
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	点一个发件人：总是删除、总是保留、提醒我、退订。
@@ -679,6 +686,7 @@ Vider maintenant	立即清空
 Vieux mails vers la corbeille…	旧邮件移至回收站…
 Vieux téléchargements (plus de 6 mois)	旧下载（超过 6 个月）
 Voir	查看
+Voir en mosaïque ›	网格查看 ›
 Voir la liste et jeter	查看列表并删除
 Voir la liste et libérer	查看列表并释放
 Voir le courrier indésirable puis le mettre à la corbeille	查看垃圾邮件，再放入回收站
@@ -686,6 +694,7 @@ Voir les conseils	查看建议
 Voir les fichiers ›	查看文件 ›
 Voir ma place Google	查看我的 Google 空间
 Voir ma place iCloud	查看我的 iCloud 空间
+Voir une par une ›	逐张查看 ›
 Votre facture	您的账单
 Voyages et réservations	旅行和预订
 Vérification de la sauvegarde	正在检查备份
@@ -787,6 +796,7 @@ vieux mails	封旧邮件
 ↩️ Annuler	↩️ 撤销
 ↩️ Annuler le ménage d'aujourd'hui	↩️ 撤销今天的清理
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ 我弄错了：放回 %1
+↩️ Les remettre dans la galerie	↩️ 放回相册
 ↩️ Mails remis (démonstration)	↩️ 邮件已恢复（演示）
 ↩️ Ménage annulé (démonstration)	↩️ 已撤销清理（演示）
 ↩️ Remettre %1 dans ma boîte	↩️ 把 %1 放回收件箱
@@ -802,11 +812,13 @@ vieux mails	封旧邮件
 ⚙️ Options	⚙️ 选项
 ⚠️ %1 : à relancer.\n	⚠️ %1：需重新运行。\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 出错：继续之前，请重新运行标有「需重新运行」的 ZIP。
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 未能备份：它们仍留在手机上。
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ 磁盘上的 %1 已不一致或无法读取：\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ 今晚没有备份
 ⚠️ Fichier %1 à reprendre	⚠️ 文件 %1 需重做
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ 约需 %1，剩余 %2。可以开始：满了以后插上另一块磁盘，我们会继续且不重复。
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ 复制已停止：%1\n\n什么都没有丢失：重新运行自动模式，会继续且不重复。
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ 无法访问备份文件夹（U 盘或存储卡被拔出？）：没有删除任何内容。
 ⚠️ On ne commence pas	⚠️ 不开始
 ⚠️ Sauvegarde de la nuit	⚠️ 夜间备份
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ 已损坏：从邮件重新下载后会自动复制
@@ -814,6 +826,7 @@ vieux mails	封旧邮件
 ⚠️ pas commencé	⚠️ 未开始
 ⚠️ à relancer	⚠️ 需重新运行
 ⚠️ à relancer (%1)	⚠️ 需重新运行（%1）
+⚡ Fais tout pour moi	⚡ 全部帮我做
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ 副本不完整（文件损坏、需重新运行或尚未复制）。请先完成复制：不要在 %1 删除任何内容。
 ✅ %1 : terminé et vérifié.\n	✅ %1：已完成并核对。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 已删除 %1 个重复
@@ -947,12 +960,14 @@ vieux mails	封旧邮件
 🔔 Tu seras prévenu quand il t'écrit	🔔 对方来信时会提醒你
 🕰️ Vieux mails	🕰️ 旧邮件
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 旧邮件（保留重要邮件）
+🗑️ Bientôt effacées pour de bon	🗑️ 即将被永久删除
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ 回收站已清空：彻底回收 %1
 🗑️ Désinstaller	🗑️ 卸载
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ 已从手机删除文件：为下一个腾出空间
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ 我的「总是删除」发件人
 🗑️ Mettre %1 à la corbeille	🗑️ 把 %1 放入回收站
 🗑️ Ouvrir %1 pour effacer	🗑️ 打开 %1 进行删除
+🗑️ Photos bientôt effacées pour de bon	🗑️ 照片即将被永久删除
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ 此人的邮件每晚都会进入回收站
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ 从手机删除这个 ZIP（推荐）
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 总是删除：%1   🛡️ 总是保留：%2   🔔 提醒我：%3
@@ -980,6 +995,7 @@ vieux mails	封旧邮件
 🧭 Ménage des mails	🧭 邮件清理
 🧭 Ménage guidé	🧭 引导式清理
 🧹 Fichiers inutiles	🧹 无用文件
+🧹 Jeter %1, garder les autres	🧹 删除 %1，保留其余
 🧹 Jeter les mails de %1	🧹 删除 %1 的邮件
 🧹 Le ménage sûr	🧹 安全清理
 🧹 Mails triés cette nuit	🧹 今晚已整理邮件

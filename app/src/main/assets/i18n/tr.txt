@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · «kontrol edilecek» dosyalar Clean Smart çöp kutusunda (7 gün)
  · va dans la corbeille Clean Smart	 · Clean Smart çöp kutusuna gider
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1 (%2): fazla kopyalar, fazla seri çekimler, siyah veya beyaz fotoğraflar, bir aydan eski ekran görüntüleri.\n\nGaleri çöp kutusuna giderler (geri almak için 30 gün).
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	Bir ay önce çöpe atılan %1 (%2) bugün silinecek.
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	Bir ay önce çöpe atılan %1 (%2) %3 içinde silinecek.
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) yeri hemen açmak için KALICI olarak silinecek.\n\nGeri alınamazlar.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 atılacak
 %1 : %2 %	%1: %2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	Telefonda %1 açıldı
 %1 mails dans la boîte · %2 analysés	Kutuda %1 e-posta · %2 incelendi
 %1 min %2 s	%1 dk %2 sn
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart'ın çöpe attığı %1 %2 içinde silinecek. Saklamak istersen geri almak için buraya dokun.
 %1 newsletters · %2 gros mails	%1 bülten · %2 büyük e-posta
 %1 newsletters, %2 gros mails (%3).	%1 bülten, %2 büyük e-posta (%3).
 %1 photos trouvées	%1 fotoğraf bulundu
@@ -300,6 +303,7 @@ Je libère la place	Yer açıyorum
 Je mets l'important à l'abri	Önemlileri güvene alıyorum
 Je mets à l'abri	Güvene alıyorum
 Je mets à l'abri les bonnes	İyileri güvene alıyorum
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Yalnızca risksiz olanları temizler, gerisini saklar ve sana özeti gösteririm. Hepsini geri alabilirsin.
 Je regarde	Bakıyorum
 Je regarde tout	Her şeye bakıyorum
 Je trie par expéditeur	Gönderene göre ayıklıyorum
@@ -322,6 +326,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	Çöp kutusu boş.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	E-postaların yeri, e-posta çöp kutun boşaltılınca açılır (genellikle 30 gün içinde).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Yedek alınamadı. Klasörü kontrol etmek için Clean Smart'ı aç.
+Laisser partir	Silinsin
 Langue	Dil
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	Rehberli temizlik her şeyi doğru sırayla yapar. Yeşil düğme her zaman bir sonraki adımdır.
 Le bilan, et comment libérer ton compte %1	Özet ve %1 hesabını nasıl boşaltacağın
@@ -601,6 +606,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Telefo
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Buraya dokun: kendisi iner ve kurulur (Android sadece “Güncelle” der)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	İndirmek için buraya dokun, sonra kurmak için dosyayı aç
 Touche ici pour la version complète ou une question	Tam sürüm veya bir soru için buraya dokun
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Atılacak fotoğraflara dokun. Diğerlerinin hepsi saklanır. Uzun bas: büyük gör.
+Touche pour fermer	Kapatmak için dokun
 Touche pour vérifier à nouveau	Tekrar kontrol için dokun
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Google e-postasındaki «İndir» bağlantılarına dokunman yeterli. Clean Smart her dosyayı Download'a ulaşır ulaşmaz diske kopyalar, diğerleri inerken bile.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Bir gönderene dokun: her zaman at, her zaman tut, bana haber ver, abonelikten çık.
@@ -679,6 +686,7 @@ Vider maintenant	Şimdi boşalt
 Vieux mails vers la corbeille…	Eski e-postalar çöp kutusuna…
 Vieux téléchargements (plus de 6 mois)	Eski indirmeler (6 aydan eski)
 Voir	Gör
+Voir en mosaïque ›	Izgara olarak gör ›
 Voir la liste et jeter	Listeyi gör ve at
 Voir la liste et libérer	Listeyi gör ve yer aç
 Voir le courrier indésirable puis le mettre à la corbeille	İstenmeyen e-postaları gör, sonra çöp kutusuna at
@@ -686,6 +694,7 @@ Voir les conseils	İpuçlarını gör
 Voir les fichiers ›	Dosyaları gör ›
 Voir ma place Google	Google alanımı gör
 Voir ma place iCloud	iCloud alanımı gör
+Voir une par une ›	Tek tek gör ›
 Votre facture	Faturanız
 Voyages et réservations	Seyahatler ve rezervasyonlar
 Vérification de la sauvegarde	Yedek kontrol ediliyor
@@ -787,6 +796,7 @@ vieux mails	eski e-posta
 ↩️ Annuler	↩️ Geri al
 ↩️ Annuler le ménage d'aujourd'hui	↩️ Bugünkü temizliği geri al
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ Hata yaptım: %1 geri koy
+↩️ Les remettre dans la galerie	↩️ Galeriye geri koy
 ↩️ Mails remis (démonstration)	↩️ E-postalar geri alındı (tanıtım)
 ↩️ Ménage annulé (démonstration)	↩️ Temizlik geri alındı (demo)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 gelen kutuma geri koy
@@ -802,11 +812,13 @@ vieux mails	eski e-posta
 ⚙️ Options	⚙️ Seçenekler
 ⚠️ %1 : à relancer.\n	⚠️ %1: yeniden başlatılacak.\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 hatalı: devam etmeden önce «yeniden başlatılacak» işaretli ZIP'leri yeniden başlat.
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 yedeklenemedi: telefonda kalıyor.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ Diskteki %1 artık aynı değil veya okunamıyor:\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ Bu gece yedek yok
 ⚠️ Fichier %1 à reprendre	⚠️ Dosya %1 yeniden yapılacak
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ Yaklaşık %1 gerekiyor, %2 kaldı. Başlayabilirsin: dolunca başka bir disk takarsın ve kopyasız devam ederiz.
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ Kopyalama durdu: %1\n\nHiçbir şey kaybolmaz: otomatik modu yeniden başlat, kopyasız devam ederiz.
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ Yedek klasörüne erişilemiyor (bellek ya da kart çıkarıldı mı?): hiçbir şey silinmedi.
 ⚠️ On ne commence pas	⚠️ Başlamıyoruz
 ⚠️ Sauvegarde de la nuit	⚠️ Gece yedeği
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ bozuk: e-postadan yeniden indir, kendiliğinden kopyalanacak
@@ -814,6 +826,7 @@ vieux mails	eski e-posta
 ⚠️ pas commencé	⚠️ başlamadı
 ⚠️ à relancer	⚠️ yeniden başlatılacak
 ⚠️ à relancer (%1)	⚠️ yeniden başlatılacak (%1)
+⚡ Fais tout pour moi	⚡ Hepsini benim için yap
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Kopya tam değil (bozuk dosya, yeniden başlatılacak veya henüz kopyalanmadı). Önce kopyayı bitir: %1 tarafında hiçbir şey silme.
 ✅ %1 : terminé et vérifié.\n	✅ %1: bitti ve doğrulandı.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 kopya silindi
@@ -947,12 +960,14 @@ vieux mails	eski e-posta
 🔔 Tu seras prévenu quand il t'écrit	🔔 Sana yazdığında haber verilecek
 🕰️ Vieux mails	🕰️ Eski e-postalar
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Eski e-postalar (önemliler korunur)
+🗑️ Bientôt effacées pour de bon	🗑️ Yakında kalıcı olarak silinecek
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Çöp kutusu boşaltıldı: %1 kalıcı olarak kazanıldı
 🗑️ Désinstaller	🗑️ Kaldır
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Dosya telefondan silindi: sonraki için yer açıldı
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ «Her zaman at» gönderenlerim
 🗑️ Mettre %1 à la corbeille	🗑️ %1 çöp kutusuna at
 🗑️ Ouvrir %1 pour effacer	🗑️ Silmek için %1 aç
+🗑️ Photos bientôt effacées pour de bon	🗑️ Fotoğraflar yakında kalıcı olarak silinecek
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ E-postaları her gece çöp kutusuna gidecek
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Bu ZIP'i telefondan sil (önerilen)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Her zaman at: %1   🛡️ Her zaman tut: %2   🔔 Bana haber ver: %3
@@ -980,6 +995,7 @@ vieux mails	eski e-posta
 🧭 Ménage des mails	🧭 E-posta temizliği
 🧭 Ménage guidé	🧭 Rehberli temizlik
 🧹 Fichiers inutiles	🧹 Gereksiz dosyalar
+🧹 Jeter %1, garder les autres	🧹 %1 at, gerisini sakla
 🧹 Jeter les mails de %1	🧹 %1 e-postalarını at
 🧹 Le ménage sûr	🧹 Güvenli temizlik
 🧹 Mails triés cette nuit	🧹 E-postalar bu gece ayıklandı

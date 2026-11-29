@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · الملفات «للمراجعة» في سلة Clean Smart (7 أيام)
  · va dans la corbeille Clean Smart	 · إلى سلة Clean Smart
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1 (%2): مكررات زائدة، صور متتابعة زائدة، صور سوداء أو بيضاء، لقطات شاشة أقدم من شهر.\n\nستذهب إلى سلة المعرض (يمكن استرجاعها 30 يومًا).
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	%1 (%2) نُقلت إلى سلة المهملات قبل شهر ستُحذف اليوم.
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	%1 (%2) نُقلت إلى سلة المهملات قبل شهر ستُحذف خلال %3.
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	سيتم حذف %1 (%2) نهائيًا لتحرير المساحة فورًا.\n\nلا يمكن استرجاعها.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 محذوفة
 %1 : %2 %	%1: %2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	تم تحرير %1 على الهاتف
 %1 mails dans la boîte · %2 analysés	%1 رسالة في صندوق الوارد · تم تحليل %2
 %1 min %2 s	%1 د %2 ث
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 نقلها Clean Smart إلى سلة المهملات ستُحذف خلال %2. المس هنا لإعادتها إن أردت الاحتفاظ بها.
 %1 newsletters · %2 gros mails	%1 نشرات · %2 رسائل كبيرة
 %1 newsletters, %2 gros mails (%3).	%1 نشرات، %2 رسائل كبيرة (%3)
 %1 photos trouvées	تم العثور على %1 صورة
@@ -299,6 +302,7 @@ Je libère la place	أحرر المساحة
 Je mets l'important à l'abri	أضع المهم في أمان
 Je mets à l'abri	أحفظ نسخة آمنة
 Je mets à l'abri les bonnes	أضع الصور الجيدة في أمان
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	أنظّف فقط ما لا خطر فيه، وأحتفظ بكل الباقي، ثم أعرض عليك الملخص. يمكنك التراجع عن كل شيء.
 Je regarde	أفحص
 Je regarde tout	أفحص كل شيء
 Je trie par expéditeur	أفرز المرسلين
@@ -321,6 +325,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	السلة فارغة.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	تتحرر مساحة البريد عندما تُفرغ سلة البريد (عادةً خلال 30 يومًا).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	فشل النسخ الاحتياطي. افتح Clean Smart للتحقق من المجلد.
+Laisser partir	اتركها تُحذف
 Langue	اللغة
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	التنظيف الموجّه يفعل كل شيء بالترتيب الصحيح. الزر الأخضر هو دائمًا الخطوة التالية.
 Le bilan, et comment libérer ton compte %1	الحصيلة، وكيفية تنظيف حساب %1
@@ -600,6 +605,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	هات
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	المس هنا: يتم التنزيل والتثبيت تلقائيًا (يطلب منك Android فقط «تحديث»)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	المس هنا للتنزيل، ثم افتح الملف للتثبيت
 Touche ici pour la version complète ou une question	المس هنا للنسخة الكاملة أو لطرح سؤال
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	المس الصور التي تريد حذفها. كل الباقي يُحتفظ به. ضغطة مطولة: عرضها بالحجم الكامل.
+Touche pour fermer	المس للإغلاق
 Touche pour vérifier à nouveau	المس للفحص من جديد
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	فقط المس روابط «تنزيل» في رسالة Google. ينسخ Clean Smart كل ملف إلى القرص فور وصوله إلى Download، حتى أثناء تنزيل الملفات الأخرى.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	المس مرسلًا: احذف دائمًا، احتفظ دائمًا، نبّهني، إلغاء الاشتراك.
@@ -678,6 +685,7 @@ Vider maintenant	أفرغ الآن
 Vieux mails vers la corbeille…	الرسائل القديمة إلى السلة…
 Vieux téléchargements (plus de 6 mois)	تنزيلات قديمة (أكثر من 6 أشهر)
 Voir	عرض
+Voir en mosaïque ›	عرض كشبكة ›
 Voir la liste et jeter	اعرض القائمة واحذف
 Voir la liste et libérer	اعرض القائمة وحرّر
 Voir le courrier indésirable puis le mettre à la corbeille	اعرض الرسائل المزعجة، ثم انقلها إلى السلة.
@@ -685,6 +693,7 @@ Voir les conseils	اعرض الدليل
 Voir les fichiers ›	عرض الملفات ›
 Voir ma place Google	عرض مساحتي في Google
 Voir ma place iCloud	عرض مساحتي في iCloud
+Voir une par une ›	عرض واحدة تلو الأخرى ›
 Votre facture	فاتورتك
 Voyages et réservations	السفر والحجوزات
 Vérification de la sauvegarde	التحقق من النسخة الاحتياطية
@@ -786,6 +795,7 @@ vieux mails	رسائل قديمة
 ↩️ Annuler	↩️ تراجع
 ↩️ Annuler le ménage d'aujourd'hui	↩️ إلغاء تنظيف اليوم
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ أخطأت: استرجاع %1
+↩️ Les remettre dans la galerie	↩️ إعادتها إلى المعرض
 ↩️ Mails remis (démonstration)	↩️ تم استرجاع الرسائل (عرض)
 ↩️ Ménage annulé (démonstration)	↩️ أُلغي التنظيف (عرض توضيحي)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 أُعيدت إلى صندوق البريد
@@ -801,11 +811,13 @@ vieux mails	رسائل قديمة
 ⚙️ Options	⚙️ الخيارات
 ⚠️ %1 : à relancer.\n	⚠️ %1: أعد الفتح\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 بها أخطاء: أعد فتح ملفات ZIP المعلَّمة «أعد الفتح» قبل المتابعة.
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ تعذّر حفظ %1: ستبقى على الهاتف.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 على القرص لم تعد متطابقة أو غير قابلة للقراءة:\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ لم يتم النسخ الاحتياطي الليلة
 ⚠️ Fichier %1 à reprendre	⚠️ %1 ملفات يجب إعادتها
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ يلزم حوالي %1، والمتاح %2. يمكنك البدء: عند الامتلاء صِل قرصًا آخر وسنتابع دون تكرار.
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ توقف النسخ: %1\n\nلم يضع شيء: أعد تشغيل الوضع التلقائي، وسنتابع دون تكرار.
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ لا يمكن الوصول إلى مجلد النسخ الاحتياطي (هل أُزيلت الذاكرة أو البطاقة؟): لم يُحذف شيء.
 ⚠️ On ne commence pas	⚠️ لم يبدأ
 ⚠️ Sauvegarde de la nuit	⚠️ النسخ الاحتياطي الليلي
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ تالف: نزّله من جديد من الرسالة، وسيُنسخ تلقائيًا
@@ -813,6 +825,7 @@ vieux mails	رسائل قديمة
 ⚠️ pas commencé	⚠️ لم يبدأ
 ⚠️ à relancer	⚠️ أعد الفتح
 ⚠️ à relancer (%1)	⚠️ أعد الفتح (%1)
+⚡ Fais tout pour moi	⚡ افعل كل شيء نيابةً عني
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ النسخة غير مكتملة (ملفات تالفة، أو يجب إعادة فتحها، أو لم تُنسخ بعد). أكمل النسخ أولًا: لا تحذف شيئًا من %1.
 ✅ %1 : terminé et vérifié.\n	✅ %1: مكتمل وتم التحقق منه\n
 ✅ %1 doublon(s) supprimé(s)	✅ تم حذف %1 مكررات
@@ -946,12 +959,14 @@ vieux mails	رسائل قديمة
 🔔 Tu seras prévenu quand il t'écrit	🔔 ستُنبَّه عندما يراسلك
 🕰️ Vieux mails	🕰️ رسائل قديمة
 🕰️ Vieux mails (les importants sont gardés)	🕰️ رسائل قديمة (المهمة محفوظة)
+🗑️ Bientôt effacées pour de bon	🗑️ ستُحذف نهائيًا قريبًا
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ السلة فارغة: تم تحرير %1 نهائيًا
 🗑️ Désinstaller	🗑️ إلغاء التثبيت
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ حُذف الملف من الهاتف: مساحة للتالي
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ مرسلو «احذف دائمًا» لدي
 🗑️ Mettre %1 à la corbeille	🗑️ انقل %1 إلى السلة
 🗑️ Ouvrir %1 pour effacer	🗑️ افتح %1 للحذف
+🗑️ Photos bientôt effacées pour de bon	🗑️ صور ستُحذف نهائيًا قريبًا
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ رسائله ستذهب إلى السلة كل ليلة
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ احذف ملف ZIP هذا من الهاتف (يُنصح)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ احذف دائمًا: %1   🛡️ احتفظ دائمًا: %2   🔔 نبّهني: %3
@@ -979,6 +994,7 @@ vieux mails	رسائل قديمة
 🧭 Ménage des mails	🧭 تنظيف البريد
 🧭 Ménage guidé	🧭 تنظيف موجّه
 🧹 Fichiers inutiles	🧹 ملفات غير مفيدة
+🧹 Jeter %1, garder les autres	🧹 حذف %1 والاحتفاظ بالباقي
 🧹 Jeter les mails de %1	🧹 احذف رسائل %1
 🧹 Le ménage sûr	🧹 التنظيف الآمن
 🧹 Mails triés cette nuit	🧹 تم فرز الرسائل الليلة

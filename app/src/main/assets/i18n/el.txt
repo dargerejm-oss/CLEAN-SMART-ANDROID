@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · τα αρχεία «για έλεγχο» είναι στον κάδο του Clean Smart (7 ημέρες)
  · va dans la corbeille Clean Smart	 · πάει στον κάδο του Clean Smart
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1 (%2): περιττά διπλότυπα, περιττές ριπές, μαύρες ή λευκές φωτογραφίες, στιγμιότυπα πάνω από έναν μήνα.\n\nΠάνε στον κάδο της Συλλογής (30 ημέρες για επαναφορά).
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	%1 (%2) που μπήκαν στον κάδο πριν από έναν μήνα θα διαγραφούν σήμερα.
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	%1 (%2) που μπήκαν στον κάδο πριν από έναν μήνα θα διαγραφούν σε %3.
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) θα διαγραφούν ΟΡΙΣΤΙΚΑ για να ελευθερωθεί αμέσως ο χώρος.\n\nΔεν θα μπορούν να επανέλθουν.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 για πέταμα
 %1 : %2 %	%1: %2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	%1 ελευθερώθηκαν στο τηλέφωνο
 %1 mails dans la boîte · %2 analysés	%1 email στο γραμματοκιβώτιο · %2 αναλύθηκαν
 %1 min %2 s	%1 λεπ. %2 δευτ.
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 που έβαλε το Clean Smart στον κάδο θα διαγραφούν σε %2. Πάτησε εδώ για να τις επαναφέρεις αν θέλεις να τις κρατήσεις.
 %1 newsletters · %2 gros mails	%1 ενημερωτικά · %2 μεγάλα email
 %1 newsletters, %2 gros mails (%3).	%1 ενημερωτικά, %2 μεγάλα email (%3).
 %1 photos trouvées	Βρέθηκαν %1 φωτογραφίες
@@ -299,6 +302,7 @@ Je libère la place	Ελευθερώνω χώρο
 Je mets l'important à l'abri	Βάζω τα σημαντικά σε ασφαλές μέρος
 Je mets à l'abri	Κρατάω ασφαλές αντίγραφο
 Je mets à l'abri les bonnes	Βάζω τις καλές σε ασφαλές μέρος
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Καθαρίζω μόνο ό,τι είναι χωρίς ρίσκο, κρατάω όλα τα υπόλοιπα και σου δείχνω τον απολογισμό. Μπορείς να τα αναιρέσεις όλα.
 Je regarde	Κοιτάζω
 Je regarde tout	Κοιτάζω τα πάντα
 Je trie par expéditeur	Ταξινομώ ανά αποστολέα
@@ -321,6 +325,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	Ο κάδος είναι άδειος.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	Ο χώρος των email ελευθερώνεται όταν αδειάσει ο κάδος του email σου (συνήθως μέσα σε 30 ημέρες).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Το αντίγραφο ασφαλείας δεν έγινε. Άνοιξε το Clean Smart για να ελέγξεις τον φάκελο.
+Laisser partir	Ας διαγραφούν
 Langue	Γλώσσα
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	Ο καθοδηγούμενος καθαρισμός τα κάνει όλα με τη σωστή σειρά. Το πράσινο κουμπί είναι πάντα το επόμενο βήμα.
 Le bilan, et comment libérer ton compte %1	Ο απολογισμός, και πώς να ελευθερώσεις τον λογαριασμό %1
@@ -600,6 +605,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Το �
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Πάτα εδώ: κατεβαίνει και εγκαθίσταται μόνη της (το Android ζητά μόνο «Ενημέρωση»)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Πάτα εδώ για λήψη, μετά άνοιξε το αρχείο για εγκατάσταση
 Touche ici pour la version complète ou une question	Πάτα εδώ για την πλήρη έκδοση ή για ερώτηση
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Πάτησε τις φωτογραφίες για πέταμα. Όλες οι άλλες μένουν. Παρατεταμένο πάτημα: προβολή σε μεγάλο μέγεθος.
+Touche pour fermer	Πάτησε για κλείσιμο
 Touche pour vérifier à nouveau	Πάτα για νέο έλεγχο
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Απλώς πάτα τους συνδέσμους «Λήψη» στο email της Google. Το Clean Smart αντιγράφει κάθε αρχείο στον δίσκο μόλις φτάσει στο Download, ακόμα και ενώ κατεβαίνουν τα άλλα.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Πάτα έναν αποστολέα: πάντα πέταμα, πάντα κράτημα, ειδοποίησέ με, κατάργηση εγγραφής.
@@ -678,6 +685,7 @@ Vider maintenant	Άδειασμα τώρα
 Vieux mails vers la corbeille…	Παλιά email στον κάδο…
 Vieux téléchargements (plus de 6 mois)	Παλιές λήψεις (πάνω από 6 μήνες)
 Voir	Προβολή
+Voir en mosaïque ›	Προβολή σε πλέγμα ›
 Voir la liste et jeter	Δες τη λίστα και πέτα
 Voir la liste et libérer	Δες τη λίστα και ελευθέρωσε
 Voir le courrier indésirable puis le mettre à la corbeille	Δες την ανεπιθύμητη αλληλογραφία και στείλ' την στον κάδο
@@ -685,6 +693,7 @@ Voir les conseils	Δες τις συμβουλές
 Voir les fichiers ›	Δες τα αρχεία ›
 Voir ma place Google	Δες τον χώρο μου στη Google
 Voir ma place iCloud	Δες τον χώρο μου στο iCloud
+Voir une par une ›	Μία-μία ›
 Votre facture	Ο λογαριασμός σας
 Voyages et réservations	Ταξίδια και κρατήσεις
 Vérification de la sauvegarde	Έλεγχος του αντιγράφου
@@ -786,6 +795,7 @@ vieux mails	παλιά email
 ↩️ Annuler	↩️ Αναίρεση
 ↩️ Annuler le ménage d'aujourd'hui	↩️ Αναίρεση του σημερινού καθαρισμού
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ Έκανα λάθος: επαναφορά των %1
+↩️ Les remettre dans la galerie	↩️ Επαναφορά στη συλλογή
 ↩️ Mails remis (démonstration)	↩️ Τα email επανήλθαν (επίδειξη)
 ↩️ Ménage annulé (démonstration)	↩️ Ο καθαρισμός αναιρέθηκε (επίδειξη)
 ↩️ Remettre %1 dans ma boîte	↩️ Επαναφορά %1 στα εισερχόμενα
@@ -801,11 +811,13 @@ vieux mails	παλιά email
 ⚙️ Options	⚙️ Επιλογές
 ⚠️ %1 : à relancer.\n	⚠️ %1: για επανεκκίνηση.\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 με σφάλμα: ξεκίνησε ξανά τα ZIP με την ένδειξη «για επανεκκίνηση» πριν προχωρήσεις.
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 δεν μπόρεσαν να αποθηκευτούν: μένουν στο τηλέφωνο.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 στον δίσκο δεν είναι πια ίδιο ή δεν διαβάζεται:\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ Κανένα αντίγραφο απόψε
 ⚠️ Fichier %1 à reprendre	⚠️ Το αρχείο %1 θέλει επανάληψη
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ Χρειάζονται περίπου %1, απομένουν %2. Μπορείς να ξεκινήσεις: όταν γεμίσει, θα συνδέσεις άλλο δίσκο και συνεχίζουμε χωρίς διπλότυπα.
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ Η αντιγραφή σταμάτησε: %1\n\nΔεν χάνεται τίποτα: ξεκίνησε ξανά την αυτόματη λειτουργία, θα συνεχίσουμε χωρίς διπλότυπα.
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ Ο φάκελος αντιγράφων δεν είναι προσβάσιμος (αφαιρέθηκε το στικάκι ή η κάρτα;): δεν διαγράφηκε τίποτα.
 ⚠️ On ne commence pas	⚠️ Δεν ξεκινάμε
 ⚠️ Sauvegarde de la nuit	⚠️ Νυχτερινό αντίγραφο
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ κατεστραμμένο: κατέβασέ το ξανά από το email, θα αντιγραφεί μόνο του
@@ -813,6 +825,7 @@ vieux mails	παλιά email
 ⚠️ pas commencé	⚠️ δεν ξεκίνησε
 ⚠️ à relancer	⚠️ για επανεκκίνηση
 ⚠️ à relancer (%1)	⚠️ για επανεκκίνηση (%1)
+⚡ Fais tout pour moi	⚡ Κάν' τα όλα για μένα
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Το αντίγραφο δεν είναι πλήρες (κατεστραμμένο αρχείο, για επανεκκίνηση ή όχι ακόμα αντιγραμμένο). Τελείωσε πρώτα το αντίγραφο: μη σβήσεις τίποτα στο %1.
 ✅ %1 : terminé et vérifié.\n	✅ %1: ολοκληρώθηκε και ελέγχθηκε.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 διπλότυπο(α) διαγράφηκαν
@@ -946,12 +959,14 @@ vieux mails	παλιά email
 🔔 Tu seras prévenu quand il t'écrit	🔔 Θα ειδοποιηθείς όταν σου γράψει
 🕰️ Vieux mails	🕰️ Παλιά email
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Παλιά email (τα σημαντικά κρατιούνται)
+🗑️ Bientôt effacées pour de bon	🗑️ Σύντομα θα διαγραφούν οριστικά
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Ο κάδος άδειασε: %1 ανακτήθηκαν οριστικά
 🗑️ Désinstaller	🗑️ Απεγκατάσταση
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Το αρχείο διαγράφηκε από το τηλέφωνο: χώρος για το επόμενο
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Οι αποστολείς μου «πάντα πέταμα»
 🗑️ Mettre %1 à la corbeille	🗑️ %1 στον κάδο
 🗑️ Ouvrir %1 pour effacer	🗑️ Άνοιγμα του %1 για διαγραφή
+🗑️ Photos bientôt effacées pour de bon	🗑️ Φωτογραφίες σύντομα διαγράφονται οριστικά
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Τα email του θα πηγαίνουν στον κάδο κάθε νύχτα
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Διαγραφή αυτού του ZIP από το τηλέφωνο (προτείνεται)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Πάντα πέταμα: %1   🛡️ Πάντα κράτημα: %2   🔔 Ειδοποίησέ με: %3
@@ -979,6 +994,7 @@ vieux mails	παλιά email
 🧭 Ménage des mails	🧭 Καθαρισμός email
 🧭 Ménage guidé	🧭 Καθοδηγούμενος καθαρισμός
 🧹 Fichiers inutiles	🧹 Άχρηστα αρχεία
+🧹 Jeter %1, garder les autres	🧹 Πέτα %1, κράτα τις υπόλοιπες
 🧹 Jeter les mails de %1	🧹 Πέταμα των email του %1
 🧹 Le ménage sûr	🧹 Ο ασφαλής καθαρισμός
 🧹 Mails triés cette nuit	🧹 Email ταξινομήθηκαν απόψε

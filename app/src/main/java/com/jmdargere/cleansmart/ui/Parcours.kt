@@ -62,6 +62,8 @@ class ParcoursActions(
 fun Parcours(vm: AppViewModel, a: ParcoursActions, accesFichiers: Boolean) {
     var voirMails by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(false) }
     val e = vm.parcoursEtape
+    // 2.3.6 : « Fais tout pour moi » enchaine les etapes tout seul
+    androidx.compose.runtime.LaunchedEffect(e, vm.busy == null, vm.pcAuto) { vm.parcoursAutoSuite(a.nettoyerSur) }
     Column(Modifier.fillMaxSize()) {
         Etapes(e)
         LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 24.dp)) {
@@ -155,6 +157,10 @@ private fun Etape1(vm: AppViewModel, a: ParcoursActions, accesFichiers: Boolean)
         if (vm.mailAccount.ready) null else Tr.t("Connecter"), onClick = a.connecterMail)
     Gap(8)
     BigButton(Tr.t("🔍 Commencer"), color = Vert, onClick = a.analyser)
+    Gap(8)
+    BigButton(Tr.t("⚡ Fais tout pour moi"), color = Violet) { vm.lancerAuto(); a.analyser() }
+    Text(Tr.t("Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler."),
+        color = Gris, fontSize = 13.sp, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(top = 4.dp))
 }
 
 // ------------------------------------------------------------------ 2. ce que je nettoie tout seul
@@ -246,7 +252,7 @@ private fun Etape3(vm: AppViewModel, a: ParcoursActions) {
         if (photos.isNotEmpty()) Tr.t("Trier") else null, fait = photosFait, onClick = a.trierPhotos)
     if (photos.isNotEmpty() && !photosFait) PetitLien(Tr.t("✋ Tout garder, ne rien trier ›")) { vm.photosToutGarder() }
     val r = vm.mailResult
-    val exp = r?.senders?.filter { !it.important && !it.newsletter && !it.notif }.orEmpty()
+    val exp = vm.mailATrier
     val mailsFait = 2 in vm.mailGuideDone || (r != null && exp.isEmpty())
     Ligne("✉️", Tr.t("Mails"),
         if (!vm.mailAccount.ready) Tr.t("Boîte mail pas encore connectée")
@@ -255,8 +261,11 @@ private fun Etape3(vm: AppViewModel, a: ParcoursActions) {
         else Tr.t("%1 à trier : tu gardes ou tu jettes tous leurs mails.", plural(exp.size, Tr.t("expéditeur"))),
         if (exp.isNotEmpty() && vm.mailAccount.ready) Tr.t("Trier") else if (!vm.mailAccount.ready) Tr.t("Connecter") else null,
         fait = mailsFait && vm.mailAccount.ready, onClick = if (vm.mailAccount.ready) a.trierMails else a.connecterMail)
+    if (vm.mailAccount.ready && exp.isNotEmpty() && !mailsFait) PetitLien(Tr.t("✋ Tout garder, ne rien trier ›")) { vm.mailToutGarder() }
     Gap(8)
-    BigButton(if (photosFait && (mailsFait || !vm.mailAccount.ready)) Tr.t("Suivant ›") else Tr.t("Plus tard · Suivant ›"), color = Vert) { vm.parcoursSuivant() }
+    // 2.3.6 : partout le meme petit lien « Passer cette étape › » en bas quand ce n'est pas fini
+    if (photosFait && (mailsFait || !vm.mailAccount.ready)) BigButton(Tr.t("Suivant ›"), color = Vert) { vm.parcoursSuivant() }
+    else PetitLien(Tr.t("Passer cette étape ›")) { vm.parcoursSuivant() }
 }
 
 // ------------------------------------------------------------------ 4. je mets a l'abri
@@ -275,7 +284,8 @@ private fun Etape4(vm: AppViewModel, a: ParcoursActions) {
         if (pret) Tr.t("Mettre à l'abri") else null, fait = 3 in vm.mailGuideDone) { vm.mailGuideSave() }
     Gap(8)
     val fini = 3 in vm.guideDone && (!vm.mailAccount.ready || 3 in vm.mailGuideDone)
-    BigButton(if (fini) Tr.t("Suivant ›") else Tr.t("Plus tard · Suivant ›"), color = Vert) { vm.parcoursSuivant() }
+    if (fini) BigButton(Tr.t("Suivant ›"), color = Vert) { vm.parcoursSuivant() }
+    else PetitLien(Tr.t("Passer cette étape ›")) { vm.parcoursSuivant() }
 }
 
 // ------------------------------------------------------------------ 5. bilan

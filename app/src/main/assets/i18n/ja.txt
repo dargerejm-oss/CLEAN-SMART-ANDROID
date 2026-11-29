@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · 「要確認」のファイルは Clean Smart のごみ箱にあります（7 日間）
  · va dans la corbeille Clean Smart	 · Clean Smart のごみ箱へ
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1（%2）：余分な重複、余分な連写、真っ黒・真っ白な写真、1 か月以上前のスクリーンショット。\n\nギャラリーのごみ箱に入ります（30 日以内なら復元可）。
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	1 か月前にゴミ箱に入れた %1（%2）は今日削除されます。
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	1 か月前にゴミ箱に入れた %1（%2）はあと %3 で削除されます。
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1（%2）はすぐに空き容量を作るため完全に削除されます。\n\n元に戻せません。
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  削除候補 %3
 %1 : %2 %	%1：%2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	スマホで %1 空きました
 %1 mails dans la boîte · %2 analysés	受信箱に %1 通 · %2 を分析
 %1 min %2 s	%1 分 %2 秒
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart がゴミ箱に入れた %1 はあと %2 で削除されます。残したい場合はここをタップして戻してください。
 %1 newsletters · %2 gros mails	メルマガ %1 · 大きなメール %2
 %1 newsletters, %2 gros mails (%3).	メルマガ %1、大きなメール %2（%3）。
 %1 photos trouvées	写真が %1 枚見つかりました
@@ -300,6 +303,7 @@ Je libère la place	空き容量を作る
 Je mets l'important à l'abri	大事なものを守る
 Je mets à l'abri	安全に保管します
 Je mets à l'abri les bonnes	良い写真を守る
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	リスクのないものだけを片付け、それ以外はすべて残して結果をお見せします。すべて元に戻せます。
 Je regarde	確認
 Je regarde tout	すべてを確認します
 Je trie par expéditeur	送信者ごとに整理
@@ -322,6 +326,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	ごみ箱は空です。
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	メールの容量は、メールのごみ箱が空になると空きます（通常 30 日以内）。
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	バックアップできませんでした。Clean Smart を開いてフォルダを確認してください。
+Laisser partir	そのまま削除する
 Langue	言語
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	ガイド付き整理は正しい順番ですべて行います。緑のボタンが常に次のステップです。
 Le bilan, et comment libérer ton compte %1	まとめと、%1 アカウントの空け方
@@ -601,6 +606,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	スマ
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	ここをタップ：自動でダウンロード・インストールされます（Android が「更新」を確認するだけ）
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	ここをタップしてダウンロードし、ファイルを開いてインストール
 Touche ici pour la version complète ou une question	完全版やご質問はここをタップ
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	削除する写真をタップ。ほかはすべて残します。長押し：大きく表示。
+Touche pour fermer	タップで閉じる
 Touche pour vérifier à nouveau	タップしてもう一度確認
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Google のメールの「ダウンロード」リンクをタップするだけ。Clean Smart は Download に届いたファイルからすぐにディスクへコピーします。ほかがダウンロード中でも大丈夫。
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	送信者をタップ：常に削除、常に残す、知らせる、配信停止。
@@ -679,6 +686,7 @@ Vider maintenant	今すぐ空にする
 Vieux mails vers la corbeille…	古いメールをごみ箱へ…
 Vieux téléchargements (plus de 6 mois)	古いダウンロード（6 か月以上）
 Voir	見る
+Voir en mosaïque ›	一覧で見る ›
 Voir la liste et jeter	一覧を見て削除
 Voir la liste et libérer	一覧を見て空ける
 Voir le courrier indésirable puis le mettre à la corbeille	迷惑メールを見てからごみ箱へ
@@ -686,6 +694,7 @@ Voir les conseils	ヒントを見る
 Voir les fichiers ›	ファイルを見る ›
 Voir ma place Google	Google の容量を見る
 Voir ma place iCloud	iCloud の容量を見る
+Voir une par une ›	1 枚ずつ見る ›
 Votre facture	ご請求書
 Voyages et réservations	旅行と予約
 Vérification de la sauvegarde	バックアップを確認中
@@ -787,6 +796,7 @@ vieux mails	通の古いメール
 ↩️ Annuler	↩️ 元に戻す
 ↩️ Annuler le ménage d'aujourd'hui	↩️ 今日のお掃除を元に戻す
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ 間違えた：%1 を戻す
+↩️ Les remettre dans la galerie	↩️ ギャラリーに戻す
 ↩️ Mails remis (démonstration)	↩️ メールを戻しました（デモ）
 ↩️ Ménage annulé (démonstration)	↩️ お掃除を元に戻しました（デモ）
 ↩️ Remettre %1 dans ma boîte	↩️ %1 を受信箱に戻す
@@ -802,11 +812,13 @@ vieux mails	通の古いメール
 ⚙️ Options	⚙️ オプション
 ⚠️ %1 : à relancer.\n	⚠️ %1：再実行が必要。\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 にエラー：先に進む前に「再実行」の ZIP をもう一度実行してください。
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 をバックアップできませんでした：スマホに残します。
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ ディスク上の %1 が同一でないか、読み取れません：\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ 今夜はバックアップなし
 ⚠️ Fichier %1 à reprendre	⚠️ ファイル %1 をやり直し
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ 約 %1 必要、残り %2。始めても大丈夫：いっぱいになったら別のディスクをつなげば、重複なしで続けます。
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ コピーが停止しました：%1\n\n何も失われていません：自動モードを再実行すれば重複なしで再開します。
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ バックアップ先フォルダーにアクセスできません（USB メモリやカードを外しましたか？）：何も削除していません。
 ⚠️ On ne commence pas	⚠️ 開始しません
 ⚠️ Sauvegarde de la nuit	⚠️ 夜間バックアップ
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ 破損：メールからもう一度ダウンロードすると自動でコピーされます
@@ -814,6 +826,7 @@ vieux mails	通の古いメール
 ⚠️ pas commencé	⚠️ 未開始
 ⚠️ à relancer	⚠️ 再実行が必要
 ⚠️ à relancer (%1)	⚠️ 再実行が必要（%1）
+⚡ Fais tout pour moi	⚡ 全部おまかせ
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ コピーが完全ではありません（破損、再実行が必要、または未コピー）。先にコピーを完了してください：%1 では何も消さないでください。
 ✅ %1 : terminé et vérifié.\n	✅ %1：完了・確認済み。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 重複 %1 件を削除
@@ -947,12 +960,14 @@ vieux mails	通の古いメール
 🔔 Tu seras prévenu quand il t'écrit	🔔 この送信者からメールが届いたらお知らせします
 🕰️ Vieux mails	🕰️ 古いメール
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 古いメール（重要なものは残します）
+🗑️ Bientôt effacées pour de bon	🗑️ まもなく完全に削除されます
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ ごみ箱を空にしました：%1 を完全に回収
 🗑️ Désinstaller	🗑️ アンインストール
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ スマホからファイルを削除：次のための空きができました
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ 「常に削除」の送信者
 🗑️ Mettre %1 à la corbeille	🗑️ %1 をごみ箱へ
 🗑️ Ouvrir %1 pour effacer	🗑️ %1 を開いて削除
+🗑️ Photos bientôt effacées pour de bon	🗑️ 写真がまもなく完全に削除されます
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ この送信者のメールは毎晩ごみ箱へ入ります
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ この ZIP をスマホから削除（おすすめ）
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 常に削除：%1   🛡️ 常に残す：%2   🔔 知らせる：%3
@@ -980,6 +995,7 @@ vieux mails	通の古いメール
 🧭 Ménage des mails	🧭 メール整理
 🧭 Ménage guidé	🧭 ガイド付き整理
 🧹 Fichiers inutiles	🧹 不要なファイル
+🧹 Jeter %1, garder les autres	🧹 %1 を削除、残りは保存
 🧹 Jeter les mails de %1	🧹 %1 のメールを削除
 🧹 Le ménage sûr	🧹 安全な整理
 🧹 Mails triés cette nuit	🧹 今夜メールを整理しました

@@ -6,6 +6,7 @@ import android.util.Size
 import androidx.compose.animation.core.Animatable
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -25,6 +26,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -64,6 +66,17 @@ fun TriRapide(vm: AppViewModel, onKeep: () -> Unit, onTrash: () -> Unit) {
     LaunchedEffect(Unit) { if (vm.swipeList == null) vm.loadSwipe() }
     val list = vm.swipeList ?: return
     val item = list.getOrNull(vm.swipeIndex)
+    // 2.3.6 : mosaique par defaut (beaucoup moins de gestes) ; « une par une » reste possible
+    var mosaique by androidx.compose.runtime.saveable.rememberSaveable { androidx.compose.runtime.mutableStateOf(true) }
+
+    if (item != null && mosaique) {
+        Column(Modifier.fillMaxSize().padding(12.dp, 4.dp, 12.dp, 12.dp)) {
+            TriMosaique(vm, list, onTrash, Modifier.weight(1f))
+            Text(Tr.t("Voir une par une ›"), color = Violet, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().clickable { mosaique = false }.padding(10.dp))
+        }
+        return
+    }
 
     Column(Modifier.fillMaxSize().padding(16.dp, 4.dp, 16.dp, 12.dp)) {
         Text(
@@ -94,7 +107,8 @@ fun TriRapide(vm: AppViewModel, onKeep: () -> Unit, onTrash: () -> Unit) {
         }
         // 2.3.5 : ne pas trier, tout laisser en place
         if (item != null) {
-            Gap()
+            Text(Tr.t("Voir en mosaïque ›"), color = Violet, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().clickable { mosaique = true }.padding(8.dp))
             OutlinedButton(onClick = { vm.swipeToutGarder() }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp)) {
                 Text(Tr.t("✋ Tout garder, ne rien trier (%1)", plural(list.size - vm.swipeIndex, "photo")),
                     color = Texte, fontWeight = FontWeight.Bold, fontSize = 15.sp, textAlign = TextAlign.Center)

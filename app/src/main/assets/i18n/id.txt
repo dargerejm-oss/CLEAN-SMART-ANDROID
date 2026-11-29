@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · file «perlu dicek» ada di tempat sampah Clean Smart (7 hari)
  · va dans la corbeille Clean Smart	 · masuk ke tempat sampah Clean Smart
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1 (%2): duplikat berlebih, foto beruntun berlebih, foto hitam atau putih, tangkapan layar lebih dari sebulan.\n\nMasuk ke tempat sampah Galeri (30 hari untuk memulihkannya).
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	%1 (%2) yang dibuang ke sampah sebulan lalu akan dihapus hari ini.
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	%1 (%2) yang dibuang ke sampah sebulan lalu akan dihapus dalam %3.
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) akan dihapus PERMANEN untuk mengosongkan ruang sekarang.\n\nTidak bisa dipulihkan.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 untuk dibuang
 %1 : %2 %	%1: %2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	%1 dikosongkan di ponsel
 %1 mails dans la boîte · %2 analysés	%1 email di kotak masuk · %2 dianalisis
 %1 min %2 s	%1 mnt %2 dtk
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 yang dibuang Clean Smart ke sampah akan dihapus dalam %2. Sentuh di sini untuk mengembalikannya jika ingin disimpan.
 %1 newsletters · %2 gros mails	%1 buletin · %2 email besar
 %1 newsletters, %2 gros mails (%3).	%1 buletin, %2 email besar (%3).
 %1 photos trouvées	%1 foto ditemukan
@@ -300,6 +303,7 @@ Je libère la place	Saya mengosongkan ruang
 Je mets l'important à l'abri	Saya mengamankan yang penting
 Je mets à l'abri	Saya amankan
 Je mets à l'abri les bonnes	Saya mengamankan yang bagus
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Aku hanya membersihkan yang tanpa risiko, menyimpan sisanya, lalu menunjukkan ringkasannya. Semua bisa dibatalkan.
 Je regarde	Periksa
 Je regarde tout	Saya periksa semuanya
 Je trie par expéditeur	Saya memilah per pengirim
@@ -322,6 +326,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	Tempat sampah kosong.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	Ruang email dikosongkan saat tempat sampah emailmu dikosongkan (biasanya dalam 30 hari).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Pencadangan tidak berhasil. Buka Clean Smart untuk memeriksa folder.
+Laisser partir	Biarkan terhapus
 Langue	Bahasa
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	Pembersihan terpandu melakukan semuanya dengan urutan yang benar. Tombol hijau selalu langkah berikutnya.
 Le bilan, et comment libérer ton compte %1	Ringkasan, dan cara mengosongkan akun %1
@@ -601,6 +606,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Ponsel
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Sentuh di sini: otomatis diunduh dan dipasang (Android hanya meminta “Perbarui”)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Ketuk di sini untuk mengunduh, lalu buka file untuk menginstal
 Touche ici pour la version complète ou une question	Ketuk di sini untuk versi lengkap atau pertanyaan
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Sentuh foto yang mau dibuang. Semua yang lain disimpan. Tekan lama: lihat ukuran penuh.
+Touche pour fermer	Sentuh untuk menutup
 Touche pour vérifier à nouveau	Sentuh untuk memeriksa lagi
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Cukup ketuk link «Unduh» di email Google. Clean Smart menyalin setiap file ke disk begitu tiba di Download, bahkan saat yang lain masih diunduh.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Ketuk pengirim: selalu buang, selalu simpan, beri tahu saya, berhenti berlangganan.
@@ -679,6 +686,7 @@ Vider maintenant	Kosongkan sekarang
 Vieux mails vers la corbeille…	Email lama ke tempat sampah…
 Vieux téléchargements (plus de 6 mois)	Unduhan lama (lebih dari 6 bulan)
 Voir	Lihat
+Voir en mosaïque ›	Lihat dalam kisi ›
 Voir la liste et jeter	Lihat daftar lalu buang
 Voir la liste et libérer	Lihat daftar lalu kosongkan
 Voir le courrier indésirable puis le mettre à la corbeille	Lihat surat sampah, lalu buang ke tempat sampah
@@ -686,6 +694,7 @@ Voir les conseils	Lihat tipsnya
 Voir les fichiers ›	Lihat file ›
 Voir ma place Google	Lihat ruang Google saya
 Voir ma place iCloud	Lihat ruang iCloud saya
+Voir une par une ›	Lihat satu per satu ›
 Votre facture	Tagihan Anda
 Voyages et réservations	Perjalanan dan pemesanan
 Vérification de la sauvegarde	Memeriksa cadangan
@@ -787,6 +796,7 @@ vieux mails	email lama
 ↩️ Annuler	↩️ Batalkan
 ↩️ Annuler le ménage d'aujourd'hui	↩️ Batalkan pembersihan hari ini
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ Saya keliru: kembalikan %1
+↩️ Les remettre dans la galerie	↩️ Kembalikan ke galeri
 ↩️ Mails remis (démonstration)	↩️ Email dikembalikan (demo)
 ↩️ Ménage annulé (démonstration)	↩️ Pembersihan dibatalkan (demo)
 ↩️ Remettre %1 dans ma boîte	↩️ Kembalikan %1 ke kotak masuk
@@ -802,11 +812,13 @@ vieux mails	email lama
 ⚙️ Options	⚙️ Opsi
 ⚠️ %1 : à relancer.\n	⚠️ %1: jalankan lagi.\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 bermasalah: jalankan lagi ZIP bertanda «jalankan lagi» sebelum melanjutkan.
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 tidak bisa diamankan: tetap ada di ponsel.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 di disk tidak lagi identik atau tidak terbaca:\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ Tidak ada cadangan malam ini
 ⚠️ Fichier %1 à reprendre	⚠️ File %1 perlu diulang
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ Perlu sekitar %1, tersisa %2. Kamu bisa mulai: saat penuh, pasang disk lain dan kami lanjut tanpa duplikat.
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ Penyalinan berhenti: %1\n\nTidak ada yang hilang: jalankan lagi mode otomatis, kami lanjut tanpa duplikat.
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ Folder cadangan tidak bisa diakses (flashdisk atau kartu dicabut?): tidak ada yang dihapus.
 ⚠️ On ne commence pas	⚠️ Belum mulai
 ⚠️ Sauvegarde de la nuit	⚠️ Cadangan malam
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ rusak: unduh lagi dari email, akan disalin otomatis
@@ -814,6 +826,7 @@ vieux mails	email lama
 ⚠️ pas commencé	⚠️ belum mulai
 ⚠️ à relancer	⚠️ jalankan lagi
 ⚠️ à relancer (%1)	⚠️ jalankan lagi (%1)
+⚡ Fais tout pour moi	⚡ Kerjakan semuanya untukku
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Salinan belum lengkap (file rusak, perlu diulang, atau belum disalin). Selesaikan dulu salinannya: jangan hapus apa pun di %1.
 ✅ %1 : terminé et vérifié.\n	✅ %1: selesai dan diperiksa.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplikat dihapus
@@ -947,12 +960,14 @@ vieux mails	email lama
 🔔 Tu seras prévenu quand il t'écrit	🔔 Kamu akan diberi tahu saat dia mengirim email
 🕰️ Vieux mails	🕰️ Email lama
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Email lama (yang penting disimpan)
+🗑️ Bientôt effacées pour de bon	🗑️ Segera terhapus permanen
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Tempat sampah dikosongkan: %1 didapat kembali untuk selamanya
 🗑️ Désinstaller	🗑️ Copot
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ File dihapus dari ponsel: ada ruang untuk yang berikutnya
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Pengirim «selalu buang» saya
 🗑️ Mettre %1 à la corbeille	🗑️ Buang %1 ke tempat sampah
 🗑️ Ouvrir %1 pour effacer	🗑️ Buka %1 untuk menghapus
+🗑️ Photos bientôt effacées pour de bon	🗑️ Foto segera terhapus permanen
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Emailnya akan masuk ke tempat sampah setiap malam
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Hapus ZIP ini dari ponsel (disarankan)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Selalu buang: %1   🛡️ Selalu simpan: %2   🔔 Beri tahu saya: %3
@@ -980,6 +995,7 @@ vieux mails	email lama
 🧭 Ménage des mails	🧭 Bersih-bersih email
 🧭 Ménage guidé	🧭 Pembersihan terpandu
 🧹 Fichiers inutiles	🧹 File tak berguna
+🧹 Jeter %1, garder les autres	🧹 Buang %1, simpan sisanya
 🧹 Jeter les mails de %1	🧹 Buang email dari %1
 🧹 Le ménage sûr	🧹 Pembersihan aman
 🧹 Mails triés cette nuit	🧹 Email dipilah malam ini

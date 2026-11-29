@@ -260,11 +260,25 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     private fun trashItemsVrai(items: List<MediaItem>, onReady: (IntentSender) -> Unit) = run(Tr.t("Préparation")) {
+        var items = items
         if (items.isEmpty()) return@run
         val tree = settings.backupTree
-        if (settings.backupBeforeDelete && backup.isUsable(tree)) {
-            val n = withContext(Dispatchers.IO) { backup.saveMedia(tree!!, items, progress(Tr.t("Sauvegarde avant suppression"))) }
-            if (n > 0) say(Tr.t("%1 fichier(s) sauvegardé(s)", fmtNum(n)))
+        if (settings.backupBeforeDelete) {
+            // 2.3.6 : chaque photo doit etre RELUE dans la sauvegarde avant d'aller a la corbeille ; sinon elle reste
+            if (!backup.isUsable(tree)) {
+                say(Tr.t("⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté."))
+                return@run
+            }
+            val n = withContext(Dispatchers.IO) {
+                runCatching { backup.saveMedia(tree!!, items, progress(Tr.t("Sauvegarde avant suppression"))) }.getOrDefault(0)
+            }
+            val sures = withContext(Dispatchers.IO) { backup.alreadySaved(tree!!, items, progress(Tr.t("Vérification de la sauvegarde"))) }
+            val cles = sures.map { it.key }.toSet()
+            val restent = items.count { it.key !in cles }
+            items = items.filter { it.key in cles }
+            if (restent > 0) say(Tr.t("⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.", plural(restent, "photo")))
+            else if (n > 0) say(Tr.t("%1 fichier(s) sauvegardé(s)", fmtNum(n)))
+            if (items.isEmpty()) return@run
         }
         pendingTrash = items
         val pi = MediaStore.createTrashRequest(ctx.contentResolver, items.map { it.uri }, true)
@@ -315,6 +329,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun saveLastTrashed(items: List<MediaItem>) {
         lastTrashed = items.map { it.uri }
+        if (!demo) com.jmdargere.cleansmart.data.SuiviCorbeille.ajouter(ctx, lastTrashed)
         prefs.edit().putString("lastTrashed", lastTrashed.joinToString("\n")).apply()
     }
 
@@ -330,10 +345,42 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun onUndoResult(ok: Boolean) {
         if (!ok) return
         say(Tr.t("↩️ %1 remis dans la galerie", plural(lastTrashed.size, "fichier")))
+        com.jmdargere.cleansmart.data.SuiviCorbeille.retirer(ctx, lastTrashed)
         lastTrashed = emptyList()
         prefs.edit().remove("lastTrashed").apply()
         refreshTrash()
         refreshStorage()
+    }
+
+    // ------------------------------------------------------------------ 2.3.6 : photos bientot effacees pour de bon
+
+    var corbeilleBientot by mutableStateOf<com.jmdargere.cleansmart.data.SuiviCorbeille.Bientot?>(null); private set
+    fun verifierCorbeilleBientot() {
+        if (demo) { corbeilleBientot = null; return }
+        viewModelScope.launch {
+            corbeilleBientot = withContext(Dispatchers.IO) { runCatching { com.jmdargere.cleansmart.data.SuiviCorbeille.bientot(ctx) }.getOrNull() }
+        }
+    }
+    /** Remettre dans la galerie les photos qui allaient etre effacees (Android demande confirmation). */
+    fun remettreBientot(onReady: (IntentSender) -> Unit) {
+        val b = corbeilleBientot ?: return
+        runCatching { MediaStore.createTrashRequest(ctx.contentResolver, b.uris, false) }
+            .onSuccess { onReady(it.intentSender) }
+            .onFailure { say(Tr.t("Impossible d'annuler : les fichiers ont peut-être déjà été supprimés définitivement.")) }
+    }
+    fun onRemettreBientot(ok: Boolean) {
+        val b = corbeilleBientot ?: return
+        if (!ok) return
+        com.jmdargere.cleansmart.data.SuiviCorbeille.retirer(ctx, b.uris)
+        say(Tr.t("↩️ %1 remis dans la galerie", plural(b.uris.size, "fichier")))
+        corbeilleBientot = null
+        refreshTrash(); refreshStorage()
+    }
+    /** « Laisser partir » : on ne previent plus pour ces photos. */
+    fun laisserPartirBientot() {
+        val b = corbeilleBientot ?: return
+        com.jmdargere.cleansmart.data.SuiviCorbeille.retirer(ctx, b.uris)
+        corbeilleBientot = null
     }
 
     // ------------------------------------------------------------------ proteger des photos (= favoris Android)
@@ -388,6 +435,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** jeter = true : la photo part dans la pile "a jeter" ; false : on la garde. */
     fun swipe(jeter: Boolean) {
         val it = swipeList?.getOrNull(swipeIndex) ?: return
+        swipeTrash = swipeTrash.filter { x -> x.key != it.key }
         if (jeter) swipeTrash = swipeTrash + it else { swipeKeep = swipeKeep + it; memoriserGardees(listOf(it.key)) }
         swipeIndex++
         // menage guide : la verification est faite quand on a tout regarde
@@ -412,6 +460,19 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private fun memoriserGardees(keys: Collection<String>) {
         if (demo || keys.isEmpty()) return
         triGardees = triGardees + keys; ecrireGardees()
+    }
+
+    /** 2.3.6 : mosaique. Toucher une photo la met « a jeter » (ou la reprend). */
+    fun mosaiqueBasculer(it: MediaItem) {
+        swipeTrash = if (swipeTrash.any { x -> x.key == it.key }) swipeTrash.filter { x -> x.key != it.key } else swipeTrash + it
+    }
+    /** Mosaique validee : celles qui ne sont pas « a jeter » sont gardees (et ne seront plus reproposees). */
+    fun mosaiqueValider() {
+        val l = swipeList ?: return
+        val jetees = swipeTrash.map { it.key }.toSet()
+        memoriserGardees(l.drop(swipeIndex).filter { it.key !in jetees }.map { it.key })
+        swipeIndex = l.size
+        if (pendingGuideStep == 2) guideDone = guideDone + 2
     }
 
     /** « Tout garder » : les photos qui restent a trier sont laissees en place, rien n'est jete ni mis en favori. */
@@ -901,7 +962,27 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     /** Recommence le parcours au debut (nouveau menage). */
+    /**
+     * 2.3.6 : « Fais tout pour moi » : j'analyse, je nettoie le sans-risque, je garde tout le personnel (sans le noter :
+     * il sera repropose au prochain menage), je saute la sauvegarde et j'arrive au bilan. Annulable depuis le bilan.
+     */
+    var pcAuto by mutableStateOf(false); private set
+    private var pcAutoNettoye = false
+    fun lancerAuto() { pcAuto = true; pcAutoNettoye = false }
+    fun parcoursAutoSuite(nettoyer: () -> Unit) {
+        if (!pcAuto || busy != null || pcAttendPhotos) return
+        when (parcoursEtape) {
+            2 -> if (!pcAutoNettoye) { pcAutoNettoye = true; nettoyer() }
+            3, 4 -> {
+                guideDone = guideDone + 2; mailGuideDone = mailGuideDone + 2
+                pcAuto = false
+                parcoursEtape = 4; parcoursSuivant()
+            }
+        }
+    }
+
     fun parcoursNouveau() {
+        pcAuto = false; pcAutoNettoye = false
         parcoursEtape = 1
         pcMailsSurs = null; pcSpams = 0; pcMailErreur = false; pcMailsGardes = emptySet()
         pcLibereTel = 0; pcPhotosOctets = 0; pcMails = 0; pcMailsOctets = 0
@@ -1043,6 +1124,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun onParcoursAnnule(ok: Boolean) {
         if (!ok) return
         say(Tr.t("↩️ %1 remis dans la galerie", plural(pcPhotos.size, "fichier")))
+        com.jmdargere.cleansmart.data.SuiviCorbeille.retirer(ctx, pcPhotos)
         pcPhotos.clear(); sauverParcours(); oublierDerniers()
         refreshTrash(); refreshStorage()
     }
@@ -1073,15 +1155,37 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     var mailSwipeIndex by mutableIntStateOf(0); private set
     var mailSwipeTrash by mutableStateOf<List<com.jmdargere.cleansmart.data.Sender>>(emptyList()); private set
 
+    /** 2.3.6 : expediteurs gardes au tri (un par un ou « Tout garder ») : on ne les repropose plus. */
+    private val fichierExpGardes get() = java.io.File(ctx.filesDir, "expediteurs_gardes_tri.txt")
+    var expGardes by mutableStateOf<Set<String>>(
+        runCatching { fichierExpGardes.readLines().filter { it.isNotBlank() }.toSet() }.getOrDefault(emptySet())); private set
+    private fun memoriserExp(emails: Collection<String>) {
+        if (demo || emails.isEmpty()) return
+        expGardes = expGardes + emails.map { it.lowercase() }
+        runCatching { fichierExpGardes.writeText(expGardes.joinToString("\n")) }
+    }
+    /** Les expediteurs a trier soi-meme : ni importants, ni newsletters, ni notifications, ni deja gardes. */
+    val mailATrier: List<com.jmdargere.cleansmart.data.Sender>
+        get() = mailResult?.senders?.filter { !it.important && !it.newsletter && !it.notif && it.email.lowercase() !in expGardes } ?: emptyList()
+    fun mailSwipeToutGarder() {
+        memoriserExp(mailSwipeList.drop(mailSwipeIndex).map { it.email })
+        mailSwipeIndex = mailSwipeList.size
+        if (mailSwipeTrash.isEmpty()) mailGuideDone = mailGuideDone + 2
+    }
+    fun mailToutGarder() {
+        memoriserExp(mailATrier.map { it.email })
+        mailGuideDone = mailGuideDone + 2
+    }
+
     fun mailGuideReview() {
-        mailSwipeList = mailResult?.senders?.filter { !it.important && !it.newsletter && !it.notif } ?: emptyList()
+        mailSwipeList = mailATrier
         mailSwipeIndex = 0
         mailSwipeTrash = emptyList()
     }
 
     fun mailSwipe(jeter: Boolean) {
         val s = mailSwipeList.getOrNull(mailSwipeIndex) ?: return
-        if (jeter) mailSwipeTrash = mailSwipeTrash + s
+        if (jeter) mailSwipeTrash = mailSwipeTrash + s else memoriserExp(listOf(s.email))
         mailSwipeIndex++
         if (mailSwipeIndex >= mailSwipeList.size && mailSwipeTrash.isEmpty()) mailGuideDone = mailGuideDone + 2
     }
@@ -1091,6 +1195,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         mailSwipeIndex--
         val back = mailSwipeList[mailSwipeIndex]
         mailSwipeTrash = mailSwipeTrash.filter { it.email != back.email }
+        if (back.email.lowercase() in expGardes) {
+            expGardes = expGardes - back.email.lowercase()
+            runCatching { fichierExpGardes.writeText(expGardes.joinToString(System.lineSeparator())) }
+        }
     }
 
     fun mailSwipeApply() {

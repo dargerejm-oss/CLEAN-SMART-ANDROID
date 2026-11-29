@@ -13,6 +13,8 @@
  · les fichiers « à vérifier » sont dans la corbeille Clean Smart (7 jours)	 · «जाँचने योग्य» फ़ाइलें Clean Smart के कूड़ेदान में (7 दिन)
  · va dans la corbeille Clean Smart	 · Clean Smart के कूड़ेदान में
 %1 (%2) : doublons en trop, rafales en trop, photos noires ou blanches, captures de plus d'un mois.\n\nElles vont dans la corbeille de la Galerie (30 jours pour les récupérer).	%1 (%2): अतिरिक्त डुप्लिकेट, अतिरिक्त बर्स्ट, काली या सफ़ेद फ़ोटो, एक महीने से पुराने स्क्रीनशॉट।\n\nये गैलरी के कूड़ेदान में जाएँगी (30 दिन तक वापस ला सकते हैं)।
+%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.	एक महीने पहले रद्दी में डाली गई %1 (%2) आज हट जाएँगी।
+%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.	एक महीने पहले रद्दी में डाली गई %1 (%2) %3 में हट जाएँगी।
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) तुरंत जगह बनाने के लिए हमेशा के लिए हटाई जाएँगी।\n\nवापस नहीं आ सकतीं।
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 फेंकी गईं
 %1 : %2 %	%1: %2 %
@@ -38,6 +40,7 @@
 %1 libérés sur le téléphone	फ़ोन पर %1 जगह बनी
 %1 mails dans la boîte · %2 analysés	इनबॉक्स में %1 ईमेल · %2 का विश्लेषण
 %1 min %2 s	%1 मिनट %2 सेकंड
+%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart द्वारा रद्दी में डाली गई %1 %2 में हट जाएँगी। रखना चाहें तो वापस लाने के लिए यहाँ छुएँ।
 %1 newsletters · %2 gros mails	%1 न्यूज़लेटर · %2 बड़े ईमेल
 %1 newsletters, %2 gros mails (%3).	%1 न्यूज़लेटर, %2 बड़े ईमेल (%3)
 %1 photos trouvées	%1 फ़ोटो मिलीं
@@ -299,6 +302,7 @@ Je libère la place	मैं जगह बनाता हूँ
 Je mets l'important à l'abri	मैं ज़रूरी चीज़ें सुरक्षित करता हूँ
 Je mets à l'abri	मैं सुरक्षित रखता हूँ
 Je mets à l'abri les bonnes	मैं अच्छी फ़ोटो सुरक्षित करता हूँ
+Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	मैं सिर्फ़ जोखिम-रहित चीज़ें साफ़ करूँगा, बाकी सब रखूँगा और आपको सारांश दिखाऊँगा। आप सब कुछ पूर्ववत कर सकते हैं।
 Je regarde	देखना
 Je regarde tout	मैं सब कुछ देखता हूँ
 Je trie par expéditeur	मैं प्रेषक छाँटता हूँ
@@ -321,6 +325,7 @@ La copie sur le disque a été effacée : Clean Smart recopie tout depuis le dé
 La corbeille est vide.	कूड़ेदान खाली है।
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	ईमेल की जगह तब खाली होती है जब ईमेल कूड़ेदान खाली होता है (आमतौर पर 30 दिन में)।
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	बैकअप विफल। फ़ोल्डर जाँचने के लिए Clean Smart खोलें।
+Laisser partir	जाने दें
 Langue	भाषा
 Le Ménage guidé fait tout dans le bon ordre. Le bouton vert est toujours la prochaine étape.	निर्देशित सफ़ाई सब कुछ सही क्रम में करती है। हरा बटन हमेशा अगला चरण होता है।
 Le bilan, et comment libérer ton compte %1	सारांश, और आपके %1 खाते को साफ़ करने का तरीका
@@ -600,6 +605,8 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	आप
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	यहाँ टैप करें: यह अपने आप डाउनलोड और इंस्टॉल होगा (Android बस “अपडेट” पूछेगा)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	डाउनलोड के लिए यहाँ टैप करें, फिर इंस्टॉल के लिए फ़ाइल खोलें
 Touche ici pour la version complète ou une question	पूरा संस्करण या सवाल पूछने के लिए यहाँ टैप करें
+Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	जिन फ़ोटो को हटाना है उन्हें छुएँ। बाकी सब रखी जाएँगी। देर तक दबाएँ: बड़ा देखें।
+Touche pour fermer	बंद करने के लिए छुएँ
 Touche pour vérifier à nouveau	फिर से जाँचने के लिए टैप करें
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	बस Google के ईमेल में «डाउनलोड» लिंक पर टैप करें। Clean Smart हर फ़ाइल Download में आते ही डिस्क पर कॉपी कर देता है, भले बाकी अभी डाउनलोड हो रही हों।
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	किसी प्रेषक पर टैप करें: हमेशा फेंकें, हमेशा रखें, मुझे बताएँ, सदस्यता छोड़ें।
@@ -678,6 +685,7 @@ Vider maintenant	अभी खाली करें
 Vieux mails vers la corbeille…	पुराने ईमेल कूड़ेदान में…
 Vieux téléchargements (plus de 6 mois)	पुराने डाउनलोड (6 महीने से ज़्यादा)
 Voir	देखें
+Voir en mosaïque ›	ग्रिड में देखें ›
 Voir la liste et jeter	सूची देखें और फेंकें
 Voir la liste et libérer	सूची देखें और जगह बनाएँ
 Voir le courrier indésirable puis le mettre à la corbeille	स्पैम ईमेल देखें, फिर कूड़ेदान में डालें।
@@ -685,6 +693,7 @@ Voir les conseils	गाइड देखें
 Voir les fichiers ›	फ़ाइलें देखें ›
 Voir ma place Google	मेरी Google जगह देखें
 Voir ma place iCloud	मेरी iCloud जगह देखें
+Voir une par une ›	एक-एक करके देखें ›
 Votre facture	आपका बिल
 Voyages et réservations	यात्रा और बुकिंग
 Vérification de la sauvegarde	बैकअप की जाँच
@@ -786,6 +795,7 @@ vieux mails	पुराने ईमेल
 ↩️ Annuler	↩️ रद्द करें
 ↩️ Annuler le ménage d'aujourd'hui	↩️ आज की सफ़ाई रद्द करें
 ↩️ J'ai fait une bêtise : remettre les %1	↩️ मुझसे गलती हुई: %1 वापस लाएँ
+↩️ Les remettre dans la galerie	↩️ उन्हें गैलरी में वापस रखें
 ↩️ Mails remis (démonstration)	↩️ ईमेल वापस लाए गए (डेमो)
 ↩️ Ménage annulé (démonstration)	↩️ सफ़ाई रद्द (डेमो)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 मेलबॉक्स में वापस
@@ -801,11 +811,13 @@ vieux mails	पुराने ईमेल
 ⚙️ Options	⚙️ विकल्प
 ⚠️ %1 : à relancer.\n	⚠️ %1: फिर खोलें\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 में त्रुटियाँ: आगे बढ़ने से पहले «फिर खोलें» वाली ZIP दोबारा खोलें।
+⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 सुरक्षित नहीं की जा सकीं: वे फ़ोन पर ही रहेंगी।
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ डिस्क पर %1 अब वैसी नहीं हैं या पढ़ी नहीं जा सकतीं:\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ आज रात बैकअप नहीं हुआ
 ⚠️ Fichier %1 à reprendre	⚠️ %1 फ़ाइलें फिर से करनी हैं
 ⚠️ Il faut environ %1, il reste %2. Tu peux commencer : quand il sera plein, tu brancheras un autre disque et on continuera sans doublon.	⚠️ लगभग %1 चाहिए, %2 बची। आप शुरू कर सकते हैं: भरने पर दूसरी डिस्क लगाएँ, हम बिना दोहराव के जारी रखेंगे।
 ⚠️ La copie s'est arrêtée : %1\n\nRien n'est perdu : relance le mode automatique, on reprendra sans doublon.	⚠️ कॉपी रुकी: %1\n\nकुछ नहीं खोया: स्वचालित मोड फिर शुरू करें, हम बिना दोहराव के जारी रखेंगे।
+⚠️ Le dossier de sauvegarde n'est pas accessible (clé ou carte retirée ?) : rien n'a été jeté.	⚠️ बैकअप फ़ोल्डर उपलब्ध नहीं है (पेन ड्राइव या कार्ड निकाला गया?): कुछ भी नहीं हटाया गया।
 ⚠️ On ne commence pas	⚠️ शुरू नहीं हुआ
 ⚠️ Sauvegarde de la nuit	⚠️ रात का बैकअप
 ⚠️ abîmé : retélécharge-le depuis le mail, il sera copié tout seul	⚠️ खराब: ईमेल से फिर डाउनलोड करें, अपने आप कॉपी होगी
@@ -813,6 +825,7 @@ vieux mails	पुराने ईमेल
 ⚠️ pas commencé	⚠️ शुरू नहीं हुआ
 ⚠️ à relancer	⚠️ फिर खोलें
 ⚠️ à relancer (%1)	⚠️ फिर खोलें (%1)
+⚡ Fais tout pour moi	⚡ सब मेरे लिए कर दो
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ कॉपी अधूरी है (खराब फ़ाइलें, फिर खोलनी हैं या अभी कॉपी नहीं हुईं)। पहले कॉपी पूरी करें: %1 पर कुछ न हटाएँ।
 ✅ %1 : terminé et vérifié.\n	✅ %1: पूरी और जाँची गई\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 डुप्लिकेट हटाए
@@ -946,12 +959,14 @@ vieux mails	पुराने ईमेल
 🔔 Tu seras prévenu quand il t'écrit	🔔 जब वह आपको लिखेगा, आपको सूचना मिलेगी
 🕰️ Vieux mails	🕰️ पुराने ईमेल
 🕰️ Vieux mails (les importants sont gardés)	🕰️ पुराने ईमेल (ज़रूरी रखे जाते हैं)
+🗑️ Bientôt effacées pour de bon	🗑️ जल्द ही हमेशा के लिए हट जाएँगी
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ कूड़ेदान खाली: %1 हमेशा के लिए बचे
 🗑️ Désinstaller	🗑️ अनइंस्टॉल करें
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ फ़ाइल फ़ोन से हटाई गई: अगली के लिए जगह
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ मेरे «हमेशा फेंकें» प्रेषक
 🗑️ Mettre %1 à la corbeille	🗑️ %1 कूड़ेदान में डालें
 🗑️ Ouvrir %1 pour effacer	🗑️ हटाने के लिए %1 खोलें
+🗑️ Photos bientôt effacées pour de bon	🗑️ फ़ोटो जल्द ही हमेशा के लिए हट जाएँगी
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ उसके ईमेल हर रात कूड़ेदान में जाएँगे
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ यह ZIP फ़ोन से हटाएँ (सुझाव)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ हमेशा फेंकें: %1   🛡️ हमेशा रखें: %2   🔔 मुझे बताएँ: %3
@@ -979,6 +994,7 @@ vieux mails	पुराने ईमेल
 🧭 Ménage des mails	🧭 ईमेल सफ़ाई
 🧭 Ménage guidé	🧭 निर्देशित सफ़ाई
 🧹 Fichiers inutiles	🧹 बेकार फ़ाइलें
+🧹 Jeter %1, garder les autres	🧹 %1 हटाएँ, बाकी रखें
 🧹 Jeter les mails de %1	🧹 %1 के ईमेल फेंकें
 🧹 Le ménage sûr	🧹 सुरक्षित सफ़ाई
 🧹 Mails triés cette nuit	🧹 आज रात ईमेल छाँटे गए

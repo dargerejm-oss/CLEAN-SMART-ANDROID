@@ -12,6 +12,12 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.6 : tri des photos en mosaïque par défaut (`ui/Mosaique.kt`, toucher = à jeter, appui long = en grand ; « Voir une par une »),
+  « ⚡ Fais tout pour moi » à l'étape 1 (`vm.pcAuto`, `parcoursAutoSuite` : sans-risque nettoyé, personnel gardé SANS le noter, bilan),
+  « Tout garder » aussi pour les expéditeurs (`vm.mailATrier`, `files/expediteurs_gardes_tri.txt`),
+  alerte 5 jours avant l'effacement définitif de la corbeille Android (`data/SuiviCorbeille.kt` : notification de nuit + carte orange
+  sur l'accueil « Les remettre / Laisser partir »), sauvegarde avant de jeter RELUE photo par photo (`backup.alreadySaved`),
+  même lien « Passer cette étape › » en bas des étapes 2 à 4.
 - 2.3.5 : « ✋ Tout garder, ne rien trier » dans le tri des photos (`vm.swipeToutGarder`) et à l'étape 3 du Ménage complet
   (`vm.photosToutGarder`) ; les photos gardées au tri sont notées dans `files/photos_gardees_tri.txt` et ne sont plus reproposées.
 - Accueil (`Accueil` dans `ui/App.kt`) : carte « mon téléphone » (`MonTelephone` : note de santé dans le cercle + place libre),

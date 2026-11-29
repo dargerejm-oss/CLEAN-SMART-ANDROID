@@ -18,6 +18,7 @@ import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -160,7 +161,7 @@ fun CleanSmartApp(vm: AppViewModel) {
     val cycle = androidx.compose.ui.platform.LocalLifecycleOwner.current
     androidx.compose.runtime.DisposableEffect(cycle) {
         val o = androidx.lifecycle.LifecycleEventObserver { _, e ->
-            if (e == androidx.lifecycle.Lifecycle.Event.ON_RESUME) accesFichiers = vm.demo || vm.junkAcces()
+            if (e == androidx.lifecycle.Lifecycle.Event.ON_RESUME) { accesFichiers = vm.demo || vm.junkAcces(); vm.verifierCorbeilleBientot() }
         }
         cycle.lifecycle.addObserver(o)
         onDispose { cycle.lifecycle.removeObserver(o) }
@@ -194,6 +195,11 @@ fun CleanSmartApp(vm: AppViewModel) {
         vm.onUndoResult(it.resultCode == Activity.RESULT_OK)
     }
     fun annuler() = vm.prepareUndo { s -> undoLauncher.launch(IntentSenderRequest.Builder(s).build()) }
+    // --- 2.3.6 : remettre les photos bientot effacees pour de bon ---
+    val bientotLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) {
+        vm.onRemettreBientot(it.resultCode == Activity.RESULT_OK)
+    }
+    fun remettreBientot() = vm.remettreBientot { s -> bientotLauncher.launch(IntentSenderRequest.Builder(s).build()) }
 
     // --- Proteger des photos (favoris Android) ---
     val protectLauncher = rememberLauncherForActivityResult(ActivityResultContracts.StartIntentSenderForResult()) {
@@ -329,6 +335,7 @@ fun CleanSmartApp(vm: AppViewModel) {
         Box(Modifier.padding(pad).fillMaxSize()) {
             when (ecran) {
                 Ecran.ACCUEIL -> Accueil(vm, ::analyser, joursEssai, ::viderCorbeille, ::annuler, ::souvenir,
+                    remettreBientot = ::remettreBientot,
                     toutFaire = ::ouvrirParcours,
                     openCat = { cat = it; ecran = Ecran.CATEGORIE },
                     openGuide = ::ouvrirParcours,
@@ -433,6 +440,7 @@ private fun Accueil(
     viderCorbeille: () -> Unit,
     annuler: () -> Unit,
     souvenir: (Int) -> Unit,
+    remettreBientot: () -> Unit,
     toutFaire: () -> Unit,
     openCat: (Cat) -> Unit,
     openGuide: () -> Unit,
@@ -475,6 +483,23 @@ private fun Accueil(
                 modifier = Modifier.fillMaxWidth().clickable { contact = true }.padding(vertical = 6.dp))
             if (contact) ContactDialog(Tr.t("Version complète"),
                 Tr.t("Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :")) { contact = false }
+        }
+        // 2.3.6 : photos mises a la corbeille par Clean Smart, effacees pour de bon dans 5 jours ou moins
+        vm.corbeilleBientot?.let { b ->
+            item {
+                Column(Modifier.fillMaxWidth().padding(vertical = 4.dp).background(Orange.copy(alpha = 0.12f), RoundedCornerShape(16.dp))
+                    .border(1.dp, Orange.copy(alpha = 0.6f), RoundedCornerShape(16.dp)).padding(14.dp)) {
+                    Text(Tr.t("🗑️ Bientôt effacées pour de bon"), fontWeight = FontWeight.Black, fontSize = 16.sp, color = Texte)
+                    Gap(4)
+                    Text(if (b.jours <= 0) Tr.t("%1 (%2) mises à la corbeille il y a un mois seront effacées aujourd'hui.", plural(b.uris.size, "photo"), fmtBytes(b.octets))
+                        else Tr.t("%1 (%2) mises à la corbeille il y a un mois seront effacées dans %3.", plural(b.uris.size, "photo"), fmtBytes(b.octets), plural(b.jours, Tr.t("jour"))),
+                        color = Texte, fontSize = 14.sp, lineHeight = 20.sp)
+                    Gap(8)
+                    BigButton(Tr.t("↩️ Les remettre dans la galerie"), color = Vert, onClick = remettreBientot)
+                    Text(Tr.t("Laisser partir"), color = Gris, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth().clickable { vm.laisserPartirBientot() }.padding(10.dp))
+                }
+            }
         }
         // 2.3 : l'accueil = 3 choses seulement (mon telephone, le gros bouton, plus d'outils)
         item {

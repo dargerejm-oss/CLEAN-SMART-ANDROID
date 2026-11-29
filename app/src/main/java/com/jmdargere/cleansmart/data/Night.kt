@@ -157,6 +157,17 @@ object Night {
                     runCatching { mc.proteger(Regles.emailsContacts(ctx)) { _, _ -> } }
             }
 
+            // 2.3.6 : photos jetees par Clean Smart, effacees pour de bon dans 5 jours ou moins (au plus tous les 2 jours)
+            runCatching {
+                val b = SuiviCorbeille.bientot(ctx)
+                if (b != null && now - p.getLong("lastBientot", 0) > 2 * 24 * 3600 * 1000L) {
+                    p.edit().putLong("lastBientot", now).apply()
+                    notify(ctx, 8, Tr.t("🗑️ Photos bientôt effacées pour de bon"),
+                        Tr.t("%1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.",
+                            plural(b.uris.size, "photo"), plural(b.jours.coerceAtLeast(1), Tr.t("jour"))))
+                }
+            }
+
             if (s.alerts) {
                 // 2. Telephone presque plein (au plus tous les 3 jours)
                 val free = freeBytes()
