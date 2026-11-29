@@ -12,6 +12,7 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.7 : Options › Réglages avancés › « Revoir ce que j'ai gardé » (`vm.oublierGardes`) : efface la mémoire des photos et expéditeurs gardés.
 - 2.3.6 : tri des photos en mosaïque par défaut (`ui/Mosaique.kt`, toucher = à jeter, appui long = en grand ; « Voir une par une »),
   « ⚡ Fais tout pour moi » à l'étape 1 (`vm.pcAuto`, `parcoursAutoSuite` : sans-risque nettoyé, personnel gardé SANS le noter, bilan),
   « Tout garder » aussi pour les expéditeurs (`vm.mailATrier`, `files/expediteurs_gardes_tri.txt`),

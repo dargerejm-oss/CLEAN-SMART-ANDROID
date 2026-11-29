@@ -32,6 +32,7 @@
 %1 de tes expéditeurs « toujours jeter » mis à la corbeille (récupérables 30 jours).	ย้าย %1 จากผู้ส่ง «ทิ้งเสมอ» ไปที่ถังขยะแล้ว (กู้คืนได้ 30 วัน)
 %1 en double vont dans la corbeille. Le premier exemplaire de chaque mail est gardé.	%1 อีเมลซ้ำไปที่ถังขยะ ฉบับแรกของแต่ละอีเมลจะถูกเก็บไว้
 %1 et %2 copiées et vérifiées.	คัดลอกและตรวจ %1 และ %2 แล้ว
+%1 et %2 gardés au tri ne te sont plus proposés. Touche ici pour qu'ils le soient au prochain ménage.	%1 และ %2 ที่เก็บไว้ตอนคัดแยกจะไม่ถูกเสนออีก แตะที่นี่เพื่อให้เสนออีกครั้งในการทำความสะอาดครั้งถัดไป
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 และ %2 ปลอดภัยแล้ว ลบได้และดาวน์โหลดไฟล์ถัดไป
 %1 fichier(s) sauvegardé(s)	สำรองแล้ว %1 ไฟล์
 %1 gardés	เก็บไว้ %1
@@ -515,6 +516,7 @@ Remettre les fichiers	กำลังนำไฟล์กลับที่เ�
 Replier ▲	ย่อ ▲
 Restes d'applis désinstallées	ไฟล์ที่แอปซึ่งถอนแล้วทิ้งไว้
 Restes d'applis désinstallées…	ไฟล์ที่แอปซึ่งถอนแล้วทิ้งไว้…
+Revoir ce que j'ai gardé	ดูสิ่งที่เก็บไว้อีกครั้ง
 Reçus plusieurs fois à quelques secondes d'écart : %1	ได้รับหลายครั้งห่างกันไม่กี่วินาที: %1
 Rien	ไม่มี
 Rien n'a été supprimé.	ไม่ได้ลบอะไร
@@ -939,6 +941,7 @@ vieux mails	อีเมลเก่า
 📱 Téléphone presque plein	📱 โทรศัพท์ใกล้เต็ม
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 คัดลอกและตรวจรูป %1 รูปและวิดีโอ %2 ไฟล์ จัดเรียงตามปี\n
 📸 Photos	📸 รูป
+🔄 %1 et %2 seront reproposés au prochain ménage.	🔄 %1 และ %2 จะถูกเสนออีกครั้งในการทำความสะอาดครั้งถัดไป
 🔄 Analyser à nouveau	🔄 วิเคราะห์อีกครั้ง
 🔄 Chercher à nouveau	🔄 ค้นหาอีกครั้ง
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 เริ่มใหม่ทั้งหมด (ฉันลบสำเนาแล้ว)

@@ -32,6 +32,7 @@
 %1 de tes expéditeurs « toujours jeter » mis à la corbeille (récupérables 30 jours).	「常に削除」の送信者から %1 をごみ箱へ（30 日間復元可）。
 %1 en double vont dans la corbeille. Le premier exemplaire de chaque mail est gardé.	重複 %1 件をごみ箱へ。各メールの最初の 1 通は残ります。
 %1 et %2 copiées et vérifiées.	%1 と %2 をコピーして確認しました。
+%1 et %2 gardés au tri ne te sont plus proposés. Touche ici pour qu'ils le soient au prochain ménage.	仕分けで残した %1 と %2 はもう表示されません。ここをタップすると、次回のお掃除でまた表示されます。
 %1 et %2 à l'abri. Tu peux le supprimer et télécharger le suivant.	%1 と %2 は安全です。削除して次のファイルをダウンロードできます。
 %1 fichier(s) sauvegardé(s)	%1 件のファイルをバックアップ
 %1 gardés	%1 を残す
@@ -516,6 +517,7 @@ Remettre les fichiers	ファイルを元に戻しています
 Replier ▲	たたむ ▲
 Restes d'applis désinstallées	アンインストールしたアプリの残り
 Restes d'applis désinstallées…	アンインストールしたアプリの残り…
+Revoir ce que j'ai gardé	残したものを見直す
 Reçus plusieurs fois à quelques secondes d'écart : %1	数秒差で複数回受信：%1
 Rien	なし
 Rien n'a été supprimé.	何も削除していません。
@@ -940,6 +942,7 @@ vieux mails	通の古いメール
 📱 Téléphone presque plein	📱 スマホの空きが残りわずか
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 写真 %1 枚と動画 %2 本をコピー・確認し、年ごとに整理\n
 📸 Photos	📸 写真
+🔄 %1 et %2 seront reproposés au prochain ménage.	🔄 %1 と %2 は次回のお掃除でまた表示されます。
 🔄 Analyser à nouveau	🔄 もう一度分析
 🔄 Chercher à nouveau	🔄 もう一度探す
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 すべてやり直す（コピーを消した）

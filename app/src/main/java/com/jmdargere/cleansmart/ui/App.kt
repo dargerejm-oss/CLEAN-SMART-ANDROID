@@ -1340,6 +1340,12 @@ private fun Options(vm: AppViewModel, chooseFolder: () -> Unit, openManual: () -
                     OptionSwitch(Tr.t("🎬 Démonstration"),
                         Tr.t("Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart."),
                         vm.demo) { vm.changerDemo(it) }
+                    // 2.3.7 : oublier ce qui a ete garde au tri (photos et expediteurs)
+                    if (vm.triGardees.isNotEmpty() || vm.expGardes.isNotEmpty())
+                        InfoRow("🔄", Tr.t("Revoir ce que j'ai gardé"),
+                            Tr.t("%1 et %2 gardés au tri ne te sont plus proposés. Touche ici pour qu'ils le soient au prochain ménage.",
+                                plural(vm.triGardees.size, "photo"), plural(vm.expGardes.size, Tr.t("expéditeur"))),
+                            onClick = { vm.oublierGardes() })
                     InfoRow("🎉", Tr.t("Espace libéré"), Tr.t("Depuis l'installation"), fmtBytes(vm.freed))
                     TextButton(onClick = { vm.resetFreed() }) { Text(Tr.t("Remettre le compteur à zéro"), color = Gris) }
                     InfoRow("🆕", Tr.t("Rechercher une mise à jour"), Tr.t("Version installée : %1", BuildConfig.VERSION_NAME),

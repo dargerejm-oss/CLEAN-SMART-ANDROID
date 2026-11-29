@@ -475,6 +475,15 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         if (pendingGuideStep == 2) guideDone = guideDone + 2
     }
 
+    /** 2.3.7 : « Revoir ce que j'ai garde » : on oublie les photos et expediteurs gardes au tri ; tout sera repropose. */
+    fun oublierGardes() {
+        val n = triGardees.size; val m = expGardes.size
+        triGardees = emptySet(); expGardes = emptySet()
+        runCatching { fichierGardees.delete() }; runCatching { fichierExpGardes.delete() }
+        guideDone = guideDone - 2; mailGuideDone = mailGuideDone - 2
+        say(Tr.t("🔄 %1 et %2 seront reproposés au prochain ménage.", plural(n, "photo"), plural(m, Tr.t("expéditeur"))))
+    }
+
     /** « Tout garder » : les photos qui restent a trier sont laissees en place, rien n'est jete ni mis en favori. */
     fun swipeToutGarder() {
         val l = swipeList ?: return

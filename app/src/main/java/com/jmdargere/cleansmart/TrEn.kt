@@ -1035,5 +1035,8 @@ object TrEn {
         put("Touche pour fermer", "Tap to close")
         put("Voir une par une ›", "View one by one ›")
         put("Voir en mosaïque ›", "View as a grid ›")
+        put("Revoir ce que j'ai gardé", "Review what I kept")
+        put("%1 et %2 gardés au tri ne te sont plus proposés. Touche ici pour qu'ils le soient au prochain ménage.", "%1 and %2 kept while sorting are no longer suggested. Tap here to see them again at the next clean-up.")
+        put("🔄 %1 et %2 seront reproposés au prochain ménage.", "🔄 %1 and %2 will be suggested again at the next clean-up.")
     } }
 }

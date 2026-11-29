@@ -32,977 +32,980 @@
 31	%1 từ người gửi «luôn bỏ» đã vào thùng rác (khôi phục được trong 30 ngày).
 32	%1 bản trùng vào thùng rác. Bản đầu tiên của mỗi email được giữ lại.
 33	%1 và %2 đã sao chép và kiểm tra.
-34	%1 và %2 đã an toàn. Bạn có thể xóa nó và tải tệp tiếp theo.
-35	Đã sao lưu %1 tệp
-36	Giữ %1
-37	Đã bỏ %1
-38	Còn trống %1 trên %2
-39	Đã giải phóng %1 trên điện thoại
-40	%1 email trong hộp thư · đã phân tích %2
-41	%1 phút %2 giây
-42	%1 do Clean Smart bỏ vào thùng rác sẽ bị xóa sau %2. Chạm vào đây để đưa lại nếu muốn giữ.
-43	%1 bản tin · %2 email lớn
-44	%1 bản tin, %2 email lớn (%3).
-45	Tìm thấy %1 ảnh
-46	Đã phân tích %1 ảnh · %2 video
-47	%1 ảnh · %2 video · đã loại %3 ảnh trùng và liên tiếp
-48	%1 chuẩn bị bản sao tất cả ảnh của bạn. Làm đúng như mẫu này:
-49	%1 sẽ bị xóa: chúng không còn cần thiết hoặc tự tạo lại.
-50	%1 sẽ bị xóa vĩnh viễn.
-51	Đã chọn %1 trên %2 · %3
-52	Xong %1 trên %2 tệp
-53	%1 trên %2 · %3
-54	%1 sẽ vào thùng rác của Thư viện (khôi phục được trong 30 ngày).
-55	%1 vào thùng rác của Thư viện (khôi phục được trong 30 ngày).
-57	%1 · %2: ảnh trùng, ảnh liên tiếp thừa, ảnh đen hoặc trắng, ảnh chụp màn hình quá một tháng. Những ảnh đẹp nhất được giữ lại.
-58	Tổng cộng %1 · %2. Chạm vào một ứng dụng để gỡ cài đặt hoặc xóa bộ nhớ đệm.
-59	%1 cần bỏ
-60	%1 có thể giải phóng không rủi ro
-61	%1 có thể dọn không rủi ro
-62	%1 có thể dọn không rủi ro · %2 chờ bạn quyết định
-63	%1 cần xem: hơi mờ, nhận qua WhatsApp, ảnh chụp màn hình gần đây.
-64	%1 để xem từng tấm. Vuốt trái để bỏ, vuốt phải để giữ (thành ảnh yêu thích ⭐).
-65	%1 cần sắp xếp: giữ hoặc bỏ tất cả thư của họ.
-66	Đã sao chép %1, %2, %3 · đã loại %4 và %5.
-67	%1email cũ hơn %2 năm vào thùng rác (trừ email quan trọng).
-68	(không có tiêu đề)
-69	. %1 ảnh trùng hoặc liên tiếp cần sắp xếp: chạm vào đây.
-70	1 nút
-71	1 tháng
-72	1. Tôi đã tắt sao lưu: ứng dụng Google Ảnh › ảnh của bạn ở góc trên bên phải › Cài đặt Ảnh › Sao lưu › tắt.
-73	1. Trên iPhone, tôi đã tắt «Ảnh iCloud» (Cài đặt › tên bạn › iCloud › Ảnh).
-74	12 tháng
-75	2. Tôi đã mở ổ đĩa trên máy tính và thấy rõ ảnh của mình, theo từng năm.
-76	3 tháng
-77	3. Nên làm: tôi đã tạo bản sao thứ 2 (ổ đĩa hoặc máy tính khác).
-78	4 bước
-79	6 tháng
-80	HIỂN THỊ
-81	TỰ ĐỘNG
-82	KHÁC
-83	Địa chỉ email
-84	Địa chỉ, máy chủ và mật khẩu là bắt buộc.
-85	Đã gỡ thông báo
-86	Cảnh báo và báo cáo hằng tháng
-87	Đang phân tích hộp thư
-88	Phân tích 3.000 email mới nhất trong hộp thư đến.
-89	Đang phân tích email (%1 / %2)
-90	Đang phân tích điện thoại
-91	Phân tích hộp thư «%1»: bản tin, email lớn, email cũ. Email quan trọng luôn được giữ lại.
-92	Phân tích hộp thư của tôi
-93	Phân tích điện thoại của tôi
-94	Android sẽ hỏi xác nhận cho ảnh: hãy chọn “Cho phép”.
-95	Hủy
-96	Hoàn tác dọn dẹp hôm nay
-97	Hoàn tác dọn dẹp hôm nay?
-98	Hủy, không bỏ gì cả
-99	Gọi
-101	Apple kiểm tra yêu cầu rồi gửi email, thường trong 3 đến 7 ngày. Sau đó tệp được tải về trên privacy.apple.com (đăng nhập từ điện thoại).
-102	Apple · Dữ liệu và quyền riêng tư
-103	Áp dụng «luôn bỏ» ngay
-104	Dừng sau tệp hiện tại…
-105	Dừng
-106	Dừng chế độ tự động?
-107	Đã dừng. Các tệp đã sao chép đều an toàn; các tệp còn lại sẽ được sao chép lần sau, không trùng lặp.
-108	Mẹo: trong Cài đặt › Ứng dụng, chạm vào một ứng dụng (Chrome, Facebook…) › Bộ nhớ › «Xóa bộ nhớ đệm».
-109	Không có danh bạ trùng
-110	Chưa chọn thư mục
-111	Chưa có thư mục sao lưu
-112	Không có tệp vô ích.
-113	Chưa kết nối hộp thư.
-114	Không phát hiện USB hay ổ đĩa. Hãy cắm vào (bộ chuyển USB-C), rồi mở lại bước này.
-115	Không video nào có thể thu nhỏ thêm.
-116	Cho phép
-117	Khác
-118	Tệp cài đặt khác (.apk)
-119	Trước tiên: phân tích
-120	Với «Quyền truy cập dữ liệu sử dụng», Clean Smart thấy dung lượng thật của từng ứng dụng và bao lâu bạn chưa mở. Không gì được gửi đi đâu cả.
-121	HỘP THƯ
-122	Ngân hàng
-123	Ngân hàng, cơ quan nhà nước, y tế, hóa đơn và mọi email có PDF: đã lưu, gom PDF, tệp lưu trữ index.html trên máy tính.
-124	Ngân hàng, cơ quan nhà nước, y tế, hóa đơn và mọi email có PDF: đã lưu, gom PDF, tệp lưu trữ index.html trên máy tính. Trong hộp thư, chúng được xếp vào «Được bảo vệ».
-125	Ngân hàng, thuế, sức khỏe, hóa đơn và mọi thư có PDF.
-126	Ngân hàng, thuế, y tế, nhà cửa, gia đình (danh bạ của bạn): xếp riêng, không bao giờ bỏ
-127	Pin yếu (%1 %)
-128	Tổng kết
-129	Xin chào
-130	Cửa hàng thời trang
-131	Hộp thư gọn gàng!
-132	Chưa kết nối hộp thư
-133	Hộp thư đầy %1 % (%2 / %3)
-134	Hộp thư được bảo vệ
-135	Hộp thư đầy %1 % (%2 / %3).
-136	Hãy cắm sạc: một tệp có thể mất 10 đến 30 phút.\n\nNếu điện thoại tắt, không mất gì cả: chỉ cần chạy lại cùng tệp đó.
-137	Hãy cắm sạc trong khi xử lý: một tệp lớn có thể mất 10 đến 30 phút. Màn hình luôn sáng.
-138	Cắm USB hoặc ổ đĩa vào điện thoại, rồi chọn (hoặc tạo) một thư mục trên đó.
-139	Cắm USB hoặc ổ đĩa
-140	Xong: tệp tiếp theo sẽ được sao chép lại toàn bộ.
-141	Đã ghi nhận
-143	NÊN DÙNG
-144	LIÊN HỆ
-145	DANH BẠ
-146	Ảnh chụp màn hình
-147	Thẻ SD, USB, Drive… chọn nơi bạn muốn
-148	Thẻ SD, USB, Google Drive…
-149	Tệp này đã được sao chép và kiểm tra. Làm lại không tạo bản trùng, nhưng không cần thiết.\n\nCó lẽ bạn muốn tệp tiếp theo (%1).
-150	Tháng này
-151	Những gì tôi tự dọn
-152	Năm nay
-153	Đổi
-154	Đổi tài khoản
-155	Đổi thư mục
-156	Mỗi Chủ nhật, các tệp vô ích an toàn và thư rác tự biến mất. Một thông báo cho bạn biết đã giải phóng bao nhiêu và có ảnh nào cần sắp xếp không.
-157	Mỗi Chủ nhật, tệp rác an toàn, thư rác, quảng cáo và bản tin tự đi (khôi phục được trong 30 ngày). Một thông báo cho bạn biết đã giải phóng bao nhiêu dung lượng và có ảnh cần sắp xếp không.
-158	Mỗi email được chọn được lưu vào thư mục sao lưu của bạn:
-159	Mỗi video được làm lại ở 720p, thường nhẹ hơn 3 đến 5 lần, và lưu vào Phim / Clean Smart.
-160	Chọn
-161	Chọn thư mục trên ổ đĩa
-162	Chọn một thư mục
-163	Hãy chọn thư mục trên USB hoặc ổ đĩa trước (bước 2).
-164	Hãy chọn thư mục trên USB hoặc ổ đĩa trước (bước «Ổ đĩa»).
-165	Hãy chọn một thư mục trước: thẻ SD, USB hoặc Google Drive.
-166	Hãy chọn thư mục sao lưu trước (Tùy chọn).
-167	Hãy chọn thư mục sao lưu trước (thẻ SD, USB, Drive).
-168	Hãy chọn thư mục sao lưu và sao lưu trước.
-169	Hãy chọn thư mục sao lưu trước.
-170	Chọn email của bạn: được lưu cùng tệp đính kèm, PDF ở thư mục riêng
-171	Chọn thẻ SD, USB hoặc Google Drive
-172	Đang chọn những ảnh đẹp nhất…
-175	Clean Smart: sao chép tự động
-176	Clean Smart đang chờ tệp trong Download…
-177	Clean Smart đọc 3.000 email gần nhất (không xóa gì cả).
-178	Clean Smart xem điện thoại, ảnh và hộp thư của bạn. Ở bước này không xóa gì cả.
-179	Clean Smart xem tất cả ảnh của bạn (không xóa gì cả).
-180	Clean Smart tìm ra chỉ với một chạm:
-181	USB (bản minh họa)
-182	USB hoặc ổ cứng, với bộ chuyển USB-C
-183	Bưu kiện và giao hàng
-184	Cần bao nhiêu dung lượng?
-185	Giống điện thoại
-186	Bắt đầu
-187	Nén
-188	Nén %1?
-189	Đang nén video
-190	Đã hiểu
-191	Kết nối hộp thư của bạn (Gmail, Outlook, Yahoo, Orange, Free…): bản tin, email lớn và cũ để sắp xếp, email quan trọng luôn được giữ.
-192	Kết nối
-193	Kết nối hộp thư của tôi
-194	Đang kết nối máy chủ
-195	Không thể kết nối:
-196	Đang kết nối dịch vụ email
-197	Nên làm: tôi đã tạo bản sao thứ 2 (ổ đĩa hoặc máy tính khác).
-198	Danh bạ trùng
-199	Vẫn tiếp tục
-200	Sao chép tự động
-201	Sao chép từng tệp một
-202	Bản sao giống hệt — bản gốc được giữ lại
-203	Thùng rác
-204	Thùng rác: %1
-205	Thùng rác Clean Smart
-206	Thùng rác email
-207	Tạm được, nhưng có thể tốt hơn
-208	Tạo bản xuất
-209	Trong Google Ảnh: nhấn giữ một ảnh, chọn cả ngày, rồi «Xóa». Thùng rác Google giữ mọi thứ 60 ngày.
-210	Trong Google Takeout, chọn tệp 2 GB: chúng tôi xử lý từng tệp, điện thoại không bao giờ cần nhiều chỗ.
-211	Trong yêu cầu gửi Apple, chọn tệp 1 hoặc 2 GB: chúng tôi xử lý từng tệp, điện thoại không bao giờ cần nhiều chỗ.
-212	Trong email của Google, đếm các nút «Tải xuống»: đó là số tệp.
-213	Yêu cầu %1 gửi bản sao
-214	Yêu cầu bản sao dữ liệu của bạn
-215	Đã yêu cầu · chờ email từ %1
-216	Từ Android 11, không ứng dụng dọn dẹp nào được xóa bộ nhớ đệm của ứng dụng khác hay tệp hệ thống. Android tự làm việc đó: nút này mở màn hình «Giải phóng dung lượng».
-217	Từ khi cài đặt
-218	Lần dọn gần nhất %1 trước
-219	Kiểm tra lần cuối
-220	Ứng dụng đã tải nhưng chưa cài. Cần kiểm tra.
-221	Ổ đĩa
-222	Không nhận ổ đĩa: hãy dùng bộ chuyển USB-C (OTG). USB định dạng exFAT dùng được ở mọi nơi (FAT32 không nhận tệp trên 4 GB).
-223	Ổ đĩa đầy: cắm ổ lớn hơn và chọn nó ở bước «Ổ đĩa». Ta tiếp tục từ chỗ đang dở, không trùng lặp.
-224	Tài liệu trong Tải xuống không đụng tới đã 6 tháng. Cần kiểm tra.
-225	Thư mục
-226	Không tìm thấy thư mục Thùng rác trong tài khoản này.
-227	Không tìm thấy thư mục Thùng rác.
-228	Không tìm thấy thư mục Thư rác trong tài khoản này.
-229	Thư mục sao lưu
-230	Không tìm thấy thư mục sao lưu.
-231	Thư mục bộ nhớ đệm
-232	Thư mục do các ứng dụng không còn trên điện thoại để lại. Cần kiểm tra.
-233	Thư mục trống
-234	Thư mục trống…
-235	Ảnh trùng
-236	Ảnh trùng và ảnh liên tiếp thừa (giữ ảnh đẹp nhất), ảnh đen hoặc trắng, ảnh chụp màn hình cũ. Chạm vào ảnh để giữ lại. Tất cả vào thùng rác của Thư viện (30 ngày).
-237	Ảnh trùng, ảnh liên tiếp thừa, ảnh đen hoặc trắng, ảnh chụp màn hình cũ.
-238	Ảnh trùng, liên tiếp, mờ
-239	Ảnh trùng, chụp liên tiếp, ảnh hỏng, ảnh chụp màn hình
-241	Bỏ chọn các email bạn muốn giữ. Email từ ngân hàng, thuế, y tế và người gửi «luôn giữ» không bao giờ có trong danh sách này. Tất cả vào thùng rác email (khôi phục được).
-242	Minh họa…
-243	Đang chuyển vào thùng rác…
-244	Tắt theo mặc định. Nếu bật, ảnh (và danh bạ dạng .vcf) được sao chép vào thư mục trước mỗi lần dọn, để an toàn.
-245	Tất cả đã là ảnh yêu thích 👍
-246	Ở chế độ minh họa, không tệp nào được xử lý. Hãy thoát minh họa (Tùy chọn) để làm thật.
-247	Rất khỏe
-248	Gửi %1
-249	Gửi tệp PDF kỷ niệm
-250	Gửi liên kết tải xuống qua email · Xuất một lần
-251	Lỗi không mong muốn
-252	Dung lượng đã giải phóng
-253	Dung lượng đã giải phóng từ đầu: %1. Phân tích nhanh nhé?
-254	Dung lượng có thể lấy lại
-255	Và %1 trong thư mục Thư rác.
-256	Và email của bạn
-257	Hóa đơn và giấy tờ
-258	Dọn dẹp an toàn?
-259	Xong ✔
-260	Gia đình
-261	Đóng
-262	Tệp %1
-263	Tệp %1 đã xong
-264	Tệp không đọc được
-265	Tệp cài đặt của ứng dụng đã cài
-266	Tệp làm việc của ứng dụng trong bộ nhớ điện thoại. Chúng tự tạo lại khi cần.
-267	Tệp vô ích
-268	Tệp được để riêng, tự xóa sau 7 ngày
-269	Tệp tạm thời
-270	Tệp tạm thời, ảnh thu nhỏ, thư mục trống, phần còn lại của ứng dụng
-271	Tệp tạm thời, ảnh thu nhỏ, thư mục trống, phần còn lại của ứng dụng. Ảnh và nhạc không bao giờ bị đụng tới.
-272	Mờ
-273	Mờ, quá tối hoặc quá sáng — kiểm tra trước khi chọn
-276	ĐÃ GIỮ
-277	Giữ trên điện thoại ảnh của … gần nhất
-278	Đã giữ ✔
-279	Đã giữ
-280	Đã giữ: %1
-282	Gmail yêu cầu MẬT KHẨU ỨNG DỤNG (16 chữ cái):\n1. Bật Xác minh 2 bước trên tài khoản Google.\n2. Mở myaccount.google.com/apppasswords\n3. Tạo mật khẩu tên «Clean Smart» và dán vào đây.
-285	Google Ảnh
-287	Google gửi email khi sẵn sàng: trong vài giờ hoặc vài ngày. Bạn có thể đóng ứng dụng trong lúc chờ.
-288	Lớn
-289	Email lớn (trên 5 MB)
-290	Video lớn
-291	Nhóm %1 · %2 ảnh
-292	Phần này là riêng tư: bạn tự chọn. Từng thứ một: vuốt trái để bỏ, vuốt phải để giữ.
-293	Ở đây không có rủi ro: bạn không cần chọn gì. Mọi thứ vào thùng rác, khôi phục được trong 30 ngày.
-294	Đăng nhập bị từ chối. Gmail, Yahoo và iCloud cần MẬT KHẨU ỨNG DỤNG, không phải mật khẩu thường của bạn.
-295	Cần dọn dẹp kỹ
-296	Cần cấp quyền truy cập tệp một lần để dọn dẹp.
-297	Chỉ còn %1. Mở Clean Smart để giải phóng dung lượng chỉ với một chạm.
-298	Chúng không chứa gì.
-299	Chúng vẫn chiếm chỗ trong 30 ngày
-300	Chúng được xếp vào thư mục «Được bảo vệ» trong hộp thư. Làm lại mỗi đêm.
-301	Không thể hoàn tác: có thể tệp đã bị xóa vĩnh viễn.
-302	Không thể tạo thư mục %1
-303	Không thể bảo vệ những ảnh này
-304	Không thể dọn thùng rác
-305	Thuế
-306	Thuế - Cơ quan nhà nước
-307	Nhập máy chủ IMAP của dịch vụ email (cổng 993, SSL).
-308	Tôi đã yêu cầu bản sao
-309	Tôi đã mở ổ đĩa trên máy tính và thấy rõ ảnh của mình, theo từng năm.
-310	Tôi đã xử lý tất cả các tệp
-311	Không bao giờ bỏ, xếp vào «Được bảo vệ»
-312	Tôi dọn hộp thư
-313	Tôi giải phóng dung lượng
-314	Tôi cất giữ những gì quan trọng
-315	Tôi sao lưu
-316	Tôi cất giữ ảnh đẹp
-317	Tôi chỉ dọn những gì không có rủi ro, giữ lại mọi thứ khác và cho bạn xem tổng kết. Bạn có thể hoàn tác tất cả.
-318	Xem
-319	Tôi xem tất cả
-320	Tôi sắp xếp theo người gửi
-321	Tôi kiểm tra ảnh đáng ngờ
-322	Bỏ %1?
-323	Bỏ những email này?
-324	Bỏ các bản sao?
-325	Bỏ các email lớn?
-326	Bỏ các bản tin?
-327	Bỏ các bản gốc?
-328	Bỏ các email cũ?
-329	Nhật ký, bản sao lưu tạm, tải xuống bị bỏ dở. Không còn cần.
-330	Địa chỉ và mật khẩu sẽ bị xóa khỏi điện thoại.
-331	Những gì quan trọng đã an toàn, phần còn lại đã đi
-332	Bản gốc không bị đụng tới: sau đó tôi sẽ đề nghị bỏ nó vào thùng rác.\n\nCó thể mất vài phút.
-333	BAN ĐÊM
-334	GIẢI PHÓNG DUNG LƯỢNG
-336	Hộp thư không phản hồi: thử lại sau.
-337	Bản sao trên ổ đĩa đã bị xóa: Clean Smart sao chép lại mọi thứ từ đầu.
-338	Thùng rác trống.
-339	Dung lượng email được giải phóng khi thùng rác email được dọn (thường trong 30 ngày).
-340	Không sao lưu được. Mở Clean Smart để kiểm tra thư mục.
-341	Để xóa đi
-342	Ngôn ngữ
-343	Dọn dẹp có hướng dẫn làm mọi thứ theo đúng thứ tự. Nút xanh luôn là bước tiếp theo.
-344	Tổng kết, và cách giải phóng tài khoản %1
-345	Danh bạ gốc được giữ lại.
-346	Ổ đĩa (hoặc điện thoại) đã đầy: việc sao chép đã dừng gọn gàng.\n\nCắm ổ lớn hơn, chọn ở bước 2, rồi chạy lại chế độ tự động: ta tiếp tục không trùng lặp.
-347	Ổ đĩa không đủ chỗ: còn %1, cần khoảng %2 cho tệp này.\n\n• Giải phóng chỗ trên ổ đĩa, hoặc\n• cắm ổ lớn hơn và chọn ở bước «Ổ đĩa» (ta tiếp tục từ chỗ hiện tại).\n\nChưa đụng tới gì.
-348	Không truy cập được ổ đĩa.\n\n• Kiểm tra đã cắm chắc (bộ chuyển USB-C).\n• Ở bước «Ổ đĩa», chọn lại thư mục.
-349	Không truy cập được thư mục sao lưu. Mở Clean Smart > Tùy chọn để chọn.
-350	Thư mục sao lưu không còn truy cập được. Hãy chọn lại.
-351	Không tìm thấy thư mục «%1» trên ổ đĩa. Kiểm tra ổ đĩa đã được cắm (bước 2).
-352	Tệp hiện tại được hoàn tất trước. Các tệp đã sao chép đều an toàn; các tệp còn lại lần sau, không trùng lặp.
-353	Liên kết trong email của Google hết hạn sau khoảng một tuần: nếu vậy, hãy yêu cầu xuất lại (không mất gì, ta tiếp tục không trùng lặp).
-354	Tháng trước
-355	Dọn dẹp an toàn
-356	Vẫn làm lại
-357	Tải xuống không thành công: thử bằng trình duyệt.
-358	Điện thoại
-359	Điện thoại gần đầy (cần ít nhất 300 MB trống để làm việc).\n\n• Dọn thùng rác của Thư viện.\n• Xóa các tệp ZIP đã xử lý (Tải xuống).\n• Thực hiện dọn dẹp có hướng dẫn của Clean Smart.\n\nChưa đụng tới gì.
-360	Điện thoại tắt hay ổ đĩa bị rút? Chỉ cần chạy lại cùng tệp ZIP: Clean Smart tiếp tục mà không mất hay nhân đôi gì.
-361	Đang đọc thư viện
-362	Đang đọc ngày chụp ảnh…
-363	Đang đọc video
-364	Không đọc được: %1
-365	Các tệp .apk của ứng dụng đã cài: không còn cần.
-366	200 email gần nhất trong thùng rác email. Chọn những email muốn đưa lại hộp thư đến.
-367	30 ảnh và video chiếm nhiều chỗ nhất
-368	Các ô khác: không cần
-369	Ảnh yêu thích cũng vào “Ảnh đẹp nhất”.
-370	Tệp của Apple có sẵn khoảng 2 tuần trên privacy.apple.com: nếu đã quá hạn, hãy gửi yêu cầu mới (không mất gì, ta tiếp tục không trùng lặp).
-371	Các tệp đã bỏ vào thùng rác vẫn khôi phục được trong Thư viện.
-372	Email cũ hơn %1 năm vào thùng rác email. Email quan trọng được giữ lại.
-373	Email cũ hơn 2 năm vào thùng rác email.
-374	Email trên 5 MB vào thùng rác email.
-375	Thư quan trọng (ngân hàng, thuế, sức khỏe…) không bao giờ bị động đến.
-376	Bản tin, quảng cáo, thông báo và email trùng vào thùng rác email (toàn bộ hộp thư đến).\n\nEmail quan trọng không bao giờ bị đụng tới.
-377	Ảnh trước (sắp xếp, giữ ảnh đẹp nhất, sao lưu, giải phóng), rồi tệp vô ích trên điện thoại, rồi email.
-378	Ảnh cũ hơn %1 tháng đã sao lưu sẽ rời điện thoại (thùng rác, 30 ngày).
-379	Ảnh yêu thích (hoặc được bảo vệ bằng nút 🛡️) không bao giờ được đề xuất
-380	Ảnh trở lại thư viện và thư trở lại hộp thư đến. Tệp rác thì không trở lại (chúng vô dụng).
-381	Ảnh hơi mờ, WhatsApp, ảnh chụp màn hình mới: bạn quyết định.
-382	Ảnh, video và nhạc không bao giờ bị đụng tới.
-383	Ảnh cũ chỉ được đề xuất bỏ nếu đã có trong bản sao lưu.
-384	Những ảnh đẹp nhất của tháng hoặc năm, để gửi cho người thân
-385	Những ứng dụng lớn nhất và ít mở nhất: gỡ cài đặt chỉ với một chạm
-386	Thư rác vào thùng rác email. Bỏ chọn nếu email không phải thư rác.
-387	Giải phóng
-388	Giải phóng %1?
-389	Giải phóng %1 là tùy chọn. %2 không cho ứng dụng nào xóa ảnh của bạn: bạn tự làm, khi đã chắc chắn.
-390	Dọn hộp thư
-391	Đang dọn hộp thư
-392	Dọn hộp thư?
-393	Giải phóng dung lượng
-394	Giải phóng dung lượng, PDF kỷ niệm…
-395	Đang liệt kê ảnh trên ổ đĩa…
-396	NGAY BÂY GIỜ
-397	Email (tùy chọn, cho email của bạn)
-398	Email
-399	Email Gmail: %1
-400	Email có tệp đính kèm
-401	Email cũ hơn 2 năm
-402	Email trùng
-403	Email trùng…
-404	Nhà cửa
-405	Báo cho tôi
-406	Cảm ơn bạn đã dùng thử Clean Smart! Hãy cài bản đầy đủ để tiếp tục dọn điện thoại.
-407	Ứng dụng của tôi
-408	Ảnh đẹp của tôi
-409	Thư quan trọng của tôi
-410	Tệp lớn nhất của tôi
-411	Quy tắc của tôi
-412	Bỏ vào thùng rác ảnh cũ hơn %1 tháng đã sao lưu
-413	Cất giữ
-414	Đang cất giữ những gì quan trọng
-415	Ảnh thu nhỏ
-416	Đang cập nhật
-417	Đang chuyển vào thùng rác…
-418	Hướng dẫn sử dụng
-419	Không tìm thấy hướng dẫn sử dụng.
-420	Đã kết thúc chế độ minh họa
-421	Sửa ▼
-422	Hiển thị ứng dụng với ảnh, email và danh bạ giả. Không đụng tới gì trên điện thoại: lý tưởng để giới thiệu Clean Smart.
-423	Mật khẩu (để trống = giữ mật khẩu hiện tại)
-424	Mật khẩu ứng dụng
-425	Tệp WhatsApp
-426	Dọn dẹp toàn bộ
-427	Đã dọn hôm nay
-428	Đã dọn %1 trước
-429	Dọn dẹp có hướng dẫn
-430	Dọn email có hướng dẫn
-431	Dọn hộp thư an toàn
-432	Đã dọn xong!
-433	MỚI
-434	Đang dọn hộp thư
-435	Đang dọn tệp vô ích
-436	Dọn dẹp không rủi ro
-437	Dọn dẹp
-438	Dọn %1?
-439	Dọn điện thoại
-440	Dọn tệp vô ích?
-441	Bản tin và thông báo…
-442	Bản tin và quảng cáo
-443	Bản tin, quảng cáo, thông báo và email trùng.
-444	Số tệp trong email
-445	Bình thường
-446	Có phiên bản mới %1
-448	Quên
-449	Quên tài khoản này?
-450	Vâng, đã xong
-451	Có, mỗi Chủ nhật
-453	Đã mở hôm nay
-454	Đã mở %1 trước
-455	Đang mở %1…
-456	Mở Clean Smart để xem cần làm gì. Không mất gì cả.
-457	Mở trang Google của bạn và xem dung lượng Google Ảnh đang dùng. Ghi vào đây (tính bằng GB).
-458	Mở «Video lớn», chọn chúng rồi «Nén»
-459	Mở
-460	Mở Google Ảnh
-461	Mở Google Takeout
-462	Mở Ảnh iCloud
-463	Mở trang mật khẩu ứng dụng
-464	Mở privacy.apple.com
-465	Mở «Giải phóng dung lượng» của Android
-466	PDF kỷ niệm
-467	ẢNH VÀ VIDEO
-468	BẢO VỆ
-469	Không có ảnh trong khoảng thời gian này.
-470	Chưa dọn dẹp: chạm vào đây để bắt đầu
-471	Chưa xem
-472	Chưa mở hơn một năm
-473	Bỏ qua
-474	Bỏ qua bước này ›
-476	Bản sao nhỏ của ảnh để hiển thị. Chúng tự tạo lại.
-477	Ảnh
-478	Ảnh: %1 · video: %2 · ảnh trùng đã loại: %3
-479	Ảnh cuối tuần
-480	Ảnh trùng, ảnh liên tiếp, ảnh hỏng, video lớn, email vô ích… tất cả đều chiếm chỗ.
-481	Ảnh và video đã nhận hoặc đã gửi
-482	Ảnh mờ hoặc hỏng
-483	Ảnh iCloud
-484	Ảnh giống nhau
-485	Ảnh, điện thoại và email, từng bước một
-486	Ảnh, điện thoại, thư, sao lưu, Google Photos…
-487	Dung lượng chiếm: %1
-488	Thêm công cụ
-489	Mỗi tệp trên 100 MB
-490	Để sau · Tiếp ›
-491	Để được thêm điểm: %1.
-492	Để có bản đầy đủ của Clean Smart, hoặc cho mọi câu hỏi, hãy viết cho tôi:
-493	Để có bản đầy đủ, hãy viết cho tôi:
-494	Để tìm tệp vô ích, Clean Smart cần xem bộ nhớ điện thoại: hãy cho phép «Truy cập tất cả tệp». Không gì được gửi đi đâu cả.
-495	Cho tài khoản hoặc ổ đĩa khác. Các tệp đã sao chép trên ổ đĩa không bị đụng tới.
-496	Bảo vệ ảnh yêu thích của tôi
-497	Thận trọng
-498	Thận trọng: đề xuất ít ảnh hơn. Nghiêm ngặt: nhiều hơn.
-499	Chuẩn bị
-500	Đang chuẩn bị…
-501	Báo cho tôi khi điện thoại gần hết chỗ (dưới 1 GB), và một bản tổng kết nhỏ vào ngày 1 hằng tháng.
-502	Dự trù ít nhất %1 trên USB hoặc ổ đĩa (dư 10 %).
-503	AI GỬI EMAIL CHO BẠN NHIỀU NHẤT
-504	Khi email của %1 đã đến
-505	Thoát
-506	Rời Google Ảnh
-507	Rời Ảnh iCloud
-508	TÌM ẢNH HỎNG
-509	Ảnh liên tiếp: giữ ảnh đẹp nhất…
-510	Ảnh liên tiếp — giữ ảnh nét nhất
-511	Đang sắp xếp: %1
-512	Đang tìm ảnh trùng
-513	Đang tìm tệp vô ích…
-514	Đang tìm email
-515	Đang tìm email có PDF
-516	Đang tìm email quan trọng (%1 / %2)
-517	Đang tìm ảnh mờ
-518	Đang tìm ảnh hỏng
-519	Đang tìm ảnh giống nhau
-520	Đang tìm tệp đính kèm (%1 / %2)
-521	Kiểm tra cập nhật
-522	Làm lại
-523	Làm lại với tài khoản khác
-524	Làm lại từ đầu?
-525	Xem
-526	Xem dung lượng của %1
-527	Phân tích lại sau khi thay đổi.
-528	Khôi phục email
-529	Đặt lại bộ đếm
-530	Đang đưa tệp về chỗ cũ
-531	Thu gọn ▲
-532	Phần còn lại của ứng dụng đã gỡ
-533	Phần còn lại của ứng dụng đã gỡ…
-534	Nhận nhiều lần cách nhau vài giây: %1
-535	Không có
-536	Không có gì bị xóa.
-537	Không mất gì cả
-538	Không gì bị xóa khi chưa có sự đồng ý của bạn: mọi thứ đều qua thùng rác.
-539	Không có gì để giải phóng: chưa có ảnh cũ nào trong bản sao lưu. Hãy chạy «Sao lưu tất cả ảnh của tôi» trước.
-540	Không có gì để dọn
-541	Không có gì để dọn · Tiếp ›
-542	Không có gì để sắp xếp
-543	KẾT QUẢ
-544	Đã gỡ quy tắc
-545	Khôi phục email đã bỏ vào thùng rác email
-546	Lấy ảnh iCloud của tôi (iPhone cũ)
-547	Thu nhỏ video của tôi
-548	Cài đặt nâng cao
-549	Cài đặt bộ nhớ Android
-550	Máy chủ trả lời: %1
-551	SAO LƯU
-553	Không có quyền truy cập ảnh, Clean Smart không thể phân tích gì.
-554	Không rủi ro
-555	Y tế
-556	Sao lưu %1 / %2
-557	Tự động sao lưu mỗi đêm
-558	Sao lưu trước khi xóa
-559	Đang sao lưu ảnh đẹp của tôi
-560	Đang sao lưu email
-561	Đang sao lưu email quan trọng
-562	Đang lưu email %1 / %2
-563	Sao lưu
-564	Sao lưu trước khi xóa
-565	Lưu email
-566	Sao lưu ảnh đẹp của tôi
-567	Đăng nhập bằng ID Apple của bạn
-568	Máy chủ IMAP
-569	Không tìm thấy máy chủ: kiểm tra internet và tên máy chủ.
-570	Email của người này tự vào thùng rác mỗi đêm
-571	Chỉ những thứ không rủi ro (tệp rác, thư rác, quảng cáo). Bạn nhận một thông báo nhỏ về dung lượng đã giải phóng.
-572	Chỉ những ảnh đẹp: không bao giờ có ảnh trùng, ảnh liên tiếp thừa hay ảnh hỏng. Ảnh yêu thích cũng vào «Mes meilleures» (Ảnh đẹp nhất của tôi).
-573	Chỉ ảnh đẹp được sao lưu, vào USB, ổ đĩa hoặc Google Drive. Ngay cả Google Ảnh cũng có thể lấy về.
-574	Mỗi lần chỉ sao chép ảnh mới.
-575	Chỉ gửi 20 tệp đầu tiên.
-576	Nếu đăng nhập bị từ chối, hãy tạo mật khẩu ứng dụng trong mục bảo mật tài khoản Microsoft (cần xác minh 2 bước).
-577	Nếu không, iPhone sẽ gửi lại ảnh lên iCloud, và xóa trên iCloud cũng có thể xóa chúng khỏi iPhone.
-578	Nếu không, điện thoại sẽ gửi lại ảnh lên Google, và xóa trên Google cũng có thể xóa chúng khỏi điện thoại này.
-579	Giảm giá mùa đông
-580	Thường vô ích sau đó
-582	Bộ nhớ điện thoại
-583	Nghiêm ngặt
-584	Tiếp
-585	Tiếp ›
-586	Tự xóa tệp này trong Tải xuống để có chỗ trống.
-587	Xóa
-588	Xóa %1?
-589	Xóa tệp này khỏi điện thoại?
-590	Xóa từng tệp khỏi điện thoại sau khi đã sao chép và kiểm tra (nên làm: giữ chỗ trống)
-591	Xóa ảnh trùng
-592	Trên Gmail, chúng vẫn ở hộp thư đến và được gắn nhãn «Được bảo vệ». Làm lại mỗi đêm.
-593	Trên Google Takeout, trong 1 phút
-594	Trên account.apple.com → Mật khẩu cho ứng dụng → tạo một mật khẩu.
-595	Trên iPhone: Cài đặt › tên bạn › iCloud: hiển thị dung lượng «Ảnh» đang dùng. Hoặc xem trên icloud.com. Ghi vào đây (tính bằng GB).
-596	Trên iPhone hoặc icloud.com/photos: chọn ảnh rồi «Xóa». Album «Đã xóa gần đây» giữ chúng 30 ngày.
-597	Trên trang vừa mở: Bộ nhớ › «Xóa bộ nhớ đệm». Android yêu cầu vậy, Clean Smart không thể làm thay bạn.
-598	Trên điện thoại, chỉ cần 2 đến 3 GB trống: mỗi lần một tệp. Đang trống: %1.
-599	Trên privacy.apple.com, trong 2 phút
-600	Trên privacy.apple.com, tệp có tên «iCloud Photos Part 1 of 12»: số cuối (ở đây là 12) là số tệp. Clean Smart cũng tự đọc được.
-601	Bảo mật tài khoản → Tạo mật khẩu ứng dụng, rồi dán vào đây.
-602	Bảo mật, ảnh hỏng, minh họa…
-603	Mức độ nghiêm ngặt
-604	XONG
-605	Dịch vụ email của bạn
-606	Thời gian dùng thử 30 ngày đã kết thúc.
-607	Dung lượng %1 (GB)
-608	Cỡ chữ
-609	Kích thước tệp tối đa: 1 GB hoặc 2 GB
-610	Thời gian đã qua
-611	Thời gian còn lại
-612	Xong
-613	Hoàn tất yêu cầu
+34	%1 và %2 đã giữ khi phân loại sẽ không được đề xuất nữa. Chạm vào đây để chúng xuất hiện lại ở lần dọn dẹp tới.
+35	%1 và %2 đã an toàn. Bạn có thể xóa nó và tải tệp tiếp theo.
+36	Đã sao lưu %1 tệp
+37	Giữ %1
+38	Đã bỏ %1
+39	Còn trống %1 trên %2
+40	Đã giải phóng %1 trên điện thoại
+41	%1 email trong hộp thư · đã phân tích %2
+42	%1 phút %2 giây
+43	%1 do Clean Smart bỏ vào thùng rác sẽ bị xóa sau %2. Chạm vào đây để đưa lại nếu muốn giữ.
+44	%1 bản tin · %2 email lớn
+45	%1 bản tin, %2 email lớn (%3).
+46	Tìm thấy %1 ảnh
+47	Đã phân tích %1 ảnh · %2 video
+48	%1 ảnh · %2 video · đã loại %3 ảnh trùng và liên tiếp
+49	%1 chuẩn bị bản sao tất cả ảnh của bạn. Làm đúng như mẫu này:
+50	%1 sẽ bị xóa: chúng không còn cần thiết hoặc tự tạo lại.
+51	%1 sẽ bị xóa vĩnh viễn.
+52	Đã chọn %1 trên %2 · %3
+53	Xong %1 trên %2 tệp
+54	%1 trên %2 · %3
+55	%1 sẽ vào thùng rác của Thư viện (khôi phục được trong 30 ngày).
+56	%1 vào thùng rác của Thư viện (khôi phục được trong 30 ngày).
+58	%1 · %2: ảnh trùng, ảnh liên tiếp thừa, ảnh đen hoặc trắng, ảnh chụp màn hình quá một tháng. Những ảnh đẹp nhất được giữ lại.
+59	Tổng cộng %1 · %2. Chạm vào một ứng dụng để gỡ cài đặt hoặc xóa bộ nhớ đệm.
+60	%1 cần bỏ
+61	%1 có thể giải phóng không rủi ro
+62	%1 có thể dọn không rủi ro
+63	%1 có thể dọn không rủi ro · %2 chờ bạn quyết định
+64	%1 cần xem: hơi mờ, nhận qua WhatsApp, ảnh chụp màn hình gần đây.
+65	%1 để xem từng tấm. Vuốt trái để bỏ, vuốt phải để giữ (thành ảnh yêu thích ⭐).
+66	%1 cần sắp xếp: giữ hoặc bỏ tất cả thư của họ.
+67	Đã sao chép %1, %2, %3 · đã loại %4 và %5.
+68	%1email cũ hơn %2 năm vào thùng rác (trừ email quan trọng).
+69	(không có tiêu đề)
+70	. %1 ảnh trùng hoặc liên tiếp cần sắp xếp: chạm vào đây.
+71	1 nút
+72	1 tháng
+73	1. Tôi đã tắt sao lưu: ứng dụng Google Ảnh › ảnh của bạn ở góc trên bên phải › Cài đặt Ảnh › Sao lưu › tắt.
+74	1. Trên iPhone, tôi đã tắt «Ảnh iCloud» (Cài đặt › tên bạn › iCloud › Ảnh).
+75	12 tháng
+76	2. Tôi đã mở ổ đĩa trên máy tính và thấy rõ ảnh của mình, theo từng năm.
+77	3 tháng
+78	3. Nên làm: tôi đã tạo bản sao thứ 2 (ổ đĩa hoặc máy tính khác).
+79	4 bước
+80	6 tháng
+81	HIỂN THỊ
+82	TỰ ĐỘNG
+83	KHÁC
+84	Địa chỉ email
+85	Địa chỉ, máy chủ và mật khẩu là bắt buộc.
+86	Đã gỡ thông báo
+87	Cảnh báo và báo cáo hằng tháng
+88	Đang phân tích hộp thư
+89	Phân tích 3.000 email mới nhất trong hộp thư đến.
+90	Đang phân tích email (%1 / %2)
+91	Đang phân tích điện thoại
+92	Phân tích hộp thư «%1»: bản tin, email lớn, email cũ. Email quan trọng luôn được giữ lại.
+93	Phân tích hộp thư của tôi
+94	Phân tích điện thoại của tôi
+95	Android sẽ hỏi xác nhận cho ảnh: hãy chọn “Cho phép”.
+96	Hủy
+97	Hoàn tác dọn dẹp hôm nay
+98	Hoàn tác dọn dẹp hôm nay?
+99	Hủy, không bỏ gì cả
+100	Gọi
+102	Apple kiểm tra yêu cầu rồi gửi email, thường trong 3 đến 7 ngày. Sau đó tệp được tải về trên privacy.apple.com (đăng nhập từ điện thoại).
+103	Apple · Dữ liệu và quyền riêng tư
+104	Áp dụng «luôn bỏ» ngay
+105	Dừng sau tệp hiện tại…
+106	Dừng
+107	Dừng chế độ tự động?
+108	Đã dừng. Các tệp đã sao chép đều an toàn; các tệp còn lại sẽ được sao chép lần sau, không trùng lặp.
+109	Mẹo: trong Cài đặt › Ứng dụng, chạm vào một ứng dụng (Chrome, Facebook…) › Bộ nhớ › «Xóa bộ nhớ đệm».
+110	Không có danh bạ trùng
+111	Chưa chọn thư mục
+112	Chưa có thư mục sao lưu
+113	Không có tệp vô ích.
+114	Chưa kết nối hộp thư.
+115	Không phát hiện USB hay ổ đĩa. Hãy cắm vào (bộ chuyển USB-C), rồi mở lại bước này.
+116	Không video nào có thể thu nhỏ thêm.
+117	Cho phép
+118	Khác
+119	Tệp cài đặt khác (.apk)
+120	Trước tiên: phân tích
+121	Với «Quyền truy cập dữ liệu sử dụng», Clean Smart thấy dung lượng thật của từng ứng dụng và bao lâu bạn chưa mở. Không gì được gửi đi đâu cả.
+122	HỘP THƯ
+123	Ngân hàng
+124	Ngân hàng, cơ quan nhà nước, y tế, hóa đơn và mọi email có PDF: đã lưu, gom PDF, tệp lưu trữ index.html trên máy tính.
+125	Ngân hàng, cơ quan nhà nước, y tế, hóa đơn và mọi email có PDF: đã lưu, gom PDF, tệp lưu trữ index.html trên máy tính. Trong hộp thư, chúng được xếp vào «Được bảo vệ».
+126	Ngân hàng, thuế, sức khỏe, hóa đơn và mọi thư có PDF.
+127	Ngân hàng, thuế, y tế, nhà cửa, gia đình (danh bạ của bạn): xếp riêng, không bao giờ bỏ
+128	Pin yếu (%1 %)
+129	Tổng kết
+130	Xin chào
+131	Cửa hàng thời trang
+132	Hộp thư gọn gàng!
+133	Chưa kết nối hộp thư
+134	Hộp thư đầy %1 % (%2 / %3)
+135	Hộp thư được bảo vệ
+136	Hộp thư đầy %1 % (%2 / %3).
+137	Hãy cắm sạc: một tệp có thể mất 10 đến 30 phút.\n\nNếu điện thoại tắt, không mất gì cả: chỉ cần chạy lại cùng tệp đó.
+138	Hãy cắm sạc trong khi xử lý: một tệp lớn có thể mất 10 đến 30 phút. Màn hình luôn sáng.
+139	Cắm USB hoặc ổ đĩa vào điện thoại, rồi chọn (hoặc tạo) một thư mục trên đó.
+140	Cắm USB hoặc ổ đĩa
+141	Xong: tệp tiếp theo sẽ được sao chép lại toàn bộ.
+142	Đã ghi nhận
+144	NÊN DÙNG
+145	LIÊN HỆ
+146	DANH BẠ
+147	Ảnh chụp màn hình
+148	Thẻ SD, USB, Drive… chọn nơi bạn muốn
+149	Thẻ SD, USB, Google Drive…
+150	Tệp này đã được sao chép và kiểm tra. Làm lại không tạo bản trùng, nhưng không cần thiết.\n\nCó lẽ bạn muốn tệp tiếp theo (%1).
+151	Tháng này
+152	Những gì tôi tự dọn
+153	Năm nay
+154	Đổi
+155	Đổi tài khoản
+156	Đổi thư mục
+157	Mỗi Chủ nhật, các tệp vô ích an toàn và thư rác tự biến mất. Một thông báo cho bạn biết đã giải phóng bao nhiêu và có ảnh nào cần sắp xếp không.
+158	Mỗi Chủ nhật, tệp rác an toàn, thư rác, quảng cáo và bản tin tự đi (khôi phục được trong 30 ngày). Một thông báo cho bạn biết đã giải phóng bao nhiêu dung lượng và có ảnh cần sắp xếp không.
+159	Mỗi email được chọn được lưu vào thư mục sao lưu của bạn:
+160	Mỗi video được làm lại ở 720p, thường nhẹ hơn 3 đến 5 lần, và lưu vào Phim / Clean Smart.
+161	Chọn
+162	Chọn thư mục trên ổ đĩa
+163	Chọn một thư mục
+164	Hãy chọn thư mục trên USB hoặc ổ đĩa trước (bước 2).
+165	Hãy chọn thư mục trên USB hoặc ổ đĩa trước (bước «Ổ đĩa»).
+166	Hãy chọn một thư mục trước: thẻ SD, USB hoặc Google Drive.
+167	Hãy chọn thư mục sao lưu trước (Tùy chọn).
+168	Hãy chọn thư mục sao lưu trước (thẻ SD, USB, Drive).
+169	Hãy chọn thư mục sao lưu và sao lưu trước.
+170	Hãy chọn thư mục sao lưu trước.
+171	Chọn email của bạn: được lưu cùng tệp đính kèm, PDF ở thư mục riêng
+172	Chọn thẻ SD, USB hoặc Google Drive
+173	Đang chọn những ảnh đẹp nhất…
+176	Clean Smart: sao chép tự động
+177	Clean Smart đang chờ tệp trong Download…
+178	Clean Smart đọc 3.000 email gần nhất (không xóa gì cả).
+179	Clean Smart xem điện thoại, ảnh và hộp thư của bạn. Ở bước này không xóa gì cả.
+180	Clean Smart xem tất cả ảnh của bạn (không xóa gì cả).
+181	Clean Smart tìm ra chỉ với một chạm:
+182	USB (bản minh họa)
+183	USB hoặc ổ cứng, với bộ chuyển USB-C
+184	Bưu kiện và giao hàng
+185	Cần bao nhiêu dung lượng?
+186	Giống điện thoại
+187	Bắt đầu
+188	Nén
+189	Nén %1?
+190	Đang nén video
+191	Đã hiểu
+192	Kết nối hộp thư của bạn (Gmail, Outlook, Yahoo, Orange, Free…): bản tin, email lớn và cũ để sắp xếp, email quan trọng luôn được giữ.
+193	Kết nối
+194	Kết nối hộp thư của tôi
+195	Đang kết nối máy chủ
+196	Không thể kết nối:
+197	Đang kết nối dịch vụ email
+198	Nên làm: tôi đã tạo bản sao thứ 2 (ổ đĩa hoặc máy tính khác).
+199	Danh bạ trùng
+200	Vẫn tiếp tục
+201	Sao chép tự động
+202	Sao chép từng tệp một
+203	Bản sao giống hệt — bản gốc được giữ lại
+204	Thùng rác
+205	Thùng rác: %1
+206	Thùng rác Clean Smart
+207	Thùng rác email
+208	Tạm được, nhưng có thể tốt hơn
+209	Tạo bản xuất
+210	Trong Google Ảnh: nhấn giữ một ảnh, chọn cả ngày, rồi «Xóa». Thùng rác Google giữ mọi thứ 60 ngày.
+211	Trong Google Takeout, chọn tệp 2 GB: chúng tôi xử lý từng tệp, điện thoại không bao giờ cần nhiều chỗ.
+212	Trong yêu cầu gửi Apple, chọn tệp 1 hoặc 2 GB: chúng tôi xử lý từng tệp, điện thoại không bao giờ cần nhiều chỗ.
+213	Trong email của Google, đếm các nút «Tải xuống»: đó là số tệp.
+214	Yêu cầu %1 gửi bản sao
+215	Yêu cầu bản sao dữ liệu của bạn
+216	Đã yêu cầu · chờ email từ %1
+217	Từ Android 11, không ứng dụng dọn dẹp nào được xóa bộ nhớ đệm của ứng dụng khác hay tệp hệ thống. Android tự làm việc đó: nút này mở màn hình «Giải phóng dung lượng».
+218	Từ khi cài đặt
+219	Lần dọn gần nhất %1 trước
+220	Kiểm tra lần cuối
+221	Ứng dụng đã tải nhưng chưa cài. Cần kiểm tra.
+222	Ổ đĩa
+223	Không nhận ổ đĩa: hãy dùng bộ chuyển USB-C (OTG). USB định dạng exFAT dùng được ở mọi nơi (FAT32 không nhận tệp trên 4 GB).
+224	Ổ đĩa đầy: cắm ổ lớn hơn và chọn nó ở bước «Ổ đĩa». Ta tiếp tục từ chỗ đang dở, không trùng lặp.
+225	Tài liệu trong Tải xuống không đụng tới đã 6 tháng. Cần kiểm tra.
+226	Thư mục
+227	Không tìm thấy thư mục Thùng rác trong tài khoản này.
+228	Không tìm thấy thư mục Thùng rác.
+229	Không tìm thấy thư mục Thư rác trong tài khoản này.
+230	Thư mục sao lưu
+231	Không tìm thấy thư mục sao lưu.
+232	Thư mục bộ nhớ đệm
+233	Thư mục do các ứng dụng không còn trên điện thoại để lại. Cần kiểm tra.
+234	Thư mục trống
+235	Thư mục trống…
+236	Ảnh trùng
+237	Ảnh trùng và ảnh liên tiếp thừa (giữ ảnh đẹp nhất), ảnh đen hoặc trắng, ảnh chụp màn hình cũ. Chạm vào ảnh để giữ lại. Tất cả vào thùng rác của Thư viện (30 ngày).
+238	Ảnh trùng, ảnh liên tiếp thừa, ảnh đen hoặc trắng, ảnh chụp màn hình cũ.
+239	Ảnh trùng, liên tiếp, mờ
+240	Ảnh trùng, chụp liên tiếp, ảnh hỏng, ảnh chụp màn hình
+242	Bỏ chọn các email bạn muốn giữ. Email từ ngân hàng, thuế, y tế và người gửi «luôn giữ» không bao giờ có trong danh sách này. Tất cả vào thùng rác email (khôi phục được).
+243	Minh họa…
+244	Đang chuyển vào thùng rác…
+245	Tắt theo mặc định. Nếu bật, ảnh (và danh bạ dạng .vcf) được sao chép vào thư mục trước mỗi lần dọn, để an toàn.
+246	Tất cả đã là ảnh yêu thích 👍
+247	Ở chế độ minh họa, không tệp nào được xử lý. Hãy thoát minh họa (Tùy chọn) để làm thật.
+248	Rất khỏe
+249	Gửi %1
+250	Gửi tệp PDF kỷ niệm
+251	Gửi liên kết tải xuống qua email · Xuất một lần
+252	Lỗi không mong muốn
+253	Dung lượng đã giải phóng
+254	Dung lượng đã giải phóng từ đầu: %1. Phân tích nhanh nhé?
+255	Dung lượng có thể lấy lại
+256	Và %1 trong thư mục Thư rác.
+257	Và email của bạn
+258	Hóa đơn và giấy tờ
+259	Dọn dẹp an toàn?
+260	Xong ✔
+261	Gia đình
+262	Đóng
+263	Tệp %1
+264	Tệp %1 đã xong
+265	Tệp không đọc được
+266	Tệp cài đặt của ứng dụng đã cài
+267	Tệp làm việc của ứng dụng trong bộ nhớ điện thoại. Chúng tự tạo lại khi cần.
+268	Tệp vô ích
+269	Tệp được để riêng, tự xóa sau 7 ngày
+270	Tệp tạm thời
+271	Tệp tạm thời, ảnh thu nhỏ, thư mục trống, phần còn lại của ứng dụng
+272	Tệp tạm thời, ảnh thu nhỏ, thư mục trống, phần còn lại của ứng dụng. Ảnh và nhạc không bao giờ bị đụng tới.
+273	Mờ
+274	Mờ, quá tối hoặc quá sáng — kiểm tra trước khi chọn
+277	ĐÃ GIỮ
+278	Giữ trên điện thoại ảnh của … gần nhất
+279	Đã giữ ✔
+280	Đã giữ
+281	Đã giữ: %1
+283	Gmail yêu cầu MẬT KHẨU ỨNG DỤNG (16 chữ cái):\n1. Bật Xác minh 2 bước trên tài khoản Google.\n2. Mở myaccount.google.com/apppasswords\n3. Tạo mật khẩu tên «Clean Smart» và dán vào đây.
+286	Google Ảnh
+288	Google gửi email khi sẵn sàng: trong vài giờ hoặc vài ngày. Bạn có thể đóng ứng dụng trong lúc chờ.
+289	Lớn
+290	Email lớn (trên 5 MB)
+291	Video lớn
+292	Nhóm %1 · %2 ảnh
+293	Phần này là riêng tư: bạn tự chọn. Từng thứ một: vuốt trái để bỏ, vuốt phải để giữ.
+294	Ở đây không có rủi ro: bạn không cần chọn gì. Mọi thứ vào thùng rác, khôi phục được trong 30 ngày.
+295	Đăng nhập bị từ chối. Gmail, Yahoo và iCloud cần MẬT KHẨU ỨNG DỤNG, không phải mật khẩu thường của bạn.
+296	Cần dọn dẹp kỹ
+297	Cần cấp quyền truy cập tệp một lần để dọn dẹp.
+298	Chỉ còn %1. Mở Clean Smart để giải phóng dung lượng chỉ với một chạm.
+299	Chúng không chứa gì.
+300	Chúng vẫn chiếm chỗ trong 30 ngày
+301	Chúng được xếp vào thư mục «Được bảo vệ» trong hộp thư. Làm lại mỗi đêm.
+302	Không thể hoàn tác: có thể tệp đã bị xóa vĩnh viễn.
+303	Không thể tạo thư mục %1
+304	Không thể bảo vệ những ảnh này
+305	Không thể dọn thùng rác
+306	Thuế
+307	Thuế - Cơ quan nhà nước
+308	Nhập máy chủ IMAP của dịch vụ email (cổng 993, SSL).
+309	Tôi đã yêu cầu bản sao
+310	Tôi đã mở ổ đĩa trên máy tính và thấy rõ ảnh của mình, theo từng năm.
+311	Tôi đã xử lý tất cả các tệp
+312	Không bao giờ bỏ, xếp vào «Được bảo vệ»
+313	Tôi dọn hộp thư
+314	Tôi giải phóng dung lượng
+315	Tôi cất giữ những gì quan trọng
+316	Tôi sao lưu
+317	Tôi cất giữ ảnh đẹp
+318	Tôi chỉ dọn những gì không có rủi ro, giữ lại mọi thứ khác và cho bạn xem tổng kết. Bạn có thể hoàn tác tất cả.
+319	Xem
+320	Tôi xem tất cả
+321	Tôi sắp xếp theo người gửi
+322	Tôi kiểm tra ảnh đáng ngờ
+323	Bỏ %1?
+324	Bỏ những email này?
+325	Bỏ các bản sao?
+326	Bỏ các email lớn?
+327	Bỏ các bản tin?
+328	Bỏ các bản gốc?
+329	Bỏ các email cũ?
+330	Nhật ký, bản sao lưu tạm, tải xuống bị bỏ dở. Không còn cần.
+331	Địa chỉ và mật khẩu sẽ bị xóa khỏi điện thoại.
+332	Những gì quan trọng đã an toàn, phần còn lại đã đi
+333	Bản gốc không bị đụng tới: sau đó tôi sẽ đề nghị bỏ nó vào thùng rác.\n\nCó thể mất vài phút.
+334	BAN ĐÊM
+335	GIẢI PHÓNG DUNG LƯỢNG
+337	Hộp thư không phản hồi: thử lại sau.
+338	Bản sao trên ổ đĩa đã bị xóa: Clean Smart sao chép lại mọi thứ từ đầu.
+339	Thùng rác trống.
+340	Dung lượng email được giải phóng khi thùng rác email được dọn (thường trong 30 ngày).
+341	Không sao lưu được. Mở Clean Smart để kiểm tra thư mục.
+342	Để xóa đi
+343	Ngôn ngữ
+344	Dọn dẹp có hướng dẫn làm mọi thứ theo đúng thứ tự. Nút xanh luôn là bước tiếp theo.
+345	Tổng kết, và cách giải phóng tài khoản %1
+346	Danh bạ gốc được giữ lại.
+347	Ổ đĩa (hoặc điện thoại) đã đầy: việc sao chép đã dừng gọn gàng.\n\nCắm ổ lớn hơn, chọn ở bước 2, rồi chạy lại chế độ tự động: ta tiếp tục không trùng lặp.
+348	Ổ đĩa không đủ chỗ: còn %1, cần khoảng %2 cho tệp này.\n\n• Giải phóng chỗ trên ổ đĩa, hoặc\n• cắm ổ lớn hơn và chọn ở bước «Ổ đĩa» (ta tiếp tục từ chỗ hiện tại).\n\nChưa đụng tới gì.
+349	Không truy cập được ổ đĩa.\n\n• Kiểm tra đã cắm chắc (bộ chuyển USB-C).\n• Ở bước «Ổ đĩa», chọn lại thư mục.
+350	Không truy cập được thư mục sao lưu. Mở Clean Smart > Tùy chọn để chọn.
+351	Thư mục sao lưu không còn truy cập được. Hãy chọn lại.
+352	Không tìm thấy thư mục «%1» trên ổ đĩa. Kiểm tra ổ đĩa đã được cắm (bước 2).
+353	Tệp hiện tại được hoàn tất trước. Các tệp đã sao chép đều an toàn; các tệp còn lại lần sau, không trùng lặp.
+354	Liên kết trong email của Google hết hạn sau khoảng một tuần: nếu vậy, hãy yêu cầu xuất lại (không mất gì, ta tiếp tục không trùng lặp).
+355	Tháng trước
+356	Dọn dẹp an toàn
+357	Vẫn làm lại
+358	Tải xuống không thành công: thử bằng trình duyệt.
+359	Điện thoại
+360	Điện thoại gần đầy (cần ít nhất 300 MB trống để làm việc).\n\n• Dọn thùng rác của Thư viện.\n• Xóa các tệp ZIP đã xử lý (Tải xuống).\n• Thực hiện dọn dẹp có hướng dẫn của Clean Smart.\n\nChưa đụng tới gì.
+361	Điện thoại tắt hay ổ đĩa bị rút? Chỉ cần chạy lại cùng tệp ZIP: Clean Smart tiếp tục mà không mất hay nhân đôi gì.
+362	Đang đọc thư viện
+363	Đang đọc ngày chụp ảnh…
+364	Đang đọc video
+365	Không đọc được: %1
+366	Các tệp .apk của ứng dụng đã cài: không còn cần.
+367	200 email gần nhất trong thùng rác email. Chọn những email muốn đưa lại hộp thư đến.
+368	30 ảnh và video chiếm nhiều chỗ nhất
+369	Các ô khác: không cần
+370	Ảnh yêu thích cũng vào “Ảnh đẹp nhất”.
+371	Tệp của Apple có sẵn khoảng 2 tuần trên privacy.apple.com: nếu đã quá hạn, hãy gửi yêu cầu mới (không mất gì, ta tiếp tục không trùng lặp).
+372	Các tệp đã bỏ vào thùng rác vẫn khôi phục được trong Thư viện.
+373	Email cũ hơn %1 năm vào thùng rác email. Email quan trọng được giữ lại.
+374	Email cũ hơn 2 năm vào thùng rác email.
+375	Email trên 5 MB vào thùng rác email.
+376	Thư quan trọng (ngân hàng, thuế, sức khỏe…) không bao giờ bị động đến.
+377	Bản tin, quảng cáo, thông báo và email trùng vào thùng rác email (toàn bộ hộp thư đến).\n\nEmail quan trọng không bao giờ bị đụng tới.
+378	Ảnh trước (sắp xếp, giữ ảnh đẹp nhất, sao lưu, giải phóng), rồi tệp vô ích trên điện thoại, rồi email.
+379	Ảnh cũ hơn %1 tháng đã sao lưu sẽ rời điện thoại (thùng rác, 30 ngày).
+380	Ảnh yêu thích (hoặc được bảo vệ bằng nút 🛡️) không bao giờ được đề xuất
+381	Ảnh trở lại thư viện và thư trở lại hộp thư đến. Tệp rác thì không trở lại (chúng vô dụng).
+382	Ảnh hơi mờ, WhatsApp, ảnh chụp màn hình mới: bạn quyết định.
+383	Ảnh, video và nhạc không bao giờ bị đụng tới.
+384	Ảnh cũ chỉ được đề xuất bỏ nếu đã có trong bản sao lưu.
+385	Những ảnh đẹp nhất của tháng hoặc năm, để gửi cho người thân
+386	Những ứng dụng lớn nhất và ít mở nhất: gỡ cài đặt chỉ với một chạm
+387	Thư rác vào thùng rác email. Bỏ chọn nếu email không phải thư rác.
+388	Giải phóng
+389	Giải phóng %1?
+390	Giải phóng %1 là tùy chọn. %2 không cho ứng dụng nào xóa ảnh của bạn: bạn tự làm, khi đã chắc chắn.
+391	Dọn hộp thư
+392	Đang dọn hộp thư
+393	Dọn hộp thư?
+394	Giải phóng dung lượng
+395	Giải phóng dung lượng, PDF kỷ niệm…
+396	Đang liệt kê ảnh trên ổ đĩa…
+397	NGAY BÂY GIỜ
+398	Email (tùy chọn, cho email của bạn)
+399	Email
+400	Email Gmail: %1
+401	Email có tệp đính kèm
+402	Email cũ hơn 2 năm
+403	Email trùng
+404	Email trùng…
+405	Nhà cửa
+406	Báo cho tôi
+407	Cảm ơn bạn đã dùng thử Clean Smart! Hãy cài bản đầy đủ để tiếp tục dọn điện thoại.
+408	Ứng dụng của tôi
+409	Ảnh đẹp của tôi
+410	Thư quan trọng của tôi
+411	Tệp lớn nhất của tôi
+412	Quy tắc của tôi
+413	Bỏ vào thùng rác ảnh cũ hơn %1 tháng đã sao lưu
+414	Cất giữ
+415	Đang cất giữ những gì quan trọng
+416	Ảnh thu nhỏ
+417	Đang cập nhật
+418	Đang chuyển vào thùng rác…
+419	Hướng dẫn sử dụng
+420	Không tìm thấy hướng dẫn sử dụng.
+421	Đã kết thúc chế độ minh họa
+422	Sửa ▼
+423	Hiển thị ứng dụng với ảnh, email và danh bạ giả. Không đụng tới gì trên điện thoại: lý tưởng để giới thiệu Clean Smart.
+424	Mật khẩu (để trống = giữ mật khẩu hiện tại)
+425	Mật khẩu ứng dụng
+426	Tệp WhatsApp
+427	Dọn dẹp toàn bộ
+428	Đã dọn hôm nay
+429	Đã dọn %1 trước
+430	Dọn dẹp có hướng dẫn
+431	Dọn email có hướng dẫn
+432	Dọn hộp thư an toàn
+433	Đã dọn xong!
+434	MỚI
+435	Đang dọn hộp thư
+436	Đang dọn tệp vô ích
+437	Dọn dẹp không rủi ro
+438	Dọn dẹp
+439	Dọn %1?
+440	Dọn điện thoại
+441	Dọn tệp vô ích?
+442	Bản tin và thông báo…
+443	Bản tin và quảng cáo
+444	Bản tin, quảng cáo, thông báo và email trùng.
+445	Số tệp trong email
+446	Bình thường
+447	Có phiên bản mới %1
+449	Quên
+450	Quên tài khoản này?
+451	Vâng, đã xong
+452	Có, mỗi Chủ nhật
+454	Đã mở hôm nay
+455	Đã mở %1 trước
+456	Đang mở %1…
+457	Mở Clean Smart để xem cần làm gì. Không mất gì cả.
+458	Mở trang Google của bạn và xem dung lượng Google Ảnh đang dùng. Ghi vào đây (tính bằng GB).
+459	Mở «Video lớn», chọn chúng rồi «Nén»
+460	Mở
+461	Mở Google Ảnh
+462	Mở Google Takeout
+463	Mở Ảnh iCloud
+464	Mở trang mật khẩu ứng dụng
+465	Mở privacy.apple.com
+466	Mở «Giải phóng dung lượng» của Android
+467	PDF kỷ niệm
+468	ẢNH VÀ VIDEO
+469	BẢO VỆ
+470	Không có ảnh trong khoảng thời gian này.
+471	Chưa dọn dẹp: chạm vào đây để bắt đầu
+472	Chưa xem
+473	Chưa mở hơn một năm
+474	Bỏ qua
+475	Bỏ qua bước này ›
+477	Bản sao nhỏ của ảnh để hiển thị. Chúng tự tạo lại.
+478	Ảnh
+479	Ảnh: %1 · video: %2 · ảnh trùng đã loại: %3
+480	Ảnh cuối tuần
+481	Ảnh trùng, ảnh liên tiếp, ảnh hỏng, video lớn, email vô ích… tất cả đều chiếm chỗ.
+482	Ảnh và video đã nhận hoặc đã gửi
+483	Ảnh mờ hoặc hỏng
+484	Ảnh iCloud
+485	Ảnh giống nhau
+486	Ảnh, điện thoại và email, từng bước một
+487	Ảnh, điện thoại, thư, sao lưu, Google Photos…
+488	Dung lượng chiếm: %1
+489	Thêm công cụ
+490	Mỗi tệp trên 100 MB
+491	Để sau · Tiếp ›
+492	Để được thêm điểm: %1.
+493	Để có bản đầy đủ của Clean Smart, hoặc cho mọi câu hỏi, hãy viết cho tôi:
+494	Để có bản đầy đủ, hãy viết cho tôi:
+495	Để tìm tệp vô ích, Clean Smart cần xem bộ nhớ điện thoại: hãy cho phép «Truy cập tất cả tệp». Không gì được gửi đi đâu cả.
+496	Cho tài khoản hoặc ổ đĩa khác. Các tệp đã sao chép trên ổ đĩa không bị đụng tới.
+497	Bảo vệ ảnh yêu thích của tôi
+498	Thận trọng
+499	Thận trọng: đề xuất ít ảnh hơn. Nghiêm ngặt: nhiều hơn.
+500	Chuẩn bị
+501	Đang chuẩn bị…
+502	Báo cho tôi khi điện thoại gần hết chỗ (dưới 1 GB), và một bản tổng kết nhỏ vào ngày 1 hằng tháng.
+503	Dự trù ít nhất %1 trên USB hoặc ổ đĩa (dư 10 %).
+504	AI GỬI EMAIL CHO BẠN NHIỀU NHẤT
+505	Khi email của %1 đã đến
+506	Thoát
+507	Rời Google Ảnh
+508	Rời Ảnh iCloud
+509	TÌM ẢNH HỎNG
+510	Ảnh liên tiếp: giữ ảnh đẹp nhất…
+511	Ảnh liên tiếp — giữ ảnh nét nhất
+512	Đang sắp xếp: %1
+513	Đang tìm ảnh trùng
+514	Đang tìm tệp vô ích…
+515	Đang tìm email
+516	Đang tìm email có PDF
+517	Đang tìm email quan trọng (%1 / %2)
+518	Đang tìm ảnh mờ
+519	Đang tìm ảnh hỏng
+520	Đang tìm ảnh giống nhau
+521	Đang tìm tệp đính kèm (%1 / %2)
+522	Kiểm tra cập nhật
+523	Làm lại
+524	Làm lại với tài khoản khác
+525	Làm lại từ đầu?
+526	Xem
+527	Xem dung lượng của %1
+528	Phân tích lại sau khi thay đổi.
+529	Khôi phục email
+530	Đặt lại bộ đếm
+531	Đang đưa tệp về chỗ cũ
+532	Thu gọn ▲
+533	Phần còn lại của ứng dụng đã gỡ
+534	Phần còn lại của ứng dụng đã gỡ…
+535	Xem lại những gì đã giữ
+536	Nhận nhiều lần cách nhau vài giây: %1
+537	Không có
+538	Không có gì bị xóa.
+539	Không mất gì cả
+540	Không gì bị xóa khi chưa có sự đồng ý của bạn: mọi thứ đều qua thùng rác.
+541	Không có gì để giải phóng: chưa có ảnh cũ nào trong bản sao lưu. Hãy chạy «Sao lưu tất cả ảnh của tôi» trước.
+542	Không có gì để dọn
+543	Không có gì để dọn · Tiếp ›
+544	Không có gì để sắp xếp
+545	KẾT QUẢ
+546	Đã gỡ quy tắc
+547	Khôi phục email đã bỏ vào thùng rác email
+548	Lấy ảnh iCloud của tôi (iPhone cũ)
+549	Thu nhỏ video của tôi
+550	Cài đặt nâng cao
+551	Cài đặt bộ nhớ Android
+552	Máy chủ trả lời: %1
+553	SAO LƯU
+555	Không có quyền truy cập ảnh, Clean Smart không thể phân tích gì.
+556	Không rủi ro
+557	Y tế
+558	Sao lưu %1 / %2
+559	Tự động sao lưu mỗi đêm
+560	Sao lưu trước khi xóa
+561	Đang sao lưu ảnh đẹp của tôi
+562	Đang sao lưu email
+563	Đang sao lưu email quan trọng
+564	Đang lưu email %1 / %2
+565	Sao lưu
+566	Sao lưu trước khi xóa
+567	Lưu email
+568	Sao lưu ảnh đẹp của tôi
+569	Đăng nhập bằng ID Apple của bạn
+570	Máy chủ IMAP
+571	Không tìm thấy máy chủ: kiểm tra internet và tên máy chủ.
+572	Email của người này tự vào thùng rác mỗi đêm
+573	Chỉ những thứ không rủi ro (tệp rác, thư rác, quảng cáo). Bạn nhận một thông báo nhỏ về dung lượng đã giải phóng.
+574	Chỉ những ảnh đẹp: không bao giờ có ảnh trùng, ảnh liên tiếp thừa hay ảnh hỏng. Ảnh yêu thích cũng vào «Mes meilleures» (Ảnh đẹp nhất của tôi).
+575	Chỉ ảnh đẹp được sao lưu, vào USB, ổ đĩa hoặc Google Drive. Ngay cả Google Ảnh cũng có thể lấy về.
+576	Mỗi lần chỉ sao chép ảnh mới.
+577	Chỉ gửi 20 tệp đầu tiên.
+578	Nếu đăng nhập bị từ chối, hãy tạo mật khẩu ứng dụng trong mục bảo mật tài khoản Microsoft (cần xác minh 2 bước).
+579	Nếu không, iPhone sẽ gửi lại ảnh lên iCloud, và xóa trên iCloud cũng có thể xóa chúng khỏi iPhone.
+580	Nếu không, điện thoại sẽ gửi lại ảnh lên Google, và xóa trên Google cũng có thể xóa chúng khỏi điện thoại này.
+581	Giảm giá mùa đông
+582	Thường vô ích sau đó
+584	Bộ nhớ điện thoại
+585	Nghiêm ngặt
+586	Tiếp
+587	Tiếp ›
+588	Tự xóa tệp này trong Tải xuống để có chỗ trống.
+589	Xóa
+590	Xóa %1?
+591	Xóa tệp này khỏi điện thoại?
+592	Xóa từng tệp khỏi điện thoại sau khi đã sao chép và kiểm tra (nên làm: giữ chỗ trống)
+593	Xóa ảnh trùng
+594	Trên Gmail, chúng vẫn ở hộp thư đến và được gắn nhãn «Được bảo vệ». Làm lại mỗi đêm.
+595	Trên Google Takeout, trong 1 phút
+596	Trên account.apple.com → Mật khẩu cho ứng dụng → tạo một mật khẩu.
+597	Trên iPhone: Cài đặt › tên bạn › iCloud: hiển thị dung lượng «Ảnh» đang dùng. Hoặc xem trên icloud.com. Ghi vào đây (tính bằng GB).
+598	Trên iPhone hoặc icloud.com/photos: chọn ảnh rồi «Xóa». Album «Đã xóa gần đây» giữ chúng 30 ngày.
+599	Trên trang vừa mở: Bộ nhớ › «Xóa bộ nhớ đệm». Android yêu cầu vậy, Clean Smart không thể làm thay bạn.
+600	Trên điện thoại, chỉ cần 2 đến 3 GB trống: mỗi lần một tệp. Đang trống: %1.
+601	Trên privacy.apple.com, trong 2 phút
+602	Trên privacy.apple.com, tệp có tên «iCloud Photos Part 1 of 12»: số cuối (ở đây là 12) là số tệp. Clean Smart cũng tự đọc được.
+603	Bảo mật tài khoản → Tạo mật khẩu ứng dụng, rồi dán vào đây.
+604	Bảo mật, ảnh hỏng, minh họa…
+605	Mức độ nghiêm ngặt
+606	XONG
+607	Dịch vụ email của bạn
+608	Thời gian dùng thử 30 ngày đã kết thúc.
+609	Dung lượng %1 (GB)
+610	Cỡ chữ
+611	Kích thước tệp tối đa: 1 GB hoặc 2 GB
+612	Thời gian đã qua
+613	Thời gian còn lại
 614	Xong
-615	Ảnh iPhone của bạn trên USB hoặc ổ đĩa, theo năm, không trùng lặp
-616	Ảnh 2 tháng gần nhất của bạn chưa có trên ổ đĩa. Hãy yêu cầu bản sao mới trên Google Takeout, rồi chế độ tự động chỉ thêm ảnh mới, không trùng lặp.
-617	Ảnh 2 tháng gần nhất của bạn chưa có trên ổ đĩa. Hãy yêu cầu Apple bản sao mới: Clean Smart chỉ thêm ảnh mới, không trùng lặp.
-618	Ảnh của bạn đã an toàn
-619	Cài đặt và hộp thư của bạn sẽ được giữ lại.
-620	Điện thoại của bạn đầy rồi?
-621	Điện thoại của bạn sạch và ảnh đã an toàn
-622	Điện thoại và hộp thư đều sạch, ảnh của bạn đã an toàn
-623	Chạm vào đây: tự tải và cài đặt (Android chỉ hỏi “Cập nhật”)
-624	Chạm vào đây để tải xuống, rồi mở tệp để cài đặt
-625	Chạm vào đây để có bản đầy đủ hoặc đặt câu hỏi
-626	Chạm vào ảnh muốn xóa. Tất cả ảnh khác được giữ lại. Nhấn giữ: xem ảnh lớn.
-627	Chạm để đóng
-628	Chạm để kiểm tra lại
-629	Chỉ cần chạm vào các liên kết «Tải xuống» trong email của Google. Clean Smart sao chép từng tệp vào ổ đĩa ngay khi nó vào Download, kể cả khi các tệp khác đang tải.
-630	Chạm vào người gửi: luôn bỏ, luôn giữ, báo cho tôi, hủy đăng ký.
-631	Chạm vào người gửi trong «Ai gửi email cho bạn nhiều nhất» để chọn
-632	Chạm vào tệp để mở. Bỏ chọn những tệp muốn giữ.
-633	Chạm vào thư để giữ lại.
-634	Chạm vào ảnh để chọn · nhấn giữ để xem lớn
-635	Chạm để phân tích
-636	Chạm để xem
-637	Luôn giữ
-638	Luôn bỏ
-639	Đã xử lý tất cả tệp chưa?
-640	Mọi email của %1 (ít nhất %2 email) vào thùng rác email.
-641	Mọi email của %1 người gửi bản tin vào thùng rác email (toàn bộ hộp thư đến, không chỉ những email đã phân tích).\n\nBạn có thể khôi phục từ thùng rác.
-642	Mọi thứ đã xóa nằm trong thùng rác 30 ngày. Bạn có thể khôi phục tất cả chỉ với một chạm.
-643	Chọn tất cả
-644	Bỏ chọn tất cả
-645	Bỏ chọn tất cả
-646	Mọi thứ đều sạch
-647	Bỏ tất cả vào thùng rác
-648	Dọn tất cả
-649	Mọi thứ đều qua thùng rác: 30 ngày để khôi phục. Và «Tôi nhầm rồi» hoàn tác chỉ với một chạm.
-650	Làm lại tất cả
-651	Làm lại tất cả?
-652	Khôi phục tất cả
-653	Toàn bộ nội dung đã được sao chép và kiểm tra trên ổ đĩa. Xóa nó sẽ có chỗ cho tệp tiếp theo.\n\nẢnh của bạn cũng vẫn còn trong Google Ảnh.
-654	Mọi thứ đều tốt, cứ thế nhé!
-655	Mọi thứ đã được sao lưu 👍
-656	Tất cả ảnh của bạn trên USB hoặc ổ đĩa, theo năm, không trùng lặp
-657	Sắp xếp trước khi sao lưu
-658	Sắp xếp người gửi
-659	Sắp xếp nhanh
-660	Đã sắp xếp xong!
-661	Sắp xếp
-662	Sắp xếp trước, giữ ảnh đẹp nhất, chỉ sao lưu ảnh đẹp, giải phóng dung lượng, rồi dọn email.
-663	Sắp xếp trước, giữ ảnh đẹp nhất, chỉ sao lưu ảnh đẹp, rồi giải phóng dung lượng.
-664	Sắp xếp trước, cất giữ những gì quan trọng, rồi dọn hộp thư. Email từ ngân hàng, cơ quan nhà nước hay y tế không bao giờ bị bỏ.
-665	Sắp xếp bằng cách vuốt
-666	Sắp xếp người gửi
-667	Sắp xếp, giữ, sao lưu, giải phóng
-668	Sắp xếp, cất giữ điều quan trọng, dọn hộp thư
-669	Sắp xếp, bảo vệ
-670	Quá sáng
-671	Quá nhỏ
-672	Quá tối
-673	Rất lớn
-674	Bạn đã xóa bản sao trên ổ đĩa và không còn gì được sao chép? Chạm «Làm lại tất cả (tôi đã xóa bản sao)» ở cuối màn hình, rồi chạy lại các tệp ZIP.
-675	Trước đây dùng iPhone? Ảnh iCloud của bạn trên USB hoặc ổ đĩa
-676	Bạn có thể thoát ứng dụng để chạm vào liên kết: việc sao chép vẫn tiếp tục (thông báo «Sao chép tự động»).
-677	Loại: .zip   ·   Kích thước: 2 GB
-678	Mỗi lần chỉ tải MỘT tệp ZIP, qua Wi-Fi. Xử lý, xóa, rồi tải tệp tiếp theo.
-679	Chỉ cần tải tệp trên privacy.apple.com. Clean Smart sao chép từng tệp vào ổ đĩa ngay khi nó vào Download.
-680	Đang tải: %1 / %2
-681	Điện thoại
-682	Điện thoại đầy: dọn thùng rác của Thư viện, xóa ZIP đã xử lý, làm dọn dẹp có hướng dẫn. Cần ít nhất 300 MB trống.
-683	Điện thoại, ảnh và thư: tôi hướng dẫn bạn từng màn hình
-684	Một nút, thế là gọn
-685	Một thẻ cho mỗi người gửi: vuốt trái để bỏ TẤT CẢ email của họ, vuốt phải để giữ.
-686	Bản sao những gì quan trọng, trên thẻ SD, USB hoặc Google Drive. Chỉ ảnh đẹp: không bao giờ có ảnh trùng hay ảnh hỏng.
-687	Một thông báo khi người này gửi email cho bạn
-688	Mỗi lần một ảnh: vuốt trái để bỏ, vuốt phải để giữ
-689	Có câu hỏi, vấn đề, hay muốn bản đầy đủ? Hãy viết cho tôi:
-690	Dùng địa chỉ và mật khẩu Free của bạn.
-691	Dùng địa chỉ và mật khẩu La Poste của bạn.
-692	Dùng địa chỉ và mật khẩu Orange của bạn.
-693	Dùng địa chỉ và mật khẩu SFR của bạn.
-694	Khoảng 2 giờ sáng, ảnh mới được sao chép vào thư mục sao lưu. Một thông báo cho bạn biết nếu không thành công.
-695	Bản đầy đủ
-696	Phiên bản đã cài: %1
-697	Dọn
-698	Dọn thùng rác?
-699	Dọn thùng rác Clean Smart
-700	Dọn thùng rác Clean Smart?
-701	Dọn thùng rác ngay
-702	Dọn ngay
-703	Email cũ vào thùng rác…
-704	Tải xuống cũ (trên 6 tháng)
-705	Xem
-706	Xem dạng lưới ›
-707	Xem danh sách rồi bỏ
-708	Xem danh sách rồi giải phóng
-709	Xem thư rác, rồi bỏ vào thùng rác
-710	Xem mẹo
-711	Xem tệp ›
-712	Xem dung lượng Google của tôi
-713	Xem dung lượng iCloud của tôi
-714	Xem từng ảnh ›
-715	Hóa đơn của bạn
-716	Du lịch và đặt chỗ
-717	Đang kiểm tra bản sao lưu
-718	Đang kiểm tra ổ đĩa
-719	Kiểm tra trong email của Google rằng mỗi tệp (001, 002, 003…) đã được xử lý.
-720	Kiểm tra, rồi giải phóng %1 (nếu muốn)
-722	Nhắm mắt
-723	ứng dụng
-724	ứng dụng
-725	đang tính…
-726	không nén được
-727	danh bạ trùng
-728	danh bạ trùng
-729	bản sao
-730	bản sao
-731	thư viện ảnh của bạn đã an toàn
-732	tệp gần nhất
-733	ảnh trùng
-734	ảnh trùng
-735	lỗi
-736	lỗi
-737	người gửi
-738	người gửi
-739	dọn hộp thư của bạn
-740	tệp
-741	tệp đã sao chép
-742	tệp đã sao chép và kiểm tra
-743	tệp không
-744	tệp
-745	tệp đã sao chép
-746	tệp đã sao chép và kiểm tra
-747	tệp không
-748	Ảnh iCloud
-749	ngày
-750	ngày còn lại
+615	Hoàn tất yêu cầu
+616	Xong
+617	Ảnh iPhone của bạn trên USB hoặc ổ đĩa, theo năm, không trùng lặp
+618	Ảnh 2 tháng gần nhất của bạn chưa có trên ổ đĩa. Hãy yêu cầu bản sao mới trên Google Takeout, rồi chế độ tự động chỉ thêm ảnh mới, không trùng lặp.
+619	Ảnh 2 tháng gần nhất của bạn chưa có trên ổ đĩa. Hãy yêu cầu Apple bản sao mới: Clean Smart chỉ thêm ảnh mới, không trùng lặp.
+620	Ảnh của bạn đã an toàn
+621	Cài đặt và hộp thư của bạn sẽ được giữ lại.
+622	Điện thoại của bạn đầy rồi?
+623	Điện thoại của bạn sạch và ảnh đã an toàn
+624	Điện thoại và hộp thư đều sạch, ảnh của bạn đã an toàn
+625	Chạm vào đây: tự tải và cài đặt (Android chỉ hỏi “Cập nhật”)
+626	Chạm vào đây để tải xuống, rồi mở tệp để cài đặt
+627	Chạm vào đây để có bản đầy đủ hoặc đặt câu hỏi
+628	Chạm vào ảnh muốn xóa. Tất cả ảnh khác được giữ lại. Nhấn giữ: xem ảnh lớn.
+629	Chạm để đóng
+630	Chạm để kiểm tra lại
+631	Chỉ cần chạm vào các liên kết «Tải xuống» trong email của Google. Clean Smart sao chép từng tệp vào ổ đĩa ngay khi nó vào Download, kể cả khi các tệp khác đang tải.
+632	Chạm vào người gửi: luôn bỏ, luôn giữ, báo cho tôi, hủy đăng ký.
+633	Chạm vào người gửi trong «Ai gửi email cho bạn nhiều nhất» để chọn
+634	Chạm vào tệp để mở. Bỏ chọn những tệp muốn giữ.
+635	Chạm vào thư để giữ lại.
+636	Chạm vào ảnh để chọn · nhấn giữ để xem lớn
+637	Chạm để phân tích
+638	Chạm để xem
+639	Luôn giữ
+640	Luôn bỏ
+641	Đã xử lý tất cả tệp chưa?
+642	Mọi email của %1 (ít nhất %2 email) vào thùng rác email.
+643	Mọi email của %1 người gửi bản tin vào thùng rác email (toàn bộ hộp thư đến, không chỉ những email đã phân tích).\n\nBạn có thể khôi phục từ thùng rác.
+644	Mọi thứ đã xóa nằm trong thùng rác 30 ngày. Bạn có thể khôi phục tất cả chỉ với một chạm.
+645	Chọn tất cả
+646	Bỏ chọn tất cả
+647	Bỏ chọn tất cả
+648	Mọi thứ đều sạch
+649	Bỏ tất cả vào thùng rác
+650	Dọn tất cả
+651	Mọi thứ đều qua thùng rác: 30 ngày để khôi phục. Và «Tôi nhầm rồi» hoàn tác chỉ với một chạm.
+652	Làm lại tất cả
+653	Làm lại tất cả?
+654	Khôi phục tất cả
+655	Toàn bộ nội dung đã được sao chép và kiểm tra trên ổ đĩa. Xóa nó sẽ có chỗ cho tệp tiếp theo.\n\nẢnh của bạn cũng vẫn còn trong Google Ảnh.
+656	Mọi thứ đều tốt, cứ thế nhé!
+657	Mọi thứ đã được sao lưu 👍
+658	Tất cả ảnh của bạn trên USB hoặc ổ đĩa, theo năm, không trùng lặp
+659	Sắp xếp trước khi sao lưu
+660	Sắp xếp người gửi
+661	Sắp xếp nhanh
+662	Đã sắp xếp xong!
+663	Sắp xếp
+664	Sắp xếp trước, giữ ảnh đẹp nhất, chỉ sao lưu ảnh đẹp, giải phóng dung lượng, rồi dọn email.
+665	Sắp xếp trước, giữ ảnh đẹp nhất, chỉ sao lưu ảnh đẹp, rồi giải phóng dung lượng.
+666	Sắp xếp trước, cất giữ những gì quan trọng, rồi dọn hộp thư. Email từ ngân hàng, cơ quan nhà nước hay y tế không bao giờ bị bỏ.
+667	Sắp xếp bằng cách vuốt
+668	Sắp xếp người gửi
+669	Sắp xếp, giữ, sao lưu, giải phóng
+670	Sắp xếp, cất giữ điều quan trọng, dọn hộp thư
+671	Sắp xếp, bảo vệ
+672	Quá sáng
+673	Quá nhỏ
+674	Quá tối
+675	Rất lớn
+676	Bạn đã xóa bản sao trên ổ đĩa và không còn gì được sao chép? Chạm «Làm lại tất cả (tôi đã xóa bản sao)» ở cuối màn hình, rồi chạy lại các tệp ZIP.
+677	Trước đây dùng iPhone? Ảnh iCloud của bạn trên USB hoặc ổ đĩa
+678	Bạn có thể thoát ứng dụng để chạm vào liên kết: việc sao chép vẫn tiếp tục (thông báo «Sao chép tự động»).
+679	Loại: .zip   ·   Kích thước: 2 GB
+680	Mỗi lần chỉ tải MỘT tệp ZIP, qua Wi-Fi. Xử lý, xóa, rồi tải tệp tiếp theo.
+681	Chỉ cần tải tệp trên privacy.apple.com. Clean Smart sao chép từng tệp vào ổ đĩa ngay khi nó vào Download.
+682	Đang tải: %1 / %2
+683	Điện thoại
+684	Điện thoại đầy: dọn thùng rác của Thư viện, xóa ZIP đã xử lý, làm dọn dẹp có hướng dẫn. Cần ít nhất 300 MB trống.
+685	Điện thoại, ảnh và thư: tôi hướng dẫn bạn từng màn hình
+686	Một nút, thế là gọn
+687	Một thẻ cho mỗi người gửi: vuốt trái để bỏ TẤT CẢ email của họ, vuốt phải để giữ.
+688	Bản sao những gì quan trọng, trên thẻ SD, USB hoặc Google Drive. Chỉ ảnh đẹp: không bao giờ có ảnh trùng hay ảnh hỏng.
+689	Một thông báo khi người này gửi email cho bạn
+690	Mỗi lần một ảnh: vuốt trái để bỏ, vuốt phải để giữ
+691	Có câu hỏi, vấn đề, hay muốn bản đầy đủ? Hãy viết cho tôi:
+692	Dùng địa chỉ và mật khẩu Free của bạn.
+693	Dùng địa chỉ và mật khẩu La Poste của bạn.
+694	Dùng địa chỉ và mật khẩu Orange của bạn.
+695	Dùng địa chỉ và mật khẩu SFR của bạn.
+696	Khoảng 2 giờ sáng, ảnh mới được sao chép vào thư mục sao lưu. Một thông báo cho bạn biết nếu không thành công.
+697	Bản đầy đủ
+698	Phiên bản đã cài: %1
+699	Dọn
+700	Dọn thùng rác?
+701	Dọn thùng rác Clean Smart
+702	Dọn thùng rác Clean Smart?
+703	Dọn thùng rác ngay
+704	Dọn ngay
+705	Email cũ vào thùng rác…
+706	Tải xuống cũ (trên 6 tháng)
+707	Xem
+708	Xem dạng lưới ›
+709	Xem danh sách rồi bỏ
+710	Xem danh sách rồi giải phóng
+711	Xem thư rác, rồi bỏ vào thùng rác
+712	Xem mẹo
+713	Xem tệp ›
+714	Xem dung lượng Google của tôi
+715	Xem dung lượng iCloud của tôi
+716	Xem từng ảnh ›
+717	Hóa đơn của bạn
+718	Du lịch và đặt chỗ
+719	Đang kiểm tra bản sao lưu
+720	Đang kiểm tra ổ đĩa
+721	Kiểm tra trong email của Google rằng mỗi tệp (001, 002, 003…) đã được xử lý.
+722	Kiểm tra, rồi giải phóng %1 (nếu muốn)
+724	Nhắm mắt
+725	ứng dụng
+726	ứng dụng
+727	đang tính…
+728	không nén được
+729	danh bạ trùng
+730	danh bạ trùng
+731	bản sao
+732	bản sao
+733	thư viện ảnh của bạn đã an toàn
+734	tệp gần nhất
+735	ảnh trùng
+736	ảnh trùng
+737	lỗi
+738	lỗi
+739	người gửi
+740	người gửi
+741	dọn hộp thư của bạn
+742	tệp
+743	tệp đã sao chép
+744	tệp đã sao chép và kiểm tra
+745	tệp không
+746	tệp
+747	tệp đã sao chép
+748	tệp đã sao chép và kiểm tra
+749	tệp không
+750	Ảnh iCloud
 751	ngày
 752	ngày còn lại
-753	dễ nhất
-754	trống · đã dùng %1 %
-755	giải phóng dung lượng bằng Dọn dẹp toàn bộ
-756	đã giải phóng
-757	email
-758	email đã khôi phục
+753	ngày
+754	ngày còn lại
+755	dễ nhất
+756	trống · đã dùng %1 %
+757	giải phóng dung lượng bằng Dọn dẹp toàn bộ
+758	đã giải phóng
 759	email
 760	email đã khôi phục
-761	thư vào thùng rác
-762	dọn tệp vô ích trên điện thoại
-763	tệp mới
-764	tệp mới
-765	từng bước
-766	ảnh
-767	ảnh đã giữ
-768	ảnh hoặc video
-769	ảnh hoặc video đã chụp
-770	ảnh được bảo vệ
-771	ảnh
-772	ảnh đã giữ
-773	ảnh hoặc video
-774	ảnh hoặc video đã chụp
-775	ảnh được bảo vệ
-776	rồi «Bước tiếp theo»:
-777	chụp liên tiếp
-778	chụp liên tiếp
-779	sao lưu ảnh vào USB hoặc thẻ SD
-780	đã an toàn trong bản sao lưu (cùng tên, cùng kích thước).\n\nChúng vào thùng rác của Thư viện (khôi phục được trong 30 ngày). Những ảnh mới nhất ở lại trên điện thoại.
-783	trên %1 danh bạ
-784	sắp xếp ảnh (ảnh trùng, liên tiếp, mờ)
-785	tải xuống
-786	tải xuống
-787	đã dùng
-788	video
-789	video đã nén
+761	email
+762	email đã khôi phục
+763	thư vào thùng rác
+764	dọn tệp vô ích trên điện thoại
+765	tệp mới
+766	tệp mới
+767	từng bước
+768	ảnh
+769	ảnh đã giữ
+770	ảnh hoặc video
+771	ảnh hoặc video đã chụp
+772	ảnh được bảo vệ
+773	ảnh
+774	ảnh đã giữ
+775	ảnh hoặc video
+776	ảnh hoặc video đã chụp
+777	ảnh được bảo vệ
+778	rồi «Bước tiếp theo»:
+779	chụp liên tiếp
+780	chụp liên tiếp
+781	sao lưu ảnh vào USB hoặc thẻ SD
+782	đã an toàn trong bản sao lưu (cùng tên, cùng kích thước).\n\nChúng vào thùng rác của Thư viện (khôi phục được trong 30 ngày). Những ảnh mới nhất ở lại trên điện thoại.
+785	trên %1 danh bạ
+786	sắp xếp ảnh (ảnh trùng, liên tiếp, mờ)
+787	tải xuống
+788	tải xuống
+789	đã dùng
 790	video
 791	video đã nén
-792	email cũ
-793	email cũ
-794	«Tệp bị hỏng»: việc tải bị ngắt. Hãy tải lại ZIP này từ email của Google rồi chạy lại: phần đã sao chép sẽ không sao chép lại.
-795	«Giải phóng dung lượng»: giữ trên điện thoại ảnh của … gần nhất
-796	GIỮ
-797	BỎ
-798	TÌM NHANH
-799	Sao lưu
-800	Cần dọn
-801	Bạn quyết
-802	Bạn quyết định
-803	Dùng khi bạn đã xóa bản sao trên ổ đĩa: Clean Smart quên những gì đã sao chép, và tệp ZIP tiếp theo sẽ được sao chép lại toàn bộ.\n\nỔ đĩa đã chọn và cài đặt của bạn được giữ. Không xóa gì trên ổ đĩa hay trên %1.
-804	Không ghi được
-805	Điện
-806	Bước %1 / %2
-807	cần bỏ
-808	mục
-809	mục
-810	… và %1 email cùng loại khác (đã chọn).
-811	‹ Quay lại
-812	ℹ️ Đã đọc %1 không lỗi. Dấu vân tay của bản sao không còn trên điện thoại này: không thể so sánh.
-813	↩️ %1 trong hộp thư đến
-814	↩️ Đã đưa %1 về thư viện
-815	↩️ Đã đưa %1 về chỗ cũ
-816	↩️ Hoàn tác
-817	↩️ Hoàn tác dọn dẹp hôm nay
-818	↩️ Tôi nhầm rồi: đưa %1 về
-819	↩️ Đưa lại vào thư viện ảnh
-820	↩️ Đã khôi phục email (minh họa)
-821	↩️ Đã hoàn tác dọn dẹp (minh họa)
-822	↩️ Đưa %1 về hộp thư của tôi
-823	↩️ Khôi phục email
-824	↩️ Đưa tất cả về chỗ cũ
-825	⏳ Đang chờ tệp tiếp theo trong Download. Chạm vào các liên kết «Tải xuống» trong email.
-826	⏳ Đang chờ tệp tiếp theo trong Download…
-827	⏳ đang sao chép…
-828	⏳ sau
-829	⏹ Dừng
-830	☑️ Chọn tất cả
-831	⚙️ Bộ nhớ đệm ứng dụng và tệp hệ thống
-832	⚙️ Tùy chọn
-833	⚠️ %1: cần chạy lại.\n
-834	⚠️ %1 bị lỗi: hãy chạy lại các ZIP có dấu «cần chạy lại» trước khi tiếp tục.
-835	⚠️ %1 không sao lưu được: vẫn giữ trên điện thoại.
-836	⚠️ %1 trên ổ đĩa không còn giống hoặc không đọc được:\n
-837	⚠️ Không sao lưu đêm nay
-838	⚠️ Tệp %1 cần làm lại
-839	⚠️ Cần khoảng %1, còn %2. Bạn có thể bắt đầu: khi đầy, cắm ổ khác và ta tiếp tục không trùng lặp.
-840	⚠️ Việc sao chép đã dừng: %1\n\nKhông mất gì cả: chạy lại chế độ tự động, ta sẽ tiếp tục không trùng lặp.
-841	⚠️ Không truy cập được thư mục sao lưu (đã rút USB hoặc thẻ?): chưa xóa gì cả.
-842	⚠️ Chưa bắt đầu
-843	⚠️ Sao lưu ban đêm
-844	⚠️ bị hỏng: tải lại từ email, nó sẽ tự được sao chép
-845	⚠️ ổ đĩa đầy
-846	⚠️ chưa bắt đầu
-847	⚠️ cần chạy lại
-848	⚠️ cần chạy lại (%1)
-849	⚡ Làm hết giúp tôi
-850	⛔ Bản sao chưa đầy đủ (tệp hỏng, cần chạy lại hoặc chưa sao chép). Hãy hoàn tất bản sao trước: đừng xóa gì trên %1.
-851	✅ %1: xong và đã kiểm tra.\n
-852	✅ Đã xóa %1 ảnh trùng
-853	✅ Đã lưu %1 email · %2 PDF · tệp lưu trữ CleanSmart/Mails/index.html đã cập nhật
-854	✅ %1 email quan trọng đã an toàn · gom %2 PDF · tệp lưu trữ index.html đã cập nhật
-855	✅ Đã sao lưu %1 ảnh mới
-856	✅ %1 · từ %2
-857	✅ %1 đã an toàn
-858	✅ 312 email quan trọng đã an toàn (minh họa)
-859	✅ Đã sao lưu 7.958 ảnh đẹp (minh họa)
-860	✅ Đủ chỗ trên «%1».
-861	✅ Đã kết nối hộp thư
-862	✅ Đã kiểm tra ổ đĩa: đọc lại %1, không hỏng ảnh nào.
-863	✅ Đã xóa ảnh trùng (minh họa)
-864	✅ Tệp %1 đã xong
-865	✅ Bản sao trên ổ đĩa đầy đủ và đã kiểm tra.
-866	✅ Đã lưu email (minh họa)
-867	✅ bản sao đầy đủ và đã kiểm tra\n✅ đã tắt sao lưu trên điện thoại\n✅ đã xem ảnh trên ổ đĩa\n\nMở %1? Bạn tự chọn cần xóa gì.
-868	✅ đã sao chép và kiểm tra
-869	✅ đã sao chép, kiểm tra, xóa khỏi điện thoại
-870	✉️ Đã bỏ %1 · giải phóng %2 trong hộp thư
-871	✉️ %1 email
-872	✉️ %1 email (thư mục «Mails Gmail», mở index.html)\n
-873	✉️ Hộp thư
-874	✉️ Email
-875	✉️ Email của %1
-876	✉️ Thư không rủi ro
-877	✋ Giữ tất cả, không phân loại (%1)
-878	✋ Giữ tất cả, không phân loại ›
-879	✓ Đã chọn %1
-880	✓ Xong
-881	✨ Đã giải phóng %1 (khôi phục được trong 30 ngày ở thùng rác Thư viện)
-882	✨ Đã bỏ %1 email vào thùng rác
-883	✨ Đã bỏ %1 vào thùng rác (minh họa)
-884	✨ Đã bỏ %1 vào thùng rác email (khôi phục bằng «Khôi phục email»)
-885	✨ Đã dọn %1 · giải phóng %2
-886	✨ %1 email cũ vào thùng rác (giữ email quan trọng)
-887	✨ 1.249 email vào thùng rác (minh họa)
-888	✨ Đã giải phóng 1,1 GB (minh họa)
-889	✨ Đã giải phóng 6,4 GB (minh họa)
-890	✨ Đã ghi nhận: mỗi Chủ nhật, việc dọn dẹp không rủi ro sẽ tự chạy.
-891	✨ Mỗi Chủ nhật tôi tự làm nhé?
-892	✨ Email vào thùng rác (minh họa)
-893	✨ Tự động dọn dẹp ngày Chủ nhật
-894	✨ Dọn dẹp toàn bộ
-895	✨ Dọn dẹp toàn bộ có hướng dẫn
-896	✨ Dọn dẹp ngày Chủ nhật
-897	✨ Email cũ vào thùng rác (minh họa)
-898	❤️ Sức khỏe điện thoại: %1 / 100
-899	⬅ Vuốt trái: mọi email của họ vào thùng rác   ·   Vuốt phải: giữ lại ➡
-900	⬅ Vuốt trái để bỏ   ·   Vuốt phải để giữ ➡
-901	⬇️ %1 đang tải: việc sao chép sẽ bắt đầu ngay khi xong.
-902	⬜ Bỏ chọn tất cả
-903	⭐ Bảo vệ %1 của tôi
-906	🍏 Ảnh iCloud của tôi
-907	🍏 Đến lúc tạo bản sao iCloud mới
-908	🍏 Rời Ảnh iCloud
-909	🎁 Bản dùng thử · %1
-910	🎉 Tổng cộng đã giải phóng %1
-911	🎉 Không có tệp vô ích: điện thoại sạch!
-912	🎉 Không có email nào cần bỏ ở đây.
-913	🎉 Không có ứng dụng bị bỏ quên: bạn dùng tất cả!
-914	🎉 Ở đây không còn gì.
-915	🎉 Không có gì cần dọn, mọi thứ đều sạch!
-916	🎉 Xong: đã sao chép và kiểm tra %1. Tổng cộng trên ổ đĩa: %2 và %3.
-917	🎉 Tất cả tệp đã xong
-918	🎬 Minh họa
-919	🎬 CHẾ ĐỘ MINH HỌA: không đụng tới gì trên điện thoại
-920	🎬 Chế độ minh họa: không đụng tới gì trên điện thoại
-921	👀 Mỗi nút hiển thị trước danh sách email: bạn bỏ chọn những email muốn giữ, rồi xác nhận.
-922	👀 Xem và bỏ email của họ ngay
-923	👆 Những người gửi bạn đã bỏ
-924	👆 Sắp xếp người gửi
-925	👆 Sắp xếp nhanh
-926	👉 Bây giờ: trong email của Google, tải tệp %1 (qua Wi-Fi). Rồi chạm nút xanh và chọn nó trong Tải xuống.
-927	👉 Bây giờ: trên privacy.apple.com, tải «Part %1» (qua Wi-Fi). Rồi chạm nút xanh và chọn nó trong Tải xuống.
-928	👉 Việc cần làm ngay
-929	👉 cần tải rồi xử lý
-930	👍 Bạn đã có phiên bản mới nhất (%1)
-931	👯 Email trùng
-932	💡 Trợ giúp
-933	💡 Mẹo: hủy đăng ký để không nhận nữa (nút trong danh sách «Ai gửi email cho bạn nhiều nhất»).
-934	💡 Nếu bị kẹt
-935	💡 Nếu bị kẹt: mọi lời khuyên
-936	💾 %1 trên «%2»
-937	💾 Sao lưu ban đêm
-938	💾 Lưu %1
-939	💾 Sao lưu tất cả ảnh của tôi
-940	💾 Lưu email
-941	📁 Chọn thư mục sao lưu
-942	📁 Chọn một thư mục
-943	📁 CleanSmart / Mails: email đầy đủ (.eml)\n📕 CleanSmart / PDF: gom mọi PDF\n📎 CleanSmart / Pieces jointes: các tệp khác
-944	📁 Đã lưu thư mục sao lưu
-945	📂 Xử lý một tệp ZIP
-946	📂 Xử lý thủ công một tệp ZIP
-947	📅 Báo cáo tháng của bạn
-948	📎 Email lớn
-949	📕 Chọn các PDF
-950	📕 Đã lưu PDF trong Tải xuống / Clean Smart
-951	📕 Đã tạo PDF kỷ niệm (minh họa)
-952	📖 Hướng dẫn sử dụng
-953	📤 Gửi (%1)
-954	📦 Lớn nhất
-955	📦 Rời Google Ảnh
-956	📦 Bản sao Google mới của bạn có thể đã sẵn sàng
-957	📧 Mở email của Google
-958	📰 Bản tin và quảng cáo
-959	📱 Ứng dụng của tôi
-960	📱 Mở ứng dụng Google Ảnh
-961	📱 Điện thoại
-962	📱 Điện thoại gần đầy
-963	📸 Đã sao chép và kiểm tra %1 ảnh và %2 video, sắp xếp theo năm\n
-964	📸 Ảnh
-965	🔄 Phân tích lại
-966	🔄 Tìm lại
-967	🔄 Làm lại tất cả (tôi đã xóa bản sao)
-968	🔍 Phân tích hộp thư của tôi
-969	🔍 Phân tích điện thoại của tôi
-970	🔍 Tìm email có tệp đính kèm
-971	🔍 Bắt đầu
-972	🔎 Kiểm tra ổ đĩa (đọc lại từng ảnh)
-973	🔑 Đổi mật khẩu
-974	🔑 Dịch vụ thư từ chối mật khẩu đã lưu
-975	🔒 Mật khẩu của bạn được mã hóa trên điện thoại. Nó chỉ được gửi tới máy chủ email của bạn.
-976	🔓 Cho phép
-977	🔓 Cho phép truy cập tệp
-978	🔓 Một quyền để biết thêm
-979	🔓 Một quyền, chỉ một lần
-980	🔓 Chỉ một lần: cho phép «Truy cập tất cả tệp» để Clean Smart thấy thư mục Download. Ứng dụng chỉ đọc tệp của %1.
-981	🔔 Email từ %1
-982	🔔 Bạn sẽ được báo khi người này gửi email
-983	🕰️ Email cũ
-984	🕰️ Email cũ (giữ email quan trọng)
-985	🗑️ Sắp bị xóa vĩnh viễn
-986	🗑️ Đã dọn thùng rác: lấy lại vĩnh viễn %1
-987	🗑️ Gỡ cài đặt
-988	🗑️ Đã xóa tệp khỏi điện thoại: có chỗ cho tệp tiếp theo
-989	🗑️ Người gửi «luôn bỏ» của tôi
-990	🗑️ Bỏ %1 vào thùng rác
-991	🗑️ Mở %1 để xóa
-992	🗑️ Ảnh sắp bị xóa vĩnh viễn
-993	🗑️ Email của người này sẽ vào thùng rác mỗi đêm
-994	🗑️ Xóa ZIP này khỏi điện thoại (nên làm)
-995	🗑️ Luôn bỏ: %1   🛡️ Luôn giữ: %2   🔔 Báo cho tôi: %3
-996	🗑️ Dọn thùng rác (%1)
-997	🗜️ Nén (%1)
-998	😴 Chưa mở 3 tháng
-999	🚫 Hủy đăng ký
-1001	🛟 Không mất gì cả
-1002	🛡️ %1 (đã đặt làm yêu thích)
-1003	🛡️ Đã xếp %1 vào thư mục «Được bảo vệ» trong hộp thư
-1004	🛡️ Người gửi quan trọng (ngân hàng, cơ quan nhà nước, y tế…): email của họ không bao giờ bị bỏ.
-1005	🛡️ Nút xóa xuất hiện khi bản sao đầy đủ và ô 1, ô 2 đã được chọn.
-1006	🛡️ Email từ ngân hàng, cơ quan nhà nước hay y tế không bao giờ vào thùng rác.
-1007	🛡️ Không bao giờ giải phóng %1 trước khi kiểm tra bản sao: hãy chọn ô đầu tiên trước.
-1008	🛡️ Bảo vệ (%1)
-1009	🛡️ Xếp gọn email quan trọng của tôi
-1010	🛡️ Email của người này sẽ không bao giờ bị bỏ
-1011	🤖 Tự động sao chép ảnh của bạn
-1012	🤖 Bắt đầu chế độ tự động
-1013	🤖 Hoàn toàn tự động (dễ nhất)
-1014	🧊 Xóa bộ nhớ đệm
-1015	🧬 Đã loại %1 ảnh trùng và 🎞️ %2 ảnh liên tiếp\n
-1016	🧬 ảnh trùng   🎞️ ảnh chụp liên tiếp hỏng\n📱 ảnh chụp màn hình   🎬 video lớn\n💬 tệp WhatsApp   👥 danh bạ trùng\n✉️ bản tin và email lớn
-1017	🧭 Dọn dẹp
-1018	🧭 Dọn email
-1019	🧭 Dọn dẹp có hướng dẫn
-1020	🧹 Tệp vô ích
-1021	🧹 Xóa %1, giữ phần còn lại
-1022	🧹 Bỏ email của %1
-1023	🧹 Dọn dẹp an toàn
-1024	🧹 Đã sắp xếp email đêm nay
-1025	🧹 Bỏ %1 vào thùng rác
+792	video
+793	video đã nén
+794	email cũ
+795	email cũ
+796	«Tệp bị hỏng»: việc tải bị ngắt. Hãy tải lại ZIP này từ email của Google rồi chạy lại: phần đã sao chép sẽ không sao chép lại.
+797	«Giải phóng dung lượng»: giữ trên điện thoại ảnh của … gần nhất
+798	GIỮ
+799	BỎ
+800	TÌM NHANH
+801	Sao lưu
+802	Cần dọn
+803	Bạn quyết
+804	Bạn quyết định
+805	Dùng khi bạn đã xóa bản sao trên ổ đĩa: Clean Smart quên những gì đã sao chép, và tệp ZIP tiếp theo sẽ được sao chép lại toàn bộ.\n\nỔ đĩa đã chọn và cài đặt của bạn được giữ. Không xóa gì trên ổ đĩa hay trên %1.
+806	Không ghi được
+807	Điện
+808	Bước %1 / %2
+809	cần bỏ
+810	mục
+811	mục
+812	… và %1 email cùng loại khác (đã chọn).
+813	‹ Quay lại
+814	ℹ️ Đã đọc %1 không lỗi. Dấu vân tay của bản sao không còn trên điện thoại này: không thể so sánh.
+815	↩️ %1 trong hộp thư đến
+816	↩️ Đã đưa %1 về thư viện
+817	↩️ Đã đưa %1 về chỗ cũ
+818	↩️ Hoàn tác
+819	↩️ Hoàn tác dọn dẹp hôm nay
+820	↩️ Tôi nhầm rồi: đưa %1 về
+821	↩️ Đưa lại vào thư viện ảnh
+822	↩️ Đã khôi phục email (minh họa)
+823	↩️ Đã hoàn tác dọn dẹp (minh họa)
+824	↩️ Đưa %1 về hộp thư của tôi
+825	↩️ Khôi phục email
+826	↩️ Đưa tất cả về chỗ cũ
+827	⏳ Đang chờ tệp tiếp theo trong Download. Chạm vào các liên kết «Tải xuống» trong email.
+828	⏳ Đang chờ tệp tiếp theo trong Download…
+829	⏳ đang sao chép…
+830	⏳ sau
+831	⏹ Dừng
+832	☑️ Chọn tất cả
+833	⚙️ Bộ nhớ đệm ứng dụng và tệp hệ thống
+834	⚙️ Tùy chọn
+835	⚠️ %1: cần chạy lại.\n
+836	⚠️ %1 bị lỗi: hãy chạy lại các ZIP có dấu «cần chạy lại» trước khi tiếp tục.
+837	⚠️ %1 không sao lưu được: vẫn giữ trên điện thoại.
+838	⚠️ %1 trên ổ đĩa không còn giống hoặc không đọc được:\n
+839	⚠️ Không sao lưu đêm nay
+840	⚠️ Tệp %1 cần làm lại
+841	⚠️ Cần khoảng %1, còn %2. Bạn có thể bắt đầu: khi đầy, cắm ổ khác và ta tiếp tục không trùng lặp.
+842	⚠️ Việc sao chép đã dừng: %1\n\nKhông mất gì cả: chạy lại chế độ tự động, ta sẽ tiếp tục không trùng lặp.
+843	⚠️ Không truy cập được thư mục sao lưu (đã rút USB hoặc thẻ?): chưa xóa gì cả.
+844	⚠️ Chưa bắt đầu
+845	⚠️ Sao lưu ban đêm
+846	⚠️ bị hỏng: tải lại từ email, nó sẽ tự được sao chép
+847	⚠️ ổ đĩa đầy
+848	⚠️ chưa bắt đầu
+849	⚠️ cần chạy lại
+850	⚠️ cần chạy lại (%1)
+851	⚡ Làm hết giúp tôi
+852	⛔ Bản sao chưa đầy đủ (tệp hỏng, cần chạy lại hoặc chưa sao chép). Hãy hoàn tất bản sao trước: đừng xóa gì trên %1.
+853	✅ %1: xong và đã kiểm tra.\n
+854	✅ Đã xóa %1 ảnh trùng
+855	✅ Đã lưu %1 email · %2 PDF · tệp lưu trữ CleanSmart/Mails/index.html đã cập nhật
+856	✅ %1 email quan trọng đã an toàn · gom %2 PDF · tệp lưu trữ index.html đã cập nhật
+857	✅ Đã sao lưu %1 ảnh mới
+858	✅ %1 · từ %2
+859	✅ %1 đã an toàn
+860	✅ 312 email quan trọng đã an toàn (minh họa)
+861	✅ Đã sao lưu 7.958 ảnh đẹp (minh họa)
+862	✅ Đủ chỗ trên «%1».
+863	✅ Đã kết nối hộp thư
+864	✅ Đã kiểm tra ổ đĩa: đọc lại %1, không hỏng ảnh nào.
+865	✅ Đã xóa ảnh trùng (minh họa)
+866	✅ Tệp %1 đã xong
+867	✅ Bản sao trên ổ đĩa đầy đủ và đã kiểm tra.
+868	✅ Đã lưu email (minh họa)
+869	✅ bản sao đầy đủ và đã kiểm tra\n✅ đã tắt sao lưu trên điện thoại\n✅ đã xem ảnh trên ổ đĩa\n\nMở %1? Bạn tự chọn cần xóa gì.
+870	✅ đã sao chép và kiểm tra
+871	✅ đã sao chép, kiểm tra, xóa khỏi điện thoại
+872	✉️ Đã bỏ %1 · giải phóng %2 trong hộp thư
+873	✉️ %1 email
+874	✉️ %1 email (thư mục «Mails Gmail», mở index.html)\n
+875	✉️ Hộp thư
+876	✉️ Email
+877	✉️ Email của %1
+878	✉️ Thư không rủi ro
+879	✋ Giữ tất cả, không phân loại (%1)
+880	✋ Giữ tất cả, không phân loại ›
+881	✓ Đã chọn %1
+882	✓ Xong
+883	✨ Đã giải phóng %1 (khôi phục được trong 30 ngày ở thùng rác Thư viện)
+884	✨ Đã bỏ %1 email vào thùng rác
+885	✨ Đã bỏ %1 vào thùng rác (minh họa)
+886	✨ Đã bỏ %1 vào thùng rác email (khôi phục bằng «Khôi phục email»)
+887	✨ Đã dọn %1 · giải phóng %2
+888	✨ %1 email cũ vào thùng rác (giữ email quan trọng)
+889	✨ 1.249 email vào thùng rác (minh họa)
+890	✨ Đã giải phóng 1,1 GB (minh họa)
+891	✨ Đã giải phóng 6,4 GB (minh họa)
+892	✨ Đã ghi nhận: mỗi Chủ nhật, việc dọn dẹp không rủi ro sẽ tự chạy.
+893	✨ Mỗi Chủ nhật tôi tự làm nhé?
+894	✨ Email vào thùng rác (minh họa)
+895	✨ Tự động dọn dẹp ngày Chủ nhật
+896	✨ Dọn dẹp toàn bộ
+897	✨ Dọn dẹp toàn bộ có hướng dẫn
+898	✨ Dọn dẹp ngày Chủ nhật
+899	✨ Email cũ vào thùng rác (minh họa)
+900	❤️ Sức khỏe điện thoại: %1 / 100
+901	⬅ Vuốt trái: mọi email của họ vào thùng rác   ·   Vuốt phải: giữ lại ➡
+902	⬅ Vuốt trái để bỏ   ·   Vuốt phải để giữ ➡
+903	⬇️ %1 đang tải: việc sao chép sẽ bắt đầu ngay khi xong.
+904	⬜ Bỏ chọn tất cả
+905	⭐ Bảo vệ %1 của tôi
+908	🍏 Ảnh iCloud của tôi
+909	🍏 Đến lúc tạo bản sao iCloud mới
+910	🍏 Rời Ảnh iCloud
+911	🎁 Bản dùng thử · %1
+912	🎉 Tổng cộng đã giải phóng %1
+913	🎉 Không có tệp vô ích: điện thoại sạch!
+914	🎉 Không có email nào cần bỏ ở đây.
+915	🎉 Không có ứng dụng bị bỏ quên: bạn dùng tất cả!
+916	🎉 Ở đây không còn gì.
+917	🎉 Không có gì cần dọn, mọi thứ đều sạch!
+918	🎉 Xong: đã sao chép và kiểm tra %1. Tổng cộng trên ổ đĩa: %2 và %3.
+919	🎉 Tất cả tệp đã xong
+920	🎬 Minh họa
+921	🎬 CHẾ ĐỘ MINH HỌA: không đụng tới gì trên điện thoại
+922	🎬 Chế độ minh họa: không đụng tới gì trên điện thoại
+923	👀 Mỗi nút hiển thị trước danh sách email: bạn bỏ chọn những email muốn giữ, rồi xác nhận.
+924	👀 Xem và bỏ email của họ ngay
+925	👆 Những người gửi bạn đã bỏ
+926	👆 Sắp xếp người gửi
+927	👆 Sắp xếp nhanh
+928	👉 Bây giờ: trong email của Google, tải tệp %1 (qua Wi-Fi). Rồi chạm nút xanh và chọn nó trong Tải xuống.
+929	👉 Bây giờ: trên privacy.apple.com, tải «Part %1» (qua Wi-Fi). Rồi chạm nút xanh và chọn nó trong Tải xuống.
+930	👉 Việc cần làm ngay
+931	👉 cần tải rồi xử lý
+932	👍 Bạn đã có phiên bản mới nhất (%1)
+933	👯 Email trùng
+934	💡 Trợ giúp
+935	💡 Mẹo: hủy đăng ký để không nhận nữa (nút trong danh sách «Ai gửi email cho bạn nhiều nhất»).
+936	💡 Nếu bị kẹt
+937	💡 Nếu bị kẹt: mọi lời khuyên
+938	💾 %1 trên «%2»
+939	💾 Sao lưu ban đêm
+940	💾 Lưu %1
+941	💾 Sao lưu tất cả ảnh của tôi
+942	💾 Lưu email
+943	📁 Chọn thư mục sao lưu
+944	📁 Chọn một thư mục
+945	📁 CleanSmart / Mails: email đầy đủ (.eml)\n📕 CleanSmart / PDF: gom mọi PDF\n📎 CleanSmart / Pieces jointes: các tệp khác
+946	📁 Đã lưu thư mục sao lưu
+947	📂 Xử lý một tệp ZIP
+948	📂 Xử lý thủ công một tệp ZIP
+949	📅 Báo cáo tháng của bạn
+950	📎 Email lớn
+951	📕 Chọn các PDF
+952	📕 Đã lưu PDF trong Tải xuống / Clean Smart
+953	📕 Đã tạo PDF kỷ niệm (minh họa)
+954	📖 Hướng dẫn sử dụng
+955	📤 Gửi (%1)
+956	📦 Lớn nhất
+957	📦 Rời Google Ảnh
+958	📦 Bản sao Google mới của bạn có thể đã sẵn sàng
+959	📧 Mở email của Google
+960	📰 Bản tin và quảng cáo
+961	📱 Ứng dụng của tôi
+962	📱 Mở ứng dụng Google Ảnh
+963	📱 Điện thoại
+964	📱 Điện thoại gần đầy
+965	📸 Đã sao chép và kiểm tra %1 ảnh và %2 video, sắp xếp theo năm\n
+966	📸 Ảnh
+967	🔄 %1 và %2 sẽ được đề xuất lại ở lần dọn dẹp tới.
+968	🔄 Phân tích lại
+969	🔄 Tìm lại
+970	🔄 Làm lại tất cả (tôi đã xóa bản sao)
+971	🔍 Phân tích hộp thư của tôi
+972	🔍 Phân tích điện thoại của tôi
+973	🔍 Tìm email có tệp đính kèm
+974	🔍 Bắt đầu
+975	🔎 Kiểm tra ổ đĩa (đọc lại từng ảnh)
+976	🔑 Đổi mật khẩu
+977	🔑 Dịch vụ thư từ chối mật khẩu đã lưu
+978	🔒 Mật khẩu của bạn được mã hóa trên điện thoại. Nó chỉ được gửi tới máy chủ email của bạn.
+979	🔓 Cho phép
+980	🔓 Cho phép truy cập tệp
+981	🔓 Một quyền để biết thêm
+982	🔓 Một quyền, chỉ một lần
+983	🔓 Chỉ một lần: cho phép «Truy cập tất cả tệp» để Clean Smart thấy thư mục Download. Ứng dụng chỉ đọc tệp của %1.
+984	🔔 Email từ %1
+985	🔔 Bạn sẽ được báo khi người này gửi email
+986	🕰️ Email cũ
+987	🕰️ Email cũ (giữ email quan trọng)
+988	🗑️ Sắp bị xóa vĩnh viễn
+989	🗑️ Đã dọn thùng rác: lấy lại vĩnh viễn %1
+990	🗑️ Gỡ cài đặt
+991	🗑️ Đã xóa tệp khỏi điện thoại: có chỗ cho tệp tiếp theo
+992	🗑️ Người gửi «luôn bỏ» của tôi
+993	🗑️ Bỏ %1 vào thùng rác
+994	🗑️ Mở %1 để xóa
+995	🗑️ Ảnh sắp bị xóa vĩnh viễn
+996	🗑️ Email của người này sẽ vào thùng rác mỗi đêm
+997	🗑️ Xóa ZIP này khỏi điện thoại (nên làm)
+998	🗑️ Luôn bỏ: %1   🛡️ Luôn giữ: %2   🔔 Báo cho tôi: %3
+999	🗑️ Dọn thùng rác (%1)
+1000	🗜️ Nén (%1)
+1001	😴 Chưa mở 3 tháng
+1002	🚫 Hủy đăng ký
+1004	🛟 Không mất gì cả
+1005	🛡️ %1 (đã đặt làm yêu thích)
+1006	🛡️ Đã xếp %1 vào thư mục «Được bảo vệ» trong hộp thư
+1007	🛡️ Người gửi quan trọng (ngân hàng, cơ quan nhà nước, y tế…): email của họ không bao giờ bị bỏ.
+1008	🛡️ Nút xóa xuất hiện khi bản sao đầy đủ và ô 1, ô 2 đã được chọn.
+1009	🛡️ Email từ ngân hàng, cơ quan nhà nước hay y tế không bao giờ vào thùng rác.
+1010	🛡️ Không bao giờ giải phóng %1 trước khi kiểm tra bản sao: hãy chọn ô đầu tiên trước.
+1011	🛡️ Bảo vệ (%1)
+1012	🛡️ Xếp gọn email quan trọng của tôi
+1013	🛡️ Email của người này sẽ không bao giờ bị bỏ
+1014	🤖 Tự động sao chép ảnh của bạn
+1015	🤖 Bắt đầu chế độ tự động
+1016	🤖 Hoàn toàn tự động (dễ nhất)
+1017	🧊 Xóa bộ nhớ đệm
+1018	🧬 Đã loại %1 ảnh trùng và 🎞️ %2 ảnh liên tiếp\n
+1019	🧬 ảnh trùng   🎞️ ảnh chụp liên tiếp hỏng\n📱 ảnh chụp màn hình   🎬 video lớn\n💬 tệp WhatsApp   👥 danh bạ trùng\n✉️ bản tin và email lớn
+1020	🧭 Dọn dẹp
+1021	🧭 Dọn email
+1022	🧭 Dọn dẹp có hướng dẫn
+1023	🧹 Tệp vô ích
+1024	🧹 Xóa %1, giữ phần còn lại
+1025	🧹 Bỏ email của %1
 1026	🧹 Dọn dẹp an toàn
-1027	🧹 Dọn dẹp an toàn: bản tin, thông báo, ảnh trùng
-1028	🧹 Dọn tất cả
-1029	🧹 Dọn · %1
-1030	🧹 Dọn · %1 · %2
-1031	🧹 Điện thoại
+1027	🧹 Đã sắp xếp email đêm nay
+1028	🧹 Bỏ %1 vào thùng rác
+1029	🧹 Dọn dẹp an toàn
+1030	🧹 Dọn dẹp an toàn: bản tin, thông báo, ảnh trùng
+1031	🧹 Dọn tất cả
+1032	🧹 Dọn · %1
+1033	🧹 Dọn · %1 · %2
+1034	🧹 Điện thoại
