@@ -126,6 +126,14 @@ object Contact {
     const val MAIL = "dargerejm@gmail.com"
     const val TELEPHONE = "06 13 37 10 42"
     const val WHATSAPP = "https://wa.me/33613371042"
+
+    /** 2.3.8 : message deja rempli (appli, version, telephone) pour que l'auteur sache tout de suite de quoi on parle. */
+    fun fiche(): String {
+        val essai = if (com.jmdargere.cleansmart.data.Essai.actif) " (essai)" else ""
+        return "Clean Smart ${com.jmdargere.cleansmart.BuildConfig.VERSION_NAME}$essai\n" +
+            "Téléphone : ${android.os.Build.MANUFACTURER} ${android.os.Build.MODEL} · Android ${android.os.Build.VERSION.RELEASE}\n\n" +
+            "Mon souci : "
+    }
 }
 
 /** Trois gros boutons : Instagram, mail, WhatsApp / appel. */
@@ -139,11 +147,11 @@ fun BoutonsContact() {
     Spacer(Modifier.height(8.dp))
     BigButton("✉️ ${Contact.MAIL}", color = Bleu) {
         ouvrir(Intent(Intent.ACTION_SENDTO, android.net.Uri.parse("mailto:${Contact.MAIL}"))
-            .putExtra(Intent.EXTRA_SUBJECT, "Clean Smart"))
+            .putExtra(Intent.EXTRA_SUBJECT, "Clean Smart").putExtra(Intent.EXTRA_TEXT, Contact.fiche()))
     }
     Spacer(Modifier.height(8.dp))
     BigButton("💬 WhatsApp  ${Contact.TELEPHONE}", color = Color(0xFF25D366)) {
-        ouvrir(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(Contact.WHATSAPP)))
+        ouvrir(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(Contact.WHATSAPP + "?text=" + android.net.Uri.encode(Contact.fiche()))))
     }
     Spacer(Modifier.height(8.dp))
     BigButton("📞 " + Tr.t("Appeler") + "  ${Contact.TELEPHONE}", color = Vert) {

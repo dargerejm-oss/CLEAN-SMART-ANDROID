@@ -539,6 +539,12 @@ private fun Accueil(
                         modifier = Modifier.fillMaxWidth().clickable { ouvert = false }.padding(10.dp))
                 }
             }
+            // 2.3.8 : un souci ? message deja rempli (appli, version, telephone)
+            var souci by remember { mutableStateOf(false) }
+            Text(Tr.t("💬 Un souci ? Écris-moi"), color = Gris, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().clickable { souci = true }.padding(top = 14.dp, bottom = 6.dp))
+            if (souci) ContactDialog(Tr.t("Un souci ? Écris-moi"),
+                Tr.t("Ton message est déjà prêt avec le nom de l'appli, sa version et ton modèle de téléphone : écris juste ton souci. Je réponds en français.")) { souci = false }
         }
     }
 }

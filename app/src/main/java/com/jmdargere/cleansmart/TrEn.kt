@@ -1038,5 +1038,8 @@ object TrEn {
         put("Revoir ce que j'ai gardé", "Review what I kept")
         put("%1 et %2 gardés au tri ne te sont plus proposés. Touche ici pour qu'ils le soient au prochain ménage.", "%1 and %2 kept while sorting are no longer suggested. Tap here to see them again at the next clean-up.")
         put("🔄 %1 et %2 seront reproposés au prochain ménage.", "🔄 %1 and %2 will be suggested again at the next clean-up.")
+        put("💬 Un souci ? Écris-moi", "💬 A problem? Write to me")
+        put("Un souci ? Écris-moi", "A problem? Write to me")
+        put("Ton message est déjà prêt avec le nom de l'appli, sa version et ton modèle de téléphone : écris juste ton souci. Je réponds en français.", "Your message is already filled in with the app name, its version and your phone model: just write your problem. I reply in French (use a translator to read my answer).")
     } }
 }
