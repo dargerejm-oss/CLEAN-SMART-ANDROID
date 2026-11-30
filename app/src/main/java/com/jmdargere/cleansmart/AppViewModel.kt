@@ -55,6 +55,14 @@ enum class Cat(val emoji: String, private val titreFr: String, private val aideF
 
 /** Travail en cours : affiche le sablier avec le temps passe et le temps restant estime. */
 data class Busy(val title: String, val step: String = "", val pct: Int = 0, val start: Long = System.currentTimeMillis())
+
+/** 2.3.8 : etat du sablier (temps restant, avancement affiche) garde d'une etape a l'autre d'un meme enchainement. */
+class EtatSablier(val start: Long) {
+    val mesures = ArrayDeque<Pair<Long, Int>>()
+    var lisse = -1.0
+    var vitesse = 0.0
+    var glisse = -1f
+}
 data class Storage(val total: Long = 0, val free: Long = 0) {
     val used get() = total - free
     val ratio get() = if (total > 0) used.toFloat() / total else 0f
@@ -161,10 +169,13 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private fun progress(title: String): (String, Int) -> Unit {
         // les moteurs donnent des nouvelles souvent : au plus une mise a jour de l'ecran tous les 150 ms
         var dernier = 0L
+        var dernierPct = -1
         return { step, pct ->
             val t = System.currentTimeMillis()
-            if (t - dernier >= 150 || pct >= 100) {
+            // 2.3.8 : une nouvelle valeur differente de la derniere affichee n'est jamais jetee (sinon la fin d'une etape se perdait)
+            if (t - dernier >= 150 || pct >= 100 || pct != dernierPct) {
                 dernier = t
+                dernierPct = pct
                 viewModelScope.launch(Dispatchers.Main) { upd(title, step, pct) }
             }
         }
@@ -179,9 +190,18 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** Bandeau vert « TERMINÉ » affiche a la fin d'un travail long. */
     var done by mutableStateOf<String?>(null)
 
+    /** 2.3.8 : le sablier garde le meme depart et le meme etat tant que dure « Fais tout pour moi ». */
+    private var chaineDebut = 0L
+    private var etatSablier: EtatSablier? = null
+    fun etatPour(start: Long): EtatSablier {
+        val e = etatSablier
+        if (e != null && e.start == start) return e
+        return EtatSablier(start).also { etatSablier = it }
+    }
+
     private fun run(title: String, bandeau: Boolean = true, apres: () -> Unit = {}, block: suspend () -> Unit) {
         if (busy != null) return
-        busy = Busy(title)
+        busy = Busy(title, start = if (pcAuto && chaineDebut > 0) chaineDebut else System.currentTimeMillis())
         viewModelScope.launch {
             val start = System.currentTimeMillis()
             var ok = false
@@ -977,7 +997,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
      */
     var pcAuto by mutableStateOf(false); private set
     private var pcAutoNettoye = false
-    fun lancerAuto() { pcAuto = true; pcAutoNettoye = false }
+    fun lancerAuto() { pcAuto = true; pcAutoNettoye = false; chaineDebut = System.currentTimeMillis() }
     fun parcoursAutoSuite(nettoyer: () -> Unit) {
         if (!pcAuto || busy != null || pcAttendPhotos) return
         when (parcoursEtape) {

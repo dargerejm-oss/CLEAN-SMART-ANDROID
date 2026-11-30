@@ -65,6 +65,7 @@ import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import com.jmdargere.cleansmart.Busy
+import com.jmdargere.cleansmart.EtatSablier
 import com.jmdargere.cleansmart.data.MediaItem
 import com.jmdargere.cleansmart.data.fmtBytes
 import kotlinx.coroutines.Dispatchers
@@ -237,16 +238,18 @@ private fun duree(ms: Long): String {
  * le sablier, la barre, le pourcentage, le temps passe et le temps restant.
  */
 @Composable
-fun BusyDialog(b: Busy) {
+fun BusyDialog(b: Busy, etat: EtatSablier) {
     var now by remember { mutableStateOf(System.currentTimeMillis()) }
     // 2.3 : temps restant « intelligent ». Il suit la vitesse RECENTE (les etapes n'avancent pas toutes au meme
     // rythme), il continue de baisser entre deux mises a jour, il est lisse (pas de sauts) et arrondi.
-    val mesures = remember(b.start) { ArrayDeque<Pair<Long, Int>>() }
-    var lisse by remember(b.start) { mutableStateOf(-1.0) }
+    // 2.3.8 : l'etat vit dans le ViewModel (EtatSablier) : il ne repart pas de zero entre deux etapes de « Fais tout pour moi »
+    val mesures = etat.mesures
+    var lisse by etat::lisse
     // 2.3.1 : avancement AFFICHE, qui continue de glisser doucement entre deux nouvelles du moteur (jamais d'arret net,
     // jamais plus de 3 % d'avance sur le vrai chiffre, jamais en arriere sauf si une nouvelle etape repart de zero)
-    var vitesse by remember(b.start) { mutableStateOf(0.0) }      // % par ms
-    var glisse by remember(b.start) { mutableStateOf(b.pct.toFloat()) }
+    var vitesse by etat::vitesse      // % par ms
+    if (etat.glisse < 0f) etat.glisse = b.pct.toFloat()
+    var glisse by etat::glisse
     LaunchedEffect(b.pct) {
         val t = System.currentTimeMillis()
         if (mesures.isNotEmpty() && b.pct < mesures.last().second) { mesures.clear(); lisse = -1.0; glisse = b.pct.toFloat() }
@@ -263,17 +266,22 @@ fun BusyDialog(b: Busy) {
             now = t
             val passeMs = now - b.start
             val (tDer, pDer) = mesures.lastOrNull() ?: continue
+            val silence = t - tDer
             if (pDer in 1..99) {
                 val global = pDer / passeMs.toDouble().coerceAtLeast(1.0)
                 val (t0, p0) = mesures.first()
                 val recent = if (tDer - t0 >= 3000 && pDer > p0) (pDer - p0) / (tDer - t0).toDouble() else global
                 vitesse = 0.65 * recent + 0.35 * global
-                // le pourcentage affiche avance au rythme estime, en ralentissant pres de la limite (+3 %)
-                val limite = (pDer + 3f).coerceAtMost(99f)
-                val pas = (vitesse * dt).toFloat() * ((limite - glisse) / 3f).coerceIn(0f, 1f)
+                // le pourcentage affiche avance au rythme estime, en ralentissant pres de la limite.
+                // 2.3.8 : si l'etape ne dit plus rien depuis un moment, il continue doucement (au moins 0,15 % par
+                // seconde) et la limite s'elargit peu a peu (+1 % toutes les 4 s, 6 % au plus) : il ne reste jamais fige.
+                val limite = (pDer + 3f + (silence / 4000f).coerceAtMost(6f)).coerceAtMost(99f)
+                val rythme = vitesse.coerceAtLeast(0.00015)
+                val pas = (rythme * dt).toFloat() * ((limite - glisse) / 3f).coerceIn(0f, 1f)
                 glisse = (glisse + pas).coerceAtMost(limite)
             } else glisse = pDer.toFloat()
-            if (passeMs < 4000 || pDer < 2 || pDer >= 100) { lisse = -1.0; continue }
+            // 2.3.8 : sans nouvelle depuis 8 s, le temps restant n'est plus affiche (« calcul… ») au lieu d'un faux chiffre
+            if (passeMs < 4000 || pDer < 2 || pDer >= 100 || silence > 8000) { lisse = -1.0; continue }
             val brut = ((100 - pDer) / vitesse - (now - tDer)).coerceAtLeast(5_000.0)
             // le temps restant descend seconde par seconde, et se recale tout doucement sur l'estimation
             lisse = if (lisse < 0) brut else ((lisse - dt).coerceAtLeast(0.0) * 0.97 + brut * 0.03)

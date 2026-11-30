@@ -423,7 +423,7 @@ fun CleanSmartApp(vm: AppViewModel) {
         if (revueParcours) revueParcours = false
         else vm.guideClean { s -> trashLauncher.launch(IntentSenderRequest.Builder(s).build()) }
     }
-    vm.busy?.let { BusyDialog(it) }
+    vm.busy?.let { BusyDialog(it, vm.etatPour(it.start)) }
     vm.done?.let { DoneDialog(it) { vm.done = null } }
     confirm?.let { ConfirmDialog(it) { confirm = null } }
 }

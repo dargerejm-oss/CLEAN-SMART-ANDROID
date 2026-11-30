@@ -12,6 +12,11 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.9 : sablier qui ne reste plus figé. Pendant « Fais tout pour moi », un seul départ (`chaineDebut`) et un seul état
+  (`EtatSablier`, gardé dans le ViewModel, `vm.etatPour`) pour toutes les étapes : plus de remise à zéro entre deux étapes.
+  Étape silencieuse : le % continue doucement (au moins 0,15 %/s, limite +1 % toutes les 4 s, 6 % au plus) ; sans nouvelle
+  depuis 8 s, le temps restant affiche « calcul… ». `progress()` ne jette plus une valeur différente de la dernière affichée.
+  Non testé sur l'émulateur (il se fermait tout seul) : à vérifier sur un vrai téléphone.
 - 2.3.7 : Options › Réglages avancés › « Revoir ce que j'ai gardé » (`vm.oublierGardes`) : efface la mémoire des photos et expéditeurs gardés.
 - 2.3.6 : tri des photos en mosaïque par défaut (`ui/Mosaique.kt`, toucher = à jeter, appui long = en grand ; « Voir une par une »),
   « ⚡ Fais tout pour moi » à l'étape 1 (`vm.pcAuto`, `parcoursAutoSuite` : sans-risque nettoyé, personnel gardé SANS le noter, bilan),
