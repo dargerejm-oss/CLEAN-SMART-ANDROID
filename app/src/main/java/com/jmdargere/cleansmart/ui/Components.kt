@@ -400,7 +400,8 @@ fun Sablier(progress: Float, largeur: androidx.compose.ui.unit.Dp = 96.dp) {
             drawPath(tas, reflet)
         }
         // filet de sable qui coule (pointilles qui defilent)
-        if (p > 0f && p < 1f) drawLine(couleur, Offset(X(75f), X(108f)), Offset(X(75f), X(192f - 70f * p - 6f)), strokeWidth = X(2.6f),
+        // 2.3.10 : le filet coule aussi à 0 % (la préparation ne doit pas avoir l'air figée)
+        if (p < 1f) drawLine(couleur, Offset(X(75f), X(108f)), Offset(X(75f), X(192f - 70f * p - 6f)), strokeWidth = X(2.6f),
             pathEffect = androidx.compose.ui.graphics.PathEffect.dashPathEffect(floatArrayOf(X(3f), X(4f)), -X(flot)))
 
         // le verre (par-dessus) et ses reflets

@@ -1329,6 +1329,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
         val skip = discardKeys()
         saveExcluded(skip)
+        // 2.3.10 : affichage tout de suite, avant la première copie (sinon 0 % figé pendant la préparation)
+        progress(Tr.t("Sauvegarde de mes bonnes photos"))(Tr.t("Préparation…"), 0)
         val (n, ignored) = withContext(Dispatchers.IO) {
             val all = scanner.allMedia()
             val keep = all.filter { it.key !in skip }
