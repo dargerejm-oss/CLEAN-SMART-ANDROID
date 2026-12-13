@@ -124,6 +124,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     /** Nom de la nouvelle version disponible sur GitHub (null = a jour). */
     var nouvelleVersion by mutableStateOf<String?>(null); private set
+    /** 2.3.13 : « Quoi de neuf » de la nouvelle version (lu dans version.json). */
+    var nouveautesMaj by mutableStateOf<String?>(null); private set
 
     /** Telecharge la nouvelle version et lance l'installation (sans passer par le navigateur). */
     fun installerMiseAJour(ouvrirLien: () -> Unit) = run(Tr.t("Mise à jour"), bandeau = false) {
@@ -141,12 +143,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             val v = withContext(Dispatchers.IO) { com.jmdargere.cleansmart.data.MiseAJour.verifier(ctx, forcer) }
             nouvelleVersion = v
+            nouveautesMaj = if (v != null) com.jmdargere.cleansmart.data.MiseAJour.notes(ctx) else null
             if (forcer && v == null) say(Tr.t("👍 Tu as déjà la dernière version (%1)", BuildConfig.VERSION_NAME))
         }
     }
 
     init {
         Tr.init(app)
+        com.jmdargere.cleansmart.data.JournalMail.init(app)
         Tr.choix = Tr.CODES.getOrNull(settings.langue - 1)
         com.jmdargere.cleansmart.data.Regles.init(app)
         com.jmdargere.cleansmart.data.AlertesMail.programmer(app)
@@ -210,6 +214,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             var ok = false
             try { block(); ok = true }
             catch (e: Exception) {
+                com.jmdargere.cleansmart.data.JournalMail.note("Erreur pendant « $title » : " + e.javaClass.simpleName + " " + (e.message ?: "").take(120))
                 if (e is com.jmdargere.cleansmart.data.MotDePasseRefuse) mailRefuse = true
                 say(e.message ?: Tr.t("Erreur inattendue"))
             }
@@ -1254,12 +1259,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
         val uids = (r.aGarder + avecPdf).distinct()
         val saved = java.util.concurrent.CopyOnWriteArrayList<com.jmdargere.cleansmart.data.SavedMail>()
-        var sautes = emptyList<String>()
-        withContext(Dispatchers.IO) {
-            backup.nouveauLot()
-            sautes = mail.forEachMail(uids, progress(Tr.t("Sauvegarde des mails importants"))) { m -> saved += backup.saveMail(tree!!, m) }
-            backup.updateMailIndex(tree!!, saved)
-        }
+        val lot = sauverMails(tree!!, uids, Tr.t("Sauvegarde des mails importants"), saved, r.aGarder.toSet())
         // et dans la messagerie : la boite protegee (Banque, Impots, Sante, Maison, Famille)
         runCatching {
             val contacts = withContext(Dispatchers.IO) { com.jmdargere.cleansmart.data.Regles.emailsContacts(ctx) }
@@ -1268,13 +1268,65 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
         mailGuideDone = mailGuideDone + 3
         say(Tr.t("✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })) +
-                texteSautes(sautes))
+                texteLot(lot))
     }
 
+    /**
+     * 2.3.13 : sauvegarde des mails « reprise » (les mails deja copies ne sont pas recopies si la sauvegarde a ete coupee),
+     * avec l'index mis a jour tous les 50 mails et la liste des mails sautes (pour « Reessayer ceux-la »).
+     */
+    private class LotMails(val sautes: List<com.jmdargere.cleansmart.data.Saute>, val repris: Int, val importants: Int)
+
+    /** Mails sautes par la derniere sauvegarde (le bouton « Reessayer ceux-la » les relance). */
+    var mailSautes by mutableStateOf<List<com.jmdargere.cleansmart.data.Saute>>(emptyList()); private set
+    /** Parmi eux, ceux qui sont IMPORTANTS (banque, impots, sante, factures...) : alerte rouge. */
+    var mailSautesImportants by mutableStateOf(0); private set
+    private var mailImportantsUids: Set<Long> = emptySet()
+
+    private suspend fun sauverMails(tree: android.net.Uri, uids: List<Long>, titre: String,
+                                    saved: MutableList<com.jmdargere.cleansmart.data.SavedMail>, importants: Set<Long>): LotMails {
+        val lot = withContext(Dispatchers.IO) {
+            backup.nouveauLot()
+            val reprise = com.jmdargere.cleansmart.data.ReprisMails(ctx, tree.toString() + "|" + mailAccount.email)
+            val restant = uids.filter { !reprise.deja(it) }
+            val deja = uids.size - restant.size
+            if (deja > 0) com.jmdargere.cleansmart.data.JournalMail.note("Reprise : $deja mail(s) déjà sauvegardés, ${restant.size} à faire")
+            var depuisIndex = 0
+            val sautes = mail.forEachMail(restant, progress(titre), reussi = { uid ->
+                reprise.marquer(uid)
+                if (++depuisIndex % 50 == 0) runCatching { backup.updateMailIndex(tree, saved.toList()) }
+            }) { m -> saved += backup.saveMail(tree, m) }
+            backup.updateMailIndex(tree, saved.toList())
+            if (sautes.isEmpty()) reprise.effacer() else reprise.ecrire()
+            LotMails(sautes, deja, sautes.count { it.uid in importants })
+        }
+        mailImportantsUids = importants
+        mailSautes = lot.sautes
+        mailSautesImportants = lot.importants
+        return lot
+    }
+
+    /** « Reessayer ceux-la » : relance la sauvegarde des seuls mails sautes. */
+    fun mailReessayer() = run(Tr.t("Sauvegarde des mails sautés")) {
+        val tree = settings.backupTree
+        if (!backup.isUsable(tree)) { say(Tr.t("Choisis d'abord un dossier de sauvegarde (Options).")); return@run }
+        val uids = mailSautes.map { it.uid }
+        if (uids.isEmpty()) return@run
+        val saved = java.util.concurrent.CopyOnWriteArrayList<com.jmdargere.cleansmart.data.SavedMail>()
+        val lot = sauverMails(tree!!, uids, Tr.t("Sauvegarde des mails sautés"), saved, mailImportantsUids)
+        say(Tr.t("✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })) +
+                texteLot(lot))
+    }
+
+    private fun texteLot(lot: LotMails): String =
+        (if (lot.repris > 0) "\n" + Tr.t("↩️ %1 mail(s) déjà sauvegardés avant l'interruption : repris là où ça s'était arrêté.", fmtNum(lot.repris)) else "") +
+        (if (lot.importants > 0) "\n" + Tr.t("🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.", fmtNum(lot.importants)) else "") +
+        texteSautes(lot.sautes)
+
     /** 2.3.11 : mails que la messagerie n'a pas pu envoyer a temps (sautes pour ne pas bloquer le reste). */
-    private fun texteSautes(sautes: List<String>): String =
+    private fun texteSautes(sautes: List<com.jmdargere.cleansmart.data.Saute>): String =
         if (sautes.isEmpty()) "" else "\n" + Tr.t("⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.", fmtNum(sautes.size)) +
-                " " + sautes.take(3).joinToString(" · ")
+                " " + sautes.take(3).joinToString(" · ") { it.objet }
 
     /** Etape 4 : liberer la boite (vieux mails, jamais les importants). */
     fun mailGuideFree() {
@@ -1315,15 +1367,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         if (!backup.isUsable(tree)) { say(Tr.t("Choisis d'abord un dossier de sauvegarde.")); return@run }
         val uids = mailFilesSel.toList()
         val saved = java.util.concurrent.CopyOnWriteArrayList<com.jmdargere.cleansmart.data.SavedMail>()
-        var sautes = emptyList<String>()
-        withContext(Dispatchers.IO) {
-            backup.nouveauLot()
-            sautes = mail.forEachMail(uids, progress(Tr.t("Sauvegarde des mails"))) { m -> saved += backup.saveMail(tree!!, m) }
-            backup.updateMailIndex(tree!!, saved)
-        }
+        val lot = sauverMails(tree!!, uids, Tr.t("Sauvegarde des mails"), saved, emptySet())
         mailFilesSel = emptySet()
         say(Tr.t("✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })) +
-                texteSautes(sautes))
+                texteLot(lot))
     }
 
     // ------------------------------------------------------------------ sauvegarde & options

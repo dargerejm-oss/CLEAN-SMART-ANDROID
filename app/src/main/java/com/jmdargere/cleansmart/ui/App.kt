@@ -98,6 +98,7 @@ fun CleanSmartApp(vm: AppViewModel) {
     var confirm by remember { mutableStateOf<Confirm?>(null) }
     // 2.3.12 : voir ce qu'il y a dans la corbeille de la Galerie (0 = ferme, 1 = tout, 2 = ce qui sera bientot efface)
     var vueCorbeille by remember { mutableStateOf(0) }
+    var aide by remember { mutableStateOf(false) }
     val snack = remember { SnackbarHostState() }
     val joursEssai = remember { Essai.joursRestants(ctx) }
 
@@ -106,7 +107,13 @@ fun CleanSmartApp(vm: AppViewModel) {
 
     // Accueil de bienvenue au tout premier lancement
     val prefsAccueil = remember { ctx.getSharedPreferences("accueil", Context.MODE_PRIVATE) }
-    var bienvenueVue by remember { mutableStateOf(prefsAccueil.getBoolean("vue", false)) }
+    val etaitInstalle = remember { prefsAccueil.getBoolean("vue", false) }
+    var bienvenueVue by remember { mutableStateOf(etaitInstalle) }
+    // 2.3.13 : la fiche « Nouveautes » s'ouvre une seule fois apres une mise a jour (jamais sur une installation neuve)
+    var nouveautes by remember {
+        mutableStateOf(etaitInstalle && prefsAccueil.getInt("nouveautes", 0) < BuildConfig.VERSION_CODE)
+    }
+    if (!etaitInstalle) prefsAccueil.edit().putInt("nouveautes", BuildConfig.VERSION_CODE).apply()
     if (!bienvenueVue) {
         Bienvenue { prefsAccueil.edit().putBoolean("vue", true).apply(); bienvenueVue = true }
         return
@@ -323,6 +330,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                     if (ecran != Ecran.ACCUEIL) TextButton(onClick = { retour() }) { Text(Tr.t("‹ Retour"), color = Color.White, fontWeight = FontWeight.Bold) }
                 },
                 actions = {
+                    if (ecran != Ecran.MANUEL) TextButton(onClick = { aide = true }) { Text("❓", fontSize = 22.sp) }
                     if (ecran == Ecran.ACCUEIL) TextButton(onClick = { ecran = Ecran.OPTIONS }) { Text("⚙️", fontSize = 22.sp) }
                 },
             )
@@ -442,6 +450,10 @@ fun CleanSmartApp(vm: AppViewModel) {
             vider = if (vueCorbeille == 1) ({ vm.prepareEmptyTrash { s -> emptyTrashLauncher.launch(IntentSenderRequest.Builder(s).build()) } }) else null,
         )
     }
+    if (aide) AideDialog(Tr.t("Aide"), texteAide(ecran.name), if (ecran != Ecran.OPTIONS) ({ ecran = Ecran.MANUEL }) else null) { aide = false }
+    if (nouveautes && vm.busy == null) NouveautesDialog {
+        prefsAccueil.edit().putInt("nouveautes", BuildConfig.VERSION_CODE).apply(); nouveautes = false
+    }
     vm.busy?.let { BusyDialog(it, vm.etatPour(it.start)) }
     vm.done?.let { DoneDialog(it) { vm.done = null } }
     confirm?.let { ConfirmDialog(it) { confirm = null } }
@@ -488,6 +500,9 @@ private fun Accueil(
         vm.nouvelleVersion?.let { v ->
             item {
                 val c = LocalContext.current
+                vm.nouveautesMaj?.let { n ->
+                    Text(Tr.t("✨ Quoi de neuf : %1", n), color = Texte, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.fillMaxWidth().padding(4.dp, 4.dp, 4.dp, 0.dp))
+                }
                 CatTile("🆕", Tr.t("Nouvelle version %1 disponible", v), Tr.t("Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)"),
                     "", "", Orange, Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
                     vm.installerMiseAJour {
@@ -1237,6 +1252,7 @@ private fun MailsSauver(vm: AppViewModel, chooseFolder: () -> Unit) {
                     }
                 }
             }
+            item { CarteSautes(vm) }
             if (list != null) {
                 item {
                     Text(Tr.t("%1 avec pièces jointes (dont %2 avec PDF)", plural(list.size, "mail"), fmtNum(list.count { it.hasPdf })),
@@ -1382,6 +1398,15 @@ private fun Options(vm: AppViewModel, chooseFolder: () -> Unit, openManual: () -
                     TextButton(onClick = { vm.resetFreed() }) { Text(Tr.t("Remettre le compteur à zéro"), color = Gris) }
                     InfoRow("🆕", Tr.t("Rechercher une mise à jour"), Tr.t("Version installée : %1", BuildConfig.VERSION_NAME),
                         onClick = { vm.verifierMiseAJour(true) })
+                    InfoRow("📨", Tr.t("Envoyer le rapport à l'auteur"),
+                        Tr.t("Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer."),
+                        onClick = {
+                            val domaine = vm.mailAccount.email.substringAfter('@', "")
+                            runCatching {
+                                ctx.startActivity(Intent(Intent.ACTION_SENDTO, Uri.parse("mailto:${Contact.MAIL}"))
+                                    .putExtra(Intent.EXTRA_SUBJECT, "Clean Smart : rapport").putExtra(Intent.EXTRA_TEXT, Contact.rapport(domaine)))
+                            }
+                        })
                     InfoRow("⚙️", Tr.t("Réglages de stockage Android"), "", onClick = {
                         runCatching { ctx.startActivity(Intent(AndroidSettings.ACTION_INTERNAL_STORAGE_SETTINGS)) }
                     })

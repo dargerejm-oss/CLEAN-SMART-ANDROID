@@ -282,6 +282,7 @@ private fun Etape4(vm: AppViewModel, a: ParcoursActions) {
         if (pret) Tr.t("Sauvegarder") else null, fait = 3 in vm.guideDone) { vm.backupEverything() }
     if (vm.mailAccount.ready) Ligne("✉️", Tr.t("Mes mails importants"), Tr.t("Banque, impôts, santé, factures et tous les mails avec un PDF."),
         if (pret) Tr.t("Mettre à l'abri") else null, fait = 3 in vm.mailGuideDone) { vm.mailGuideSave() }
+    CarteSautes(vm)
     Gap(8)
     val fini = 3 in vm.guideDone && (!vm.mailAccount.ready || 3 in vm.mailGuideDone)
     if (fini) BigButton(Tr.t("Suivant ›"), color = Vert) { vm.parcoursSuivant() }

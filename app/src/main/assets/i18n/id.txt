@@ -83,6 +83,7 @@ AUTOMATIQUE	OTOMATIS
 AUTRE	LAINNYA
 Adresse mail	Alamat email
 Adresse, serveur et mot de passe sont obligatoires.	Alamat, server, dan sandi wajib diisi.
+Aide	Bantuan
 Alerte retirée	Peringatan dihapus
 Alertes et rapport du mois	Peringatan dan laporan bulanan
 Analyse de la boîte mail	Menganalisis kotak surat
@@ -168,15 +169,18 @@ Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	Pilih dulu fold
 Choisis d'abord un dossier de sauvegarde.	Pilih dulu folder cadangan.
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	Pilih emailmu: disimpan bersama lampirannya, PDF di folder terpisah
 Choisis une carte SD, une clé USB ou Google Drive	Pilih kartu SD, flashdisk USB, atau Google Drive
+Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Pilih kategori (duplikat, foto gagal, tangkapan layar…) untuk melihat saran Clean Smart. Tidak ada yang dihapus sampai kamu mengetuk "Bersihkan".
 Choix des plus belles photos…	Memilih foto terindah…
 Clean Smart : copie automatique	Clean Smart: salinan otomatis
 Clean Smart attend les fichiers dans Download…	Clean Smart menunggu file di Download…
+Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart mencari file sementara dan tidak berguna. Foto, video, dan musikmu tidak pernah disentuh. Yang meragukan menunggu 7 hari di tempat sampah.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart membaca 3.000 email terakhir (tidak ada yang dihapus).
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart memeriksa ponsel, foto, dan kotak suratmu. Tidak ada yang dihapus di langkah ini.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart melihat semua fotomu (tidak ada yang dihapus).
 Clean Smart trouve en un clic :	Clean Smart menemukan dengan satu ketukan:
 Clé USB (démonstration)	Flashdisk USB (demo)
 Clé USB ou disque dur, avec un adaptateur USB-C	Flashdisk USB atau hard disk, dengan adaptor USB-C
+Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Centang email yang ingin disimpan: disalin beserta lampirannya ke folder cadangan. Jika terhenti, proses berikutnya lanjut dari tempat berhenti.
 Colis et livraisons	Paket dan pengiriman
 Combien de place faut-il ?	Berapa ruang yang dibutuhkan?
 Comme le téléphone	Sama seperti ponsel
@@ -186,6 +190,7 @@ Compresser %1 ?	Kompres %1?
 Compression des vidéos	Mengompres video
 Compris	Mengerti
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	Hubungkan kotak suratmu (Gmail, Outlook, Yahoo, Orange, Free…): buletin, email besar dan lama untuk dipilah, yang penting selalu disimpan.
+Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	Hubungkan emailmu, lalu pilih: urutkan pengirim, amankan yang penting, atau kosongkan email lama. Email dari bank, pajak, dan kesehatan tidak pernah disentuh.
 Connecter	Hubungkan
 Connecter ma boîte mail	Hubungkan kotak surat saya
 Connexion au serveur	Menyambung ke server
@@ -246,6 +251,7 @@ En pleine forme	Dalam kondisi prima
 Envoyer %1	Kirim %1
 Envoyer le PDF souvenir	Kirim PDF kenangan
 Envoyer le lien par e-mail · Exporter une fois	Kirim link unduhan lewat email · Ekspor sekali
+Envoyer le rapport à l'auteur	Kirim laporan ke pembuat
 Erreur inattendue	Kesalahan tak terduga
 Espace libéré	Ruang yang dikosongkan
 Espace libéré depuis le début : %1. Une petite analyse ?	Ruang yang dikosongkan sejak awal: %1. Analisis sebentar?
@@ -281,6 +287,7 @@ Gros	Besar
 Gros mails (+ 5 Mo)	Email besar (5 MB+)
 Grosses vidéos	Video besar
 Groupe %1 · %2 photos	Grup %1 · %2 foto
+Ici tu copies toutes tes photos Google ou iCloud sur une clé ou un disque. C'est toi qui effaces à la fin, seulement quand tout est vérifié.	Di sini kamu menyalin semua foto Google atau iCloud ke flashdisk atau disk. Kamu yang menghapus di akhir, hanya setelah semuanya diperiksa.
 Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	Ini pribadi: kamu yang memilih. Satu per satu: geser kiri untuk buang, kanan untuk simpan.
 Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	Di sini tidak ada risiko: kamu tidak perlu memilah. Semua masuk ke sampah, bisa dipulihkan selama 30 hari.
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	Login ditolak. Gmail, Yahoo, dan iCloud butuh SANDI APLIKASI, bukan sandi biasamu.
@@ -297,6 +304,7 @@ Impossible de vider la corbeille	Tidak bisa mengosongkan tempat sampah
 Impôts	Pajak
 Impôts - Administration	Pajak - Pemerintahan
 Indique le serveur IMAP de ta messagerie (port 993, SSL).	Masukkan server IMAP layanan emailmu (port 993, SSL).
+J'ai compris	Mengerti
 J'ai demandé la copie	Saya sudah meminta salinan
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	Saya membuka disk di PC dan melihat foto saya, tahun demi tahun.
 J'ai traité tous les fichiers	Saya sudah memproses semua file
@@ -327,6 +335,7 @@ LIBÉRER LA PLACE	KOSONGKAN RUANG
 La boîte mail n'a pas répondu : réessaie plus tard.	Kotak surat tidak merespons: coba lagi nanti.
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	Salinan di disk telah dihapus: Clean Smart menyalin semuanya lagi dari awal.
 La corbeille est vide.	Tempat sampah kosong.
+La messagerie ne les a pas envoyés à temps. Ce n'est pas grave : ils sont toujours dans ta boîte mail.	Server email tidak mengirimnya tepat waktu. Tidak apa-apa: masih ada di kotak masukmu.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	Ruang email dikosongkan saat tempat sampah emailmu dikosongkan (biasanya dalam 30 hari).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Pencadangan tidak berhasil. Buka Clean Smart untuk memeriksa folder.
 Laisser partir	Biarkan terhapus
@@ -356,6 +365,8 @@ Lecture impossible : %1	Tidak bisa membaca: %1
 Les .apk d'applis déjà installées : ils ne servent plus.	.apk aplikasi yang sudah terinstal: tidak diperlukan lagi.
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	200 email terakhir di tempat sampah emailmu. Centang yang ingin dikembalikan ke kotak masuk.
 Les 30 photos et vidéos qui prennent le plus de place	30 foto dan video yang paling banyak memakan ruang
+Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	5 lingkaran di atas menunjukkan posisimu. Ketuk tombol besar untuk lanjut; kamu boleh melewati satu langkah.
+Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	Aplikasi yang paling banyak memakai ruang, dan yang tidak lagi kamu buka. Ketuk satu untuk menghapusnya, jika mau.
 Les autres cases : inutile	Kotak lainnya: tidak perlu
 Les favoris vont aussi dans « Mes meilleures ».	Favorit juga masuk ke “Terbaikku”.
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	File Apple tersedia sekitar 2 minggu di privacy.apple.com: jika sudah lewat, buat permintaan baru (tidak ada yang hilang, kami lanjut tanpa duplikat).
@@ -364,6 +375,7 @@ Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importa
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	Email lebih dari 2 tahun masuk ke tempat sampah emailmu.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	Email di atas 5 MB masuk ke tempat sampah emailmu.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Email penting (bank, pajak, kesehatan…) tidak pernah disentuh.
+Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Email yang terhapus karena salah tersimpan di sini selama 30 hari. Ketuk untuk mengembalikannya ke kotak masuk.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	Buletin, iklan, notifikasi, dan email ganda masuk ke tempat sampah emailmu (seluruh kotak masuk).\n\nEmail penting tidak pernah disentuh.
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	Foto dulu (pilah, simpan yang terbaik, cadangkan, kosongkan), lalu file tak berguna di ponsel, lalu email.
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	Foto lebih dari %1 bulan yang sudah dicadangkan keluar dari ponsel (tempat sampah, 30 hari).
@@ -374,6 +386,7 @@ Les photos, vidéos et musiques ne sont jamais touchées.	Foto, video, dan musik
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	Yang lebih lama hanya diusulkan ke tempat sampah jika sudah ada di cadanganmu.
 Les plus belles photos du mois ou de l'année, à envoyer à un proche	Foto terindah bulan atau tahun ini, untuk dikirim ke orang tersayang
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	Yang terbesar dan yang tidak lagi kamu buka: copot dengan satu gerakan
+Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	Pengaturan tetap sederhana. Yang jarang dipakai ada di "Pengaturan lanjutan". Ada masalah? "Kirim laporan" menulis email yang sudah terisi untukku.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	Spam masuk ke tempat sampah emailmu. Hapus centang jika email bukan spam.
 Libérer	Kosongkan
 Libérer %1 ?	Kosongkan %1?
@@ -434,6 +447,7 @@ Newsletters et pubs	Buletin dan iklan
 Newsletters, pubs, notifications et mails en double.	Buletin, iklan, notifikasi, dan email ganda.
 Nombre de fichiers dans le mail	Jumlah file di email
 Normale	Normal
+Nouveautés de la version %1	Yang baru di versi %1
 Nouvelle version %1 disponible	Versi baru %1 tersedia
 Oublier	Lupakan
 Oublier ce compte ?	Lupakan akun ini?
@@ -491,6 +505,7 @@ Préviens-moi si le téléphone n'a presque plus de place (moins de 1 Go), et un
 Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	Siapkan minimal %1 di flashdisk atau disk (cadangan 10 %).
 QUI T'ÉCRIT LE PLUS	SIAPA YANG PALING SERING MENGIRIM EMAIL
 Quand le mail de %1 est arrivé	Saat email dari %1 sudah tiba
+Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	Empat langkah untuk kotak masuk yang rapi. Email yang dihapus masuk ke tempat sampah emailmu selama 30 hari.
 Quitter	Keluar
 Quitter Google Photos	Tinggalkan Google Foto
 Quitter iCloud Photos	Tinggalkan Foto iCloud
@@ -548,6 +563,7 @@ Sauvegarde avant suppression	Cadangan sebelum menghapus
 Sauvegarde de mes bonnes photos	Mencadangkan foto bagus saya
 Sauvegarde des mails	Mencadangkan email
 Sauvegarde des mails importants	Mencadangkan email penting
+Sauvegarde des mails sautés	Pencadangan email yang terlewat
 Sauvegarde du mail %1 / %2	Menyimpan email %1 / %2
 Sauvegarder	Cadangkan
 Sauvegarder avant de supprimer	Cadangkan sebelum menghapus
@@ -563,12 +579,14 @@ Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google D
 Seules les nouvelles photos sont copiées à chaque fois.	Setiap kali hanya foto baru yang disalin.
 Seuls les 20 premiers fichiers sont envoyés.	Hanya 20 file pertama yang dikirim.
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	Jika login ditolak, buat sandi aplikasi di keamanan akun Microsoft (perlu verifikasi 2 langkah).
+Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	Jika ada yang macet: email yang sudah terisi berisi waktu dan masalah, tidak pernah fotomu atau isi emailmu. Kamu membacanya sebelum mengirim.
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	Jika tidak, iPhone mengirim lagi foto ke iCloud, dan menghapus di iCloud bisa juga menghapusnya dari iPhone.
 Sinon le téléphone renvoie les photos chez Google, et effacer chez Google peut aussi les effacer de ce téléphone.	Jika tidak, ponsel mengirim lagi foto ke Google, dan menghapus di Google bisa juga menghapusnya dari ponsel ini.
 Soldes d'hiver	Obral musim dingin
 Souvent inutiles après coup	Sering tidak berguna setelahnya
 Stockage du téléphone	Penyimpanan ponsel
 Stricte	Ketat
+Suis les étapes dans l'ordre. Chaque étape te dit ce qu'elle va faire avant de le faire.	Ikuti langkah secara berurutan. Setiap langkah memberi tahu apa yang akan dilakukan sebelum melakukannya.
 Suivant	Berikutnya
 Suivant ›	Lanjut ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	Hapus sendiri file ini di Unduhan untuk mengosongkan ruang.
@@ -612,6 +630,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Ponsel
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Sentuh di sini: otomatis diunduh dan dipasang (Android hanya meminta “Perbarui”)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Ketuk di sini untuk mengunduh, lalu buka file untuk menginstal
 Touche ici pour la version complète ou une question	Ketuk di sini untuk versi lengkap atau pertanyaan
+Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Ketuk tombol hijau besar: Clean Smart memandumu, satu layar demi satu layar. Tidak ada yang dihapus permanen sebelum 30 hari.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Sentuh foto yang mau dibuang. Semua yang lain disimpan. Tekan lama: lihat ukuran penuh.
 Touche pour fermer	Sentuh untuk menutup
 Touche pour vérifier à nouveau	Sentuh untuk memeriksa lagi
@@ -621,6 +640,7 @@ Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Ketuk pengiri
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Sentuh file untuk membukanya. Hapus centang pada yang ingin disimpan.
 Touche un mail pour le garder.	Sentuh email untuk menyimpannya.
 Touche une image pour la cocher · appui long pour la voir en grand	Ketuk gambar untuk mencentang · tekan lama untuk melihat besar
+Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Ketuk foto untuk mencentangnya, lalu "Bersihkan". Tekan lama untuk melihatnya besar. Semua masuk ke tempat sampah dan bisa dikembalikan.
 Toucher pour analyser	Ketuk untuk menganalisis
 Toucher pour voir	Ketuk untuk melihat
 Toujours garder	Selalu simpan
@@ -673,9 +693,11 @@ Téléphone, photos et mails : je te guide, un écran après l'autre	Ponsel, fot
 Un bouton, et c'est trié	Satu tombol, dan beres
 Un souci ? Écris-moi	Ada masalah? Tulis padaku
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Satu kartu per pengirim: geser ke kiri untuk membuang SEMUA emailnya, ke kanan untuk menyimpannya.
+Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Satu kartu per pengirim: geser ke kiri untuk membuang SEMUA emailnya, ke kanan untuk menyimpannya.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Salinan hal penting, di kartu SD, flashdisk, atau Google Drive. Hanya foto bagus: tidak pernah duplikat atau yang gagal.
 Une notification quand il t'écrit	Notifikasi saat dia mengirim email
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	Satu foto setiap kali: geser ke kiri untuk membuang, ke kanan untuk menyimpan
+Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	Satu foto sekali: geser ke kiri untuk membuang, ke kanan untuk menyimpan.
 Une question, un souci, la version complète ? Écris-moi :	Ada pertanyaan, masalah, ingin versi lengkap? Tulis kepada saya:
 Utilise ton adresse et ton mot de passe Free.	Gunakan alamat dan sandi Free-mu.
 Utilise ton adresse et ton mot de passe La Poste.	Gunakan alamat dan sandi La Poste-mu.
@@ -802,6 +824,7 @@ vieux mails	email lama
 ‹ Retour	‹ Kembali
 ℹ️ %1 lus sans erreur. Les empreintes de la copie ne sont plus sur ce téléphone : impossible de comparer.	ℹ️ %1 terbaca tanpa kesalahan. Sidik jari salinan sudah tidak ada di ponsel ini: tidak bisa dibandingkan.
 ↩️ %1 dans la boîte de réception	↩️ %1 di kotak masuk
+↩️ %1 mail(s) déjà sauvegardés avant l'interruption : repris là où ça s'était arrêté.	↩️ %1 email sudah dicadangkan sebelum terputus: dilanjutkan dari tempat berhenti.
 ↩️ %1 remis dans la galerie	↩️ %1 dikembalikan ke galeri
 ↩️ %1 remis à leur place	↩️ %1 dikembalikan ke tempatnya
 ↩️ Annuler	↩️ Batalkan
@@ -812,7 +835,9 @@ vieux mails	email lama
 ↩️ Ménage annulé (démonstration)	↩️ Pembersihan dibatalkan (demo)
 ↩️ Remettre %1 dans ma boîte	↩️ Kembalikan %1 ke kotak masuk
 ↩️ Remettre des mails	↩️ Kembalikan email
+↩️ Réessayer ceux-là	↩️ Coba lagi yang itu
 ↩️ Tout remettre à sa place	↩️ Kembalikan semua ke tempatnya
+↩️ Une sauvegarde de mails coupée reprend là où elle s'était arrêtée.	↩️ Cadangan email yang terputus dilanjutkan dari tempat berhenti.
 ⏳ En attente du prochain fichier dans Download. Touche les liens « Télécharger » du mail.	⏳ Menunggu file berikutnya di Download. Ketuk link «Unduh» di email.
 ⏳ En attente du prochain fichier dans Download…	⏳ Menunggu file berikutnya di Download…
 ⏳ copie en cours…	⏳ menyalin…
@@ -823,6 +848,7 @@ vieux mails	email lama
 ⚙️ Options	⚙️ Opsi
 ⚠️ %1 : à relancer.\n	⚠️ %1: jalankan lagi.\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 bermasalah: jalankan lagi ZIP bertanda «jalankan lagi» sebelum melanjutkan.
+⚠️ %1 mail(s) n'ont pas pu être sauvegardés	⚠️ %1 email tidak bisa dicadangkan
 ⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.	⚠️ %1 email dilewati (terlalu lama diunduh atau tidak terbaca): ulangi langkah ini nanti.
 ⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 tidak bisa diamankan: tetap ada di ponsel.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 di disk tidak lagi identik atau tidak terbaca:\n
@@ -839,6 +865,7 @@ vieux mails	email lama
 ⚠️ à relancer	⚠️ jalankan lagi
 ⚠️ à relancer (%1)	⚠️ jalankan lagi (%1)
 ⚡ Fais tout pour moi	⚡ Kerjakan semuanya untukku
+⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Email dicadangkan lebih cepat, dan jam pasir benar-benar bergerak.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Salinan belum lengkap (file rusak, perlu diulang, atau belum disalin). Selesaikan dulu salinannya: jangan hapus apa pun di %1.
 ✅ %1 : terminé et vérifié.\n	✅ %1: selesai dan diperiksa.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplikat dihapus
@@ -886,7 +913,9 @@ vieux mails	email lama
 ✨ Ménage complet	✨ Pembersihan lengkap
 ✨ Ménage complet guidé	✨ Pembersihan lengkap terpandu
 ✨ Ménage du dimanche	✨ Pembersihan hari Minggu
+✨ Quoi de neuf : %1	✨ Yang baru: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ Email lama ke tempat sampah (demo)
+❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Tanda "?" kecil di atas setiap layar menjelaskan fungsinya.
 ❤️ Santé du téléphone : %1 / 100	❤️ Kesehatan ponsel: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Geser ke kiri: semua emailnya ke tempat sampah   ·   Geser ke kanan: disimpan ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Geser ke kiri untuk membuang   ·   Geser ke kanan untuk menyimpan ➡
@@ -910,6 +939,7 @@ vieux mails	email lama
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Mode demo: tidak ada yang disentuh di ponsel
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Setiap tombol menampilkan dulu daftar email: hapus centang yang ingin disimpan, lalu konfirmasi.
 👀 Voir et jeter ses mails maintenant	👀 Lihat dan buang emailnya sekarang
+👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ Sebelum mengosongkan tempat sampah, kamu bisa melihat isinya.
 👁️ Voir	👁️ Lihat
 👁️ Voir ce qu'il y a dedans	👁️ Lihat isinya
 👆 Les expéditeurs que tu as jetés	👆 Pengirim yang kamu buang
@@ -938,11 +968,13 @@ vieux mails	email lama
 📂 Traiter un fichier ZIP	📂 Proses file ZIP
 📂 Traiter un fichier ZIP à la main	📂 Proses file ZIP secara manual
 📅 Ton rapport du mois	📅 Laporan bulananmu
+📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Panel kecil di bawah bilah menunjukkan semuanya berjalan baik.
 📎 Gros mails	📎 Email besar
 📕 Cocher les PDF	📕 Centang PDF
 📕 PDF enregistré dans Téléchargements / Clean Smart	📕 PDF disimpan di Unduhan / Clean Smart
 📕 PDF souvenir créé (démonstration)	📕 PDF kenangan dibuat (demo)
 📖 Mode d'emploi	📖 Panduan penggunaan
+📖 Voir le mode d'emploi	📖 Lihat panduan
 📤 Envoyer (%1)	📤 Kirim (%1)
 📦 Les plus grosses	📦 Yang terbesar
 📦 Quitter Google Photos	📦 Tinggalkan Google Foto
@@ -992,6 +1024,9 @@ vieux mails	email lama
 🗑️ Vider la corbeille (%1)	🗑️ Kosongkan sampah (%1)
 🗜️ Compresser (%1)	🗜️ Kompres (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Tidak dibuka selama 3 bulan
+🚨 %1 mail(s) important(s) ne sont PAS à l'abri	🚨 %1 email penting TIDAK aman
+🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 Perhatian: %1 email penting TIDAK bisa dicadangkan.
+🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 Jika email penting gagal dicadangkan, kamu diberi tahu dan bisa mencoba lagi.
 🚫 Se désabonner	🚫 Berhenti berlangganan
 🛟 Rien n'est perdu	🛟 Tidak ada yang hilang
 🛡️ %1 (mises en favori)	🛡️ %1 (dijadikan favorit)

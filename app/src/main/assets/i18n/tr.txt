@@ -83,6 +83,7 @@ AUTOMATIQUE	OTOMATİK
 AUTRE	DİĞER
 Adresse mail	E-posta adresi
 Adresse, serveur et mot de passe sont obligatoires.	Adres, sunucu ve parola zorunludur.
+Aide	Yardım
 Alerte retirée	Uyarı kaldırıldı
 Alertes et rapport du mois	Uyarılar ve aylık rapor
 Analyse de la boîte mail	Posta kutusu inceleniyor
@@ -168,15 +169,18 @@ Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	Önce bir yedek
 Choisis d'abord un dossier de sauvegarde.	Önce bir yedekleme klasörü seç.
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	E-postalarını seç: ekleriyle birlikte saklanır, PDF'ler ayrı bir klasörde
 Choisis une carte SD, une clé USB ou Google Drive	Bir SD kart, USB bellek veya Google Drive seç
+Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Clean Smart'ın önerdiklerini görmek için bir kategori seç (kopyalar, başarısız fotoğraflar, ekran görüntüleri…). "Temizle"ye dokunmadan hiçbir şey silinmez.
 Choix des plus belles photos…	En güzel fotoğraflar seçiliyor…
 Clean Smart : copie automatique	Clean Smart: otomatik kopya
 Clean Smart attend les fichiers dans Download…	Clean Smart, Download'daki dosyaları bekliyor…
+Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart geçici ve gereksiz dosyaları arar. Fotoğraflarına, videolarına ve müziğine asla dokunulmaz. Şüpheli olanlar bir çöpte 7 gün bekler.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart son 3.000 e-postayı okur (hiçbir şey silinmez).
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart telefonuna, fotoğraflarına ve posta kutuna bakar. Bu adımda hiçbir şey silinmez.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart tüm fotoğraflarına bakar (hiçbir şey silinmez).
 Clean Smart trouve en un clic :	Clean Smart tek dokunuşla bulur:
 Clé USB (démonstration)	USB bellek (tanıtım)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB bellek veya harici disk, USB-C adaptörle
+Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Saklanacak postaları işaretle: ekleriyle birlikte yedek klasörüne kopyalanır. Yarıda kalırsa bir sonraki sefer kaldığı yerden devam eder.
 Colis et livraisons	Kargolar ve teslimatlar
 Combien de place faut-il ?	Ne kadar yer gerekiyor?
 Comme le téléphone	Telefondaki gibi
@@ -186,6 +190,7 @@ Compresser %1 ?	%1 sıkıştırılsın mı?
 Compression des vidéos	Videolar sıkıştırılıyor
 Compris	Anladım
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	Posta kutunu bağla (Gmail, Outlook, Yahoo, Orange, Free…): ayıklanacak bültenler, büyük ve eski e-postalar; önemliler her zaman korunur.
+Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	Postanı bağla, sonra seç: göndericileri sırala, önemli olanı güvene al ya da eski postaları boşalt. Banka, vergi ve sağlık postalarına asla dokunulmaz.
 Connecter	Bağlan
 Connecter ma boîte mail	Posta kutumu bağla
 Connexion au serveur	Sunucuya bağlanılıyor
@@ -246,6 +251,7 @@ En pleine forme	Formunda
 Envoyer %1	%1 gönder
 Envoyer le PDF souvenir	Anı PDF'ini gönder
 Envoyer le lien par e-mail · Exporter une fois	İndirme bağlantısını e-postayla gönder · Bir kez dışa aktar
+Envoyer le rapport à l'auteur	Raporu geliştiriciye gönder
 Erreur inattendue	Beklenmeyen hata
 Espace libéré	Açılan yer
 Espace libéré depuis le début : %1. Une petite analyse ?	Baştan beri açılan yer: %1. Küçük bir inceleme?
@@ -281,6 +287,7 @@ Gros	Büyük
 Gros mails (+ 5 Mo)	Büyük e-postalar (5 MB+)
 Grosses vidéos	Büyük videolar
 Groupe %1 · %2 photos	Grup %1 · %2 fotoğraf
+Ici tu copies toutes tes photos Google ou iCloud sur une clé ou un disque. C'est toi qui effaces à la fin, seulement quand tout est vérifié.	Burada tüm Google veya iCloud fotoğraflarını bir USB belleğe ya da diske kopyalarsın. Silmeyi sonunda sen yaparsın, ancak her şey doğrulandıktan sonra.
 Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	Burası kişisel: sen seçersin. Tek tek: atmak için sola, saklamak için sağa kaydır.
 Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	Burada hiç risk yok: ayıklaman gereken bir şey yok. Her şey çöp kutusuna gider, 30 gün geri alınabilir.
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	Giriş reddedildi. Gmail, Yahoo ve iCloud normal şifren değil, bir UYGULAMA ŞİFRESİ ister.
@@ -297,6 +304,7 @@ Impossible de vider la corbeille	Çöp kutusu boşaltılamıyor
 Impôts	Vergi
 Impôts - Administration	Vergi - Resmi kurumlar
 Indique le serveur IMAP de ta messagerie (port 993, SSL).	E-posta sağlayıcının IMAP sunucusunu gir (bağlantı noktası 993, SSL).
+J'ai compris	Anladım
 J'ai demandé la copie	Kopyayı istedim
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	Diski bir bilgisayarda açtım ve fotoğraflarımı yıl yıl görüyorum.
 J'ai traité tous les fichiers	Tüm dosyaları işledim
@@ -327,6 +335,7 @@ LIBÉRER LA PLACE	YER AÇ
 La boîte mail n'a pas répondu : réessaie plus tard.	Posta kutusu yanıt vermedi: daha sonra tekrar dene.
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	Diskteki kopya silindi: Clean Smart her şeyi baştan yeniden kopyalıyor.
 La corbeille est vide.	Çöp kutusu boş.
+La messagerie ne les a pas envoyés à temps. Ce n'est pas grave : ils sont toujours dans ta boîte mail.	Posta sunucusu bunları zamanında göndermedi. Sorun yok: hâlâ posta kutunda.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	E-postaların yeri, e-posta çöp kutun boşaltılınca açılır (genellikle 30 gün içinde).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Yedek alınamadı. Klasörü kontrol etmek için Clean Smart'ı aç.
 Laisser partir	Silinsin
@@ -356,6 +365,8 @@ Lecture impossible : %1	Okunamıyor: %1
 Les .apk d'applis déjà installées : ils ne servent plus.	Zaten kurulu uygulamaların .apk dosyaları: artık gerekmiyor.
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	E-posta çöp kutundaki son 200 e-posta. Gelen kutusuna geri koymak istediklerini işaretle.
 Les 30 photos et vidéos qui prennent le plus de place	En çok yer kaplayan 30 fotoğraf ve video
+Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	Üstteki 5 daire nerede olduğunu gösterir. Devam etmek için büyük düğmeye dokun; bir adımı atlayabilirsin.
+Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	En çok yer kaplayan uygulamalar ve artık açmadıkların. İstersen birine dokunup kaldır.
 Les autres cases : inutile	Diğer kutucuklar: gerek yok
 Les favoris vont aussi dans « Mes meilleures ».	Favoriler “En iyilerim”e de gider.
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	Apple'ın dosyaları privacy.apple.com'da yaklaşık 2 hafta durur: süre geçtiyse yeni bir talep yap (hiçbir şey kaybolmaz, kopyasız devam ederiz).
@@ -364,6 +375,7 @@ Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importa
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	2 yıldan eski e-postalar e-posta çöp kutuna gider.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	5 MB'tan büyük e-postalar e-posta çöp kutuna gider.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Önemli e-postalara (banka, vergi, sağlık…) asla dokunulmaz.
+Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Yanlışlıkla silinen postalar burada 30 gün durur. Posta kutuna geri koymak için dokun.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	Bültenler, reklamlar, bildirimler ve kopya e-postalar e-posta çöp kutuna gider (tüm gelen kutusu).\n\nÖnemli e-postalara asla dokunulmaz.
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	Önce fotoğraflar (ayıkla, en iyisini tut, yedekle, yer aç), sonra telefonun gereksiz dosyaları, sonra e-postalar.
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	Yedeklenmiş %1 aydan eski fotoğraflar telefondan çıkar (çöp kutusu, 30 gün).
@@ -374,6 +386,7 @@ Les photos, vidéos et musiques ne sont jamais touchées.	Fotoğraflara, videola
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	Eskiler yalnızca zaten yedeğindeyse çöp kutusuna önerilir.
 Les plus belles photos du mois ou de l'année, à envoyer à un proche	Ayın veya yılın en güzel fotoğrafları, sevdiğin birine göndermek için
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	En büyükleri ve artık açmadıkların: tek hareketle kaldır
+Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	Ayarlar basit kalır. Nadir kullanılanlar "Gelişmiş ayarlar" içindedir. Bir sorun mu var? "Raporu gönder" bana önceden doldurulmuş bir posta yazar.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	Spam e-posta çöp kutuna gider. Spam değilse e-postanın işaretini kaldır.
 Libérer	Yer aç
 Libérer %1 ?	%1 açılsın mı?
@@ -434,6 +447,7 @@ Newsletters et pubs	Bültenler ve reklamlar
 Newsletters, pubs, notifications et mails en double.	Bültenler, reklamlar, bildirimler ve kopya e-postalar.
 Nombre de fichiers dans le mail	E-postadaki dosya sayısı
 Normale	Normal
+Nouveautés de la version %1	%1 sürümünün yenilikleri
 Nouvelle version %1 disponible	Yeni sürüm %1 hazır
 Oublier	Unut
 Oublier ce compte ?	Bu hesap unutulsun mu?
@@ -491,6 +505,7 @@ Préviens-moi si le téléphone n'a presque plus de place (moins de 1 Go), et un
 Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	USB bellekte veya diskte en az %1 öngör (10 % pay).
 QUI T'ÉCRIT LE PLUS	SANA EN ÇOK KİM YAZIYOR
 Quand le mail de %1 est arrivé	%1 e-postası geldiğinde
+Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	Düzenli bir posta kutusu için dört adım. Silinen postalar posta çöp kutunda 30 gün kalır.
 Quitter	Çık
 Quitter Google Photos	Google Fotoğraflar'dan ayrıl
 Quitter iCloud Photos	iCloud Fotoğrafları'ndan ayrıl
@@ -548,6 +563,7 @@ Sauvegarde avant suppression	Silmeden önce yedek
 Sauvegarde de mes bonnes photos	İyi fotoğraflarım yedekleniyor
 Sauvegarde des mails	E-postalar yedekleniyor
 Sauvegarde des mails importants	Önemli e-postalar yedekleniyor
+Sauvegarde des mails sautés	Atlanan postaların yedeği
 Sauvegarde du mail %1 / %2	E-posta kaydediliyor %1 / %2
 Sauvegarder	Yedekle
 Sauvegarder avant de supprimer	Silmeden önce yedekle
@@ -563,12 +579,14 @@ Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google D
 Seules les nouvelles photos sont copiées à chaque fois.	Her seferinde yalnızca yeni fotoğraflar kopyalanır.
 Seuls les 20 premiers fichiers sont envoyés.	Yalnızca ilk 20 dosya gönderilir.
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	Bağlantı reddedilirse, Microsoft hesabının güvenlik bölümünde bir uygulama şifresi oluştur (2 adımlı doğrulama gerekir).
+Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	Bir şey takılırsa: süreleri ve sorunları içeren önceden doldurulmuş bir posta; fotoğrafların ya da postaların içeriği asla yok. Göndermeden önce okursun.
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	Yoksa iPhone fotoğrafları yeniden iCloud'a gönderir ve iCloud'da silmek onları iPhone'dan da silebilir.
 Sinon le téléphone renvoie les photos chez Google, et effacer chez Google peut aussi les effacer de ce téléphone.	Yoksa telefon fotoğrafları yeniden Google'a gönderir ve Google'da silmek onları bu telefondan da silebilir.
 Soldes d'hiver	Kış indirimleri
 Souvent inutiles après coup	Sonradan çoğu zaman gereksiz
 Stockage du téléphone	Telefon deposu
 Stricte	Katı
+Suis les étapes dans l'ordre. Chaque étape te dit ce qu'elle va faire avant de le faire.	Adımları sırayla izle. Her adım, yapmadan önce ne yapacağını söyler.
 Suivant	İleri
 Suivant ›	İleri ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	Yer açmak için bu dosyayı İndirilenler'den kendin sil.
@@ -612,6 +630,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Telefo
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Buraya dokun: kendisi iner ve kurulur (Android sadece “Güncelle” der)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	İndirmek için buraya dokun, sonra kurmak için dosyayı aç
 Touche ici pour la version complète ou une question	Tam sürüm veya bir soru için buraya dokun
+Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Büyük yeşil düğmeye dokun: Clean Smart seni ekran ekran yönlendirir. 30 gün dolmadan hiçbir şey kalıcı olarak silinmez.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Atılacak fotoğraflara dokun. Diğerlerinin hepsi saklanır. Uzun bas: büyük gör.
 Touche pour fermer	Kapatmak için dokun
 Touche pour vérifier à nouveau	Tekrar kontrol için dokun
@@ -621,6 +640,7 @@ Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Seçmek için
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Açmak için bir dosyaya dokun. Saklamak istediklerinin işaretini kaldır.
 Touche un mail pour le garder.	Saklamak için bir e-postaya dokun.
 Touche une image pour la cocher · appui long pour la voir en grand	İşaretlemek için bir resme dokun · büyük görmek için uzun bas
+Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Bir fotoğrafa dokunup işaretle, sonra "Temizle". Uzun basınca büyük görünür. Her şey çöpe gider ve geri alabilirsin.
 Toucher pour analyser	İncelemek için dokun
 Toucher pour voir	Görmek için dokun
 Toujours garder	Her zaman tut
@@ -673,9 +693,11 @@ Téléphone, photos et mails : je te guide, un écran après l'autre	Telefon, fo
 Un bouton, et c'est trié	Tek düğme, ve ayıklandı
 Un souci ? Écris-moi	Bir sorun mu var? Bana yaz
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Her gönderen için bir kart: TÜM e-postalarını atmak için sola, tutmak için sağa kaydır.
+Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Gönderici başına bir kart: tüm postalarını atmak için sola, tutmak için sağa kaydır.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Önemli olanın bir kopyası SD kart, USB bellek ya da Google Drive'a. Sadece iyi fotoğraflar: asla kopyalar ya da kötüler değil.
 Une notification quand il t'écrit	Sana yazdığında bir bildirim
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	Her seferinde bir fotoğraf: atmak için sola, tutmak için sağa kaydır
+Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	Her seferinde bir fotoğraf: atmak için sola, tutmak için sağa kaydır.
 Une question, un souci, la version complète ? Écris-moi :	Bir soru, bir sorun, tam sürüm? Bana yaz:
 Utilise ton adresse et ton mot de passe Free.	Free adresini ve şifreni kullan.
 Utilise ton adresse et ton mot de passe La Poste.	La Poste adresini ve şifreni kullan.
@@ -802,6 +824,7 @@ vieux mails	eski e-posta
 ‹ Retour	‹ Geri
 ℹ️ %1 lus sans erreur. Les empreintes de la copie ne sont plus sur ce téléphone : impossible de comparer.	ℹ️ %1 hatasız okundu. Kopyanın parmak izleri artık bu telefonda değil: karşılaştırma yapılamıyor.
 ↩️ %1 dans la boîte de réception	↩️ %1 gelen kutusunda
+↩️ %1 mail(s) déjà sauvegardés avant l'interruption : repris là où ça s'était arrêté.	↩️ %1 posta kesintiden önce yedeklenmişti: kaldığı yerden devam edildi.
 ↩️ %1 remis dans la galerie	↩️ %1 galeriye geri konuldu
 ↩️ %1 remis à leur place	↩️ %1 yerine geri konuldu
 ↩️ Annuler	↩️ Geri al
@@ -812,7 +835,9 @@ vieux mails	eski e-posta
 ↩️ Ménage annulé (démonstration)	↩️ Temizlik geri alındı (demo)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 gelen kutuma geri koy
 ↩️ Remettre des mails	↩️ E-postaları geri al
+↩️ Réessayer ceux-là	↩️ Bunları yeniden dene
 ↩️ Tout remettre à sa place	↩️ Her şeyi yerine koy
+↩️ Une sauvegarde de mails coupée reprend là où elle s'était arrêtée.	↩️ Yarıda kalan posta yedeği kaldığı yerden devam eder.
 ⏳ En attente du prochain fichier dans Download. Touche les liens « Télécharger » du mail.	⏳ Download'da sonraki dosya bekleniyor. E-postadaki «İndir» bağlantılarına dokun.
 ⏳ En attente du prochain fichier dans Download…	⏳ Download'da sonraki dosya bekleniyor…
 ⏳ copie en cours…	⏳ kopyalanıyor…
@@ -823,6 +848,7 @@ vieux mails	eski e-posta
 ⚙️ Options	⚙️ Seçenekler
 ⚠️ %1 : à relancer.\n	⚠️ %1: yeniden başlatılacak.\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 hatalı: devam etmeden önce «yeniden başlatılacak» işaretli ZIP'leri yeniden başlat.
+⚠️ %1 mail(s) n'ont pas pu être sauvegardés	⚠️ %1 posta yedeklenemedi
 ⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.	⚠️ %1 e-posta atlandı (indirmesi çok yavaş ya da okunamıyor): bu adımı daha sonra tekrar çalıştır.
 ⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 yedeklenemedi: telefonda kalıyor.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ Diskteki %1 artık aynı değil veya okunamıyor:\n
@@ -839,6 +865,7 @@ vieux mails	eski e-posta
 ⚠️ à relancer	⚠️ yeniden başlatılacak
 ⚠️ à relancer (%1)	⚠️ yeniden başlatılacak (%1)
 ⚡ Fais tout pour moi	⚡ Hepsini benim için yap
+⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Postalar daha hızlı yedekleniyor ve kum saati gerçekten hareket ediyor.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Kopya tam değil (bozuk dosya, yeniden başlatılacak veya henüz kopyalanmadı). Önce kopyayı bitir: %1 tarafında hiçbir şey silme.
 ✅ %1 : terminé et vérifié.\n	✅ %1: bitti ve doğrulandı.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 kopya silindi
@@ -886,7 +913,9 @@ vieux mails	eski e-posta
 ✨ Ménage complet	✨ Tam temizlik
 ✨ Ménage complet guidé	✨ Rehberli tam temizlik
 ✨ Ménage du dimanche	✨ Pazar temizliği
+✨ Quoi de neuf : %1	✨ Yenilikler: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ Eski e-postalar çöp kutusuna (tanıtım)
+❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Her ekranın üstündeki küçük "?" ne işe yaradığını açıklar.
 ❤️ Santé du téléphone : %1 / 100	❤️ Telefon sağlığı: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Sola kaydır: tüm e-postaları çöp kutusuna   ·   Sağa kaydır: tutulur ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Atmak için sola kaydır   ·   Tutmak için sağa kaydır ➡
@@ -910,6 +939,7 @@ vieux mails	eski e-posta
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Tanıtım modu: telefonda hiçbir şeye dokunulmaz
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Her düğme önce e-posta listesini gösterir: tutmak istediklerinin işaretini kaldırır, sonra onaylarsın.
 👀 Voir et jeter ses mails maintenant	👀 E-postalarını şimdi gör ve at
+👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ Bir çöpü boşaltmadan önce içinde ne olduğunu görebilirsin.
 👁️ Voir	👁️ Gör
 👁️ Voir ce qu'il y a dedans	👁️ İçindekileri gör
 👆 Les expéditeurs que tu as jetés	👆 Attığın gönderenler
@@ -938,11 +968,13 @@ vieux mails	eski e-posta
 📂 Traiter un fichier ZIP	📂 Bir ZIP dosyası işle
 📂 Traiter un fichier ZIP à la main	📂 Bir ZIP dosyasını elle işle
 📅 Ton rapport du mois	📅 Aylık raporun
+📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Çubuğun altındaki küçük pano her şeyin iyi çalıştığını gösterir.
 📎 Gros mails	📎 Büyük e-postalar
 📕 Cocher les PDF	📕 PDF'leri işaretle
 📕 PDF enregistré dans Téléchargements / Clean Smart	📕 PDF İndirilenler / Clean Smart'a kaydedildi
 📕 PDF souvenir créé (démonstration)	📕 Anı PDF'i oluşturuldu (tanıtım)
 📖 Mode d'emploi	📖 Kullanım kılavuzu
+📖 Voir le mode d'emploi	📖 Kullanım kılavuzunu gör
 📤 Envoyer (%1)	📤 Gönder (%1)
 📦 Les plus grosses	📦 En büyükler
 📦 Quitter Google Photos	📦 Google Fotoğraflar'dan ayrıl
@@ -992,6 +1024,9 @@ vieux mails	eski e-posta
 🗑️ Vider la corbeille (%1)	🗑️ Çöpü boşalt (%1)
 🗜️ Compresser (%1)	🗜️ Sıkıştır (%1)
 😴 Pas ouvertes depuis 3 mois	😴 3 aydır açılmadı
+🚨 %1 mail(s) important(s) ne sont PAS à l'abri	🚨 %1 önemli posta GÜVENDE DEĞİL
+🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 Dikkat: %1 önemli posta yedeklenemedi.
+🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 Önemli bir posta yedeklenemezse uyarılırsın ve yeniden deneyebilirsin.
 🚫 Se désabonner	🚫 Abonelikten çık
 🛟 Rien n'est perdu	🛟 Hiçbir şey kaybolmadı
 🛡️ %1 (mises en favori)	🛡️ %1 (favori yapıldı)

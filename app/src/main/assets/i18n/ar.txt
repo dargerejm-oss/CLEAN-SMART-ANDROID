@@ -83,6 +83,7 @@ AUTOMATIQUE	تلقائي
 AUTRE	أخرى
 Adresse mail	عنوان البريد
 Adresse, serveur et mot de passe sont obligatoires.	العنوان والخادم وكلمة المرور مطلوبة
+Aide	مساعدة
 Alerte retirée	تم إلغاء التنبيه
 Alertes et rapport du mois	التنبيهات والتقرير الشهري
 Analyse de la boîte mail	تحليل صندوق البريد
@@ -168,15 +169,18 @@ Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	اختر مجل
 Choisis d'abord un dossier de sauvegarde.	اختر مجلد نسخ احتياطي أولًا.
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	اختر رسائلك: تُحفظ مع مرفقاتها، وملفات PDF في مجلد منفصل.
 Choisis une carte SD, une clé USB ou Google Drive	اختر بطاقة SD أو ذاكرة USB أو Google Drive
+Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	اختر فئة (مكررات، صور فاشلة، لقطات شاشة…) لترى ما يقترحه Clean Smart. لا يُمحى شيء حتى تلمس «تنظيف».
 Choix des plus belles photos…	اختيار أجمل الصور…
 Clean Smart : copie automatique	Clean Smart: نسخ تلقائي
 Clean Smart attend les fichiers dans Download…	Clean Smart ينتظر ملفًا في Download…
+Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	يبحث Clean Smart عن الملفات المؤقتة وغير المفيدة. صورك ومقاطع الفيديو والموسيقى لا تُمَس أبدًا. المشكوك فيه ينتظر 7 أيام في سلة.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	يقرأ Clean Smart آخر 3,000 رسالة (لا يحذف شيئًا).
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	يفحص Clean Smart هاتفك وصورك وبريدك. لا يُحذف شيء في هذه الخطوة.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	يفحص Clean Smart كل صورك (لا يحذف شيئًا).
 Clean Smart trouve en un clic :	يجد Clean Smart بلمسة واحدة:
 Clé USB (démonstration)	ذاكرة USB (عرض)
 Clé USB ou disque dur, avec un adaptateur USB-C	ذاكرة USB أو قرص صلب، مع محول USB-C
+Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	حدد الرسائل التي تريد حفظها: تُنسخ مع مرفقاتها إلى مجلد النسخ الاحتياطي. إذا توقف الأمر، تستأنف المرة التالية من حيث توقفت.
 Colis et livraisons	الطرود والتوصيل
 Combien de place faut-il ?	كم من المساحة؟
 Comme le téléphone	مثل الهاتف
@@ -186,6 +190,7 @@ Compresser %1 ?	ضغط %1؟
 Compression des vidéos	ضغط الفيديوهات
 Compris	فهمت
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	اربط صندوق بريد (Gmail، Outlook، Yahoo، Orange، Free…): فرز النشرات والرسائل الكبيرة والقديمة. يُحتفظ بالمهمة دائمًا.
+Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	اربط بريدك ثم اختر: ترتيب المرسلين، أو حفظ المهم في مكان آمن، أو إفراغ الرسائل القديمة. رسائل البنك والضرائب والصحة لا تُمَس أبدًا.
 Connecter	ربط
 Connecter ma boîte mail	اربط صندوق بريدي
 Connexion au serveur	الاتصال بالخادم
@@ -246,6 +251,7 @@ En pleine forme	بحالة ممتازة
 Envoyer %1	أرسل %1
 Envoyer le PDF souvenir	أرسل PDF الذكريات
 Envoyer le lien par e-mail · Exporter une fois	يرسل رابط تنزيل بالبريد · تصدير لمرة واحدة
+Envoyer le rapport à l'auteur	إرسال التقرير إلى المطور
 Erreur inattendue	خطأ غير متوقع
 Espace libéré	المساحة المستعادة
 Espace libéré depuis le début : %1. Une petite analyse ?	المساحة المستعادة منذ البداية: %1. تحليل سريع؟
@@ -280,6 +286,7 @@ Gros	كبير
 Gros mails (+ 5 Mo)	رسائل كبيرة (5 MB فأكثر)
 Grosses vidéos	فيديوهات كبيرة
 Groupe %1 · %2 photos	المجموعة %1 · %2 صور
+Ici tu copies toutes tes photos Google ou iCloud sur une clé ou un disque. C'est toi qui effaces à la fin, seulement quand tout est vérifié.	هنا تنسخ جميع صور Google أو iCloud إلى مفتاح USB أو قرص. أنت من يمحو في النهاية، وبعد التحقق من كل شيء فقط.
 Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	هنا الأمور شخصية: أنت تختار. شيء واحد في كل مرة: اسحب لليسار للحذف ولليمين للاحتفاظ.
 Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	لا مخاطرة هنا: ليس عليك فرز أي شيء. كل شيء يذهب إلى سلة المهملات ويمكن استرجاعه لمدة 30 يومًا.
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	رُفض تسجيل الدخول. يحتاج Gmail وYahoo وiCloud إلى كلمة مرور تطبيق، لا كلمة مرورك العادية.
@@ -296,6 +303,7 @@ Impossible de vider la corbeille	تعذّر إفراغ السلة
 Impôts	الضرائب
 Impôts - Administration	الضرائب - الإدارات
 Indique le serveur IMAP de ta messagerie (port 993, SSL).	أدخل خادم IMAP لخدمة بريدك (المنفذ 993، SSL).
+J'ai compris	فهمت
 J'ai demandé la copie	طلبت النسخة
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	فتحت القرص على حاسوب ورأيت صوري مرتبة حسب السنة
 J'ai traité tous les fichiers	عالجت كل الملفات
@@ -326,6 +334,7 @@ LIBÉRER LA PLACE	حرّر المساحة
 La boîte mail n'a pas répondu : réessaie plus tard.	لم يستجب البريد: حاول لاحقًا.
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	تم حذف النسخة على القرص: سينسخ Clean Smart كل شيء من البداية.
 La corbeille est vide.	سلة المهملات فارغة.
+La messagerie ne les a pas envoyés à temps. Ce n'est pas grave : ils sont toujours dans ta boîte mail.	لم يرسلها خادم البريد في الوقت المناسب. لا بأس: ما زالت في صندوق بريدك.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	تتحرر مساحة البريد عندما تُفرغ سلة البريد (عادةً خلال 30 يومًا).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	فشل النسخ الاحتياطي. افتح Clean Smart للتحقق من المجلد.
 Laisser partir	اتركها تُحذف
@@ -355,6 +364,8 @@ Lecture impossible : %1	غير قابل للقراءة: %1
 Les .apk d'applis déjà installées : ils ne servent plus.	ملفات ‎.apk لتطبيقات مثبتة بالفعل: لم تعد مفيدة.
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	آخر 200 رسالة في سلة البريد. اختر ما تريد إعادته إلى صندوق الوارد.
 Les 30 photos et vidéos qui prennent le plus de place	الصور والفيديوهات الـ 30 الأكثر استهلاكًا للمساحة
+Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	تُظهر الدوائر الخمس في الأعلى أين وصلت. المس الزر الكبير للمتابعة، ويمكنك تخطي أي خطوة.
+Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	التطبيقات الأكثر استهلاكًا للمساحة، وتلك التي لم تعد تفتحها. المس تطبيقًا لإزالته إن شئت.
 Les autres cases : inutile	البطاقات الأخرى: غير مفيدة
 Les favoris vont aussi dans « Mes meilleures ».	المفضلة تذهب أيضًا إلى «أفضل صوري».
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	ملفات Apple متاحة للتنزيل حوالي أسبوعين على privacy.apple.com: بعدها قدّم طلبًا جديدًا (لا يضيع شيء، المتابعة دون تكرار).
@@ -363,6 +374,7 @@ Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importa
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	الرسائل الأقدم من سنتين تذهب إلى سلة البريد.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	الرسائل الأكبر من 5 MB تذهب إلى سلة البريد.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	الرسائل المهمة (البنك، الضرائب، الصحة…) لا تُمسّ أبدًا.
+Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	تبقى الرسائل المحذوفة بالخطأ هنا 30 يومًا. المسها لإعادتها إلى صندوق بريدك.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	النشرات والإعلانات والإشعارات والرسائل المكررة تذهب إلى سلة البريد (كل صندوق الوارد).\n\nالرسائل المهمة لا تُلمس أبدًا.
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	الصور أولًا (فرز، الاحتفاظ بالأفضل، نسخ احتياطي، تحرير)، ثم الملفات غير المفيدة في الهاتف، ثم الرسائل.
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	الصور الأقدم من %1 أشهر والمنسوخة احتياطيًا ستغادر الهاتف (السلة 30 يومًا).
@@ -373,6 +385,7 @@ Les photos, vidéos et musiques ne sont jamais touchées.	الصور والفي�
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	لا تُقترح الصور القديمة للحذف إلا إذا كانت في النسخة الاحتياطية.
 Les plus belles photos du mois ou de l'année, à envoyer à un proche	أجمل صور الشهر أو السنة، لإرسالها إلى أحبائك.
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	أكبر التطبيقات وتلك التي لم تعد تفتحها: إلغاء التثبيت بلمسة.
+Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	تبقى الإعدادات بسيطة. القليلة الاستخدام في «الإعدادات المتقدمة». هل من مشكلة؟ «إرسال التقرير» يكتب لي رسالة جاهزة.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	الرسائل المزعجة تذهب إلى سلة البريد. أزل العلامة إذا لم تكن الرسالة مزعجة.
 Libérer	تحرير
 Libérer %1 ?	تحرير %1؟
@@ -433,6 +446,7 @@ Newsletters et pubs	النشرات والإعلانات
 Newsletters, pubs, notifications et mails en double.	النشرات والإعلانات والإشعارات والرسائل المكررة
 Nombre de fichiers dans le mail	عدد الملفات في الرسالة
 Normale	عادي
+Nouveautés de la version %1	جديد الإصدار %1
 Nouvelle version %1 disponible	إصدار جديد %1 متاح
 Oublier	حذف الحساب
 Oublier ce compte ?	حذف هذا الحساب؟
@@ -490,6 +504,7 @@ Préviens-moi si le téléphone n'a presque plus de place (moins de 1 Go), et un
 Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	جهّز %1 على الأقل على ذاكرة USB أو القرص (مع هامش 10 %).
 QUI T'ÉCRIT LE PLUS	من يراسلك أكثر
 Quand le mail de %1 est arrivé	عندما تصل رسالة من %1
+Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	أربع خطوات لصندوق بريد مرتب. تبقى الرسائل المحذوفة في سلة بريدك 30 يومًا.
 Quitter	خروج
 Quitter Google Photos	مغادرة Google Photos
 Quitter iCloud Photos	مغادرة صور iCloud
@@ -547,6 +562,7 @@ Sauvegarde avant suppression	نسخ احتياطي قبل الحذف
 Sauvegarde de mes bonnes photos	نسخ صوري الجيدة احتياطيًا
 Sauvegarde des mails	نسخ الرسائل احتياطيًا
 Sauvegarde des mails importants	نسخ الرسائل المهمة احتياطيًا
+Sauvegarde des mails sautés	نسخ الرسائل المتخطاة احتياطيًا
 Sauvegarde du mail %1 / %2	حفظ الرسالة %1 / %2
 Sauvegarder	احفظ
 Sauvegarder avant de supprimer	نسخ احتياطي قبل الحذف
@@ -562,12 +578,14 @@ Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google D
 Seules les nouvelles photos sont copiées à chaque fois.	في كل مرة تُنسخ الصور الجديدة فقط.
 Seuls les 20 premiers fichiers sont envoyés.	تُرسل أول 20 ملفًا فقط.
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	إذا رُفض تسجيل الدخول، أنشئ كلمة مرور تطبيق في أمان حساب Microsoft (يلزم التحقق بخطوتين).
+Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	إذا تعطل شيء: رسالة جاهزة بالأوقات والمشاكل، لا تتضمن صورك أو محتوى رسائلك أبدًا. تقرؤها قبل الإرسال.
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	وإلا سيعيد iPhone إرسال الصور إلى iCloud، وقد يؤدي الحذف في iCloud إلى حذفها من iPhone أيضًا.
 Sinon le téléphone renvoie les photos chez Google, et effacer chez Google peut aussi les effacer de ce téléphone.	وإلا سيعيد الهاتف إرسال الصور إلى Google، وقد يؤدي الحذف في Google إلى حذفها من هذا الهاتف أيضًا.
 Soldes d'hiver	تخفيضات الشتاء
 Souvent inutiles après coup	غالبًا لا فائدة منها لاحقًا.
 Stockage du téléphone	تخزين الهاتف
 Stricte	صارم
+Suis les étapes dans l'ordre. Chaque étape te dit ce qu'elle va faire avant de le faire.	اتبع الخطوات بالترتيب. كل خطوة تخبرك بما ستفعله قبل أن تفعله.
 Suivant	التالي
 Suivant ›	التالي ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	احذف هذا الملف بنفسك من Download لتحرير المساحة.
@@ -611,6 +629,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	هات
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	المس هنا: يتم التنزيل والتثبيت تلقائيًا (يطلب منك Android فقط «تحديث»)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	المس هنا للتنزيل، ثم افتح الملف للتثبيت
 Touche ici pour la version complète ou une question	المس هنا للنسخة الكاملة أو لطرح سؤال
+Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	المس الزر الأخضر الكبير: يرشدك Clean Smart شاشة بعد شاشة. لا يُمحى شيء نهائيًا قبل 30 يومًا.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	المس الصور التي تريد حذفها. كل الباقي يُحتفظ به. ضغطة مطولة: عرضها بالحجم الكامل.
 Touche pour fermer	المس للإغلاق
 Touche pour vérifier à nouveau	المس للفحص من جديد
@@ -620,6 +639,7 @@ Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	المس مر
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	المس ملفًا لفتحه. أزل التحديد عن الملفات التي تريد الاحتفاظ بها.
 Touche un mail pour le garder.	المس رسالة للاحتفاظ بها.
 Touche une image pour la cocher · appui long pour la voir en grand	المس صورة للاختيار · اضغط مطولًا للتكبير
+Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	المس صورة لتحديدها ثم «تنظيف». الضغط المطول يعرضها كبيرة. كل شيء يذهب إلى سلة المحذوفات ويمكنك إعادته.
 Toucher pour analyser	المس للتحليل
 Toucher pour voir	المس للعرض
 Toujours garder	احتفظ دائمًا
@@ -672,9 +692,11 @@ Téléphone, photos et mails : je te guide, un écran après l'autre	الهات�
 Un bouton, et c'est trié	زر واحد، كل شيء مرتب
 Un souci ? Écris-moi	مشكلة؟ راسلني
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	بطاقة لكل مرسل: اسحب يسارًا لحذف كل رسائله، ويمينًا للاحتفاظ بها.
+Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	بطاقة لكل مرسل: اسحب لليسار للتخلص من كل رسائله، ولليمين للاحتفاظ بها.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	نسخة مما يهم على بطاقة SD أو مفتاح USB أو Google Drive. الصور الجيدة فقط: لا مكررات ولا صور فاشلة.
 Une notification quand il t'écrit	تنبيه عندما يراسلك
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	صورة صورة: اسحب يسارًا للحذف، ويمينًا للاحتفاظ.
+Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	صورة واحدة في كل مرة: اسحب لليسار للتخلص منها، ولليمين للاحتفاظ بها.
 Une question, un souci, la version complète ? Écris-moi :	سؤال، مشكلة، أو تريد النسخة الكاملة؟ راسلني:
 Utilise ton adresse et ton mot de passe Free.	استخدم عنوان Free وكلمة مروره.
 Utilise ton adresse et ton mot de passe La Poste.	استخدم عنوان La Poste وكلمة مروره.
@@ -801,6 +823,7 @@ vieux mails	رسائل قديمة
 ‹ Retour	‹ رجوع
 ℹ️ %1 lus sans erreur. Les empreintes de la copie ne sont plus sur ce téléphone : impossible de comparer.	ℹ️ تمت قراءة %1 دون أخطاء. بصمات النسخ لم تعد على هذا الهاتف: المقارنة غير ممكنة.
 ↩️ %1 dans la boîte de réception	↩️ %1 في صندوق الوارد
+↩️ %1 mail(s) déjà sauvegardés avant l'interruption : repris là où ça s'était arrêté.	↩️ تم حفظ %1 رسالة قبل التوقف: استؤنف من حيث توقف.
 ↩️ %1 remis dans la galerie	↩️ أُعيدت %1 إلى المعرض
 ↩️ %1 remis à leur place	↩️ أُعيدت %1 إلى مكانها
 ↩️ Annuler	↩️ تراجع
@@ -811,7 +834,9 @@ vieux mails	رسائل قديمة
 ↩️ Ménage annulé (démonstration)	↩️ أُلغي التنظيف (عرض توضيحي)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 أُعيدت إلى صندوق البريد
 ↩️ Remettre des mails	↩️ استرجاع الرسائل
+↩️ Réessayer ceux-là	↩️ إعادة محاولة هذه الرسائل
 ↩️ Tout remettre à sa place	↩️ إعادة كل شيء إلى مكانه
+↩️ Une sauvegarde de mails coupée reprend là où elle s'était arrêtée.	↩️ النسخ الاحتياطي للرسائل المتوقف يستأنف من حيث توقف.
 ⏳ En attente du prochain fichier dans Download. Touche les liens « Télécharger » du mail.	⏳ بانتظار الملف التالي في Download. المس روابط «تنزيل» في الرسالة.
 ⏳ En attente du prochain fichier dans Download…	⏳ بانتظار الملف التالي في Download…
 ⏳ copie en cours…	⏳ جارٍ النسخ…
@@ -822,6 +847,7 @@ vieux mails	رسائل قديمة
 ⚙️ Options	⚙️ الخيارات
 ⚠️ %1 : à relancer.\n	⚠️ %1: أعد الفتح\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 بها أخطاء: أعد فتح ملفات ZIP المعلَّمة «أعد الفتح» قبل المتابعة.
+⚠️ %1 mail(s) n'ont pas pu être sauvegardés	⚠️ تعذر حفظ %1 رسالة
 ⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.	⚠️ تم تخطي %1 رسالة (بطيئة جدًا في التنزيل أو غير قابلة للقراءة): أعد هذه الخطوة لاحقًا.
 ⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ تعذّر حفظ %1: ستبقى على الهاتف.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 على القرص لم تعد متطابقة أو غير قابلة للقراءة:\n
@@ -838,6 +864,7 @@ vieux mails	رسائل قديمة
 ⚠️ à relancer	⚠️ أعد الفتح
 ⚠️ à relancer (%1)	⚠️ أعد الفتح (%1)
 ⚡ Fais tout pour moi	⚡ افعل كل شيء نيابةً عني
+⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ يتم حفظ الرسائل أسرع، والساعة الرملية تتحرك فعلًا.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ النسخة غير مكتملة (ملفات تالفة، أو يجب إعادة فتحها، أو لم تُنسخ بعد). أكمل النسخ أولًا: لا تحذف شيئًا من %1.
 ✅ %1 : terminé et vérifié.\n	✅ %1: مكتمل وتم التحقق منه\n
 ✅ %1 doublon(s) supprimé(s)	✅ تم حذف %1 مكررات
@@ -885,7 +912,9 @@ vieux mails	رسائل قديمة
 ✨ Ménage complet	✨ تنظيف كامل
 ✨ Ménage complet guidé	✨ تنظيف كامل موجَّه
 ✨ Ménage du dimanche	✨ تنظيف يوم الأحد
+✨ Quoi de neuf : %1	✨ الجديد: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ الرسائل القديمة إلى السلة (عرض)
+❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ علامة «؟» صغيرة أعلى كل شاشة تشرح فائدتها.
 ❤️ Santé du téléphone : %1 / 100	❤️ صحة الهاتف: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ يسارًا: كل رسائله إلى السلة   ·   يمينًا: احتفظ ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ اسحب يسارًا للحذف   ·   يمينًا للاحتفاظ ➡
@@ -909,6 +938,7 @@ vieux mails	رسائل قديمة
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 وضع العرض: لا يُلمس شيء على الهاتف.
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 كل زر يعرض قائمة الرسائل أولًا: أزل العلامة عما تريد الاحتفاظ به، ثم أكّد.
 👀 Voir et jeter ses mails maintenant	👀 اعرض رسائله واحذفها الآن
+👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ قبل إفراغ سلة المحذوفات، يمكنك رؤية ما بداخلها.
 👁️ Voir	👁️ عرض
 👁️ Voir ce qu'il y a dedans	👁️ عرض ما بداخلها
 👆 Les expéditeurs que tu as jetés	👆 المرسلون الذين حذفتهم
@@ -937,11 +967,13 @@ vieux mails	رسائل قديمة
 📂 Traiter un fichier ZIP	📂 معالجة ملف ZIP
 📂 Traiter un fichier ZIP à la main	📂 معالجة ملف ZIP يدويًا
 📅 Ton rapport du mois	📅 تقريرك الشهري
+📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 لوحة صغيرة تحت الشريط تُظهر أن كل شيء يعمل جيدًا.
 📎 Gros mails	📎 رسائل كبيرة
 📕 Cocher les PDF	📕 اختر PDF
 📕 PDF enregistré dans Téléchargements / Clean Smart	📕 حُفظ PDF في التنزيلات / Clean Smart
 📕 PDF souvenir créé (démonstration)	📕 تم إنشاء PDF الذكريات (عرض)
 📖 Mode d'emploi	📖 دليل الاستخدام
+📖 Voir le mode d'emploi	📖 عرض دليل الاستخدام
 📤 Envoyer (%1)	📤 إرسال (%1)
 📦 Les plus grosses	📦 الأكبر
 📦 Quitter Google Photos	📦 مغادرة Google Photos
@@ -991,6 +1023,9 @@ vieux mails	رسائل قديمة
 🗑️ Vider la corbeille (%1)	🗑️ إفراغ سلة المهملات (%1)
 🗜️ Compresser (%1)	🗜️ ضغط (%1)
 😴 Pas ouvertes depuis 3 mois	😴 لم يُفتح منذ 3 أشهر
+🚨 %1 mail(s) important(s) ne sont PAS à l'abri	🚨 %1 رسالة مهمة غير محفوظة في مكان آمن
+🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 تنبيه: تعذر حفظ %1 رسالة مهمة.
+🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 إذا تعذر حفظ رسالة مهمة، يتم تنبيهك ويمكنك المحاولة مجددًا.
 🚫 Se désabonner	🚫 إلغاء الاشتراك
 🛟 Rien n'est perdu	🛟 لم يضع شيء
 🛡️ %1 (mises en favori)	🛡️ %1 (أصبحت مفضلة)

@@ -12,6 +12,14 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.13 : (1) journal de bord `data/JournalMail.kt` (`files/journal_clean_smart.txt` : temps par mail et soucis, JAMAIS d'objet ni de contenu) ;
+  (2) « Envoyer le rapport à l'auteur » (Options › Réglages avancés, `Contact.rapport`) : mail déjà rempli avec version, téléphone, place et les 60 dernières lignes du journal ;
+  (3) sauvegarde des mails « reprise » (`ReprisMails` : uid déjà copiés mémorisés par compte + dossier, oubliés après 7 jours ou quand tout est fini, index.html mis à jour tous les 50 mails) ;
+  (4) `forEachMail` rend des `Saute(uid, objet)` ; `vm.mailSautes` + `vm.mailReessayer()` ; `CarteSautes` (ui/Aide.kt) sous l'étape mails de l'accueil, du Ménage guidé et de « Sauver des mails » ;
+  (5) « Quoi de neuf » dans le bandeau orange : `store/nouveautes.json` (fr/en) est mis dans `version.json` par le workflow (jq), lu par `MiseAJour.notes` ;
+  (6) alerte rouge si un mail important (`aGarder`) est sauté (`vm.mailSautesImportants`) ; (7) petit « ❓ » dans la barre du haut (`AideDialog`, `texteAide`) ;
+  (8) fiche « Nouveautés » (`NouveautesDialog`) une seule fois après une mise à jour (pref `accueil.nouveautes`, jamais sur une installation neuve).
+  Pour la prochaine version : changer le texte de `NouveautesDialog` et `store/nouveautes.json`. Non compilé en local : vérifier le build GitHub, puis sur un téléphone.
 - 2.3.12 : (1) mails beaucoup plus rapides : JavaMail lisait par morceaux de 16 Ko (`mail.imaps.fetchsize` = 256 Ko dans `connect()`).
   (2) sablier vivant : `BusyDialog` lui donne l'horloge de l'écran (`withFrameMillis`, indépendante des animations coupées par le
   téléphone et du pourcentage) ; `Sablier(horloge = …)` dessine des grains qui tombent et un léger balancement.

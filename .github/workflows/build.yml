@@ -45,7 +45,12 @@ jobs:
         run: |
           VC=$(grep -oP 'versionCode \K\d+' app/build.gradle)
           VN=$(grep -oP 'versionName "\K[^"]+' app/build.gradle)
-          echo "{\"versionCode\": $VC, \"versionName\": \"$VN\"}" > version.json
+          # 2.3.13 : « Quoi de neuf » (store/nouveautes.json) affiche dans le bandeau orange de mise a jour
+          if [ -f store/nouveautes.json ]; then
+            jq -n --argjson vc "$VC" --arg vn "$VN" --slurpfile n store/nouveautes.json '{versionCode:$vc, versionName:$vn, notes:$n[0]}' > version.json
+          else
+            echo "{\"versionCode\": $VC, \"versionName\": \"$VN\"}" > version.json
+          fi
           cat version.json
 
       - name: Publier l'APK et l'AAB

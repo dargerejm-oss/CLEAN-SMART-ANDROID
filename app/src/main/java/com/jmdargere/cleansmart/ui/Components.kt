@@ -140,6 +140,15 @@ object Contact {
     }
 }
 
+/** 2.3.13 : le rapport joint au mail « Envoyer le rapport » : version, telephone, place libre et journal des temps. Jamais de contenu de mail ni de photo. */
+fun Contact.rapport(domaineMail: String): String {
+    val st = runCatching { android.os.StatFs(android.os.Environment.getDataDirectory().path) }.getOrNull()
+    val place = if (st != null) fmtBytes(st.availableBytes) + " libres sur " + fmtBytes(st.totalBytes) else "?"
+    return fiche().removeSuffix("Mon souci : ") +
+        "Langue : ${Tr.langue} · Place : $place" + (if (domaineMail.isNotEmpty()) " · Messagerie : $domaineMail" else "") + "\n\n" +
+        "— Journal (temps et soucis, sans le contenu de tes mails) —\n" + com.jmdargere.cleansmart.data.JournalMail.fin(60) + "\n\nMon souci : "
+}
+
 /** Trois gros boutons : Instagram, mail, WhatsApp / appel. */
 @Composable
 fun BoutonsContact() {

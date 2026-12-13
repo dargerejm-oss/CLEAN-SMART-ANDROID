@@ -83,6 +83,7 @@ AUTOMATIQUE	自动
 AUTRE	其他
 Adresse mail	邮箱地址
 Adresse, serveur et mot de passe sont obligatoires.	地址、服务器和密码为必填项。
+Aide	帮助
 Alerte retirée	已取消提醒
 Alertes et rapport du mois	提醒和月度报告
 Analyse de la boîte mail	正在分析邮箱
@@ -168,15 +169,18 @@ Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	请先选择备
 Choisis d'abord un dossier de sauvegarde.	请先选择备份文件夹。
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	选择你的邮件：连同附件一起保存，PDF 放在单独的文件夹
 Choisis une carte SD, une clé USB ou Google Drive	选择 SD 卡、U 盘或 Google Drive
+Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	选择一个类别（重复、拍坏的照片、截图…）查看 Clean Smart 的建议。在你点“清理”之前，什么都不会删除。
 Choix des plus belles photos…	正在挑选最美的照片…
 Clean Smart : copie automatique	Clean Smart：自动复制
 Clean Smart attend les fichiers dans Download…	Clean Smart 正在等待 Download 中的文件…
+Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart 会查找临时和无用文件。你的照片、视频和音乐绝不会被动。存疑的文件会在回收站等 7 天。
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart 读取最近的 3,000 封邮件（不会删除任何内容）。
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart 会查看你的手机、照片和邮箱。这一步不会删除任何东西。
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart 查看你的所有照片（不会删除任何内容）。
 Clean Smart trouve en un clic :	Clean Smart 一键找出：
 Clé USB (démonstration)	U 盘（演示）
 Clé USB ou disque dur, avec un adaptateur USB-C	U 盘或硬盘，配合 USB-C 转接头
+Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	勾选要保留的邮件：它们会连同附件复制到你的备份文件夹。如果中断，下次会从中断处继续。
 Colis et livraisons	包裹和快递
 Combien de place faut-il ?	需要多少空间？
 Comme le téléphone	跟随手机
@@ -186,6 +190,7 @@ Compresser %1 ?	压缩 %1？
 Compression des vidéos	正在压缩视频
 Compris	知道了
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	连接你的邮箱（Gmail、Outlook、Yahoo、Orange、Free…）：整理订阅邮件、大邮件和旧邮件，重要邮件始终保留。
+Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	连接你的邮箱，然后选择：整理发件人、把重要邮件放到安全处，或清空旧邮件。银行、税务和健康相关的邮件绝不会被动。
 Connecter	连接
 Connecter ma boîte mail	连接我的邮箱
 Connexion au serveur	正在连接服务器
@@ -246,6 +251,7 @@ En pleine forme	状态极佳
 Envoyer %1	发送 %1
 Envoyer le PDF souvenir	发送纪念 PDF
 Envoyer le lien par e-mail · Exporter une fois	通过电子邮件发送下载链接 · 导出一次
+Envoyer le rapport à l'auteur	向作者发送报告
 Erreur inattendue	意外错误
 Espace libéré	已释放空间
 Espace libéré depuis le début : %1. Une petite analyse ?	开始以来已释放：%1。来个快速分析？
@@ -281,6 +287,7 @@ Gros	大
 Gros mails (+ 5 Mo)	大邮件（5 MB 以上）
 Grosses vidéos	大视频
 Groupe %1 · %2 photos	第 %1 组 · %2 张照片
+Ici tu copies toutes tes photos Google ou iCloud sur une clé ou un disque. C'est toi qui effaces à la fin, seulement quand tout est vérifié.	在这里把你所有的 Google 或 iCloud 照片复制到 U 盘或硬盘。最后由你自己删除，且只在全部核对无误后。
 Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	这里是私人内容：由你来选。一次一个：向左滑扔掉，向右滑保留。
 Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	这里没有任何风险：你什么都不用挑。所有内容进入回收站，30 天内可恢复。
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	登录被拒绝。Gmail、Yahoo 和 iCloud 需要应用专用密码，而不是你平常的密码。
@@ -297,6 +304,7 @@ Impossible de vider la corbeille	无法清空回收站
 Impôts	税务
 Impôts - Administration	税务 - 政府
 Indique le serveur IMAP de ta messagerie (port 993, SSL).	输入你的邮件服务 IMAP 服务器（端口 993，SSL）。
+J'ai compris	明白了
 J'ai demandé la copie	我已申请副本
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	我已在电脑上打开磁盘，能按年份看到我的照片。
 J'ai traité tous les fichiers	我已处理所有文件
@@ -327,6 +335,7 @@ LIBÉRER LA PLACE	释放空间
 La boîte mail n'a pas répondu : réessaie plus tard.	邮箱没有响应：请稍后再试。
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	磁盘上的副本已被删除：Clean Smart 会从头重新复制所有内容。
 La corbeille est vide.	回收站是空的。
+La messagerie ne les a pas envoyés à temps. Ce n'est pas grave : ils sont toujours dans ta boîte mail.	邮件服务器没有及时发送它们。别担心：它们仍在你的邮箱里。
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	邮件的空间会在邮箱回收站清空后释放（通常 30 天内）。
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	备份未能完成。打开 Clean Smart 检查文件夹。
 Laisser partir	任其删除
@@ -356,6 +365,8 @@ Lecture impossible : %1	无法读取：%1
 Les .apk d'applis déjà installées : ils ne servent plus.	已安装应用的 .apk：已不再需要。
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	邮箱回收站中最近的 200 封邮件。勾选要放回收件箱的邮件。
 Les 30 photos et vidéos qui prennent le plus de place	占用空间最多的 30 张照片和视频
+Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	顶部的 5 个圆圈显示你的进度。点击大按钮继续，也可以跳过某一步。
+Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	占用空间最多的应用，以及你不再打开的应用。需要的话，点一个即可卸载。
 Les autres cases : inutile	其他选项：不需要
 Les favoris vont aussi dans « Mes meilleures ».	收藏的照片也会放进“我的精选”。
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	Apple 的文件在 privacy.apple.com 上保留约 2 周：如果已过期，请重新申请（什么都不会丢失，会继续且不重复）。
@@ -364,6 +375,7 @@ Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importa
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	超过 2 年的邮件进入邮箱回收站。
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	超过 5 MB 的邮件进入邮箱回收站。
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	重要邮件（银行、税务、医疗……）永远不会被动。
+Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	误删的邮件会在这里保留 30 天。点一下即可放回邮箱。
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	订阅邮件、广告、通知和重复邮件进入邮箱回收站（整个收件箱）。\n\n重要邮件永远不会被触碰。
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	先照片（整理、保留最好的、备份、释放），然后是手机上的无用文件，最后是邮件。
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	已备份的超过 %1 个月的照片会离开手机（回收站，30 天）。
@@ -374,6 +386,7 @@ Les photos, vidéos et musiques ne sont jamais touchées.	照片、视频和音�
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	较旧的照片只有在已备份时才会被建议放入回收站。
 Les plus belles photos du mois ou de l'année, à envoyer à un proche	本月或今年最美的照片，发给亲人
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	最大的和不再打开的应用：一键卸载
+Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	设置保持简单。不常用的在“高级设置”里。有问题？“发送报告”会给我写一封已填好的邮件。
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	垃圾邮件进入邮箱回收站。如果某封不是垃圾邮件，请取消勾选。
 Libérer	释放
 Libérer %1 ?	释放 %1？
@@ -434,6 +447,7 @@ Newsletters et pubs	订阅邮件和广告
 Newsletters, pubs, notifications et mails en double.	订阅邮件、广告、通知和重复邮件。
 Nombre de fichiers dans le mail	邮件中的文件数
 Normale	正常
+Nouveautés de la version %1	版本 %1 的新功能
 Nouvelle version %1 disponible	新版本 %1 可用
 Oublier	移除
 Oublier ce compte ?	移除此账号？
@@ -491,6 +505,7 @@ Préviens-moi si le téléphone n'a presque plus de place (moins de 1 Go), et un
 Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	请在 U 盘或磁盘上预留至少 %1（留 10 % 余量）。
 QUI T'ÉCRIT LE PLUS	给你发邮件最多的人
 Quand le mail de %1 est arrivé	%1 的邮件到达后
+Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	四步整理好邮箱。删除的邮件会在邮箱回收站保留 30 天。
 Quitter	退出
 Quitter Google Photos	离开 Google 相册
 Quitter iCloud Photos	离开 iCloud 照片
@@ -548,6 +563,7 @@ Sauvegarde avant suppression	删除前备份
 Sauvegarde de mes bonnes photos	正在备份我的好照片
 Sauvegarde des mails	正在备份邮件
 Sauvegarde des mails importants	正在备份重要邮件
+Sauvegarde des mails sautés	备份被跳过的邮件
 Sauvegarde du mail %1 / %2	正在保存邮件 %1 / %2
 Sauvegarder	备份
 Sauvegarder avant de supprimer	删除前备份
@@ -563,12 +579,14 @@ Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google D
 Seules les nouvelles photos sont copiées à chaque fois.	每次只复制新照片。
 Seuls les 20 premiers fichiers sont envoyés.	只发送前 20 个文件。
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	如果登录被拒绝，请在 Microsoft 账号安全设置中创建应用密码（需要两步验证）。
+Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	如果有卡住：一封已填好用时和问题的邮件，绝不包含你的照片或邮件内容。发送前你可以先阅读。
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	否则 iPhone 会把照片重新上传到 iCloud，而在 iCloud 删除也可能把它们从 iPhone 删除。
 Sinon le téléphone renvoie les photos chez Google, et effacer chez Google peut aussi les effacer de ce téléphone.	否则手机会把照片重新上传到 Google，而在 Google 删除也可能把它们从这部手机删除。
 Soldes d'hiver	冬季特卖
 Souvent inutiles après coup	过后通常没用
 Stockage du téléphone	手机存储
 Stricte	严格
+Suis les étapes dans l'ordre. Chaque étape te dit ce qu'elle va faire avant de le faire.	按顺序完成各步骤。每一步在执行前都会告诉你要做什么。
 Suivant	下一步
 Suivant ›	下一步 ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	请自己在「下载」中删除此文件以腾出空间。
@@ -612,6 +630,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	手机
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	点这里：会自动下载并安装（Android 只会让你点“更新”）
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	点这里下载，然后打开文件进行安装
 Touche ici pour la version complète ou une question	点这里获取完整版或提问
+Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	点击绿色大按钮：Clean Smart 会一屏一屏地引导你。30 天内不会永久删除任何内容。
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	点选要删除的照片，其余全部保留。长按：查看大图。
 Touche pour fermer	点按关闭
 Touche pour vérifier à nouveau	点击重新检查
@@ -621,6 +640,7 @@ Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	在「给你�
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	点一个文件即可打开。取消勾选要保留的文件。
 Touche un mail pour le garder.	点一封邮件即可保留。
 Touche une image pour la cocher · appui long pour la voir en grand	点图片勾选 · 长按查看大图
+Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	点一张照片勾选，然后点“清理”。长按可放大查看。所有内容都进回收站，可以全部恢复。
 Toucher pour analyser	点击分析
 Toucher pour voir	点击查看
 Toujours garder	总是保留
@@ -673,9 +693,11 @@ Téléphone, photos et mails : je te guide, un écran après l'autre	手机、�
 Un bouton, et c'est trié	一个按钮，整理完毕
 Un souci ? Écris-moi	有问题？给我写信
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	每个发件人一张卡片：向左滑删除其全部邮件，向右滑保留。
+Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	每个发件人一张卡片：向左滑扔掉他的所有邮件，向右滑保留。
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	把重要内容复制到 SD 卡、U 盘或 Google Drive。只备份好照片：绝不备份重复或拍坏的。
 Une notification quand il t'écrit	对方来信时提醒
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	一次一张：向左滑删除，向右滑保留
+Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	一次一张：向左滑扔掉，向右滑保留。
 Une question, un souci, la version complète ? Écris-moi :	有问题、遇到困难、想要完整版？请联系我：
 Utilise ton adresse et ton mot de passe Free.	使用你的 Free 地址和密码。
 Utilise ton adresse et ton mot de passe La Poste.	使用你的 La Poste 地址和密码。
@@ -802,6 +824,7 @@ vieux mails	封旧邮件
 ‹ Retour	‹ 返回
 ℹ️ %1 lus sans erreur. Les empreintes de la copie ne sont plus sur ce téléphone : impossible de comparer.	ℹ️ 已无误读取 %1。此手机上已没有副本的指纹：无法比较。
 ↩️ %1 dans la boîte de réception	↩️ %1 已回到收件箱
+↩️ %1 mail(s) déjà sauvegardés avant l'interruption : repris là où ça s'était arrêté.	↩️ 中断前已备份 %1 封邮件：从中断处继续。
 ↩️ %1 remis dans la galerie	↩️ %1 已放回相册
 ↩️ %1 remis à leur place	↩️ %1 已放回原处
 ↩️ Annuler	↩️ 撤销
@@ -812,7 +835,9 @@ vieux mails	封旧邮件
 ↩️ Ménage annulé (démonstration)	↩️ 已撤销清理（演示）
 ↩️ Remettre %1 dans ma boîte	↩️ 把 %1 放回收件箱
 ↩️ Remettre des mails	↩️ 恢复邮件
+↩️ Réessayer ceux-là	↩️ 重试这些邮件
 ↩️ Tout remettre à sa place	↩️ 全部放回原处
+↩️ Une sauvegarde de mails coupée reprend là où elle s'était arrêtée.	↩️ 中断的邮件备份会从中断处继续。
 ⏳ En attente du prochain fichier dans Download. Touche les liens « Télécharger » du mail.	⏳ 正在 Download 中等待下一个文件。请点邮件中的「下载」链接。
 ⏳ En attente du prochain fichier dans Download…	⏳ 正在 Download 中等待下一个文件…
 ⏳ copie en cours…	⏳ 复制中…
@@ -823,6 +848,7 @@ vieux mails	封旧邮件
 ⚙️ Options	⚙️ 选项
 ⚠️ %1 : à relancer.\n	⚠️ %1：需重新运行。\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 出错：继续之前，请重新运行标有「需重新运行」的 ZIP。
+⚠️ %1 mail(s) n'ont pas pu être sauvegardés	⚠️ %1 封邮件未能备份
 ⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.	⚠️ 已跳过 %1 封邮件（下载太慢或无法读取）：请稍后重新运行此步骤。
 ⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 未能备份：它们仍留在手机上。
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ 磁盘上的 %1 已不一致或无法读取：\n
@@ -839,6 +865,7 @@ vieux mails	封旧邮件
 ⚠️ à relancer	⚠️ 需重新运行
 ⚠️ à relancer (%1)	⚠️ 需重新运行（%1）
 ⚡ Fais tout pour moi	⚡ 全部帮我做
+⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ 邮件备份更快，沙漏也真的会动了。
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ 副本不完整（文件损坏、需重新运行或尚未复制）。请先完成复制：不要在 %1 删除任何内容。
 ✅ %1 : terminé et vérifié.\n	✅ %1：已完成并核对。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 已删除 %1 个重复
@@ -886,7 +913,9 @@ vieux mails	封旧邮件
 ✨ Ménage complet	✨ 全面清理
 ✨ Ménage complet guidé	✨ 引导式全面清理
 ✨ Ménage du dimanche	✨ 周日清理
+✨ Quoi de neuf : %1	✨ 新功能：%1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ 旧邮件已移至回收站（演示）
+❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ 每个屏幕顶部的小“?”会说明它的用途。
 ❤️ Santé du téléphone : %1 / 100	❤️ 手机健康：%1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ 向左滑：其全部邮件进入回收站   ·   向右滑：保留 ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ 向左滑删除   ·   向右滑保留 ➡
@@ -910,6 +939,7 @@ vieux mails	封旧邮件
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 演示模式：不会触碰手机上的任何内容
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 每个按钮都会先显示邮件列表：取消勾选要保留的，然后确认。
 👀 Voir et jeter ses mails maintenant	👀 立即查看并删除其邮件
+👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ 清空回收站之前，可以先看看里面有什么。
 👁️ Voir	👁️ 查看
 👁️ Voir ce qu'il y a dedans	👁️ 查看里面有什么
 👆 Les expéditeurs que tu as jetés	👆 你删除的发件人
@@ -938,11 +968,13 @@ vieux mails	封旧邮件
 📂 Traiter un fichier ZIP	📂 处理 ZIP 文件
 📂 Traiter un fichier ZIP à la main	📂 手动处理 ZIP 文件
 📅 Ton rapport du mois	📅 你的月度报告
+📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 进度条下方的小面板显示一切运行正常。
 📎 Gros mails	📎 大邮件
 📕 Cocher les PDF	📕 勾选 PDF
 📕 PDF enregistré dans Téléchargements / Clean Smart	📕 PDF 已保存到 下载 / Clean Smart
 📕 PDF souvenir créé (démonstration)	📕 已创建纪念 PDF（演示）
 📖 Mode d'emploi	📖 使用说明
+📖 Voir le mode d'emploi	📖 查看使用说明
 📤 Envoyer (%1)	📤 发送（%1）
 📦 Les plus grosses	📦 最大的
 📦 Quitter Google Photos	📦 离开 Google 相册
@@ -992,6 +1024,9 @@ vieux mails	封旧邮件
 🗑️ Vider la corbeille (%1)	🗑️ 清空回收站（%1）
 🗜️ Compresser (%1)	🗜️ 压缩（%1）
 😴 Pas ouvertes depuis 3 mois	😴 3 个月未打开
+🚨 %1 mail(s) important(s) ne sont PAS à l'abri	🚨 %1 封重要邮件尚未得到保护
+🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 注意：%1 封重要邮件未能备份。
+🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 如果重要邮件没能备份，你会收到提醒，并可以重试。
 🚫 Se désabonner	🚫 退订
 🛟 Rien n'est perdu	🛟 什么都没丢
 🛡️ %1 (mises en favori)	🛡️ %1（已设为收藏）

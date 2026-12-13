@@ -152,6 +152,9 @@ class MotDePasseRefuse(msg: String) : MailException(msg)
 /** Temps maximum pour sauvegarder UN mail (telechargement + ecriture) : au-dela, il est saute et le suivant commence. */
 private const val DELAI_MAIL_S = 240L
 
+/** 2.3.13 : un mail que la messagerie n'a pas pu envoyer a temps (on garde son numero pour pouvoir le reessayer). */
+data class Saute(val uid: Long, val objet: String)
+
 /** Parcourt un mail et appelle [onFile] pour chaque piece jointe (partie avec un nom de fichier). */
 fun attachments(mp: Multipart, onFile: (Part) -> Unit) {
     for (i in 0 until mp.count) {
@@ -697,10 +700,13 @@ class MailCleaner(private val ctx: Context) {
      * n'arrive pas a envoyer) est SAUTE au lieu de bloquer tout le reste : on se reconnecte et on passe au suivant.
      * Retourne les mails sautes (pour le dire a la fin).
      */
-    fun forEachMail(uids: List<Long>, progress: (String, Int) -> Unit, block: (Message) -> Unit): List<String> {
-        val sautes = ArrayList<String>()
+    fun forEachMail(uids: List<Long>, progress: (String, Int) -> Unit, reussi: (Long) -> Unit = {}, block: (Message) -> Unit): List<Saute> {
+        val sautes = ArrayList<Saute>()
+        val debutTout = System.currentTimeMillis()
+        JournalMail.note("Sauvegarde de ${uids.size} mail(s) : début")
         val n = uids.size.coerceAtLeast(1)
         var st = connect()
+        JournalMail.note("Connexion à la messagerie : " + JournalMail.sec(System.currentTimeMillis() - debutTout))
         var inbox: IMAPFolder? = null
         var pool = nouvelOuvrier()
         fun ouvrir(s: Store): IMAPFolder = (s.getFolder("INBOX") as IMAPFolder).apply { open(Folder.READ_ONLY) }
@@ -719,6 +725,8 @@ class MailCleaner(private val ctx: Context) {
             inbox = ouvrir(st)
             uids.forEachIndexed { i, uid ->
                 var objet = ""
+                val debutMail = System.currentTimeMillis()
+                val octets0 = Activite.octets()
                 try {
                     val msg = inbox!!.getMessageByUID(uid)
                     if (msg != null) {
@@ -727,25 +735,32 @@ class MailCleaner(private val ctx: Context) {
                         val travail = pool.submit { block(msg) }
                         try {
                             travail.get(DELAI_MAIL_S, java.util.concurrent.TimeUnit.SECONDS)
+                            reussi(uid)
+                            JournalMail.note("mail ${i + 1}/${uids.size} : ok en " + JournalMail.sec(System.currentTimeMillis() - debutMail) +
+                                ", " + fmtBytes(Activite.octets() - octets0))
                         } catch (e: java.util.concurrent.TimeoutException) {
                             travail.cancel(true)
                             pool.shutdownNow()
                             pool = nouvelOuvrier()
-                            sautes += objet.ifEmpty { "UID $uid" }
+                            sautes += Saute(uid, objet.ifEmpty { "UID $uid" })
+                            JournalMail.note("mail ${i + 1}/${uids.size} : SAUTÉ, délai de ${DELAI_MAIL_S} s dépassé (" + fmtBytes(Activite.octets() - octets0) + " reçus)")
                             reconnecter()
                         } catch (e: java.util.concurrent.ExecutionException) {
                             val cause = e.cause ?: e
                             // souci de reseau ou de messagerie : on saute ce mail ; tout autre souci (dossier de sauvegarde...) arrete tout
                             if (cause is javax.mail.MessagingException || cause is java.net.SocketException || cause is java.io.EOFException) {
                                 android.util.Log.w("CleanSmart", "Mail saute (${objet}) : ${cause.message}")
-                                sautes += objet.ifEmpty { "UID $uid" }
+                                sautes += Saute(uid, objet.ifEmpty { "UID $uid" })
+                                JournalMail.note("mail ${i + 1}/${uids.size} : SAUTÉ après " + JournalMail.sec(System.currentTimeMillis() - debutMail) +
+                                    " (" + cause.javaClass.simpleName + ")")
                                 reconnecter()
                             } else throw cause
                         }
                     }
                 } catch (e: javax.mail.MessagingException) {
                     android.util.Log.w("CleanSmart", "Mail illisible (UID $uid) : ${e.message}")
-                    sautes += objet.ifEmpty { "UID $uid" }
+                    sautes += Saute(uid, objet.ifEmpty { "UID $uid" })
+                    JournalMail.note("mail ${i + 1}/${uids.size} : illisible (" + e.javaClass.simpleName + ")")
                     reconnecter()
                 }
                 progress(Tr.t("Sauvegarde du mail %1 / %2", i + 1, uids.size), 100 * (i + 1) / n)
@@ -754,6 +769,7 @@ class MailCleaner(private val ctx: Context) {
             pool.shutdownNow()
             runCatching { if (inbox?.isOpen == true) inbox!!.close(false) }
             runCatching { st.close() }
+            JournalMail.note("Sauvegarde des mails : fin après " + JournalMail.sec(System.currentTimeMillis() - debutTout) + ", ${sautes.size} sauté(s)")
         }
         return sautes
     }

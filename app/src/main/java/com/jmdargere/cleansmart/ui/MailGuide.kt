@@ -99,6 +99,7 @@ fun MailGuide(vm: AppViewModel, ask: (Confirm) -> Unit, openTri: () -> Unit, cho
                 Bleu, prochaine == 3, 3 in d,
                 if (vm.backupReady()) Tr.t("Mettre à l'abri") else Tr.t("Choisir un dossier"),
                 if (vm.backupReady()) ({ vm.mailGuideSave() }) else chooseFolder)
+            CarteSautes(vm)
             EtapeCarte(4, "📤", Tr.t("Je libère la boîte"),
                 Tr.t("%1les mails de plus de %2 ans vont à la corbeille (sauf les importants).", if (r != null) plural(r.oldCount, Tr.t("vieux mail"), Tr.t("vieux mails")) + " · " + fmtBytes(r.oldBytes) + " · " else "", vm.settings.oldMailYears),
                 Vert, prochaine == 4, 4 in d, Tr.t("Voir la liste et libérer")) {

@@ -83,6 +83,7 @@ AUTOMATIQUE	AUTOMÁTICO
 AUTRE	OUTROS
 Adresse mail	Endereço de e-mail
 Adresse, serveur et mot de passe sont obligatoires.	Endereço, servidor e palavra-passe são obrigatórios.
+Aide	Ajuda
 Alerte retirée	Alerta removido
 Alertes et rapport du mois	Alertas e relatório do mês
 Analyse de la boîte mail	Análise da caixa de correio
@@ -168,15 +169,18 @@ Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	Escolha primeir
 Choisis d'abord un dossier de sauvegarde.	Escolha primeiro uma pasta de cópia.
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	Escolha os seus e-mails: são guardados com os anexos, os PDF numa pasta à parte
 Choisis une carte SD, une clé USB ou Google Drive	Escolha um cartão SD, uma pen USB ou o Google Drive
+Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Escolhe uma categoria (duplicados, fotos falhadas, capturas…) para ver o que o Clean Smart sugere. Nada é apagado até tocares em "Limpar".
 Choix des plus belles photos…	Escolha das fotos mais bonitas…
 Clean Smart : copie automatique	Clean Smart: cópia automática
 Clean Smart attend les fichiers dans Download…	O Clean Smart espera os ficheiros em Download…
+Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	O Clean Smart procura ficheiros temporários e inúteis. As tuas fotos, vídeos e músicas nunca são tocados. O que é duvidoso espera 7 dias num lixo.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	O Clean Smart lê os últimos 3 000 e-mails (nada é apagado).
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	O Clean Smart olha para o telefone, as fotos e o e-mail. Nada é apagado neste passo.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	O Clean Smart vê todas as suas fotos (nada é apagado).
 Clean Smart trouve en un clic :	O Clean Smart encontra num toque:
 Clé USB (démonstration)	Pen USB (demonstração)
 Clé USB ou disque dur, avec un adaptateur USB-C	Pen USB ou disco rígido, com um adaptador USB-C
+Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Marca os e-mails a guardar: são copiados com os anexos para a tua pasta de cópia. Se parar, da vez seguinte continua onde ficou.
 Colis et livraisons	Encomendas e entregas
 Combien de place faut-il ?	Quanto espaço é preciso?
 Comme le téléphone	Como o telemóvel
@@ -186,6 +190,7 @@ Compresser %1 ?	Comprimir %1?
 Compression des vidéos	Compressão dos vídeos
 Compris	Entendido
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	Ligue a sua caixa de correio (Gmail, Outlook, Yahoo, Orange, Free…): newsletters, e-mails grandes e antigos para ordenar; os importantes são sempre mantidos.
+Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	Liga o teu e-mail e escolhe: ordenar remetentes, pôr o importante a salvo ou esvaziar e-mails antigos. Os e-mails do banco, das finanças e da saúde nunca são tocados.
 Connecter	Ligar
 Connecter ma boîte mail	Ligar a minha caixa de correio
 Connexion au serveur	Ligação ao servidor
@@ -246,6 +251,7 @@ En pleine forme	Em plena forma
 Envoyer %1	Enviar %1
 Envoyer le PDF souvenir	Enviar o PDF de recordação
 Envoyer le lien par e-mail · Exporter une fois	Enviar link de transferência por e-mail · Exportar uma vez
+Envoyer le rapport à l'auteur	Enviar o relatório ao autor
 Erreur inattendue	Erro inesperado
 Espace libéré	Espaço libertado
 Espace libéré depuis le début : %1. Une petite analyse ?	Espaço libertado desde o início: %1. Uma pequena análise?
@@ -281,6 +287,7 @@ Gros	Grande
 Gros mails (+ 5 Mo)	E-mails grandes (+ 5 MB)
 Grosses vidéos	Vídeos grandes
 Groupe %1 · %2 photos	Grupo %1 · %2 fotos
+Ici tu copies toutes tes photos Google ou iCloud sur une clé ou un disque. C'est toi qui effaces à la fin, seulement quand tout est vérifié.	Aqui copias todas as tuas fotos do Google ou iCloud para uma pen USB ou disco. Tu apagas no fim, só quando tudo estiver verificado.
 Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	Aqui é pessoal: és tu que escolhes. Uma coisa de cada vez: desliza para a esquerda para deitar fora, para a direita para manter.
 Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	Aqui não há risco nenhum: não tens nada para organizar. Tudo vai para um lixo, recuperável durante 30 dias.
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	Acesso recusado. Gmail, Yahoo ou iCloud precisam de uma PALAVRA-PASSE DE APLICAÇÃO, não da sua palavra-passe habitual.
@@ -297,6 +304,7 @@ Impossible de vider la corbeille	Impossível esvaziar a lixeira
 Impôts	Impostos
 Impôts - Administration	Impostos - Administração
 Indique le serveur IMAP de ta messagerie (port 993, SSL).	Indique o servidor IMAP do seu correio (porta 993, SSL).
+J'ai compris	Entendi
 J'ai demandé la copie	Pedi a cópia
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	Abri o disco num PC e vejo bem as minhas fotos, ano a ano.
 J'ai traité tous les fichiers	Tratei todos os ficheiros
@@ -327,6 +335,7 @@ LIBÉRER LA PLACE	LIBERTAR ESPAÇO
 La boîte mail n'a pas répondu : réessaie plus tard.	A caixa de e-mail não respondeu: tenta mais tarde.
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	A cópia no disco foi apagada: o Clean Smart copia tudo de novo desde o início.
 La corbeille est vide.	O lixo está vazio.
+La messagerie ne les a pas envoyés à temps. Ce n'est pas grave : ils sont toujours dans ta boîte mail.	O servidor de e-mail não os enviou a tempo. Não faz mal: continuam na tua caixa.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	O espaço dos e-mails liberta-se quando a lixeira do seu correio é esvaziada (geralmente em 30 dias).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Não foi possível fazer a cópia. Abra o Clean Smart para verificar a pasta.
 Laisser partir	Deixar apagar
@@ -356,6 +365,8 @@ Lecture impossible : %1	Leitura impossível: %1
 Les .apk d'applis déjà installées : ils ne servent plus.	Os .apk de apps já instaladas: já não servem.
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	Os 200 últimos e-mails da lixeira do seu correio. Marque os que quer devolver à caixa de entrada.
 Les 30 photos et vidéos qui prennent le plus de place	As 30 fotos e vídeos que ocupam mais espaço
+Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	Os 5 círculos no topo mostram onde estás. Toca no botão grande para continuar; podes saltar um passo.
+Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	As apps que ocupam mais espaço e as que já não abres. Toca numa para a desinstalar, se quiseres.
 Les autres cases : inutile	As outras opções: não é preciso
 Les favoris vont aussi dans « Mes meilleures ».	Os favoritos também vão para «As minhas melhores».
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	Os ficheiros da Apple ficam disponíveis cerca de 2 semanas em privacy.apple.com: se já passou, faça um novo pedido (nada se perde, continuamos sem duplicados).
@@ -364,6 +375,7 @@ Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importa
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	Os e-mails com mais de 2 anos vão para a lixeira do seu correio.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	Os e-mails com mais de 5 MB vão para a lixeira do seu correio.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Os e-mails importantes (banco, impostos, saúde…) nunca são tocados.
+Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Os e-mails apagados por engano ficam aqui 30 dias. Toca neles para os repor na tua caixa.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	As newsletters, publicidade, notificações e e-mails duplicados vão para a lixeira do seu correio (toda a caixa de entrada).\n\nOs e-mails importantes nunca são tocados.
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	Primeiro as fotos (ordenar, manter o melhor, guardar, libertar), depois os ficheiros inúteis do telemóvel, depois os e-mails.
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	As fotos com mais de %1 meses já guardadas saem do telemóvel (lixeira, 30 dias).
@@ -374,6 +386,7 @@ Les photos, vidéos et musiques ne sont jamais touchées.	As fotos, os vídeos e
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	As mais antigas só são propostas para a lixeira se já estiverem na sua cópia.
 Les plus belles photos du mois ou de l'année, à envoyer à un proche	As fotos mais bonitas do mês ou do ano, para enviar a alguém querido
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	As maiores e as que já não abre: desinstale-as num gesto
+Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	As definições continuam simples. As raras estão em "Definições avançadas". Um problema? "Enviar o relatório" escreve-me um e-mail já preenchido.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	O spam vai para a lixeira do seu correio. Desmarque um e-mail se não for spam.
 Libérer	Libertar
 Libérer %1 ?	Libertar %1?
@@ -434,6 +447,7 @@ Newsletters et pubs	Newsletters e publicidade
 Newsletters, pubs, notifications et mails en double.	Newsletters, publicidade, notificações e e-mails duplicados.
 Nombre de fichiers dans le mail	Número de ficheiros no e-mail
 Normale	Normal
+Nouveautés de la version %1	Novidades da versão %1
 Nouvelle version %1 disponible	Nova versão %1 disponível
 Oublier	Esquecer
 Oublier ce compte ?	Esquecer esta conta?
@@ -491,6 +505,7 @@ Préviens-moi si le téléphone n'a presque plus de place (moins de 1 Go), et un
 Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	Preveja pelo menos %1 na pen ou no disco (10 % de margem).
 QUI T'ÉCRIT LE PLUS	QUEM LHE ESCREVE MAIS
 Quand le mail de %1 est arrivé	Quando o e-mail de %1 tiver chegado
+Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	Quatro passos para uma caixa de correio arrumada. Os e-mails apagados vão para o lixo do teu e-mail durante 30 dias.
 Quitter	Sair
 Quitter Google Photos	Deixar o Google Fotos
 Quitter iCloud Photos	Deixar Fotografias em iCloud
@@ -548,6 +563,7 @@ Sauvegarde avant suppression	Cópia antes de apagar
 Sauvegarde de mes bonnes photos	A guardar as minhas boas fotos
 Sauvegarde des mails	A guardar e-mails
 Sauvegarde des mails importants	A guardar e-mails importantes
+Sauvegarde des mails sautés	Cópia dos e-mails ignorados
 Sauvegarde du mail %1 / %2	A guardar o e-mail %1 / %2
 Sauvegarder	Fazer cópia
 Sauvegarder avant de supprimer	Guardar antes de apagar
@@ -563,12 +579,14 @@ Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google D
 Seules les nouvelles photos sont copiées à chaque fois.	Só as fotos novas são copiadas de cada vez.
 Seuls les 20 premiers fichiers sont envoyés.	Só os 20 primeiros ficheiros são enviados.
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	Se a ligação for recusada, crie uma palavra-passe de aplicação na segurança da conta Microsoft (verificação em 2 passos necessária).
+Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	Se algo bloqueou: um e-mail já preenchido com os tempos e os problemas, nunca as tuas fotos nem o conteúdo dos teus e-mails. Lês antes de enviar.
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	Senão o iPhone volta a enviar as fotos para o iCloud, e apagar no iCloud também pode apagá-las do iPhone.
 Sinon le téléphone renvoie les photos chez Google, et effacer chez Google peut aussi les effacer de ce téléphone.	Senão o telemóvel volta a enviar as fotos para a Google, e apagar na Google também pode apagá-las deste telemóvel.
 Soldes d'hiver	Saldos de inverno
 Souvent inutiles après coup	Muitas vezes inúteis depois
 Stockage du téléphone	Armazenamento do telemóvel
 Stricte	Estrita
+Suis les étapes dans l'ordre. Chaque étape te dit ce qu'elle va faire avant de le faire.	Segue os passos por ordem. Cada passo diz-te o que vai fazer antes de o fazer.
 Suivant	Seguinte
 Suivant ›	Seguinte ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	Apague este ficheiro você mesmo em Transferências para fazer espaço.
@@ -612,6 +630,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	O seu 
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Toca aqui: transfere-se e instala-se sozinha (o Android só pede «Atualizar»)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Toque aqui para a descarregar e depois abra o ficheiro para a instalar
 Touche ici pour la version complète ou une question	Toque aqui para a versão completa ou uma pergunta
+Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Toca no botão verde grande: o Clean Smart guia-te, um ecrã de cada vez. Nada é apagado de vez antes de 30 dias.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Toca nas fotos a deitar fora. Todas as outras ficam. Toque longo: ver em grande.
 Touche pour fermer	Toca para fechar
 Touche pour vérifier à nouveau	Toca para verificar outra vez
@@ -621,6 +640,7 @@ Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Toque num rem
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Toca num ficheiro para o abrir. Desmarca os que queres manter.
 Touche un mail pour le garder.	Toca num e-mail para o manter.
 Touche une image pour la cocher · appui long pour la voir en grand	Toque numa imagem para a marcar · toque longo para a ver em grande
+Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Toca numa foto para a marcar e depois em "Limpar". Um toque longo mostra-a grande. Tudo vai para o lixo e podes repor tudo.
 Toucher pour analyser	Tocar para analisar
 Toucher pour voir	Tocar para ver
 Toujours garder	Manter sempre
@@ -673,9 +693,11 @@ Téléphone, photos et mails : je te guide, un écran après l'autre	Telefone, f
 Un bouton, et c'est trié	Um botão e está ordenado
 Un souci ? Écris-moi	Algum problema? Escreve-me
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Um cartão por remetente: deslize para a esquerda para deitar fora TODOS os e-mails dele, para a direita para o manter.
+Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Um cartão por remetente: desliza para a esquerda para deitar fora TODOS os e-mails dele, para a direita para os guardar.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Uma cópia do que importa, num cartão SD, numa pen USB ou no Google Drive. Só as boas fotos: nunca duplicados nem falhadas.
 Une notification quand il t'écrit	Uma notificação quando ele lhe escreve
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	Uma foto de cada vez: deslize para a esquerda para deitar fora, para a direita para manter
+Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	Uma foto de cada vez: desliza para a esquerda para a deitar fora, para a direita para a guardar.
 Une question, un souci, la version complète ? Écris-moi :	Uma pergunta, um problema, a versão completa? Escreva-me:
 Utilise ton adresse et ton mot de passe Free.	Use o seu endereço e a sua palavra-passe Free.
 Utilise ton adresse et ton mot de passe La Poste.	Use o seu endereço e a sua palavra-passe La Poste.
@@ -802,6 +824,7 @@ vieux mails	e-mails antigos
 ‹ Retour	‹ Voltar
 ℹ️ %1 lus sans erreur. Les empreintes de la copie ne sont plus sur ce téléphone : impossible de comparer.	ℹ️ %1 lidas sem erro. As impressões digitais da cópia já não estão neste telemóvel: impossível comparar.
 ↩️ %1 dans la boîte de réception	↩️ %1 na caixa de entrada
+↩️ %1 mail(s) déjà sauvegardés avant l'interruption : repris là où ça s'était arrêté.	↩️ %1 e-mail(s) já guardados antes da interrupção: continuou onde parou.
 ↩️ %1 remis dans la galerie	↩️ %1 devolvidos à galeria
 ↩️ %1 remis à leur place	↩️ %1 devolvidos ao seu lugar
 ↩️ Annuler	↩️ Desfazer
@@ -812,7 +835,9 @@ vieux mails	e-mails antigos
 ↩️ Ménage annulé (démonstration)	↩️ Limpeza desfeita (demonstração)
 ↩️ Remettre %1 dans ma boîte	↩️ Devolver %1 à minha caixa
 ↩️ Remettre des mails	↩️ Recuperar e-mails
+↩️ Réessayer ceux-là	↩️ Tentar de novo esses
 ↩️ Tout remettre à sa place	↩️ Devolver tudo ao seu lugar
+↩️ Une sauvegarde de mails coupée reprend là où elle s'était arrêtée.	↩️ Uma cópia de e-mails interrompida continua onde parou.
 ⏳ En attente du prochain fichier dans Download. Touche les liens « Télécharger » du mail.	⏳ À espera do próximo ficheiro em Download. Toque nos links «Transferir» do e-mail.
 ⏳ En attente du prochain fichier dans Download…	⏳ À espera do próximo ficheiro em Download…
 ⏳ copie en cours…	⏳ a copiar…
@@ -823,6 +848,7 @@ vieux mails	e-mails antigos
 ⚙️ Options	⚙️ Opções
 ⚠️ %1 : à relancer.\n	⚠️ %1: executar de novo.\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 com erro: execute de novo os ZIP marcados «executar de novo» antes de continuar.
+⚠️ %1 mail(s) n'ont pas pu être sauvegardés	⚠️ %1 e-mail(s) não foram guardados
 ⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.	⚠️ %1 e-mail(s) ignorados (demasiado lentos a descarregar ou ilegíveis): repete este passo mais tarde.
 ⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 não puderam ser guardadas: ficam no telemóvel.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 no disco já não é idêntico ou já não se lê:\n
@@ -839,6 +865,7 @@ vieux mails	e-mails antigos
 ⚠️ à relancer	⚠️ executar de novo
 ⚠️ à relancer (%1)	⚠️ executar de novo (%1)
 ⚡ Fais tout pour moi	⚡ Faz tudo por mim
+⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Os e-mails guardam-se mais depressa e a ampulheta mexe-se mesmo.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ A cópia não está completa (ficheiro danificado, a repetir ou ainda não copiado). Termine primeiro a cópia: não apague nada em %1.
 ✅ %1 : terminé et vérifié.\n	✅ %1: terminado e verificado.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplicado(s) apagado(s)
@@ -886,7 +913,9 @@ vieux mails	e-mails antigos
 ✨ Ménage complet	✨ Limpeza completa
 ✨ Ménage complet guidé	✨ Limpeza completa guiada
 ✨ Ménage du dimanche	✨ Limpeza de domingo
+✨ Quoi de neuf : %1	✨ Novidades: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ E-mails antigos para a lixeira (demonstração)
+❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Um pequeno "?" no topo de cada ecrã explica para que serve.
 ❤️ Santé du téléphone : %1 / 100	❤️ Saúde do telemóvel: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Deslize para a esquerda: todos os e-mails dele para a lixeira   ·   Deslize para a direita: mantém-se ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Deslize para a esquerda para deitar fora   ·   Deslize para a direita para manter ➡
@@ -910,6 +939,7 @@ vieux mails	e-mails antigos
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Modo de demonstração: nada é tocado no telemóvel
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Cada botão mostra primeiro a lista dos e-mails: desmarca os que quer manter e valida.
 👀 Voir et jeter ses mails maintenant	👀 Ver e deitar fora os e-mails dele agora
+👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ Antes de esvaziar um lixo, podes ver o que lá está.
 👁️ Voir	👁️ Ver
 👁️ Voir ce qu'il y a dedans	👁️ Ver o que está lá dentro
 👆 Les expéditeurs que tu as jetés	👆 Os remetentes que deitou fora
@@ -938,11 +968,13 @@ vieux mails	e-mails antigos
 📂 Traiter un fichier ZIP	📂 Tratar um ficheiro ZIP
 📂 Traiter un fichier ZIP à la main	📂 Tratar um ficheiro ZIP à mão
 📅 Ton rapport du mois	📅 O seu relatório do mês
+📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Um pequeno painel por baixo da barra mostra que está tudo a funcionar.
 📎 Gros mails	📎 E-mails grandes
 📕 Cocher les PDF	📕 Marcar os PDF
 📕 PDF enregistré dans Téléchargements / Clean Smart	📕 PDF guardado em Transferências / Clean Smart
 📕 PDF souvenir créé (démonstration)	📕 PDF de recordação criado (demonstração)
 📖 Mode d'emploi	📖 Manual de utilização
+📖 Voir le mode d'emploi	📖 Ver o manual
 📤 Envoyer (%1)	📤 Enviar (%1)
 📦 Les plus grosses	📦 As maiores
 📦 Quitter Google Photos	📦 Deixar o Google Fotos
@@ -992,6 +1024,9 @@ vieux mails	e-mails antigos
 🗑️ Vider la corbeille (%1)	🗑️ Esvaziar o lixo (%1)
 🗜️ Compresser (%1)	🗜️ Comprimir (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Não abertas há 3 meses
+🚨 %1 mail(s) important(s) ne sont PAS à l'abri	🚨 %1 e-mail(s) importante(s) NÃO estão a salvo
+🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 Atenção: %1 e-mail(s) importante(s) NÃO foram guardados.
+🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 Se um e-mail importante não foi guardado, és avisado e podes tentar de novo.
 🚫 Se désabonner	🚫 Cancelar subscrição
 🛟 Rien n'est perdu	🛟 Nada se perde
 🛡️ %1 (mises en favori)	🛡️ %1 (marcadas como favoritas)

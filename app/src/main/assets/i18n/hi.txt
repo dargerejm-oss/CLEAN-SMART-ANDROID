@@ -83,6 +83,7 @@ AUTOMATIQUE	स्वचालित
 AUTRE	अन्य
 Adresse mail	ईमेल पता
 Adresse, serveur et mot de passe sont obligatoires.	पता, सर्वर और पासवर्ड ज़रूरी हैं
+Aide	मदद
 Alerte retirée	अलर्ट रद्द हुआ
 Alertes et rapport du mois	अलर्ट और मासिक रिपोर्ट
 Analyse de la boîte mail	मेलबॉक्स का विश्लेषण
@@ -168,15 +169,18 @@ Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	पहले �
 Choisis d'abord un dossier de sauvegarde.	पहले एक बैकअप फ़ोल्डर चुनें।
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	अपने ईमेल चुनें: अटैचमेंट के साथ सहेजे जाएँगे, PDF अलग फ़ोल्डर में।
 Choisis une carte SD, une clé USB ou Google Drive	SD कार्ड, USB या Google Drive चुनें
+Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Clean Smart का सुझाव देखने के लिए श्रेणी चुनें (डुप्लिकेट, खराब तस्वीरें, स्क्रीनशॉट…)। जब तक आप "साफ़ करें" नहीं दबाते, कुछ नहीं मिटता।
 Choix des plus belles photos…	सबसे सुंदर फ़ोटो चुनी जा रही हैं…
 Clean Smart : copie automatique	Clean Smart: स्वचालित कॉपी
 Clean Smart attend les fichiers dans Download…	Clean Smart Download में फ़ाइल का इंतज़ार कर रहा है…
+Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart अस्थायी और बेकार फ़ाइलें खोजता है। आपकी तस्वीरों, वीडियो और संगीत को कभी नहीं छुआ जाता। संदिग्ध फ़ाइलें 7 दिन कचरे में रुकती हैं।
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart आपके पिछले 3,000 ईमेल पढ़ता है (कुछ नहीं हटाता)।
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart आपका फ़ोन, फ़ोटो और मेलबॉक्स देखता है। इस चरण में कुछ नहीं हटता।
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart आपकी सभी फ़ोटो देखता है (कुछ नहीं हटाता)।
 Clean Smart trouve en un clic :	Clean Smart एक टैप में ढूँढता है:
 Clé USB (démonstration)	USB ड्राइव (डेमो)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB-C एडेप्टर के साथ USB या हार्ड डिस्क
+Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	जो मेल रखने हैं उन्हें चुनें: वे अटैचमेंट सहित आपके बैकअप फ़ोल्डर में कॉपी होते हैं। रुक जाए तो अगली बार वहीं से शुरू होता है।
 Colis et livraisons	पार्सल और डिलीवरी
 Combien de place faut-il ?	कितनी जगह चाहिए?
 Comme le téléphone	फ़ोन के अनुसार
@@ -186,6 +190,7 @@ Compresser %1 ?	%1 कंप्रेस करें?
 Compression des vidéos	वीडियो कंप्रेस हो रहे हैं
 Compris	समझ गया
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	मेलबॉक्स जोड़ें (Gmail, Outlook, Yahoo, Orange, Free…): न्यूज़लेटर, बड़े और पुराने ईमेल छाँटें। ज़रूरी ईमेल हमेशा रखे जाते हैं।
+Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	अपना मेल जोड़ें, फिर चुनें: भेजने वालों को छाँटना, ज़रूरी मेल सुरक्षित करना या पुराने मेल खाली करना। बैंक, कर विभाग और स्वास्थ्य के मेल को कभी नहीं छुआ जाता।
 Connecter	जोड़ें
 Connecter ma boîte mail	मेरा मेलबॉक्स जोड़ें
 Connexion au serveur	सर्वर से जुड़ रहा है
@@ -246,6 +251,7 @@ En pleine forme	बहुत अच्छी हालत
 Envoyer %1	%1 भेजें
 Envoyer le PDF souvenir	यादों की PDF भेजें
 Envoyer le lien par e-mail · Exporter une fois	ईमेल से डाउनलोड लिंक भेजता है · एक बार का एक्सपोर्ट
+Envoyer le rapport à l'auteur	लेखक को रिपोर्ट भेजें
 Erreur inattendue	अनपेक्षित त्रुटि
 Espace libéré	बची जगह
 Espace libéré depuis le début : %1. Une petite analyse ?	शुरुआत से बची जगह: %1। एक छोटा विश्लेषण करें?
@@ -280,6 +286,7 @@ Gros	बड़ा
 Gros mails (+ 5 Mo)	बड़े ईमेल (5 MB+)
 Grosses vidéos	बड़े वीडियो
 Groupe %1 · %2 photos	समूह %1 · %2 फ़ोटो
+Ici tu copies toutes tes photos Google ou iCloud sur une clé ou un disque. C'est toi qui effaces à la fin, seulement quand tout est vérifié.	यहाँ आप अपनी सारी Google या iCloud तस्वीरें USB ड्राइव या डिस्क पर कॉपी करते हैं। मिटाना आप अंत में खुद करते हैं, जब सब कुछ जाँच लिया जाए।
 Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	यह निजी है: आप चुनें। एक बार में एक चीज़: फेंकने के लिए बाएँ, रखने के लिए दाएँ स्वाइप करें।
 Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	यहाँ कोई जोखिम नहीं: आपको कुछ छाँटना नहीं है। सब कुछ रीसायकल बिन में जाता है, 30 दिन तक वापस ला सकते हैं।
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	लॉगिन अस्वीकार। Gmail, Yahoo और iCloud को ऐप पासवर्ड चाहिए, आपका सामान्य पासवर्ड नहीं।
@@ -296,6 +303,7 @@ Impossible de vider la corbeille	कूड़ेदान खाली नही
 Impôts	कर
 Impôts - Administration	कर - सरकारी दफ़्तर
 Indique le serveur IMAP de ta messagerie (port 993, SSL).	अपनी ईमेल सेवा का IMAP सर्वर बताएँ (पोर्ट 993, SSL)।
+J'ai compris	समझ गया
 J'ai demandé la copie	मैंने कॉपी माँग ली
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	मैंने कंप्यूटर पर डिस्क खोलकर अपनी फ़ोटो साल के अनुसार देख लीं
 J'ai traité tous les fichiers	मैंने सारी फ़ाइलें प्रोसेस कर लीं
@@ -326,6 +334,7 @@ LIBÉRER LA PLACE	जगह खाली करें
 La boîte mail n'a pas répondu : réessaie plus tard.	मेलबॉक्स ने जवाब नहीं दिया: बाद में फिर कोशिश करें।
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	डिस्क की कॉपी हट गई: Clean Smart सब कुछ शुरू से फिर कॉपी करेगा।
 La corbeille est vide.	कचरा खाली है।
+La messagerie ne les a pas envoyés à temps. Ce n'est pas grave : ils sont toujours dans ta boîte mail.	मेल सर्वर ने उन्हें समय पर नहीं भेजा। चिंता नहीं: वे अब भी आपके मेलबॉक्स में हैं।
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	ईमेल की जगह तब खाली होती है जब ईमेल कूड़ेदान खाली होता है (आमतौर पर 30 दिन में)।
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	बैकअप विफल। फ़ोल्डर जाँचने के लिए Clean Smart खोलें।
 Laisser partir	जाने दें
@@ -355,6 +364,8 @@ Lecture impossible : %1	पढ़ा नहीं जा सका: %1
 Les .apk d'applis déjà installées : ils ne servent plus.	पहले से इंस्टॉल ऐप्स की .apk फ़ाइलें: अब बेकार।
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	ईमेल कूड़ेदान के आखिरी 200 ईमेल। इनबॉक्स में वापस लाने वाले चुनें।
 Les 30 photos et vidéos qui prennent le plus de place	सबसे ज़्यादा जगह लेने वाली 30 फ़ोटो और वीडियो
+Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	ऊपर के 5 गोले दिखाते हैं कि आप कहाँ हैं। आगे बढ़ने के लिए बड़ा बटन दबाएँ; आप कोई चरण छोड़ भी सकते हैं।
+Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	सबसे ज़्यादा जगह लेने वाले ऐप और जिन्हें आप अब नहीं खोलते। चाहें तो किसी को दबाकर अनइंस्टॉल करें।
 Les autres cases : inutile	अन्य टाइल: बेकार
 Les favoris vont aussi dans « Mes meilleures ».	पसंदीदा “मेरी सबसे अच्छी” में भी जाती हैं।
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	Apple की फ़ाइलें privacy.apple.com पर लगभग 2 हफ़्ते डाउनलोड के लिए रहती हैं: बीत जाएँ तो नया अनुरोध करें (कुछ नहीं खोता, बिना दोहराव के जारी)।
@@ -363,6 +374,7 @@ Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importa
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	2 साल से पुराने ईमेल ईमेल कूड़ेदान में जाते हैं।
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	5 MB से बड़े ईमेल ईमेल कूड़ेदान में जाते हैं।
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	ज़रूरी मेल (बैंक, टैक्स, स्वास्थ्य…) कभी नहीं छुए जाते।
+Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	गलती से मिटाए गए मेल यहाँ 30 दिन रहते हैं। उन्हें दबाकर मेलबॉक्स में वापस रखें।
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	न्यूज़लेटर, विज्ञापन, सूचनाएँ और डुप्लिकेट ईमेल कूड़ेदान में जाते हैं (पूरा इनबॉक्स)।\n\nज़रूरी ईमेल को कभी नहीं छुआ जाता।
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	पहले फ़ोटो (छाँटें, सबसे अच्छी रखें, बैकअप, जगह बनाएँ), फिर फ़ोन की बेकार फ़ाइलें, फिर ईमेल।
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	%1 महीने से पुरानी और बैकअप हो चुकी फ़ोटो फ़ोन से हटेंगी (कूड़ेदान 30 दिन)।
@@ -373,6 +385,7 @@ Les photos, vidéos et musiques ne sont jamais touchées.	फ़ोटो, व�
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	पुरानी फ़ोटो तभी फेंकने के लिए सुझाई जाती हैं जब वे बैकअप में हों।
 Les plus belles photos du mois ou de l'année, à envoyer à un proche	महीने या साल की सबसे सुंदर फ़ोटो, अपनों को भेजने के लिए।
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	सबसे बड़े ऐप्स और वे जिन्हें अब नहीं खोलते: एक टैप में अनइंस्टॉल।
+Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	सेटिंग्स सरल रहती हैं। कम काम की सेटिंग्स "उन्नत सेटिंग्स" में हैं। कोई समस्या? "रिपोर्ट भेजें" मुझे भरा हुआ मेल लिख देता है।
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	स्पैम ईमेल कूड़ेदान में जाते हैं। अगर ईमेल स्पैम नहीं है तो निशान हटाएँ।
 Libérer	जगह बनाएँ
 Libérer %1 ?	%1 जगह बनाएँ?
@@ -433,6 +446,7 @@ Newsletters et pubs	न्यूज़लेटर और विज्ञाप�
 Newsletters, pubs, notifications et mails en double.	न्यूज़लेटर, विज्ञापन, सूचनाएँ और डुप्लिकेट ईमेल
 Nombre de fichiers dans le mail	ईमेल में फ़ाइलों की संख्या
 Normale	सामान्य
+Nouveautés de la version %1	संस्करण %1 में नया क्या है
 Nouvelle version %1 disponible	नया संस्करण %1 उपलब्ध
 Oublier	खाता हटाएँ
 Oublier ce compte ?	यह खाता हटाएँ?
@@ -490,6 +504,7 @@ Préviens-moi si le téléphone n'a presque plus de place (moins de 1 Go), et un
 Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	USB या डिस्क पर कम से कम %1 जगह रखें (10 % अतिरिक्त के साथ)।
 QUI T'ÉCRIT LE PLUS	कौन आपको सबसे ज़्यादा लिखता है
 Quand le mail de %1 est arrivé	जब %1 का ईमेल आए
+Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	व्यवस्थित मेलबॉक्स के लिए चार चरण। मिटाए गए मेल 30 दिन तक आपके मेल के कचरे में रहते हैं।
 Quitter	बाहर निकलें
 Quitter Google Photos	Google Photos छोड़ें
 Quitter iCloud Photos	iCloud फ़ोटो छोड़ें
@@ -547,6 +562,7 @@ Sauvegarde avant suppression	हटाने से पहले बैकअप
 Sauvegarde de mes bonnes photos	मेरी अच्छी फ़ोटो का बैकअप हो रहा है
 Sauvegarde des mails	ईमेल का बैकअप हो रहा है
 Sauvegarde des mails importants	ज़रूरी ईमेल का बैकअप हो रहा है
+Sauvegarde des mails sautés	छूटे हुए मेल का बैकअप
 Sauvegarde du mail %1 / %2	ईमेल %1 / %2 सहेजा जा रहा है
 Sauvegarder	बैकअप लें
 Sauvegarder avant de supprimer	हटाने से पहले बैकअप
@@ -562,12 +578,14 @@ Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google D
 Seules les nouvelles photos sont copiées à chaque fois.	हर बार सिर्फ़ नई फ़ोटो कॉपी होती हैं।
 Seuls les 20 premiers fichiers sont envoyés.	सिर्फ़ पहली 20 फ़ाइलें भेजी जाती हैं।
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	अगर लॉगिन अस्वीकार हो, तो Microsoft खाते की सुरक्षा में ऐप पासवर्ड बनाएँ (2-चरणीय सत्यापन ज़रूरी)।
+Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	अगर कुछ अटक गया: समय और समस्याओं के साथ भरा हुआ मेल, कभी आपकी तस्वीरें या मेल की सामग्री नहीं। भेजने से पहले आप उसे पढ़ते हैं।
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	वरना iPhone फ़ोटो iCloud पर फिर भेज देगा, और iCloud में हटाने से वे iPhone से भी हट सकती हैं।
 Sinon le téléphone renvoie les photos chez Google, et effacer chez Google peut aussi les effacer de ce téléphone.	वरना फ़ोन फ़ोटो Google पर फिर भेज देगा, और Google में हटाने से वे इस फ़ोन से भी हट सकती हैं।
 Soldes d'hiver	सर्दियों की सेल
 Souvent inutiles après coup	अक्सर बाद में काम नहीं आते।
 Stockage du téléphone	फ़ोन स्टोरेज
 Stricte	सख़्त
+Suis les étapes dans l'ordre. Chaque étape te dit ce qu'elle va faire avant de le faire.	चरणों को क्रम से करें। हर चरण करने से पहले बताता है कि वह क्या करेगा।
 Suivant	अगला
 Suivant ›	आगे ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	जगह बनाने के लिए यह फ़ाइल Download में खुद हटाएँ।
@@ -611,6 +629,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	आप
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	यहाँ टैप करें: यह अपने आप डाउनलोड और इंस्टॉल होगा (Android बस “अपडेट” पूछेगा)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	डाउनलोड के लिए यहाँ टैप करें, फिर इंस्टॉल के लिए फ़ाइल खोलें
 Touche ici pour la version complète ou une question	पूरा संस्करण या सवाल पूछने के लिए यहाँ टैप करें
+Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	बड़े हरे बटन को दबाएँ: Clean Smart एक-एक स्क्रीन पर आपको रास्ता दिखाता है। 30 दिन से पहले कुछ भी हमेशा के लिए नहीं मिटता।
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	जिन फ़ोटो को हटाना है उन्हें छुएँ। बाकी सब रखी जाएँगी। देर तक दबाएँ: बड़ा देखें।
 Touche pour fermer	बंद करने के लिए छुएँ
 Touche pour vérifier à nouveau	फिर से जाँचने के लिए टैप करें
@@ -620,6 +639,7 @@ Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	चुनन�
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	फ़ाइल खोलने के लिए टैप करें। जिन्हें रखना है उनका निशान हटाएँ।
 Touche un mail pour le garder.	रखने के लिए मेल पर टैप करें।
 Touche une image pour la cocher · appui long pour la voir en grand	चुनने के लिए फ़ोटो पर टैप करें · बड़ा देखने के लिए दबाकर रखें
+Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	किसी तस्वीर को चुनने के लिए दबाएँ, फिर "साफ़ करें"। देर तक दबाने पर वह बड़ी दिखती है। सब कुछ कचरे में जाता है और वापस लाया जा सकता है।
 Toucher pour analyser	विश्लेषण के लिए टैप करें
 Toucher pour voir	देखने के लिए टैप करें
 Toujours garder	हमेशा रखें
@@ -672,9 +692,11 @@ Téléphone, photos et mails : je te guide, un écran après l'autre	फ़ो�
 Un bouton, et c'est trié	एक बटन, सब व्यवस्थित
 Un souci ? Écris-moi	कोई समस्या? मुझे लिखें
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	हर प्रेषक का एक कार्ड: बाईं ओर स्वाइप से उसके सारे ईमेल फेंकें, दाईं ओर से रखें।
+Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	हर भेजने वाले का एक कार्ड: उसके सारे मेल फेंकने के लिए बाएँ, रखने के लिए दाएँ स्वाइप करें।
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	ज़रूरी चीज़ों की कॉपी, SD कार्ड, USB या Google Drive पर। सिर्फ़ अच्छी फ़ोटो: डुप्लिकेट या ख़राब कभी नहीं।
 Une notification quand il t'écrit	जब वह आपको लिखे तो सूचना
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	एक-एक फ़ोटो: बाईं ओर स्वाइप करें तो फेंकें, दाईं ओर तो रखें।
+Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	एक बार में एक तस्वीर: फेंकने के लिए बाएँ, रखने के लिए दाएँ स्वाइप करें।
 Une question, un souci, la version complète ? Écris-moi :	कोई सवाल, समस्या, या पूरा संस्करण चाहिए? मुझे लिखें:
 Utilise ton adresse et ton mot de passe Free.	अपना Free पता और पासवर्ड इस्तेमाल करें।
 Utilise ton adresse et ton mot de passe La Poste.	अपना La Poste पता और पासवर्ड इस्तेमाल करें।
@@ -801,6 +823,7 @@ vieux mails	पुराने ईमेल
 ‹ Retour	‹ वापस
 ℹ️ %1 lus sans erreur. Les empreintes de la copie ne sont plus sur ce téléphone : impossible de comparer.	ℹ️ %1 बिना त्रुटि के पढ़ी गईं। कॉपियों की पहचान अब इस फ़ोन पर नहीं है: तुलना संभव नहीं।
 ↩️ %1 dans la boîte de réception	↩️ इनबॉक्स में %1
+↩️ %1 mail(s) déjà sauvegardés avant l'interruption : repris là où ça s'était arrêté.	↩️ रुकावट से पहले %1 मेल सेव हो चुके थे: वहीं से दोबारा शुरू हुआ।
 ↩️ %1 remis dans la galerie	↩️ %1 गैलरी में वापस
 ↩️ %1 remis à leur place	↩️ %1 वापस रखी गईं
 ↩️ Annuler	↩️ रद्द करें
@@ -811,7 +834,9 @@ vieux mails	पुराने ईमेल
 ↩️ Ménage annulé (démonstration)	↩️ सफ़ाई रद्द (डेमो)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 मेलबॉक्स में वापस
 ↩️ Remettre des mails	↩️ ईमेल वापस लाएँ
+↩️ Réessayer ceux-là	↩️ उन्हें दोबारा आज़माएँ
 ↩️ Tout remettre à sa place	↩️ सब वापस रखें
+↩️ Une sauvegarde de mails coupée reprend là où elle s'était arrêtée.	↩️ बीच में रुका मेल बैकअप वहीं से फिर शुरू होता है।
 ⏳ En attente du prochain fichier dans Download. Touche les liens « Télécharger » du mail.	⏳ Download में अगली फ़ाइल का इंतज़ार। ईमेल में «डाउनलोड» लिंक पर टैप करें।
 ⏳ En attente du prochain fichier dans Download…	⏳ Download में अगली फ़ाइल का इंतज़ार…
 ⏳ copie en cours…	⏳ कॉपी हो रही है…
@@ -822,6 +847,7 @@ vieux mails	पुराने ईमेल
 ⚙️ Options	⚙️ विकल्प
 ⚠️ %1 : à relancer.\n	⚠️ %1: फिर खोलें\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 में त्रुटियाँ: आगे बढ़ने से पहले «फिर खोलें» वाली ZIP दोबारा खोलें।
+⚠️ %1 mail(s) n'ont pas pu être sauvegardés	⚠️ %1 मेल का बैकअप नहीं हो सका
 ⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.	⚠️ %1 ईमेल छोड़े गए (डाउनलोड में बहुत देर या पढ़ने योग्य नहीं): यह चरण बाद में फिर चलाएँ।
 ⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 सुरक्षित नहीं की जा सकीं: वे फ़ोन पर ही रहेंगी।
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ डिस्क पर %1 अब वैसी नहीं हैं या पढ़ी नहीं जा सकतीं:\n
@@ -838,6 +864,7 @@ vieux mails	पुराने ईमेल
 ⚠️ à relancer	⚠️ फिर खोलें
 ⚠️ à relancer (%1)	⚠️ फिर खोलें (%1)
 ⚡ Fais tout pour moi	⚡ सब मेरे लिए कर दो
+⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ मेल का बैकअप तेज़ हुआ, और रेतघड़ी सच में चलती है।
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ कॉपी अधूरी है (खराब फ़ाइलें, फिर खोलनी हैं या अभी कॉपी नहीं हुईं)। पहले कॉपी पूरी करें: %1 पर कुछ न हटाएँ।
 ✅ %1 : terminé et vérifié.\n	✅ %1: पूरी और जाँची गई\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 डुप्लिकेट हटाए
@@ -885,7 +912,9 @@ vieux mails	पुराने ईमेल
 ✨ Ménage complet	✨ पूरी सफ़ाई
 ✨ Ménage complet guidé	✨ निर्देशित पूरी सफ़ाई
 ✨ Ménage du dimanche	✨ रविवार की सफ़ाई
+✨ Quoi de neuf : %1	✨ नया क्या है: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ पुराने ईमेल कूड़ेदान में (डेमो)
+❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ हर स्क्रीन के ऊपर एक छोटा "?" बताता है कि वह किस काम की है।
 ❤️ Santé du téléphone : %1 / 100	❤️ फ़ोन का स्वास्थ्य: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ बाईं ओर: उसके सारे ईमेल कूड़ेदान में   ·   दाईं ओर: रखें ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ बाईं ओर स्वाइप फेंकने के लिए   ·   दाईं ओर रखने के लिए ➡
@@ -909,6 +938,7 @@ vieux mails	पुराने ईमेल
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 डेमो मोड: फ़ोन पर कुछ नहीं छुआ जाता।
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 हर बटन पहले ईमेल की सूची दिखाता है: रखने वालों का निशान हटाएँ, फिर पुष्टि करें।
 👀 Voir et jeter ses mails maintenant	👀 उसके ईमेल अभी देखें और फेंकें
+👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ कचरा खाली करने से पहले आप देख सकते हैं कि उसमें क्या है।
 👁️ Voir	👁️ देखें
 👁️ Voir ce qu'il y a dedans	👁️ देखें अंदर क्या है
 👆 Les expéditeurs que tu as jetés	👆 आपने जो प्रेषक फेंके
@@ -937,11 +967,13 @@ vieux mails	पुराने ईमेल
 📂 Traiter un fichier ZIP	📂 ZIP फ़ाइल प्रोसेस करें
 📂 Traiter un fichier ZIP à la main	📂 ZIP फ़ाइल हाथ से प्रोसेस करें
 📅 Ton rapport du mois	📅 आपकी मासिक रिपोर्ट
+📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 बार के नीचे एक छोटा पैनल दिखाता है कि सब ठीक चल रहा है।
 📎 Gros mails	📎 बड़े ईमेल
 📕 Cocher les PDF	📕 PDF चुनें
 📕 PDF enregistré dans Téléchargements / Clean Smart	📕 PDF डाउनलोड / Clean Smart में सहेजी गई
 📕 PDF souvenir créé (démonstration)	📕 यादों की PDF बनी (डेमो)
 📖 Mode d'emploi	📖 उपयोगकर्ता पुस्तिका
+📖 Voir le mode d'emploi	📖 उपयोग-निर्देश देखें
 📤 Envoyer (%1)	📤 भेजें (%1)
 📦 Les plus grosses	📦 सबसे बड़ी
 📦 Quitter Google Photos	📦 Google Photos छोड़ें
@@ -991,6 +1023,9 @@ vieux mails	पुराने ईमेल
 🗑️ Vider la corbeille (%1)	🗑️ रीसायकल बिन खाली करें (%1)
 🗜️ Compresser (%1)	🗜️ कंप्रेस करें (%1)
 😴 Pas ouvertes depuis 3 mois	😴 3 महीने से नहीं खोला
+🚨 %1 mail(s) important(s) ne sont PAS à l'abri	🚨 %1 ज़रूरी मेल सुरक्षित नहीं हैं
+🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 ध्यान दें: %1 ज़रूरी मेल का बैकअप नहीं हो सका।
+🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 कोई ज़रूरी मेल सेव न हो सके तो आपको चेतावनी मिलती है और आप दोबारा कोशिश कर सकते हैं।
 🚫 Se désabonner	🚫 सदस्यता छोड़ें
 🛟 Rien n'est perdu	🛟 कुछ भी खोया नहीं
 🛡️ %1 (mises en favori)	🛡️ %1 (पसंदीदा बनाई गईं)

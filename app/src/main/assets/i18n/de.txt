@@ -83,6 +83,7 @@ AUTOMATIQUE	AUTOMATISCH
 AUTRE	SONSTIGES
 Adresse mail	E-Mail-Adresse
 Adresse, serveur et mot de passe sont obligatoires.	Adresse, Server und Passwort sind Pflicht.
+Aide	Hilfe
 Alerte retirée	Benachrichtigung entfernt
 Alertes et rapport du mois	Warnungen und Monatsbericht
 Analyse de la boîte mail	Postfach wird analysiert
@@ -168,15 +169,18 @@ Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	Wähle zuerst e
 Choisis d'abord un dossier de sauvegarde.	Wähle zuerst einen Sicherungsordner.
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	Wähle deine Mails: Sie werden mit ihren Anhängen gespeichert, die PDFs in einem eigenen Ordner
 Choisis une carte SD, une clé USB ou Google Drive	Wähle eine SD-Karte, einen USB-Stick oder Google Drive
+Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Wähle eine Kategorie (Duplikate, misslungene Fotos, Screenshots …), um zu sehen, was Clean Smart vorschlägt. Nichts wird gelöscht, bis du „Bereinigen“ tippst.
 Choix des plus belles photos…	Die schönsten Fotos werden ausgewählt…
 Clean Smart : copie automatique	Clean Smart: automatische Kopie
 Clean Smart attend les fichiers dans Download…	Clean Smart wartet auf die Dateien in Download…
+Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart sucht temporäre und unnötige Dateien. Deine Fotos, Videos und Musik werden nie angefasst. Zweifelhaftes wartet 7 Tage in einem Papierkorb.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart liest die letzten 3.000 Mails (nichts wird gelöscht).
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart schaut sich dein Telefon, deine Fotos und dein Postfach an. In diesem Schritt wird nichts gelöscht.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart schaut sich alle deine Fotos an (nichts wird gelöscht).
 Clean Smart trouve en un clic :	Clean Smart findet mit einem Tipp:
 Clé USB (démonstration)	USB-Stick (Demo)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB-Stick oder Festplatte, mit einem USB-C-Adapter
+Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Hake die Mails an, die du behalten willst: Sie werden mit Anhängen in deinen Sicherungsordner kopiert. Bricht es ab, macht der nächste Lauf dort weiter.
 Colis et livraisons	Pakete und Lieferungen
 Combien de place faut-il ?	Wie viel Platz wird gebraucht?
 Comme le téléphone	Wie das Handy
@@ -186,6 +190,7 @@ Compresser %1 ?	%1 komprimieren?
 Compression des vidéos	Videos werden komprimiert
 Compris	Verstanden
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	Verbinde dein Postfach (Gmail, Outlook, Yahoo, Orange, Free…): Newsletter, große und alte Mails zum Sortieren, wichtige bleiben immer erhalten.
+Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	Verbinde dein Postfach und wähle: Absender sortieren, Wichtiges in Sicherheit bringen oder alte Mails leeren. Mails von Bank, Finanzamt und Gesundheit werden nie angefasst.
 Connecter	Verbinden
 Connecter ma boîte mail	Mein Postfach verbinden
 Connexion au serveur	Verbindung zum Server
@@ -246,6 +251,7 @@ En pleine forme	Topfit
 Envoyer %1	%1 senden
 Envoyer le PDF souvenir	Das Erinnerungs-PDF senden
 Envoyer le lien par e-mail · Exporter une fois	Downloadlink per E-Mail senden · Einmal exportieren
+Envoyer le rapport à l'auteur	Bericht an den Autor senden
 Erreur inattendue	Unerwarteter Fehler
 Espace libéré	Freigegebener Platz
 Espace libéré depuis le début : %1. Une petite analyse ?	Seit Beginn freigegebener Platz: %1. Eine kleine Analyse?
@@ -281,6 +287,7 @@ Gros	Groß
 Gros mails (+ 5 Mo)	Große Mails (über 5 MB)
 Grosses vidéos	Große Videos
 Groupe %1 · %2 photos	Gruppe %1 · %2 Fotos
+Ici tu copies toutes tes photos Google ou iCloud sur une clé ou un disque. C'est toi qui effaces à la fin, seulement quand tout est vérifié.	Hier kopierst du alle deine Google- oder iCloud-Fotos auf einen USB-Stick oder eine Festplatte. Du löschst am Ende selbst, erst wenn alles geprüft ist.
 Ici, c'est personnel : c'est toi qui choisis. Une chose à la fois : glisse à gauche pour jeter, à droite pour garder.	Hier ist es persönlich: Du wählst. Eins nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten.
 Ici, il n'y a aucun risque : tu n'as rien à trier. Tout part dans une corbeille, récupérable pendant 30 jours.	Hier gibt es kein Risiko: Du musst nichts sortieren. Alles kommt in einen Papierkorb, 30 Tage wiederherstellbar.
 Identifiants refusés. Pour Gmail, Yahoo ou iCloud il faut un MOT DE PASSE D'APPLICATION, pas ton mot de passe habituel.	Anmeldung abgelehnt. Gmail, Yahoo und iCloud brauchen ein APP-PASSWORT, nicht dein normales Passwort.
@@ -297,6 +304,7 @@ Impossible de vider la corbeille	Papierkorb kann nicht geleert werden
 Impôts	Steuern
 Impôts - Administration	Steuern - Behörden
 Indique le serveur IMAP de ta messagerie (port 993, SSL).	Gib den IMAP-Server deines Mailanbieters an (Port 993, SSL).
+J'ai compris	Verstanden
 J'ai demandé la copie	Ich habe die Kopie angefordert
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	Ich habe den Datenträger am PC geöffnet und sehe meine Fotos, Jahr für Jahr.
 J'ai traité tous les fichiers	Ich habe alle Dateien verarbeitet
@@ -327,6 +335,7 @@ LIBÉRER LA PLACE	PLATZ FREIGEBEN
 La boîte mail n'a pas répondu : réessaie plus tard.	Das Postfach hat nicht geantwortet: Versuch es später noch einmal.
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	Die Kopie auf dem Datenträger wurde gelöscht: Clean Smart kopiert alles von vorne.
 La corbeille est vide.	Der Papierkorb ist leer.
+La messagerie ne les a pas envoyés à temps. Ce n'est pas grave : ils sont toujours dans ta boîte mail.	Der Mailserver hat sie nicht rechtzeitig geschickt. Nicht schlimm: Sie sind noch in deinem Postfach.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	Der Platz der Mails wird frei, wenn der Papierkorb deines Postfachs geleert wird (meist innerhalb von 30 Tagen).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Die Sicherung konnte nicht durchgeführt werden. Öffne Clean Smart, um den Ordner zu prüfen.
 Laisser partir	Löschen lassen
@@ -356,6 +365,8 @@ Lecture impossible : %1	Lesen nicht möglich: %1
 Les .apk d'applis déjà installées : ils ne servent plus.	Die .apk bereits installierter Apps: werden nicht mehr gebraucht.
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	Die letzten 200 Mails im Papierkorb deines Postfachs. Hake die an, die zurück in den Posteingang sollen.
 Les 30 photos et vidéos qui prennent le plus de place	Die 30 Fotos und Videos, die am meisten Platz belegen
+Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	Die 5 Kreise oben zeigen, wo du bist. Tippe auf den großen Knopf, um weiterzumachen; du kannst einen Schritt überspringen.
+Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	Die Apps, die am meisten Platz brauchen, und die, die du nicht mehr öffnest. Tippe eine an, um sie zu deinstallieren, wenn du willst.
 Les autres cases : inutile	Die anderen Felder: nicht nötig
 Les favoris vont aussi dans « Mes meilleures ».	Favoriten kommen auch in „Meine besten“.
 Les fichiers d'Apple restent disponibles environ 2 semaines sur privacy.apple.com : si c'est passé, refais une demande (rien n'est perdu, on continue sans doublon).	Apples Dateien sind etwa 2 Wochen auf privacy.apple.com verfügbar: Ist das vorbei, stelle eine neue Anfrage (nichts geht verloren, wir machen ohne Duplikate weiter).
@@ -364,6 +375,7 @@ Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importa
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	Mails älter als 2 Jahre kommen in den Papierkorb deines Postfachs.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	Mails über 5 MB kommen in den Papierkorb deines Postfachs.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Wichtige Mails (Bank, Steuern, Gesundheit…) werden nie angerührt.
+Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Versehentlich gelöschte Mails bleiben hier 30 Tage. Tippe sie an, um sie ins Postfach zurückzulegen.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	Newsletter, Werbung, Benachrichtigungen und doppelte Mails kommen in den Papierkorb deines Postfachs (der ganze Posteingang).\n\nWichtige Mails werden nie angerührt.
 Les photos d'abord (trier, garder le meilleur, sauvegarder, libérer), puis les fichiers inutiles du téléphone, puis les mails.	Zuerst die Fotos (sortieren, das Beste behalten, sichern, freigeben), dann die unnötigen Dateien des Handys, dann die Mails.
 Les photos de plus de %1 mois déjà sauvegardées quittent le téléphone (corbeille, 30 jours).	Bereits gesicherte Fotos älter als %1 Monate verlassen das Handy (Papierkorb, 30 Tage).
@@ -374,6 +386,7 @@ Les photos, vidéos et musiques ne sont jamais touchées.	Fotos, Videos und Musi
 Les plus anciennes ne sont proposées à la corbeille que si elles sont déjà dans ta sauvegarde.	Ältere werden nur zum Löschen vorgeschlagen, wenn sie schon in deiner Sicherung sind.
 Les plus belles photos du mois ou de l'année, à envoyer à un proche	Die schönsten Fotos des Monats oder Jahres, für einen lieben Menschen
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	Die größten und die, die du nicht mehr öffnest: mit einem Tipp deinstallieren
+Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	Die Einstellungen bleiben einfach. Seltene findest du unter „Erweiterte Einstellungen“. Ein Problem? „Bericht senden“ schreibt mir eine ausgefüllte Mail.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	Spam kommt in den Papierkorb deines Postfachs. Entferne das Häkchen, wenn eine Mail kein Spam ist.
 Libérer	Freigeben
 Libérer %1 ?	%1 freigeben?
@@ -434,6 +447,7 @@ Newsletters et pubs	Newsletter und Werbung
 Newsletters, pubs, notifications et mails en double.	Newsletter, Werbung, Benachrichtigungen und doppelte Mails.
 Nombre de fichiers dans le mail	Anzahl der Dateien in der Mail
 Normale	Normal
+Nouveautés de la version %1	Neu in Version %1
 Nouvelle version %1 disponible	Neue Version %1 verfügbar
 Oublier	Vergessen
 Oublier ce compte ?	Dieses Konto vergessen?
@@ -491,6 +505,7 @@ Préviens-moi si le téléphone n'a presque plus de place (moins de 1 Go), et un
 Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	Plane mindestens %1 auf dem Stick oder Datenträger ein (10 % Reserve).
 QUI T'ÉCRIT LE PLUS	WER DIR AM MEISTEN SCHREIBT
 Quand le mail de %1 est arrivé	Wenn die Mail von %1 angekommen ist
+Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	Vier Schritte zu einem aufgeräumten Postfach. Gelöschte Mails liegen 30 Tage im Papierkorb deines Postfachs.
 Quitter	Beenden
 Quitter Google Photos	Google Fotos verlassen
 Quitter iCloud Photos	iCloud-Fotos verlassen
@@ -548,6 +563,7 @@ Sauvegarde avant suppression	Sicherung vor dem Löschen
 Sauvegarde de mes bonnes photos	Meine guten Fotos werden gesichert
 Sauvegarde des mails	Mails werden gesichert
 Sauvegarde des mails importants	Wichtige Mails werden gesichert
+Sauvegarde des mails sautés	Sicherung der übersprungenen Mails
 Sauvegarde du mail %1 / %2	Mail %1 / %2 wird gesichert
 Sauvegarder	Sichern
 Sauvegarder avant de supprimer	Vor dem Löschen sichern
@@ -563,12 +579,14 @@ Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google D
 Seules les nouvelles photos sont copiées à chaque fois.	Jedes Mal werden nur die neuen Fotos kopiert.
 Seuls les 20 premiers fichiers sont envoyés.	Nur die ersten 20 Dateien werden gesendet.
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	Wird die Anmeldung abgelehnt, erstelle ein App-Passwort in der Sicherheit deines Microsoft-Kontos (Bestätigung in zwei Schritten nötig).
+Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	Wenn etwas hängt: eine ausgefüllte Mail mit Zeiten und Problemen, nie deine Fotos oder der Inhalt deiner Mails. Du liest sie vor dem Senden.
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	Sonst schickt das iPhone die Fotos wieder an iCloud, und Löschen in iCloud kann sie auch vom iPhone löschen.
 Sinon le téléphone renvoie les photos chez Google, et effacer chez Google peut aussi les effacer de ce téléphone.	Sonst schickt das Handy die Fotos wieder an Google, und Löschen bei Google kann sie auch von diesem Handy löschen.
 Soldes d'hiver	Winterschlussverkauf
 Souvent inutiles après coup	Danach oft nutzlos
 Stockage du téléphone	Handyspeicher
 Stricte	Streng
+Suis les étapes dans l'ordre. Chaque étape te dit ce qu'elle va faire avant de le faire.	Folge den Schritten der Reihe nach. Jeder Schritt sagt dir, was er tun wird, bevor er es tut.
 Suivant	Weiter
 Suivant ›	Weiter ›
 Supprime ce fichier toi-même dans Téléchargements pour faire de la place.	Lösche diese Datei selbst in Downloads, um Platz zu schaffen.
@@ -612,6 +630,7 @@ Ton téléphone et ta boîte mail sont propres, tes photos sont à l'abri	Dein H
 Touche ici : elle se télécharge et s'installe toute seule (Android te demande juste « Mettre à jour »)	Hier tippen: Sie wird von selbst geladen und installiert (Android fragt nur nach „Aktualisieren“)
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Hier tippen zum Herunterladen, dann die Datei öffnen, um sie zu installieren
 Touche ici pour la version complète ou une question	Hier tippen für die Vollversion oder eine Frage
+Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Tippe auf den großen grünen Knopf: Clean Smart führt dich, ein Bildschirm nach dem anderen. Vor 30 Tagen wird nichts endgültig gelöscht.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Tippe die Fotos an, die weg sollen. Alle anderen bleiben. Lange drücken: groß ansehen.
 Touche pour fermer	Zum Schließen tippen
 Touche pour vérifier à nouveau	Tippen, um erneut zu prüfen
@@ -621,6 +640,7 @@ Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Tippe auf ein
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Tippe auf eine Datei, um sie zu öffnen. Entferne den Haken bei denen, die du behältst.
 Touche un mail pour le garder.	Tippe auf eine Mail, um sie zu behalten.
 Touche une image pour la cocher · appui long pour la voir en grand	Tippe auf ein Bild zum Ankreuzen · lange drücken für die große Ansicht
+Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Tippe auf ein Foto, um es anzuhaken, dann auf „Bereinigen“. Langes Drücken zeigt es groß. Alles kommt in den Papierkorb, du kannst alles zurückholen.
 Toucher pour analyser	Tippen zum Analysieren
 Toucher pour voir	Tippen zum Ansehen
 Toujours garder	Immer behalten
@@ -673,9 +693,11 @@ Téléphone, photos et mails : je te guide, un écran après l'autre	Telefon, Fo
 Un bouton, et c'est trié	Eine Taste, und es ist sortiert
 Un souci ? Écris-moi	Ein Problem? Schreib mir
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Eine Karte pro Absender: nach links wischen, um ALLE seine Mails wegzuwerfen, nach rechts, um ihn zu behalten.
+Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Eine Karte pro Absender: nach links wischen wirft ALLE seine Mails weg, nach rechts behält sie.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Eine Kopie dessen, was zählt, auf SD-Karte, USB-Stick oder Google Drive. Nur die guten Fotos: nie Duplikate oder misslungene.
 Une notification quand il t'écrit	Eine Benachrichtigung, wenn er dir schreibt
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	Ein Foto nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten
+Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	Ein Foto nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten.
 Une question, un souci, la version complète ? Écris-moi :	Eine Frage, ein Problem, die Vollversion? Schreib mir:
 Utilise ton adresse et ton mot de passe Free.	Verwende deine Free-Adresse und dein Passwort.
 Utilise ton adresse et ton mot de passe La Poste.	Verwende deine La-Poste-Adresse und dein Passwort.
@@ -802,6 +824,7 @@ vieux mails	alte Mails
 ‹ Retour	‹ Zurück
 ℹ️ %1 lus sans erreur. Les empreintes de la copie ne sont plus sur ce téléphone : impossible de comparer.	ℹ️ %1 ohne Fehler gelesen. Die Fingerabdrücke der Kopie sind nicht mehr auf diesem Handy: Vergleich nicht möglich.
 ↩️ %1 dans la boîte de réception	↩️ %1 im Posteingang
+↩️ %1 mail(s) déjà sauvegardés avant l'interruption : repris là où ça s'était arrêté.	↩️ %1 Mail(s) schon vor der Unterbrechung gesichert: dort weitergemacht, wo es aufgehört hatte.
 ↩️ %1 remis dans la galerie	↩️ %1 zurück in der Galerie
 ↩️ %1 remis à leur place	↩️ %1 zurückgelegt
 ↩️ Annuler	↩️ Rückgängig
@@ -812,7 +835,9 @@ vieux mails	alte Mails
 ↩️ Ménage annulé (démonstration)	↩️ Reinigung rückgängig gemacht (Demo)
 ↩️ Remettre %1 dans ma boîte	↩️ %1 in meinen Posteingang zurück
 ↩️ Remettre des mails	↩️ Mails zurückholen
+↩️ Réessayer ceux-là	↩️ Diese erneut versuchen
 ↩️ Tout remettre à sa place	↩️ Alles zurücklegen
+↩️ Une sauvegarde de mails coupée reprend là où elle s'était arrêtée.	↩️ Eine unterbrochene Mail-Sicherung macht dort weiter, wo sie aufgehört hat.
 ⏳ En attente du prochain fichier dans Download. Touche les liens « Télécharger » du mail.	⏳ Warten auf die nächste Datei in Download. Tippe auf die Links „Herunterladen“ in der Mail.
 ⏳ En attente du prochain fichier dans Download…	⏳ Warten auf die nächste Datei in Download…
 ⏳ copie en cours…	⏳ wird kopiert…
@@ -823,6 +848,7 @@ vieux mails	alte Mails
 ⚙️ Options	⚙️ Optionen
 ⚠️ %1 : à relancer.\n	⚠️ %1: neu starten.\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 mit Fehler: Starte die als „neu starten“ markierten ZIPs neu, bevor du weitermachst.
+⚠️ %1 mail(s) n'ont pas pu être sauvegardés	⚠️ %1 Mail(s) konnten nicht gesichert werden
 ⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.	⚠️ %1 Mail(s) übersprungen (zu langsam zu laden oder unlesbar): Wiederhole diesen Schritt später.
 ⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 konnten nicht gesichert werden: Sie bleiben auf dem Telefon.
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ %1 auf dem Datenträger ist nicht mehr identisch oder nicht lesbar:\n
@@ -839,6 +865,7 @@ vieux mails	alte Mails
 ⚠️ à relancer	⚠️ neu starten
 ⚠️ à relancer (%1)	⚠️ neu starten (%1)
 ⚡ Fais tout pour moi	⚡ Mach alles für mich
+⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Mails werden schneller gesichert, und die Sanduhr bewegt sich wirklich.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Die Kopie ist nicht vollständig (Datei beschädigt, neu zu starten oder noch nicht kopiert). Schließe zuerst die Kopie ab: Lösche nichts bei %1.
 ✅ %1 : terminé et vérifié.\n	✅ %1: fertig und geprüft.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 Duplikat(e) gelöscht
@@ -886,7 +913,9 @@ vieux mails	alte Mails
 ✨ Ménage complet	✨ Komplette Reinigung
 ✨ Ménage complet guidé	✨ Geführte Komplettreinigung
 ✨ Ménage du dimanche	✨ Sonntagsreinigung
+✨ Quoi de neuf : %1	✨ Neu: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ Alte Mails in den Papierkorb (Demo)
+❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Ein kleines „?“ oben auf jedem Bildschirm erklärt, wofür er da ist.
 ❤️ Santé du téléphone : %1 / 100	❤️ Handy-Gesundheit: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Nach links: alle seine Mails in den Papierkorb   ·   Nach rechts: behalten ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Nach links wischen zum Wegwerfen   ·   Nach rechts zum Behalten ➡
@@ -910,6 +939,7 @@ vieux mails	alte Mails
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Demomodus: Am Handy wird nichts angerührt
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Jede Taste zeigt zuerst die Liste der Mails: Entferne das Häkchen bei denen, die du behalten willst, dann bestätige.
 👀 Voir et jeter ses mails maintenant	👀 Seine Mails jetzt ansehen und wegwerfen
+👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ Bevor du einen Papierkorb leerst, kannst du sehen, was darin ist.
 👁️ Voir	👁️ Ansehen
 👁️ Voir ce qu'il y a dedans	👁️ Ansehen, was drin ist
 👆 Les expéditeurs que tu as jetés	👆 Die Absender, die du weggeworfen hast
@@ -938,11 +968,13 @@ vieux mails	alte Mails
 📂 Traiter un fichier ZIP	📂 ZIP-Datei verarbeiten
 📂 Traiter un fichier ZIP à la main	📂 ZIP-Datei von Hand verarbeiten
 📅 Ton rapport du mois	📅 Dein Monatsbericht
+📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Eine kleine Tafel unter dem Balken zeigt, dass alles gut läuft.
 📎 Gros mails	📎 Große Mails
 📕 Cocher les PDF	📕 Die PDFs ankreuzen
 📕 PDF enregistré dans Téléchargements / Clean Smart	📕 PDF gespeichert in Downloads / Clean Smart
 📕 PDF souvenir créé (démonstration)	📕 Erinnerungs-PDF erstellt (Demo)
 📖 Mode d'emploi	📖 Anleitung
+📖 Voir le mode d'emploi	📖 Bedienungsanleitung ansehen
 📤 Envoyer (%1)	📤 Senden (%1)
 📦 Les plus grosses	📦 Die größten
 📦 Quitter Google Photos	📦 Google Fotos verlassen
@@ -992,6 +1024,9 @@ vieux mails	alte Mails
 🗑️ Vider la corbeille (%1)	🗑️ Papierkorb leeren (%1)
 🗜️ Compresser (%1)	🗜️ Komprimieren (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Seit 3 Monaten nicht geöffnet
+🚨 %1 mail(s) important(s) ne sont PAS à l'abri	🚨 %1 wichtige Mail(s) sind NICHT in Sicherheit
+🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 Achtung: %1 wichtige Mail(s) konnten NICHT gesichert werden.
+🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 Konnte eine wichtige Mail nicht gesichert werden, wirst du gewarnt und kannst es erneut versuchen.
 🚫 Se désabonner	🚫 Abmelden
 🛟 Rien n'est perdu	🛟 Nichts ist verloren
 🛡️ %1 (mises en favori)	🛡️ %1 (als Favorit markiert)

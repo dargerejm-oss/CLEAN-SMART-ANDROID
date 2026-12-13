@@ -40,9 +40,19 @@ object MiseAJour {
             val js = JSONObject(c.inputStream.bufferedReader().use { it.readText() })
             val code = js.optInt("versionCode")
             val nom = js.optString("versionName")
-            p.edit().putLong("dernier", maintenant).putInt("code", code).putString("nouvelle", nom).apply()
+            val notes = js.optJSONObject("notes")
+            p.edit().putLong("dernier", maintenant).putInt("code", code).putString("nouvelle", nom)
+                .putString("notes_fr", notes?.optString("fr")).putString("notes_en", notes?.optString("en")).apply()
             nom.takeIf { code > BuildConfig.VERSION_CODE }
         }.getOrNull()
+    }
+
+    /** 2.3.13 : « Quoi de neuf » de la nouvelle version, en francais ou en anglais selon la langue de l'appli. */
+    fun notes(ctx: Context): String? {
+        val p = ctx.getSharedPreferences("mise_a_jour", Context.MODE_PRIVATE)
+        val fr = p.getString("notes_fr", null)?.takeIf { it.isNotBlank() }
+        val en = p.getString("notes_en", null)?.takeIf { it.isNotBlank() }
+        return if (Tr.langue == "fr") fr ?: en else en ?: fr
     }
 
     /** Telecharge la nouvelle version dans le cache de l'appli (avec la progression du sablier). */
