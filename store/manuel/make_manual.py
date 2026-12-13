@@ -291,7 +291,8 @@ TEXTS = {
              [("item", "❤️", "Mon téléphone", "La note de santé dans le cercle, la place libre et ce qui a déjà été libéré."),
               ("item", "✨", "Le gros bouton vert", "Il dit ce qu'il va faire : la place à libérer sans risque, ou « Tout est propre »."),
               ("item", "🧰", "Plus d'outils", "Photos, Téléphone, Mails, sauvegarde, Google Photos, iCloud et ce mode d'emploi."),
-              ("item", "↩️", "Annuler · Vider la corbeille", "Ces deux liens n'apparaissent qu'après un ménage.")]),
+              ("item", "↩️", "Annuler · Vider la corbeille", "Ces deux liens n'apparaissent qu'après un ménage."),
+              ("item", "👁️", "Voir ce qu'il y a dedans", "Avant de vider une corbeille, touche « Voir » : tu vois chaque fichier et tu peux tout garder.")]),
             ("📸", "violet", "Photos",
              "Dans Plus d'outils › Photos, pour choisir toi-même :",
              [("item", "🧬", "Doublons", "Copies identiques. L'original est gardé."),
@@ -313,7 +314,8 @@ TEXTS = {
               ("step", "Les pubs, newsletters, notifications et le spam partent sans relecture, dans la corbeille de ta messagerie (30 jours)."),
               ("step", "Les mails de ta banque, des impôts ou de santé ne sont JAMAIS touchés."),
               ("step", "Touche un expéditeur : toujours jeter, toujours garder, ou me prévenir quand il écrit."),
-              ("step", "« Remettre des mails » récupère ceux de la corbeille. « Sauvegarder des mails » garde les mails et leurs PDF.")]),
+              ("step", "« Remettre des mails » récupère ceux de la corbeille. « Sauvegarder des mails » garde les mails et leurs PDF."),
+              ("step", "Si la sauvegarde est coupée, elle reprend là où elle s'était arrêtée. Si un mail important n'a pas pu être sauvegardé, une alerte rouge apparaît avec le bouton « Réessayer ceux-là ».")]),
             ("📦", "rouge", "Quitter Google Photos ou iCloud",
              "Toutes tes photos sur une clé ou un disque, rangées par année, sans doublon.",
              [("step", "Branche la clé ou le disque (adaptateur USB-C) et choisis un dossier dessus."),
@@ -344,6 +346,8 @@ TEXTS = {
             ("Mon mot de passe d'application est refusé ?", "Tape les 16 lettres sans espaces, créées sur le bon compte Google. Changer ton mot de passe Google annule les anciens codes."),
             ("La place ne revient pas après le nettoyage ?", "La corbeille garde les photos 30 jours. Touche « Vider la corbeille » sur l'accueil."),
             ("Comment avoir la dernière version ?", "Un bandeau orange apparaît sur l'accueil : touche-le. Ou Options › « Rechercher une mise à jour »."),
+            ("Le sablier est lent : est-ce bloqué ?", "Regarde le petit tableau sous la barre. Tant que le point vert clignote et que les données augmentent, ça travaille. Une sauvegarde de mails peut durer plusieurs minutes."),
+            ("Un souci : comment te prévenir ?", "Options › Réglages avancés › « Envoyer le rapport à l'auteur » : un mail déjà rempli, sans tes photos ni le contenu de tes mails."),
         ],
     },
     "en": {
@@ -371,7 +375,8 @@ TEXTS = {
              [("item", "❤️", "My phone", "The health score in the circle, the free space and what has already been freed."),
               ("item", "✨", "The big green button", "It says what it will do: the space to free risk-free, or \"Everything is clean\"."),
               ("item", "🧰", "More tools", "Photos, Phone, Emails, backup, Google Photos, iCloud and this user guide."),
-              ("item", "↩️", "Undo · Empty the bin", "These two links only appear after a clean-up.")]),
+              ("item", "↩️", "Undo · Empty the bin", "These two links only appear after a clean-up."),
+              ("item", "👁️", "See what is inside", "Before emptying a bin, tap \"See\": you see every file and can keep anything.")]),
             ("📸", "violet", "Photos",
              "In More tools › Photos, to choose yourself:",
              [("item", "🧬", "Duplicates", "Identical copies. The original is kept."),
@@ -393,7 +398,8 @@ TEXTS = {
               ("step", "Ads, newsletters, notifications and spam go without review, into your mailbox bin (30 days)."),
               ("step", "Emails from your bank, tax office or health services are NEVER touched."),
               ("step", "Tap a sender: always delete, always keep, or notify me when they write."),
-              ("step", "\"Restore emails\" gets back those in the bin. \"Save emails\" keeps emails and their PDFs.")]),
+              ("step", "\"Restore emails\" gets back those in the bin. \"Save emails\" keeps emails and their PDFs."),
+              ("step", "If the backup is interrupted, it picks up where it stopped. If an important email could not be backed up, a red alert appears with a \"Try those again\" button.")]),
             ("📦", "rouge", "Leave Google Photos or iCloud",
              "All your photos on a USB drive or disk, sorted by year, without duplicates.",
              [("step", "Plug in the USB drive or disk (USB-C adapter) and choose a folder on it."),
@@ -424,6 +430,8 @@ TEXTS = {
             ("My app password is refused?", "Type the 16 letters without spaces, created on the right Google account. Changing your Google password cancels old codes."),
             ("The space does not come back after cleaning?", "The bin keeps photos for 30 days. Tap \"Empty the bin\" on the home screen."),
             ("How do I get the latest version?", "An orange banner appears on the home screen: tap it. Or Options › \"Check for updates\"."),
+            ("The hourglass is slow: is it stuck?", "Look at the small panel under the bar. As long as the green dot blinks and the data grows, it is working. An email backup can take several minutes."),
+            ("A problem: how do I tell you?", "Options › Advanced settings › \"Send the report to the author\": a pre-filled email, without your photos or the content of your emails."),
         ],
     },
 }
@@ -504,7 +512,7 @@ def build(lang, path):
         lines = wrap(c, q, "UIB", 17.5, W - 2 * M)
         d.need(len(lines) * 23 + 64)
         d.y = text_block(c, q, M, d.y, W - 2 * M, "UIB", 17.5, COUL["orange"], 1.28) - 2
-        d.y = text_block(c, a, M, d.y, W - 2 * M, "UI", 15.5, ENCRE, 1.32) - 16
+        d.y = text_block(c, a, M, d.y, W - 2 * M, "UI", 15.5, ENCRE, 1.32) - 9
     # encadre vert « Une question ? Ecris-moi » (comme dans Mail Simple / Photo Simple)
     contact = t["contact"]
     lignes = wrap(c, contact, "UI", 15, W - 2 * M - 32)

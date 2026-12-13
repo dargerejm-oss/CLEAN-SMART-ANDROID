@@ -28,76 +28,83 @@
 27	Photos, Phone, Emails, backup, Google Photos, iCloud and this user guide.
 28	Undo · Empty the bin
 29	These two links only appear after a clean-up.
-30	Photos
-31	In More tools › Photos, to choose yourself:
-32	Duplicates
-33	Identical copies. The original is kept.
-34	Similar photos
-35	Bursts taken seconds apart. The best one is kept (eyes open, sharpest).
-36	Failed photos
-37	Blurry, too dark, too bright or too small.
-38	Screenshots
-39	Often useless afterwards.
-40	Large videos
-41	Over 100 MB. "Compress" makes them 3 to 5 times lighter.
-42	WhatsApp media
-43	Photos and videos received or sent.
-44	Quick sort
-45	One photo at a time: swipe left to throw away, right to keep.
-46	Protect or send
-47	Tick photos in a category: protect (favourite, never suggested again) or send.
-48	Phone: junk files
-49	Temporary files, thumbnails, empty folders, app leftovers. Photos, videos and music are never touched.
-50	Just once: allow "All files access". The search starts on its own.
-51	Safe files go right away. Those "to check" stay 7 days in the Clean Smart bin.
-52	My apps: the biggest ones, and those you have not opened for 3 months.
-53	Emails
-54	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
-55	Connect: Gmail, Yahoo and iCloud require an APP PASSWORD (16 letters). Clean Smart opens the right page.
-56	Ads, newsletters, notifications and spam go without review, into your mailbox bin (30 days).
-57	Emails from your bank, tax office or health services are NEVER touched.
-58	Tap a sender: always delete, always keep, or notify me when they write.
-59	"Restore emails" gets back those in the bin. "Save emails" keeps emails and their PDFs.
-60	Leave Google Photos or iCloud
-61	All your photos on a USB drive or disk, sorted by year, without duplicates.
-62	Plug in the USB drive or disk (USB-C adapter) and choose a folder on it.
-63	Ask Google (Takeout) or Apple (privacy.apple.com) for a copy: the model shows what to tick.
-64	Tap the files you receive: each one is copied, checked and sorted by year.
-65	"Free up Google" only appears when everything is copied and checked. You do the deleting.
-66	Backup and automatic
-67	Clean Smart can also work on its own.
-68	Choose a backup folder: SD card, USB drive or Google Drive.
-69	Backup every night: around 2 am, new photos are copied.
-70	Sunday clean-up: safe junk files, spam and ads go on their own; a notification sums it up.
-71	Update: an orange banner appears. Tap it: the new version downloads and installs.
-72	Options explained
-73	Text size
-74	Normal, large or very large.
-75	Good to know: a bit more scrolling.
-76	Language
-77	Same as the phone, or one of 16 languages.
-78	Good to know: the change applies right away.
-79	Protect my favourites
-80	Favourite photos are never suggested.
-81	Good to know: on by default.
-82	Severity
-83	Careful: fewer photos suggested. Strict: more.
-84	Good to know: scan again after a change.
-85	Back up before deleting
-86	Copies photos to your folder before each clean-up.
-87	Good to know: off by default.
-88	Demo mode
-89	Shows the app with fake photos and fake emails.
-90	Good to know: nothing is touched on the phone.
-91	A question, or the full version? Write to me: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
-92	Frequently asked questions
-93	Are my photos deleted right away?
-94	No. They go to the bin for 30 days. "Undo" puts them back.
-95	Do my photos go on the Internet?
-96	No. Everything happens on the phone. Only the backup goes where you chose.
-97	My app password is refused?
-98	Type the 16 letters without spaces, created on the right Google account. Changing your Google password cancels old codes.
-99	The space does not come back after cleaning?
-100	The bin keeps photos for 30 days. Tap "Empty the bin" on the home screen.
-101	How do I get the latest version?
-102	An orange banner appears on the home screen: tap it. Or Options › "Check for updates".
+30	See what is inside
+31	Before emptying a bin, tap "See": you see every file and can keep anything.
+32	Photos
+33	In More tools › Photos, to choose yourself:
+34	Duplicates
+35	Identical copies. The original is kept.
+36	Similar photos
+37	Bursts taken seconds apart. The best one is kept (eyes open, sharpest).
+38	Failed photos
+39	Blurry, too dark, too bright or too small.
+40	Screenshots
+41	Often useless afterwards.
+42	Large videos
+43	Over 100 MB. "Compress" makes them 3 to 5 times lighter.
+44	WhatsApp media
+45	Photos and videos received or sent.
+46	Quick sort
+47	One photo at a time: swipe left to throw away, right to keep.
+48	Protect or send
+49	Tick photos in a category: protect (favourite, never suggested again) or send.
+50	Phone: junk files
+51	Temporary files, thumbnails, empty folders, app leftovers. Photos, videos and music are never touched.
+52	Just once: allow "All files access". The search starts on its own.
+53	Safe files go right away. Those "to check" stay 7 days in the Clean Smart bin.
+54	My apps: the biggest ones, and those you have not opened for 3 months.
+55	Emails
+56	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
+57	Connect: Gmail, Yahoo and iCloud require an APP PASSWORD (16 letters). Clean Smart opens the right page.
+58	Ads, newsletters, notifications and spam go without review, into your mailbox bin (30 days).
+59	Emails from your bank, tax office or health services are NEVER touched.
+60	Tap a sender: always delete, always keep, or notify me when they write.
+61	"Restore emails" gets back those in the bin. "Save emails" keeps emails and their PDFs.
+62	If the backup is interrupted, it picks up where it stopped. If an important email could not be backed up, a red alert appears with a "Try those again" button.
+63	Leave Google Photos or iCloud
+64	All your photos on a USB drive or disk, sorted by year, without duplicates.
+65	Plug in the USB drive or disk (USB-C adapter) and choose a folder on it.
+66	Ask Google (Takeout) or Apple (privacy.apple.com) for a copy: the model shows what to tick.
+67	Tap the files you receive: each one is copied, checked and sorted by year.
+68	"Free up Google" only appears when everything is copied and checked. You do the deleting.
+69	Backup and automatic
+70	Clean Smart can also work on its own.
+71	Choose a backup folder: SD card, USB drive or Google Drive.
+72	Backup every night: around 2 am, new photos are copied.
+73	Sunday clean-up: safe junk files, spam and ads go on their own; a notification sums it up.
+74	Update: an orange banner appears. Tap it: the new version downloads and installs.
+75	Options explained
+76	Text size
+77	Normal, large or very large.
+78	Good to know: a bit more scrolling.
+79	Language
+80	Same as the phone, or one of 16 languages.
+81	Good to know: the change applies right away.
+82	Protect my favourites
+83	Favourite photos are never suggested.
+84	Good to know: on by default.
+85	Severity
+86	Careful: fewer photos suggested. Strict: more.
+87	Good to know: scan again after a change.
+88	Back up before deleting
+89	Copies photos to your folder before each clean-up.
+90	Good to know: off by default.
+91	Demo mode
+92	Shows the app with fake photos and fake emails.
+93	Good to know: nothing is touched on the phone.
+94	A question, or the full version? Write to me: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
+95	Frequently asked questions
+96	Are my photos deleted right away?
+97	No. They go to the bin for 30 days. "Undo" puts them back.
+98	Do my photos go on the Internet?
+99	No. Everything happens on the phone. Only the backup goes where you chose.
+100	My app password is refused?
+101	Type the 16 letters without spaces, created on the right Google account. Changing your Google password cancels old codes.
+102	The space does not come back after cleaning?
+103	The bin keeps photos for 30 days. Tap "Empty the bin" on the home screen.
+104	How do I get the latest version?
+105	An orange banner appears on the home screen: tap it. Or Options › "Check for updates".
+106	The hourglass is slow: is it stuck?
+107	Look at the small panel under the bar. As long as the green dot blinks and the data grows, it is working. An email backup can take several minutes.
+108	A problem: how do I tell you?
+109	Options › Advanced settings › "Send the report to the author": a pre-filled email, without your photos or the content of your emails.
