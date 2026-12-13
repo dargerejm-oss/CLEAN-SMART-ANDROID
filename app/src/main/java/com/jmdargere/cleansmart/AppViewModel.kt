@@ -1247,9 +1247,11 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             mail.listWithAttachments(3000, progress(Tr.t("Recherche des mails avec PDF"))).filter { it.hasPdf }.map { it.uid }
         }
         val uids = (r.aGarder + avecPdf).distinct()
-        val saved = ArrayList<com.jmdargere.cleansmart.data.SavedMail>()
+        val saved = java.util.concurrent.CopyOnWriteArrayList<com.jmdargere.cleansmart.data.SavedMail>()
+        var sautes = emptyList<String>()
         withContext(Dispatchers.IO) {
-            mail.forEachMail(uids, progress(Tr.t("Sauvegarde des mails importants"))) { m -> saved += backup.saveMail(tree!!, m) }
+            backup.nouveauLot()
+            sautes = mail.forEachMail(uids, progress(Tr.t("Sauvegarde des mails importants"))) { m -> saved += backup.saveMail(tree!!, m) }
             backup.updateMailIndex(tree!!, saved)
         }
         // et dans la messagerie : la boite protegee (Banque, Impots, Sante, Maison, Famille)
@@ -1259,8 +1261,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             ctx.getSharedPreferences("mail_regles", Context.MODE_PRIVATE).edit().putBoolean("protegerAuto", true).apply()
         }
         mailGuideDone = mailGuideDone + 3
-        say(Tr.t("✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })))
+        say(Tr.t("✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })) +
+                texteSautes(sautes))
     }
+
+    /** 2.3.11 : mails que la messagerie n'a pas pu envoyer a temps (sautes pour ne pas bloquer le reste). */
+    private fun texteSautes(sautes: List<String>): String =
+        if (sautes.isEmpty()) "" else "\n" + Tr.t("⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.", fmtNum(sautes.size)) +
+                " " + sautes.take(3).joinToString(" · ")
 
     /** Etape 4 : liberer la boite (vieux mails, jamais les importants). */
     fun mailGuideFree() {
@@ -1300,13 +1308,16 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val tree = settings.backupTree
         if (!backup.isUsable(tree)) { say(Tr.t("Choisis d'abord un dossier de sauvegarde.")); return@run }
         val uids = mailFilesSel.toList()
-        val saved = ArrayList<com.jmdargere.cleansmart.data.SavedMail>()
+        val saved = java.util.concurrent.CopyOnWriteArrayList<com.jmdargere.cleansmart.data.SavedMail>()
+        var sautes = emptyList<String>()
         withContext(Dispatchers.IO) {
-            mail.forEachMail(uids, progress(Tr.t("Sauvegarde des mails"))) { m -> saved += backup.saveMail(tree!!, m) }
+            backup.nouveauLot()
+            sautes = mail.forEachMail(uids, progress(Tr.t("Sauvegarde des mails"))) { m -> saved += backup.saveMail(tree!!, m) }
             backup.updateMailIndex(tree!!, saved)
         }
         mailFilesSel = emptySet()
-        say(Tr.t("✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })))
+        say(Tr.t("✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })) +
+                texteSautes(sautes))
     }
 
     // ------------------------------------------------------------------ sauvegarde & options

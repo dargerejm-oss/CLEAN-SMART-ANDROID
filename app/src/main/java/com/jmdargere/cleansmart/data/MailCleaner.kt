@@ -149,6 +149,9 @@ open class MailException(msg: String) : Exception(msg)
 /** Le serveur refuse l'adresse ou le mot de passe (souvent : mot de passe d'application manquant ou revoque). */
 class MotDePasseRefuse(msg: String) : MailException(msg)
 
+/** Temps maximum pour sauvegarder UN mail (telechargement + ecriture) : au-dela, il est saute et le suivant commence. */
+private const val DELAI_MAIL_S = 240L
+
 /** Parcourt un mail et appelle [onFile] pour chaque piece jointe (partie avec un nom de fichier). */
 fun attachments(mp: Multipart, onFile: (Part) -> Unit) {
     for (i in 0 until mp.count) {
@@ -685,21 +688,74 @@ class MailCleaner(private val ctx: Context) {
         }
     }
 
-    /** Ouvre la boite et passe chaque mail choisi (par UID) a [block]. */
-    fun forEachMail(uids: List<Long>, progress: (String, Int) -> Unit, block: (Message) -> Unit) {
-        val st = connect()
+    /**
+     * Ouvre la boite et passe chaque mail choisi (par UID) a [block].
+     * 2.3.11 : le nom du mail en cours s'affiche ; un mail qui met plus de [DELAI_MAIL_S] secondes (ou que la messagerie
+     * n'arrive pas a envoyer) est SAUTE au lieu de bloquer tout le reste : on se reconnecte et on passe au suivant.
+     * Retourne les mails sautes (pour le dire a la fin).
+     */
+    fun forEachMail(uids: List<Long>, progress: (String, Int) -> Unit, block: (Message) -> Unit): List<String> {
+        val sautes = ArrayList<String>()
+        val n = uids.size.coerceAtLeast(1)
+        var st = connect()
         var inbox: IMAPFolder? = null
+        var pool = nouvelOuvrier()
+        fun ouvrir(s: Store): IMAPFolder = (s.getFolder("INBOX") as IMAPFolder).apply { open(Folder.READ_ONLY) }
+        /** Reconnexion : l'ancienne connexion est peut-etre bloquee, on la ferme sans l'attendre. */
+        fun reconnecter() {
+            val vieuxStore = st
+            val vieuxInbox = inbox
+            Thread {
+                runCatching { if (vieuxInbox?.isOpen == true) vieuxInbox.close(false) }
+                runCatching { vieuxStore.close() }
+            }.apply { isDaemon = true }.start()
+            st = connect()
+            inbox = ouvrir(st)
+        }
         try {
-            inbox = (st.getFolder("INBOX") as IMAPFolder).apply { open(Folder.READ_ONLY) }
+            inbox = ouvrir(st)
             uids.forEachIndexed { i, uid ->
-                inbox.getMessageByUID(uid)?.let(block)
-                progress(Tr.t("Sauvegarde du mail %1 / %2", i + 1, uids.size), 100 * (i + 1) / uids.size.coerceAtLeast(1))
+                var objet = ""
+                try {
+                    val msg = inbox!!.getMessageByUID(uid)
+                    if (msg != null) {
+                        objet = runCatching { msg.subject }.getOrNull().orEmpty().replace(Regex("\\s+"), " ").trim().take(40)
+                        progress(Tr.t("Sauvegarde du mail %1 / %2", i + 1, uids.size) + (if (objet.isNotEmpty()) " : $objet" else ""), 100 * i / n)
+                        val travail = pool.submit { block(msg) }
+                        try {
+                            travail.get(DELAI_MAIL_S, java.util.concurrent.TimeUnit.SECONDS)
+                        } catch (e: java.util.concurrent.TimeoutException) {
+                            travail.cancel(true)
+                            pool.shutdownNow()
+                            pool = nouvelOuvrier()
+                            sautes += objet.ifEmpty { "UID $uid" }
+                            reconnecter()
+                        } catch (e: java.util.concurrent.ExecutionException) {
+                            val cause = e.cause ?: e
+                            // souci de reseau ou de messagerie : on saute ce mail ; tout autre souci (dossier de sauvegarde...) arrete tout
+                            if (cause is javax.mail.MessagingException || cause is java.net.SocketException || cause is java.io.EOFException) {
+                                android.util.Log.w("CleanSmart", "Mail saute (${objet}) : ${cause.message}")
+                                sautes += objet.ifEmpty { "UID $uid" }
+                                reconnecter()
+                            } else throw cause
+                        }
+                    }
+                } catch (e: javax.mail.MessagingException) {
+                    android.util.Log.w("CleanSmart", "Mail illisible (UID $uid) : ${e.message}")
+                    sautes += objet.ifEmpty { "UID $uid" }
+                    reconnecter()
+                }
+                progress(Tr.t("Sauvegarde du mail %1 / %2", i + 1, uids.size), 100 * (i + 1) / n)
             }
         } finally {
-            runCatching { if (inbox?.isOpen == true) inbox.close(false) }
+            pool.shutdownNow()
+            runCatching { if (inbox?.isOpen == true) inbox!!.close(false) }
             runCatching { st.close() }
         }
+        return sautes
     }
+
+    private fun nouvelOuvrier() = java.util.concurrent.Executors.newSingleThreadExecutor { r -> Thread(r, "mail-copie").apply { isDaemon = true } }
 
     /** Le dossier Spam / Courrier indesirable. */
     private fun findSpam(st: Store): Folder? {

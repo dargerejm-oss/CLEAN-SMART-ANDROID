@@ -1041,5 +1041,6 @@ object TrEn {
         put("💬 Un souci ? Écris-moi", "💬 A problem? Write to me")
         put("Un souci ? Écris-moi", "A problem? Write to me")
         put("Ton message est déjà prêt avec le nom de l'appli, sa version et ton modèle de téléphone : écris juste ton souci. Je réponds en français.", "Your message is already filled in with the app name, its version and your phone model: just write your problem. I reply in French (use a translator to read my answer).")
+        put("⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.", "⚠️ %1 email(s) skipped (too slow to download or unreadable): run this step again later.")
     } }
 }

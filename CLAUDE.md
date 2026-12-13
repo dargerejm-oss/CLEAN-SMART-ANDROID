@@ -12,6 +12,13 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.11 : sauvegarde des mails importants qui ne bloque plus (étape 4 du Ménage complet, « Sauvegarde des mails » choisis).
+  `Backup.saveMail` télécharge le mail UNE seule fois (fichier temporaire, puis `SharedFileInputStream`) au lieu d'une fois + une par
+  pièce jointe ; les noms de fichiers déjà présents sont lus une fois par dossier (`nomsDans`, `nouveauLot()`), car `DocumentFile.findFile`
+  relit tout le dossier à chaque appel (très lent sur clé USB / carte SD avec des milliers de PDF).
+  `MailCleaner.forEachMail` affiche le nom du mail en cours, saute un mail qui dépasse `DELAI_MAIL_S` (240 s) ou que la messagerie
+  n'envoie pas, se reconnecte, et retourne la liste des mails sautés (dite à la fin par `texteSautes`). Non compilé en local
+  (pas d'Android SDK dans l'environnement de Claude) : à vérifier sur le build GitHub puis sur un vrai téléphone.
 - 2.3.9 : sablier qui ne reste plus figé. Pendant « Fais tout pour moi », un seul départ (`chaineDebut`) et un seul état
   (`EtatSablier`, gardé dans le ViewModel, `vm.etatPour`) pour toutes les étapes : plus de remise à zéro entre deux étapes.
   Étape silencieuse : le % continue doucement (au moins 0,15 %/s, limite +1 % toutes les 4 s, 6 % au plus) ; sans nouvelle

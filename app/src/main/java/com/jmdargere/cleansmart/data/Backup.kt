@@ -159,34 +159,69 @@ class Backup(private val ctx: Context) {
         val ia = msg.from?.firstOrNull() as? javax.mail.internet.InternetAddress
         val from = ia?.personal ?: ia?.address ?: ""
 
-        val mails = dir(dir(r, "Mails"), month)
-        val emlName = "${day}_" + clean(msg.subject ?: "sans objet").take(60) + ".eml"
-        if (mails.findFile(emlName) == null) {
-            val f = mails.createFile("message/rfc822", emlName) ?: throw IllegalStateException("Impossible d'écrire ${emlName}")
-            cr.openOutputStream(f.uri)?.use { msg.writeTo(it) }
-        }
+        // 2.3.11 : le mail n'est telecharge qu'UNE fois (dans un fichier temporaire du telephone) ; l'.eml, les PDF et
+        // les pieces jointes sont ensuite lus sur ce fichier, sans rappeler la messagerie (avant : 1 + 1 par piece jointe).
+        val tmp = java.io.File.createTempFile("mail", ".eml", ctx.cacheDir)
+        var local: java.io.Closeable? = null
+        try {
+            java.io.FileOutputStream(tmp).buffered(1 shl 16).use { msg.writeTo(it) }
+            // si ce mail a ete abandonne (trop long), on n'ecrit plus rien dans la sauvegarde
+            if (Thread.currentThread().isInterrupted) throw InterruptedException()
 
-        val files = ArrayList<String>()
-        var pdf = 0
-        if (msg.isMimeType("multipart/*")) {
-            val pdfDir by lazy { dir(r, "PDF") }
-            val otherDir by lazy { dir(r, "Pieces jointes") }
-            attachments(msg.content as Multipart) { p ->
-                val name = "${day}_" + clean(p.fileName)
-                if (DANGER.any { name.endsWith(it, true) }) return@attachments
-                val isPdf = name.endsWith(".pdf", true) || p.isMimeType("application/pdf")
-                val folder = if (isPdf) pdfDir else otherDir
-                if (folder.findFile(name) == null) {
-                    val mime = if (isPdf) "application/pdf" else "application/octet-stream"
-                    val f = folder.createFile(mime, name) ?: throw IllegalStateException("Impossible d'écrire ${name}")
-                    cr.openOutputStream(f.uri)?.use { out -> p.inputStream.use { it.copyTo(out) } }
-                }
-                files += (if (isPdf) "../PDF/" else "../Pieces jointes/") + name
-                if (isPdf) pdf++
+            val mails = dir(dir(r, "Mails"), month)
+            val emlName = "${day}_" + clean(msg.subject ?: "sans objet").take(60) + ".eml"
+            val deja = nomsDans(mails)
+            if (emlName !in deja) {
+                val f = mails.createFile("message/rfc822", emlName) ?: throw IllegalStateException("Impossible d'écrire ${emlName}")
+                cr.openOutputStream(f.uri)?.use { out -> tmp.inputStream().use { it.copyTo(out, 1 shl 16) } }
+                deja += emlName
             }
+
+            val files = ArrayList<String>()
+            var pdf = 0
+            val flux = javax.mail.util.SharedFileInputStream(tmp)
+            local = flux
+            val copie = javax.mail.internet.MimeMessage(javax.mail.Session.getInstance(java.util.Properties()), flux)
+            if (copie.isMimeType("multipart/*")) {
+                val pdfDir by lazy { dir(r, "PDF") }
+                val otherDir by lazy { dir(r, "Pieces jointes") }
+                attachments(copie.content as Multipart) { p ->
+                    val name = "${day}_" + clean(p.fileName)
+                    if (DANGER.any { name.endsWith(it, true) }) return@attachments
+                    val isPdf = name.endsWith(".pdf", true) || p.isMimeType("application/pdf")
+                    val folder = if (isPdf) pdfDir else otherDir
+                    val presents = nomsDans(folder)
+                    if (name !in presents) {
+                        val mime = if (isPdf) "application/pdf" else "application/octet-stream"
+                        val f = folder.createFile(mime, name) ?: throw IllegalStateException("Impossible d'écrire ${name}")
+                        cr.openOutputStream(f.uri)?.use { out -> p.inputStream.use { it.copyTo(out, 1 shl 16) } }
+                        presents += name
+                    }
+                    files += (if (isPdf) "../PDF/" else "../Pieces jointes/") + name
+                    if (isPdf) pdf++
+                }
+            }
+            return SavedMail(date.time, from, msg.subject ?: "", "${month}/${emlName}", files, pdf)
+        } finally {
+            runCatching { local?.close() }
+            tmp.delete()
         }
-        return SavedMail(date.time, from, msg.subject ?: "", "${month}/${emlName}", files, pdf)
     }
+
+    /**
+     * Noms deja presents dans chaque dossier de la sauvegarde des mails, lus UNE fois par lot : DocumentFile.findFile relit
+     * tout le dossier a chaque appel, ce qui devient tres lent quand le dossier PDF contient des milliers de fichiers
+     * (cle USB, carte SD).
+     */
+    private val noms = java.util.concurrent.ConcurrentHashMap<String, MutableSet<String>>()
+
+    /** A appeler avant chaque sauvegarde de mails : relit les dossiers (l'utilisateur a pu en changer le contenu). */
+    fun nouveauLot() = noms.clear()
+
+    private fun nomsDans(f: DocumentFile): MutableSet<String> =
+        noms.getOrPut(f.uri.toString()) {
+            java.util.concurrent.ConcurrentHashMap.newKeySet<String>().apply { f.listFiles().forEach { x -> add(x.name ?: "") } }
+        }
 
     /**
      * Met a jour l'archive consultable sur le PC : CleanSmart/Mails/index.html

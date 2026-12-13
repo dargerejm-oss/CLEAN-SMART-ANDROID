@@ -816,6 +816,7 @@ vieux mails	封旧邮件
 ⚙️ Options	⚙️ 选项
 ⚠️ %1 : à relancer.\n	⚠️ %1：需重新运行。\n
 ⚠️ %1 en erreur : relance les ZIP marqués « à relancer » avant d'aller plus loin.	⚠️ %1 出错：继续之前，请重新运行标有「需重新运行」的 ZIP。
+⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.	⚠️ 已跳过 %1 封邮件（下载太慢或无法读取）：请稍后重新运行此步骤。
 ⚠️ %1 n'ont pas pu être mises à l'abri : elles restent sur le téléphone.	⚠️ %1 未能备份：它们仍留在手机上。
 ⚠️ %1 sur le disque n'est plus identique ou ne se lit plus :\n	⚠️ 磁盘上的 %1 已不一致或无法读取：\n
 ⚠️ Aucune sauvegarde cette nuit	⚠️ 今晚没有备份
