@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	Angefordert · warte auf die Mail von %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Seit Android 11 darf keine Reinigungs-App den Cache anderer Apps oder Systemdateien leeren. Android macht das selbst: Diese Schaltfläche öffnet den Bildschirm „Speicherplatz freigeben“.
 Depuis l'installation	Seit der Installation
 Dernier ménage il y a %1	Letzte Reinigung vor %1
+Dernière nouvelle	Letzte Neuigkeit
 Dernière vérification	Letzte Prüfung
 Des applis téléchargées mais pas installées. À vérifier.	Heruntergeladene, aber nicht installierte Apps. Zu prüfen.
 Disque	Datenträger
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Datenträger nicht erkannt: Verwende einen USB-C-(OTG-)Adapter. Ein exFAT-formatierter Stick funktioniert überall (FAT32 lehnt Dateien über 4 GB ab).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Datenträger voll: Schließe einen größeren an und wähle ihn im Schritt „Der Datenträger“. Wir machen ohne Duplikate weiter.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Dokumente in Downloads, seit 6 Monaten unverändert. Zu prüfen.
+Données traitées	Verarbeitete Daten
 Dossier	Ordner
 Dossier Corbeille introuvable sur ce compte.	Papierkorb-Ordner in diesem Konto nicht gefunden.
 Dossier Corbeille introuvable.	Papierkorb-Ordner nicht gefunden.
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	„Speicherplatz freigeben“ von An
 PDF souvenir	Erinnerungs-PDF
 PHOTOS ET VIDÉOS	FOTOS UND VIDEOS
 PROTECTION	SCHUTZ
+Pas de nouvelle depuis %1 s : j'attends encore	Seit %1 s nichts Neues: ich warte noch
 Pas de photos pour cette période.	Keine Fotos für diesen Zeitraum.
 Pas encore de ménage : touche ici pour commencer	Noch keine Reinigung: Hier tippen zum Starten
 Pas encore regardé	Noch nicht angeschaut
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	Papierkorb jetzt leeren
 Vider maintenant	Jetzt leeren
 Vieux mails vers la corbeille…	Alte Mails in den Papierkorb…
 Vieux téléchargements (plus de 6 mois)	Alte Downloads (über 6 Monate)
+Vitesse	Geschwindigkeit
 Voir	Ansehen
 Voir en mosaïque ›	Als Raster ansehen ›
 Voir la liste et jeter	Liste ansehen und wegwerfen
@@ -732,6 +736,7 @@ fichiers copiés	Dateien kopiert
 fichiers copiés et vérifiés	Dateien kopiert und geprüft
 fichiers n'ont	Dateien wurden nicht
 iCloud Photos	iCloud-Fotos
+il y a %1 s	vor %1 s
 jour	Tag
 jour restant	Tag übrig
 jours	Tage
@@ -785,10 +790,12 @@ vieux mails	alte Mails
 À toi	Du entscheidest
 À toi de décider	Du entscheidest
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	Verwende das, wenn du deine Kopie auf dem Datenträger gelöscht hast: Clean Smart vergisst, was schon kopiert wurde, und die nächste ZIP-Datei wird komplett neu kopiert.\n\nDer gewählte Datenträger und deine Einstellungen bleiben. Nichts wird auf dem Datenträger oder bei %1 gelöscht.
+Ça travaille bien : tu peux attendre	Es arbeitet: du kannst warten
 Écriture impossible	Schreiben nicht möglich
 Électricité	Strom
 Étape %1 sur %2	Schritt %1 von %2
 à jeter	zum Wegwerfen
+à l'instant	gerade eben
 élément	Element
 éléments	Elemente
 … et %1 autres mails du même genre (cochés).	… und %1 weitere Mails dieser Art (angekreuzt).
@@ -903,6 +910,8 @@ vieux mails	alte Mails
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Demomodus: Am Handy wird nichts angerührt
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Jede Taste zeigt zuerst die Liste der Mails: Entferne das Häkchen bei denen, die du behalten willst, dann bestätige.
 👀 Voir et jeter ses mails maintenant	👀 Seine Mails jetzt ansehen und wegwerfen
+👁️ Voir	👁️ Ansehen
+👁️ Voir ce qu'il y a dedans	👁️ Ansehen, was drin ist
 👆 Les expéditeurs que tu as jetés	👆 Die Absender, die du weggeworfen hast
 👆 Tri des expéditeurs	👆 Absender sortieren
 👆 Tri rapide	👆 Schnell sortieren
@@ -969,6 +978,7 @@ vieux mails	alte Mails
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Alte Mails (wichtige bleiben)
 🗑️ Bientôt effacées pour de bon	🗑️ Bald endgültig gelöscht
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Papierkorb geleert: %1 endgültig zurückgewonnen
+🗑️ Dans la corbeille	🗑️ Im Papierkorb
 🗑️ Désinstaller	🗑️ Deinstallieren
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Datei vom Handy gelöscht: Platz für die nächste
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Meine „immer wegwerfen“-Absender
@@ -978,6 +988,7 @@ vieux mails	alte Mails
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Seine Mails kommen jede Nacht in den Papierkorb
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Diese ZIP vom Handy löschen (empfohlen)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Immer wegwerfen: %1   🛡️ Immer behalten: %2   🔔 Benachrichtigen: %3
+🗑️ Vider définitivement	🗑️ Endgültig leeren
 🗑️ Vider la corbeille (%1)	🗑️ Papierkorb leeren (%1)
 🗜️ Compresser (%1)	🗜️ Komprimieren (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Seit 3 Monaten nicht geöffnet

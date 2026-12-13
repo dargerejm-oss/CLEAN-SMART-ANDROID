@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	Đã yêu cầu · chờ email từ %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Từ Android 11, không ứng dụng dọn dẹp nào được xóa bộ nhớ đệm của ứng dụng khác hay tệp hệ thống. Android tự làm việc đó: nút này mở màn hình «Giải phóng dung lượng».
 Depuis l'installation	Từ khi cài đặt
 Dernier ménage il y a %1	Lần dọn gần nhất %1 trước
+Dernière nouvelle	Cập nhật gần nhất
 Dernière vérification	Kiểm tra lần cuối
 Des applis téléchargées mais pas installées. À vérifier.	Ứng dụng đã tải nhưng chưa cài. Cần kiểm tra.
 Disque	Ổ đĩa
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Không nhận ổ đĩa: hãy dùng bộ chuyển USB-C (OTG). USB định dạng exFAT dùng được ở mọi nơi (FAT32 không nhận tệp trên 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Ổ đĩa đầy: cắm ổ lớn hơn và chọn nó ở bước «Ổ đĩa». Ta tiếp tục từ chỗ đang dở, không trùng lặp.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Tài liệu trong Tải xuống không đụng tới đã 6 tháng. Cần kiểm tra.
+Données traitées	Dữ liệu đã xử lý
 Dossier	Thư mục
 Dossier Corbeille introuvable sur ce compte.	Không tìm thấy thư mục Thùng rác trong tài khoản này.
 Dossier Corbeille introuvable.	Không tìm thấy thư mục Thùng rác.
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	Mở «Giải phóng dung lượng»
 PDF souvenir	PDF kỷ niệm
 PHOTOS ET VIDÉOS	ẢNH VÀ VIDEO
 PROTECTION	BẢO VỆ
+Pas de nouvelle depuis %1 s : j'attends encore	Đã %1 giây chưa có tin: tôi vẫn đang chờ
 Pas de photos pour cette période.	Không có ảnh trong khoảng thời gian này.
 Pas encore de ménage : touche ici pour commencer	Chưa dọn dẹp: chạm vào đây để bắt đầu
 Pas encore regardé	Chưa xem
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	Dọn thùng rác ngay
 Vider maintenant	Dọn ngay
 Vieux mails vers la corbeille…	Email cũ vào thùng rác…
 Vieux téléchargements (plus de 6 mois)	Tải xuống cũ (trên 6 tháng)
+Vitesse	Tốc độ
 Voir	Xem
 Voir en mosaïque ›	Xem dạng lưới ›
 Voir la liste et jeter	Xem danh sách rồi bỏ
@@ -732,6 +736,7 @@ fichiers copiés	tệp đã sao chép
 fichiers copiés et vérifiés	tệp đã sao chép và kiểm tra
 fichiers n'ont	tệp không
 iCloud Photos	Ảnh iCloud
+il y a %1 s	%1 giây trước
 jour	ngày
 jour restant	ngày còn lại
 jours	ngày
@@ -785,10 +790,12 @@ vieux mails	email cũ
 À toi	Bạn quyết
 À toi de décider	Bạn quyết định
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	Dùng khi bạn đã xóa bản sao trên ổ đĩa: Clean Smart quên những gì đã sao chép, và tệp ZIP tiếp theo sẽ được sao chép lại toàn bộ.\n\nỔ đĩa đã chọn và cài đặt của bạn được giữ. Không xóa gì trên ổ đĩa hay trên %1.
+Ça travaille bien : tu peux attendre	Đang chạy tốt: bạn cứ đợi nhé
 Écriture impossible	Không ghi được
 Électricité	Điện
 Étape %1 sur %2	Bước %1 / %2
 à jeter	cần bỏ
+à l'instant	vừa xong
 élément	mục
 éléments	mục
 … et %1 autres mails du même genre (cochés).	… và %1 email cùng loại khác (đã chọn).
@@ -903,6 +910,8 @@ vieux mails	email cũ
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Chế độ minh họa: không đụng tới gì trên điện thoại
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Mỗi nút hiển thị trước danh sách email: bạn bỏ chọn những email muốn giữ, rồi xác nhận.
 👀 Voir et jeter ses mails maintenant	👀 Xem và bỏ email của họ ngay
+👁️ Voir	👁️ Xem
+👁️ Voir ce qu'il y a dedans	👁️ Xem bên trong có gì
 👆 Les expéditeurs que tu as jetés	👆 Những người gửi bạn đã bỏ
 👆 Tri des expéditeurs	👆 Sắp xếp người gửi
 👆 Tri rapide	👆 Sắp xếp nhanh
@@ -969,6 +978,7 @@ vieux mails	email cũ
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Email cũ (giữ email quan trọng)
 🗑️ Bientôt effacées pour de bon	🗑️ Sắp bị xóa vĩnh viễn
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Đã dọn thùng rác: lấy lại vĩnh viễn %1
+🗑️ Dans la corbeille	🗑️ Trong thùng rác
 🗑️ Désinstaller	🗑️ Gỡ cài đặt
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Đã xóa tệp khỏi điện thoại: có chỗ cho tệp tiếp theo
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Người gửi «luôn bỏ» của tôi
@@ -978,6 +988,7 @@ vieux mails	email cũ
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Email của người này sẽ vào thùng rác mỗi đêm
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Xóa ZIP này khỏi điện thoại (nên làm)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Luôn bỏ: %1   🛡️ Luôn giữ: %2   🔔 Báo cho tôi: %3
+🗑️ Vider définitivement	🗑️ Dọn sạch vĩnh viễn
 🗑️ Vider la corbeille (%1)	🗑️ Dọn thùng rác (%1)
 🗜️ Compresser (%1)	🗜️ Nén (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Chưa mở 3 tháng

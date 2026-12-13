@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	Ζητήθηκε · περίμενε το ema
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Από το Android 11, καμία εφαρμογή καθαρισμού δεν επιτρέπεται να αδειάσει την προσωρινή μνήμη άλλων εφαρμογών ή αρχεία συστήματος. Το κάνει το ίδιο το Android: αυτό το κουμπί ανοίγει την οθόνη «Απελευθέρωση χώρου».
 Depuis l'installation	Από την εγκατάσταση
 Dernier ménage il y a %1	Τελευταίος καθαρισμός πριν από %1
+Dernière nouvelle	Τελευταία ενημέρωση
 Dernière vérification	Τελευταίος έλεγχος
 Des applis téléchargées mais pas installées. À vérifier.	Εφαρμογές που κατέβηκαν αλλά δεν εγκαταστάθηκαν. Για έλεγχο.
 Disque	Δίσκος
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Ο δίσκος δεν αναγνωρίζεται: χρησιμοποίησε αντάπτορα USB-C (OTG). Ένα στικάκι σε exFAT δουλεύει παντού (το FAT32 δεν δέχεται αρχεία πάνω από 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Ο δίσκος γέμισε: σύνδεσε μεγαλύτερο δίσκο και διάλεξέ τον στο βήμα «Ο δίσκος». Συνεχίζουμε από εκεί που ήμασταν, χωρίς διπλότυπα.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Έγγραφα στις Λήψεις που δεν άλλαξαν εδώ και 6 μήνες. Για έλεγχο.
+Données traitées	Δεδομένα που επεξεργάστηκαν
 Dossier	Φάκελος
 Dossier Corbeille introuvable sur ce compte.	Ο φάκελος Κάδου δεν βρέθηκε σε αυτόν τον λογαριασμό.
 Dossier Corbeille introuvable.	Ο φάκελος Κάδου δεν βρέθηκε.
@@ -452,6 +454,7 @@ Ouvrir « Libérer de l'espace » d'Android	Άνοιγμα της «Απελευ
 PDF souvenir	Αναμνηστικό PDF
 PHOTOS ET VIDÉOS	ΦΩΤΟΓΡΑΦΙΕΣ ΚΑΙ ΒΙΝΤΕΟ
 PROTECTION	ΠΡΟΣΤΑΣΙΑ
+Pas de nouvelle depuis %1 s : j'attends encore	Καμία νέα εδώ και %1 δ: περιμένω ακόμη
 Pas de photos pour cette période.	Δεν υπάρχουν φωτογραφίες για αυτή την περίοδο.
 Pas encore de ménage : touche ici pour commencer	Δεν έγινε ακόμη καθαρισμός: πάτα εδώ για να ξεκινήσεις
 Pas encore regardé	Δεν ελέγχθηκε ακόμη
@@ -688,6 +691,7 @@ Vider la corbeille maintenant	Άδειασμα του κάδου τώρα
 Vider maintenant	Άδειασμα τώρα
 Vieux mails vers la corbeille…	Παλιά email στον κάδο…
 Vieux téléchargements (plus de 6 mois)	Παλιές λήψεις (πάνω από 6 μήνες)
+Vitesse	Ταχύτητα
 Voir	Προβολή
 Voir en mosaïque ›	Προβολή σε πλέγμα ›
 Voir la liste et jeter	Δες τη λίστα και πέτα
@@ -731,6 +735,7 @@ fichiers copiés	αρχεία αντιγράφηκαν
 fichiers copiés et vérifiés	αρχεία αντιγράφηκαν και ελέγχθηκαν
 fichiers n'ont	αρχεία δεν
 iCloud Photos	Φωτογραφίες iCloud
+il y a %1 s	πριν από %1 δ
 jour	ημέρα
 jour restant	ημέρα απομένει
 jours	ημέρες
@@ -784,10 +789,12 @@ vieux mails	παλιά email
 À toi	Εσύ αποφασίζεις
 À toi de décider	Εσύ αποφασίζεις
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	Χρησιμοποίησέ το αν έσβησες το αντίγραφο στον δίσκο: το Clean Smart ξεχνά τι έχει ήδη αντιγράψει και το επόμενο ZIP θα αντιγραφεί ξανά ολόκληρο.\n\nΟ επιλεγμένος δίσκος και οι ρυθμίσεις σου κρατιούνται. Δεν σβήνεται τίποτα στον δίσκο ούτε στο %1.
+Ça travaille bien : tu peux attendre	Δουλεύει κανονικά: μπορείς να περιμένεις
 Écriture impossible	Αδύνατη η εγγραφή
 Électricité	Ρεύμα
 Étape %1 sur %2	Βήμα %1 από %2
 à jeter	για πέταμα
+à l'instant	μόλις τώρα
 élément	στοιχείο
 éléments	στοιχεία
 … et %1 autres mails du même genre (cochés).	… και %1 ακόμα email του ίδιου είδους (επιλεγμένα).
@@ -902,6 +909,8 @@ vieux mails	παλιά email
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Λειτουργία επίδειξης: δεν αγγίζεται τίποτα στο τηλέφωνο
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Κάθε κουμπί δείχνει πρώτα τη λίστα των email: ξετσεκάρεις όσα θέλεις να κρατήσεις και επιβεβαιώνεις.
 👀 Voir et jeter ses mails maintenant	👀 Δες και πέτα τα email του τώρα
+👁️ Voir	👁️ Δες
+👁️ Voir ce qu'il y a dedans	👁️ Δες τι υπάρχει μέσα
 👆 Les expéditeurs que tu as jetés	👆 Οι αποστολείς που πέταξες
 👆 Tri des expéditeurs	👆 Ταξινόμηση αποστολέων
 👆 Tri rapide	👆 Γρήγορη ταξινόμηση
@@ -968,6 +977,7 @@ vieux mails	παλιά email
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Παλιά email (τα σημαντικά κρατιούνται)
 🗑️ Bientôt effacées pour de bon	🗑️ Σύντομα θα διαγραφούν οριστικά
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Ο κάδος άδειασε: %1 ανακτήθηκαν οριστικά
+🗑️ Dans la corbeille	🗑️ Στον κάδο
 🗑️ Désinstaller	🗑️ Απεγκατάσταση
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Το αρχείο διαγράφηκε από το τηλέφωνο: χώρος για το επόμενο
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Οι αποστολείς μου «πάντα πέταμα»
@@ -977,6 +987,7 @@ vieux mails	παλιά email
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Τα email του θα πηγαίνουν στον κάδο κάθε νύχτα
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Διαγραφή αυτού του ZIP από το τηλέφωνο (προτείνεται)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Πάντα πέταμα: %1   🛡️ Πάντα κράτημα: %2   🔔 Ειδοποίησέ με: %3
+🗑️ Vider définitivement	🗑️ Οριστική εκκένωση
 🗑️ Vider la corbeille (%1)	🗑️ Άδειασμα κάδου (%1)
 🗜️ Compresser (%1)	🗜️ Συμπίεση (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Δεν άνοιξαν εδώ και 3 μήνες

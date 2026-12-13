@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	Pedida · espera el correo de %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Desde Android 11, ninguna app de limpieza puede vaciar la caché de otras apps ni los archivos del sistema. Android lo hace él mismo: este botón abre su pantalla «Liberar espacio».
 Depuis l'installation	Desde la instalación
 Dernier ménage il y a %1	Última limpieza hace %1
+Dernière nouvelle	Última novedad
 Dernière vérification	Última comprobación
 Des applis téléchargées mais pas installées. À vérifier.	Apps descargadas pero no instaladas. Por revisar.
 Disque	Disco
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disco no reconocido: usa un adaptador USB-C (OTG). Una memoria en exFAT funciona en todas partes (FAT32 rechaza archivos de más de 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disco lleno: conecta un disco más grande y elígelo en el paso «El disco». Seguimos donde estábamos, sin duplicados.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Documentos de Descargas sin tocar desde hace 6 meses. Por revisar.
+Données traitées	Datos procesados
 Dossier	Carpeta
 Dossier Corbeille introuvable sur ce compte.	Carpeta Papelera no encontrada en esta cuenta.
 Dossier Corbeille introuvable.	Carpeta Papelera no encontrada.
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	Abrir «Liberar espacio» de Android
 PDF souvenir	PDF recuerdo
 PHOTOS ET VIDÉOS	FOTOS Y VÍDEOS
 PROTECTION	PROTECCIÓN
+Pas de nouvelle depuis %1 s : j'attends encore	Sin novedades desde hace %1 s: sigo esperando
 Pas de photos pour cette période.	No hay fotos para este periodo.
 Pas encore de ménage : touche ici pour commencer	Aún no hay limpieza: toca aquí para empezar
 Pas encore regardé	Aún no revisado
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	Vaciar la papelera ahora
 Vider maintenant	Vaciar ahora
 Vieux mails vers la corbeille…	Correos antiguos a la papelera…
 Vieux téléchargements (plus de 6 mois)	Descargas antiguas (más de 6 meses)
+Vitesse	Velocidad
 Voir	Ver
 Voir en mosaïque ›	Ver en mosaico ›
 Voir la liste et jeter	Ver la lista y tirar
@@ -732,6 +736,7 @@ fichiers copiés	archivos copiados
 fichiers copiés et vérifiés	archivos copiados y verificados
 fichiers n'ont	archivos no se pudieron
 iCloud Photos	Fotos de iCloud
+il y a %1 s	hace %1 s
 jour	día
 jour restant	día restante
 jours	días
@@ -785,10 +790,12 @@ vieux mails	correos antiguos
 À toi	Tú decides
 À toi de décider	Tú decides
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	Úsalo si borraste tu copia del disco: Clean Smart olvida lo que ya copió y el próximo archivo ZIP se volverá a copiar entero.\n\nSe conservan el disco elegido y tus ajustes. No se borra nada en el disco ni en %1.
+Ça travaille bien : tu peux attendre	Todo va bien: puedes esperar
 Écriture impossible	No se puede escribir
 Électricité	Electricidad
 Étape %1 sur %2	Paso %1 de %2
 à jeter	para tirar
+à l'instant	ahora mismo
 élément	elemento
 éléments	elementos
 … et %1 autres mails du même genre (cochés).	… y %1 correos más del mismo tipo (marcados).
@@ -903,6 +910,8 @@ vieux mails	correos antiguos
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Modo demostración: no se toca nada en el teléfono
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Cada botón muestra primero la lista de correos: desmarcas los que quieras conservar y validas.
 👀 Voir et jeter ses mails maintenant	👀 Ver y tirar sus correos ahora
+👁️ Voir	👁️ Ver
+👁️ Voir ce qu'il y a dedans	👁️ Ver qué hay dentro
 👆 Les expéditeurs que tu as jetés	👆 Los remitentes que has tirado
 👆 Tri des expéditeurs	👆 Orden de remitentes
 👆 Tri rapide	👆 Orden rápido
@@ -969,6 +978,7 @@ vieux mails	correos antiguos
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Correos antiguos (se conservan los importantes)
 🗑️ Bientôt effacées pour de bon	🗑️ Pronto se borrarán para siempre
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Papelera vaciada: %1 recuperados para siempre
+🗑️ Dans la corbeille	🗑️ En la papelera
 🗑️ Désinstaller	🗑️ Desinstalar
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Archivo borrado del teléfono: sitio libre para el siguiente
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Mis remitentes «tirar siempre»
@@ -978,6 +988,7 @@ vieux mails	correos antiguos
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Sus correos irán a la papelera cada noche
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Borrar este ZIP del teléfono (recomendado)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Tirar siempre: %1   🛡️ Conservar siempre: %2   🔔 Avisarme: %3
+🗑️ Vider définitivement	🗑️ Vaciar definitivamente
 🗑️ Vider la corbeille (%1)	🗑️ Vaciar la papelera (%1)
 🗜️ Compresser (%1)	🗜️ Comprimir (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Sin abrir desde hace 3 meses

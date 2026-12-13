@@ -213,803 +213,814 @@
 217	Sejak Android 11, tidak ada aplikasi pembersih yang boleh mengosongkan cache aplikasi lain atau file sistem. Android melakukannya sendiri: tombol ini membuka layar «Kosongkan ruang».
 218	Sejak instalasi
 219	Pembersihan terakhir %1 lalu
-220	Pemeriksaan terakhir
-221	Aplikasi yang diunduh tetapi tidak diinstal. Perlu dicek.
-222	Disk
-223	Disk tidak dikenali: gunakan adaptor USB-C (OTG). Flashdisk berformat exFAT berfungsi di mana saja (FAT32 menolak file di atas 4 GB).
-224	Disk penuh: pasang disk yang lebih besar dan pilih di langkah «Disk». Kami lanjut dari posisi terakhir, tanpa duplikat.
-225	Dokumen di Unduhan yang tidak disentuh selama 6 bulan. Perlu dicek.
-226	Folder
-227	Folder Sampah tidak ditemukan di akun ini.
-228	Folder Sampah tidak ditemukan.
-229	Folder Spam tidak ditemukan di akun ini.
-230	Folder cadangan
-231	Folder cadangan tidak ditemukan.
-232	Folder cache
-233	Folder sisa aplikasi yang sudah tidak ada di ponsel. Perlu dicek.
-234	Folder kosong
-235	Folder kosong…
-236	Duplikat
-237	Duplikat dan foto beruntun berlebih (foto terbaik disimpan), foto hitam atau putih, tangkapan layar lama. Ketuk foto untuk menyimpannya. Semua masuk ke tempat sampah Galeri (30 hari).
-238	Duplikat, foto beruntun berlebih, foto hitam atau putih, tangkapan layar lama.
-239	Duplikat, beruntun, buram
-240	Duplikat, foto beruntun, foto gagal, tangkapan layar
-242	Hapus centang email yang ingin kamu simpan. Email dari bank, pajak, kesehatan, dan pengirim «selalu simpan» tidak pernah ada di daftar ini. Semua masuk ke tempat sampah email (bisa dipulihkan).
-243	Demo…
-244	Memindahkan ke tempat sampah…
-245	Nonaktif secara default. Jika diaktifkan, foto (dan kontak dalam .vcf) disalin ke folder sebelum setiap pembersihan, demi keamanan.
-246	Semua sudah jadi favorit 👍
-247	Dalam mode demo, tidak ada file yang diproses. Keluar dari demo (Opsi) untuk melakukannya sungguhan.
-248	Dalam kondisi prima
-249	Kirim %1
-250	Kirim PDF kenangan
-251	Kirim link unduhan lewat email · Ekspor sekali
-252	Kesalahan tak terduga
-253	Ruang yang dikosongkan
-254	Ruang yang dikosongkan sejak awal: %1. Analisis sebentar?
-255	Ruang yang bisa didapat
-256	Dan %1 di folder Spam.
-257	Dan emailmu
-258	Tagihan dan dokumen
-259	Lakukan pembersihan aman?
-260	Selesai ✔
-261	Keluarga
-262	Tutup
-263	File %1
-264	File %1 sudah selesai
-265	File tidak terbaca
-266	File instalasi yang sudah terinstal
-267	File kerja aplikasi di penyimpanan ponsel. Dibuat ulang jika perlu.
-268	File tak berguna
-269	File yang disisihkan, dikosongkan otomatis setelah 7 hari
-270	File sementara
-271	File sementara, gambar mini, folder kosong, sisa aplikasi
-272	File sementara, gambar mini, folder kosong, sisa aplikasi. Foto dan musik tidak pernah disentuh.
-273	Buram
-274	Buram, terlalu gelap atau terlalu terang — periksa sebelum mencentang
-277	DISIMPAN
-278	Simpan di ponsel foto dari … terakhir
-279	Disimpan ✔
-280	Disimpan
-281	Disimpan: %1
-283	Gmail mewajibkan SANDI APLIKASI (16 huruf):\n1. Aktifkan Verifikasi 2 Langkah di akun Google-mu.\n2. Buka myaccount.google.com/apppasswords\n3. Buat sandi bernama «Clean Smart» dan tempel di sini.
-286	Google Foto
-288	Google mengirim email saat siap: dalam beberapa jam atau beberapa hari. Kamu bisa menutup aplikasi sementara.
-289	Besar
-290	Email besar (5 MB+)
-291	Video besar
-292	Grup %1 · %2 foto
-293	Ini pribadi: kamu yang memilih. Satu per satu: geser kiri untuk buang, kanan untuk simpan.
-294	Di sini tidak ada risiko: kamu tidak perlu memilah. Semua masuk ke sampah, bisa dipulihkan selama 30 hari.
-295	Login ditolak. Gmail, Yahoo, dan iCloud butuh SANDI APLIKASI, bukan sandi biasamu.
-296	Perlu dibersihkan dengan baik
-297	Perlu memberi akses file sekali untuk membersihkannya.
-298	Tinggal %1. Buka Clean Smart untuk mengosongkan ruang dengan satu ketukan.
-299	Tidak berisi apa pun.
-300	Masih memakan ruang selama 30 hari
-301	Disimpan di folder «Dilindungi» kotak suratmu. Diulang setiap malam.
-302	Tidak bisa dibatalkan: file mungkin sudah dihapus permanen.
-303	Tidak bisa membuat folder %1
-304	Tidak bisa melindungi foto-foto ini
-305	Tidak bisa mengosongkan tempat sampah
-306	Pajak
-307	Pajak - Pemerintahan
-308	Masukkan server IMAP layanan emailmu (port 993, SSL).
-309	Saya sudah meminta salinan
-310	Saya membuka disk di PC dan melihat foto saya, tahun demi tahun.
-311	Saya sudah memproses semua file
-312	Tidak pernah dibuang, disimpan di «Dilindungi»
-313	Saya mengosongkan kotak surat
-314	Saya mengosongkan ruang
-315	Saya mengamankan yang penting
-316	Saya amankan
-317	Saya mengamankan yang bagus
-318	Aku hanya membersihkan yang tanpa risiko, menyimpan sisanya, lalu menunjukkan ringkasannya. Semua bisa dibatalkan.
-319	Periksa
-320	Saya periksa semuanya
-321	Saya memilah per pengirim
-322	Saya mengecek yang meragukan
-323	Buang %1?
-324	Buang email ini?
-325	Buang salinannya?
-326	Buang email besar?
-327	Buang buletin?
-328	Buang aslinya?
-329	Buang email lama?
-330	Log, cadangan sementara, unduhan yang terhenti. Tidak diperlukan lagi.
-331	Alamat dan sandi akan dihapus dari ponsel.
-332	Yang penting aman, sisanya sudah pergi
-333	Aslinya tidak disentuh: nanti saya tawarkan untuk membuangnya ke tempat sampah.\n\nBisa memakan beberapa menit.
-334	MALAM HARI
-335	KOSONGKAN RUANG
-337	Kotak surat tidak merespons: coba lagi nanti.
-338	Salinan di disk telah dihapus: Clean Smart menyalin semuanya lagi dari awal.
-339	Tempat sampah kosong.
-340	Ruang email dikosongkan saat tempat sampah emailmu dikosongkan (biasanya dalam 30 hari).
-341	Pencadangan tidak berhasil. Buka Clean Smart untuk memeriksa folder.
-342	Biarkan terhapus
-343	Bahasa
-344	Pembersihan terpandu melakukan semuanya dengan urutan yang benar. Tombol hijau selalu langkah berikutnya.
-345	Ringkasan, dan cara mengosongkan akun %1
-346	Kontak asli disimpan.
-347	Disk (atau ponsel) penuh: penyalinan berhenti dengan rapi.\n\nPasang disk yang lebih besar, pilih di langkah 2, lalu jalankan lagi mode otomatis: kami lanjut tanpa duplikat.
-348	Ruang disk tidak cukup: sisa %1, perlu sekitar %2 untuk file ini.\n\n• Kosongkan ruang di disk, atau\n• pasang disk yang lebih besar dan pilih di langkah «Disk» (kami lanjut dari posisi sekarang).\n\nTidak ada yang disentuh.
-349	Disk tidak bisa diakses.\n\n• Pastikan terpasang dengan benar (adaptor USB-C).\n• Di langkah «Disk», pilih folder lagi.
-350	Folder cadangan tidak bisa diakses. Buka Clean Smart > Opsi untuk memilihnya.
-351	Folder cadangan tidak bisa diakses lagi. Pilih lagi.
-352	Folder «%1» tidak ditemukan di disk. Pastikan disk terpasang (langkah 2).
-353	File saat ini diselesaikan dulu. File yang sudah tersalin aman; sisanya lain kali, tanpa duplikat.
-354	Link di email Google kedaluwarsa setelah sekitar seminggu: jika begitu, minta ekspor baru (tidak ada yang hilang, kami lanjut tanpa duplikat).
-355	Bulan lalu
-356	Pembersihan aman
-357	Tetap ulangi
-358	Unduhan gagal: kita coba lewat browser.
-359	Ponsel
-360	Ponsel hampir penuh (perlu minimal 300 MB kosong untuk bekerja).\n\n• Kosongkan tempat sampah Galeri.\n• Hapus file ZIP yang sudah diproses (Unduhan).\n• Lakukan pembersihan terpandu Clean Smart.\n\nTidak ada yang disentuh.
-361	Ponsel mati atau disk tercabut? Jalankan lagi ZIP yang sama: Clean Smart melanjutkan tanpa kehilangan atau menggandakan apa pun.
-362	Membaca galeri
-363	Membaca tanggal foto…
-364	Membaca video
-365	Tidak bisa membaca: %1
-366	.apk aplikasi yang sudah terinstal: tidak diperlukan lagi.
-367	200 email terakhir di tempat sampah emailmu. Centang yang ingin dikembalikan ke kotak masuk.
-368	30 foto dan video yang paling banyak memakan ruang
-369	Kotak lainnya: tidak perlu
-370	Favorit juga masuk ke “Terbaikku”.
-371	File Apple tersedia sekitar 2 minggu di privacy.apple.com: jika sudah lewat, buat permintaan baru (tidak ada yang hilang, kami lanjut tanpa duplikat).
-372	File yang sudah dibuang bisa dipulihkan dari Galeri.
-373	Email lebih dari %1 tahun masuk ke tempat sampah emailmu. Yang penting disimpan.
-374	Email lebih dari 2 tahun masuk ke tempat sampah emailmu.
-375	Email di atas 5 MB masuk ke tempat sampah emailmu.
-376	Email penting (bank, pajak, kesehatan…) tidak pernah disentuh.
-377	Buletin, iklan, notifikasi, dan email ganda masuk ke tempat sampah emailmu (seluruh kotak masuk).\n\nEmail penting tidak pernah disentuh.
-378	Foto dulu (pilah, simpan yang terbaik, cadangkan, kosongkan), lalu file tak berguna di ponsel, lalu email.
-379	Foto lebih dari %1 bulan yang sudah dicadangkan keluar dari ponsel (tempat sampah, 30 hari).
-380	Foto favorit (atau dilindungi dengan tombol 🛡️) tidak pernah diusulkan
-381	Foto kembali ke galeri dan email ke kotak masuk. File sampah tidak kembali (memang tidak berguna).
-382	Foto agak buram, WhatsApp, tangkapan layar baru: kamu yang memutuskan.
-383	Foto, video, dan musik tidak pernah disentuh.
-384	Yang lebih lama hanya diusulkan ke tempat sampah jika sudah ada di cadanganmu.
-385	Foto terindah bulan atau tahun ini, untuk dikirim ke orang tersayang
-386	Yang terbesar dan yang tidak lagi kamu buka: copot dengan satu gerakan
-387	Spam masuk ke tempat sampah emailmu. Hapus centang jika email bukan spam.
-388	Kosongkan
-389	Kosongkan %1?
-390	Mengosongkan %1 bersifat opsional. %2 tidak mengizinkan aplikasi apa pun menghapus fotomu: kamu sendiri yang melakukannya, saat yakin.
-391	Kosongkan kotak surat
-392	Mengosongkan kotak surat
-393	Kosongkan kotak surat?
-394	Kosongkan ruang
-395	Kosongkan ruang, PDF kenangan…
-396	Mendaftar foto di disk…
-397	SEKARANG
-398	Email (opsional, untuk emailmu)
-399	Email
-400	Email Gmail: %1
-401	Email dengan lampiran
-402	Email lebih dari 2 tahun
-403	Email ganda
-404	Email ganda…
-405	Rumah
-406	Beri tahu saya
-407	Terima kasih sudah mencoba Clean Smart! Instal versi lengkap untuk terus membersihkan ponselmu.
-408	Aplikasi saya
-409	Foto bagusku
-410	Email pentingku
-411	File terbesar saya
-412	Aturan saya
-413	Membuang ke tempat sampah foto lebih dari %1 bulan yang sudah dicadangkan
-414	Amankan
-415	Mengamankan yang penting
-416	Gambar mini
-417	Pembaruan
-418	Memindahkan ke tempat sampah…
-419	Panduan penggunaan
-420	Panduan penggunaan tidak ditemukan.
-421	Mode demo selesai
-422	Ubah ▼
-423	Menampilkan aplikasi dengan foto, email, dan kontak palsu. Tidak ada yang disentuh di ponsel: ideal untuk memperkenalkan Clean Smart.
-424	Sandi (kosong = pakai yang sekarang)
-425	Sandi aplikasi
-426	Media WhatsApp
-427	Pembersihan lengkap
-428	Sudah dibersihkan hari ini
-429	Dibersihkan %1 lalu
-430	Pembersihan terpandu
-431	Pembersihan email terpandu
-432	Pembersihan kotak surat yang aman
-433	Pembersihan selesai!
-434	BARU
-435	Membersihkan kotak surat
-436	Membersihkan file tak berguna
-437	Pembersihan tanpa risiko
-438	Bersihkan
-439	Bersihkan %1?
-440	Bersihkan ponsel
-441	Bersihkan file tak berguna?
-442	Buletin dan notifikasi…
-443	Buletin dan iklan
-444	Buletin, iklan, notifikasi, dan email ganda.
-445	Jumlah file di email
-446	Normal
-447	Versi baru %1 tersedia
-449	Lupakan
-450	Lupakan akun ini?
-451	Ya, sudah selesai
-452	Ya, setiap Minggu
-454	Dibuka hari ini
-455	Dibuka %1 lalu
-456	Membuka %1…
-457	Buka Clean Smart untuk melihat apa yang harus dilakukan. Tidak ada yang hilang.
-458	Buka halaman Google-mu dan lihat ruang yang dipakai Google Foto. Tulis di sini (dalam GB).
-459	Buka «Video besar», centang, lalu «Kompres»
-460	Buka
-461	Buka Google Foto
-462	Buka Google Takeout
-463	Buka Foto iCloud
-464	Buka halaman sandi aplikasi
-465	Buka privacy.apple.com
-466	Buka «Kosongkan ruang» Android
-467	PDF kenangan
-468	FOTO DAN VIDEO
-469	PERLINDUNGAN
-470	Tidak ada foto untuk periode ini.
-471	Belum ada pembersihan: sentuh di sini untuk mulai
-472	Belum diperiksa
-473	Tidak dibuka lebih dari setahun
-474	Lewati
-475	Lewati langkah ini ›
-477	Salinan kecil foto untuk tampilan. Dibuat ulang otomatis.
-478	Foto
-479	Foto: %1 · video: %2 · duplikat disisihkan: %3
-480	Foto akhir pekan
-481	Foto ganda, beruntun, foto gagal, video besar, email tak berguna… semuanya memakan ruang.
-482	Foto dan video yang diterima atau dikirim
-483	Foto buram atau gagal
-484	Foto iCloud
-485	Foto mirip
-486	Foto, ponsel, dan email, langkah demi langkah
-487	Foto, ponsel, email, cadangan, Google Foto…
-488	Ruang terpakai: %1
-489	Alat lainnya
-490	Masing-masing di atas 100 MB
-491	Nanti · Lanjut ›
-492	Untuk menambah poin: %1.
-493	Untuk mendapatkan versi lengkap Clean Smart, atau untuk pertanyaan apa pun, tulis kepada saya:
-494	Untuk mendapatkan versi lengkap, tulis kepada saya:
-495	Untuk menemukan file tak berguna, Clean Smart perlu melihat penyimpanan ponsel: izinkan «Akses semua file». Tidak ada yang dikirim ke mana pun.
-496	Untuk akun atau disk lain. File yang sudah disalin ke disk tidak disentuh.
-497	Lindungi favorit saya
-498	Hati-hati
-499	Hati-hati: lebih sedikit foto diusulkan. Ketat: lebih banyak.
-500	Persiapan
-501	Persiapan…
-502	Beri tahu saya jika ponsel hampir penuh (kurang dari 1 GB), dan ringkasan singkat setiap tanggal 1.
-503	Siapkan minimal %1 di flashdisk atau disk (cadangan 10 %).
-504	SIAPA YANG PALING SERING MENGIRIM EMAIL
-505	Saat email dari %1 sudah tiba
-506	Keluar
-507	Tinggalkan Google Foto
-508	Tinggalkan Foto iCloud
-509	MENCARI FOTO GAGAL
-510	Beruntun: kami simpan yang terbaik…
-511	Beruntun — yang paling tajam disimpan
-512	Merapikan: %1
-513	Mencari duplikat
-514	Mencari file tak berguna…
-515	Mencari email
-516	Mencari email dengan PDF
-517	Mencari email penting (%1 / %2)
-518	Mencari foto buram
-519	Mencari foto gagal
-520	Mencari foto mirip
-521	Mencari lampiran (%1 / %2)
-522	Cari pembaruan
-523	Mulai ulang
-524	Mulai ulang dengan akun lain
-525	Mulai lagi dari awal?
-526	Periksa
-527	Lihat ukuran %1
-528	Analisis lagi setelah ada perubahan.
-529	Kembalikan email
-530	Atur ulang penghitung
-531	Mengembalikan file
-532	Tutup ▲
-533	Sisa aplikasi yang dicopot
-534	Sisa aplikasi yang dicopot…
-535	Tinjau lagi yang kusimpan
-536	Diterima beberapa kali dalam selisih detik: %1
-537	Tidak ada
-538	Tidak ada yang dihapus.
-539	Tidak ada yang hilang
-540	Tidak ada yang dihapus tanpa persetujuanmu: semuanya lewat tempat sampah.
-541	Tidak ada yang bisa dikosongkan: belum ada foto lama di cadangan. Jalankan dulu «Cadangkan semua foto saya».
-542	Tidak ada yang perlu dibersihkan
-543	Tidak ada yang dibersihkan · Lanjut ›
-544	Tidak ada yang perlu disortir
-545	HASIL
-546	Aturan dihapus
-547	Pulihkan email dari tempat sampah emailmu
-548	Ambil foto iCloud saya (iPhone lama)
-549	Perkecil video saya
-550	Setelan lanjutan
-551	Setelan penyimpanan Android
-552	Balasan server: %1
-553	CADANGAN
-555	Tanpa akses ke foto, Clean Smart tidak bisa menganalisis apa pun.
-556	Tanpa risiko
-557	Kesehatan
-558	Cadangan %1 / %2
-559	Cadangan otomatis setiap malam
-560	Cadangan sebelum menghapus
-561	Mencadangkan foto bagus saya
-562	Mencadangkan email
-563	Mencadangkan email penting
-564	Menyimpan email %1 / %2
-565	Cadangkan
-566	Cadangkan sebelum menghapus
-567	Simpan email
-568	Cadangkan foto bagus saya
-569	Masuk dengan Apple ID-mu
-570	Server IMAP
-571	Server tidak ditemukan: periksa internet dan nama server.
-572	Email darinya masuk ke tempat sampah setiap malam, otomatis
-573	Hanya yang tanpa risiko (file sampah, spam, iklan). Kamu menerima notifikasi kecil berisi ruang yang didapat.
-574	Hanya foto bagus: tidak pernah duplikat, beruntun berlebih, atau gagal. Favorit juga masuk ke «Mes meilleures» (Terbaik saya).
-575	Hanya foto bagus yang dicadangkan, ke flashdisk, disk, atau Google Drive. Bahkan Google Foto bisa diambil kembali.
-576	Setiap kali hanya foto baru yang disalin.
-577	Hanya 20 file pertama yang dikirim.
-578	Jika login ditolak, buat sandi aplikasi di keamanan akun Microsoft (perlu verifikasi 2 langkah).
-579	Jika tidak, iPhone mengirim lagi foto ke iCloud, dan menghapus di iCloud bisa juga menghapusnya dari iPhone.
-580	Jika tidak, ponsel mengirim lagi foto ke Google, dan menghapus di Google bisa juga menghapusnya dari ponsel ini.
-581	Obral musim dingin
-582	Sering tidak berguna setelahnya
-584	Penyimpanan ponsel
-585	Ketat
-586	Berikutnya
-587	Lanjut ›
-588	Hapus sendiri file ini di Unduhan untuk mengosongkan ruang.
-589	Hapus
-590	Hapus %1?
-591	Hapus file ini dari ponsel?
-592	Hapus setiap file dari ponsel setelah disalin dan diperiksa (disarankan: menjaga ruang kosong)
-593	Hapus duplikat
-594	Di Gmail, email tetap di kotak masuk dan diberi label «Dilindungi». Diulang setiap malam.
-595	Di Google Takeout, dalam 1 menit
-596	Di account.apple.com → Sandi khusus aplikasi → buat satu.
-597	Di iPhone: Pengaturan › namamu › iCloud: ruang yang dipakai «Foto» ditampilkan. Atau lihat di icloud.com. Tulis di sini (dalam GB).
-598	Di iPhone atau di icloud.com/photos: pilih foto lalu «Hapus». Album «Baru Dihapus» menyimpannya 30 hari.
-599	Di halaman yang terbuka: Penyimpanan › «Hapus cache». Android mewajibkannya, Clean Smart tidak bisa melakukannya untukmu.
-600	Di ponsel, 2 sampai 3 GB kosong sudah cukup: satu file sekali proses. Kosong sekarang: %1.
-601	Di privacy.apple.com, dalam 2 menit
-602	Di privacy.apple.com, file bernama «iCloud Photos Part 1 of 12»: angka terakhir (di sini 12) adalah jumlah file. Clean Smart juga membacanya sendiri.
-603	Keamanan akun → Buat sandi aplikasi, lalu tempel di sini.
-604	Keamanan, foto gagal, demo…
-605	Tingkat ketelitian
-606	SELESAI
-607	Layanan emailmu
-608	Masa uji coba 30 harimu sudah berakhir.
-609	Ukuran %1 (GB)
-610	Ukuran teks
-611	Ukuran file maksimum: 1 GB atau 2 GB
-612	Waktu berlalu
-613	Sisa waktu
-614	Selesai
-615	Selesaikan permintaan
-616	Selesai
-617	Foto iPhone-mu di flashdisk atau disk, per tahun, tanpa duplikat
-618	Foto 2 bulan terakhirmu belum ada di disk. Minta salinan baru di Google Takeout, lalu mode otomatis hanya menambahkan foto baru, tanpa duplikat.
-619	Foto 2 bulan terakhirmu belum ada di disk. Minta salinan baru ke Apple: Clean Smart hanya menambahkan foto baru, tanpa duplikat.
-620	Fotomu aman
-621	Setelan dan kotak suratmu akan disimpan.
-622	Pesanmu sudah berisi nama aplikasi, versinya, dan model ponselmu: tulis saja masalahmu. Aku membalas dalam bahasa Prancis (pakai penerjemah untuk membaca balasanku).
-623	Ponselmu penuh?
-624	Ponselmu bersih dan fotomu aman
-625	Ponsel dan kotak suratmu bersih, fotomu aman
-626	Sentuh di sini: otomatis diunduh dan dipasang (Android hanya meminta “Perbarui”)
-627	Ketuk di sini untuk mengunduh, lalu buka file untuk menginstal
-628	Ketuk di sini untuk versi lengkap atau pertanyaan
-629	Sentuh foto yang mau dibuang. Semua yang lain disimpan. Tekan lama: lihat ukuran penuh.
-630	Sentuh untuk menutup
-631	Sentuh untuk memeriksa lagi
-632	Cukup ketuk link «Unduh» di email Google. Clean Smart menyalin setiap file ke disk begitu tiba di Download, bahkan saat yang lain masih diunduh.
-633	Ketuk pengirim: selalu buang, selalu simpan, beri tahu saya, berhenti berlangganan.
-634	Ketuk pengirim di «Siapa yang paling sering mengirim email» untuk memilih
-635	Sentuh file untuk membukanya. Hapus centang pada yang ingin disimpan.
-636	Sentuh email untuk menyimpannya.
-637	Ketuk gambar untuk mencentang · tekan lama untuk melihat besar
-638	Ketuk untuk menganalisis
-639	Ketuk untuk melihat
-640	Selalu simpan
-641	Selalu buang
-642	Semua file sudah diproses?
-643	Semua email dari %1 (minimal %2 email) masuk ke tempat sampah emailmu.
-644	Semua email dari %1 pengirim buletin masuk ke tempat sampah emailmu (seluruh kotak masuk, bukan hanya yang dianalisis).\n\nKamu bisa memulihkannya dari tempat sampah.
-645	Semua yang dihapus ada di sampah selama 30 hari. Kamu bisa mengembalikan semuanya sekali sentuh.
-646	Centang semua
-647	Hapus semua centang
-648	Batalkan semua pilihan
-649	Semua sudah bersih
-650	Buang semua ke tempat sampah
-651	Bersihkan semua
-652	Semua lewat tempat sampah: 30 hari untuk memulihkan. Dan «Saya keliru» membatalkan dengan satu ketukan.
-653	Mulai ulang semuanya
-654	Mulai ulang semuanya?
-655	Kembalikan semua
-656	Seluruh isinya sudah disalin dan diperiksa di disk. Menghapusnya memberi ruang untuk yang berikutnya.\n\nFotomu juga tetap ada di Google Foto.
-657	Semua baik, pertahankan!
-658	Semua sudah dicadangkan 👍
-659	Semua fotomu di flashdisk atau disk, per tahun, tanpa duplikat
-660	Memilah sebelum mencadangkan
-661	Memilah pengirim
-662	Pilah cepat
-663	Pemilahan selesai!
-664	Sortir
-665	Pilah dulu, simpan yang terbaik, cadangkan hanya foto bagus, kosongkan ruang, lalu bersihkan email.
-666	Pilah dulu, simpan yang terbaik, cadangkan hanya foto bagus, lalu kosongkan ruang.
-667	Pilah dulu, amankan yang penting, lalu kosongkan kotak surat. Email dari bank, pemerintahan, atau kesehatan tidak pernah dibuang.
-668	Pilah dengan menggeser
-669	Pilah pengirim
-670	Pilah, simpan, cadangkan, kosongkan
-671	Pilah, amankan yang penting, kosongkan kotak surat
-672	Pilah, lindungi
-673	Terlalu terang
-674	Terlalu kecil
-675	Terlalu gelap
-676	Sangat besar
-677	Kamu menghapus salinan di disk dan tidak ada yang tersalin lagi? Ketuk «Mulai ulang semuanya (saya menghapus salinan)» di bawah layar, lalu jalankan lagi file ZIP-mu.
-678	Dulu pakai iPhone? Foto iCloud-mu di flashdisk atau disk
-679	Kamu bisa keluar dari aplikasi untuk mengetuk link: penyalinan tetap berjalan (notifikasi «Salinan otomatis»).
-680	Jenis: .zip   ·   Ukuran: 2 GB
-681	Unduh SATU ZIP saja setiap kali, lewat Wi-Fi. Proses, hapus, lalu unduh yang berikutnya.
-682	Cukup unduh file di privacy.apple.com. Clean Smart menyalin setiap file ke disk begitu tiba di Download.
-683	Mengunduh: %1 dari %2
-684	Ponsel
-685	Ponsel penuh: kosongkan tempat sampah Galeri, hapus ZIP yang sudah diproses, lakukan pembersihan terpandu. Perlu minimal 300 MB kosong.
-686	Ponsel, foto, dan email: saya pandu, satu layar demi satu layar
-687	Satu tombol, dan beres
-688	Ada masalah? Tulis padaku
-689	Satu kartu per pengirim: geser ke kiri untuk membuang SEMUA emailnya, ke kanan untuk menyimpannya.
-690	Salinan hal penting, di kartu SD, flashdisk, atau Google Drive. Hanya foto bagus: tidak pernah duplikat atau yang gagal.
-691	Notifikasi saat dia mengirim email
-692	Satu foto setiap kali: geser ke kiri untuk membuang, ke kanan untuk menyimpan
-693	Ada pertanyaan, masalah, ingin versi lengkap? Tulis kepada saya:
-694	Gunakan alamat dan sandi Free-mu.
-695	Gunakan alamat dan sandi La Poste-mu.
-696	Gunakan alamat dan sandi Orange-mu.
-697	Gunakan alamat dan sandi SFR-mu.
-698	Sekitar pukul 2 pagi, foto baru disalin ke folder cadanganmu. Notifikasi memberi tahu jika gagal.
-699	Versi lengkap
-700	Versi terinstal: %1
-701	Kosongkan
-702	Kosongkan tempat sampah?
-703	Kosongkan tempat sampah Clean Smart
-704	Kosongkan tempat sampah Clean Smart?
-705	Kosongkan tempat sampah sekarang
-706	Kosongkan sekarang
-707	Email lama ke tempat sampah…
-708	Unduhan lama (lebih dari 6 bulan)
-709	Lihat
-710	Lihat dalam kisi ›
-711	Lihat daftar lalu buang
-712	Lihat daftar lalu kosongkan
-713	Lihat surat sampah, lalu buang ke tempat sampah
-714	Lihat tipsnya
-715	Lihat file ›
-716	Lihat ruang Google saya
-717	Lihat ruang iCloud saya
-718	Lihat satu per satu ›
-719	Tagihan Anda
-720	Perjalanan dan pemesanan
-721	Memeriksa cadangan
-722	Memeriksa disk
-723	Periksa di email Google bahwa setiap file (001, 002, 003…) sudah diproses.
-724	Periksa, lalu kosongkan %1 (jika mau)
-726	Mata tertutup
-727	aplikasi
-728	aplikasi
-729	menghitung…
-730	kompresi gagal
-731	kontak ganda
-732	kontak ganda
-733	salinan
-734	salinan
-735	dari pustaka fotomu aman
-736	file terakhir
-737	duplikat
-738	duplikat
-739	kesalahan
-740	kesalahan
-741	pengirim
-742	pengirim
-743	bersihkan kotak suratmu
-744	file
-745	file disalin
-746	file disalin dan diperiksa
-747	file tidak
+220	Kabar terakhir
+221	Pemeriksaan terakhir
+222	Aplikasi yang diunduh tetapi tidak diinstal. Perlu dicek.
+223	Disk
+224	Disk tidak dikenali: gunakan adaptor USB-C (OTG). Flashdisk berformat exFAT berfungsi di mana saja (FAT32 menolak file di atas 4 GB).
+225	Disk penuh: pasang disk yang lebih besar dan pilih di langkah «Disk». Kami lanjut dari posisi terakhir, tanpa duplikat.
+226	Dokumen di Unduhan yang tidak disentuh selama 6 bulan. Perlu dicek.
+227	Data diproses
+228	Folder
+229	Folder Sampah tidak ditemukan di akun ini.
+230	Folder Sampah tidak ditemukan.
+231	Folder Spam tidak ditemukan di akun ini.
+232	Folder cadangan
+233	Folder cadangan tidak ditemukan.
+234	Folder cache
+235	Folder sisa aplikasi yang sudah tidak ada di ponsel. Perlu dicek.
+236	Folder kosong
+237	Folder kosong…
+238	Duplikat
+239	Duplikat dan foto beruntun berlebih (foto terbaik disimpan), foto hitam atau putih, tangkapan layar lama. Ketuk foto untuk menyimpannya. Semua masuk ke tempat sampah Galeri (30 hari).
+240	Duplikat, foto beruntun berlebih, foto hitam atau putih, tangkapan layar lama.
+241	Duplikat, beruntun, buram
+242	Duplikat, foto beruntun, foto gagal, tangkapan layar
+244	Hapus centang email yang ingin kamu simpan. Email dari bank, pajak, kesehatan, dan pengirim «selalu simpan» tidak pernah ada di daftar ini. Semua masuk ke tempat sampah email (bisa dipulihkan).
+245	Demo…
+246	Memindahkan ke tempat sampah…
+247	Nonaktif secara default. Jika diaktifkan, foto (dan kontak dalam .vcf) disalin ke folder sebelum setiap pembersihan, demi keamanan.
+248	Semua sudah jadi favorit 👍
+249	Dalam mode demo, tidak ada file yang diproses. Keluar dari demo (Opsi) untuk melakukannya sungguhan.
+250	Dalam kondisi prima
+251	Kirim %1
+252	Kirim PDF kenangan
+253	Kirim link unduhan lewat email · Ekspor sekali
+254	Kesalahan tak terduga
+255	Ruang yang dikosongkan
+256	Ruang yang dikosongkan sejak awal: %1. Analisis sebentar?
+257	Ruang yang bisa didapat
+258	Dan %1 di folder Spam.
+259	Dan emailmu
+260	Tagihan dan dokumen
+261	Lakukan pembersihan aman?
+262	Selesai ✔
+263	Keluarga
+264	Tutup
+265	File %1
+266	File %1 sudah selesai
+267	File tidak terbaca
+268	File instalasi yang sudah terinstal
+269	File kerja aplikasi di penyimpanan ponsel. Dibuat ulang jika perlu.
+270	File tak berguna
+271	File yang disisihkan, dikosongkan otomatis setelah 7 hari
+272	File sementara
+273	File sementara, gambar mini, folder kosong, sisa aplikasi
+274	File sementara, gambar mini, folder kosong, sisa aplikasi. Foto dan musik tidak pernah disentuh.
+275	Buram
+276	Buram, terlalu gelap atau terlalu terang — periksa sebelum mencentang
+279	DISIMPAN
+280	Simpan di ponsel foto dari … terakhir
+281	Disimpan ✔
+282	Disimpan
+283	Disimpan: %1
+285	Gmail mewajibkan SANDI APLIKASI (16 huruf):\n1. Aktifkan Verifikasi 2 Langkah di akun Google-mu.\n2. Buka myaccount.google.com/apppasswords\n3. Buat sandi bernama «Clean Smart» dan tempel di sini.
+288	Google Foto
+290	Google mengirim email saat siap: dalam beberapa jam atau beberapa hari. Kamu bisa menutup aplikasi sementara.
+291	Besar
+292	Email besar (5 MB+)
+293	Video besar
+294	Grup %1 · %2 foto
+295	Ini pribadi: kamu yang memilih. Satu per satu: geser kiri untuk buang, kanan untuk simpan.
+296	Di sini tidak ada risiko: kamu tidak perlu memilah. Semua masuk ke sampah, bisa dipulihkan selama 30 hari.
+297	Login ditolak. Gmail, Yahoo, dan iCloud butuh SANDI APLIKASI, bukan sandi biasamu.
+298	Perlu dibersihkan dengan baik
+299	Perlu memberi akses file sekali untuk membersihkannya.
+300	Tinggal %1. Buka Clean Smart untuk mengosongkan ruang dengan satu ketukan.
+301	Tidak berisi apa pun.
+302	Masih memakan ruang selama 30 hari
+303	Disimpan di folder «Dilindungi» kotak suratmu. Diulang setiap malam.
+304	Tidak bisa dibatalkan: file mungkin sudah dihapus permanen.
+305	Tidak bisa membuat folder %1
+306	Tidak bisa melindungi foto-foto ini
+307	Tidak bisa mengosongkan tempat sampah
+308	Pajak
+309	Pajak - Pemerintahan
+310	Masukkan server IMAP layanan emailmu (port 993, SSL).
+311	Saya sudah meminta salinan
+312	Saya membuka disk di PC dan melihat foto saya, tahun demi tahun.
+313	Saya sudah memproses semua file
+314	Tidak pernah dibuang, disimpan di «Dilindungi»
+315	Saya mengosongkan kotak surat
+316	Saya mengosongkan ruang
+317	Saya mengamankan yang penting
+318	Saya amankan
+319	Saya mengamankan yang bagus
+320	Aku hanya membersihkan yang tanpa risiko, menyimpan sisanya, lalu menunjukkan ringkasannya. Semua bisa dibatalkan.
+321	Periksa
+322	Saya periksa semuanya
+323	Saya memilah per pengirim
+324	Saya mengecek yang meragukan
+325	Buang %1?
+326	Buang email ini?
+327	Buang salinannya?
+328	Buang email besar?
+329	Buang buletin?
+330	Buang aslinya?
+331	Buang email lama?
+332	Log, cadangan sementara, unduhan yang terhenti. Tidak diperlukan lagi.
+333	Alamat dan sandi akan dihapus dari ponsel.
+334	Yang penting aman, sisanya sudah pergi
+335	Aslinya tidak disentuh: nanti saya tawarkan untuk membuangnya ke tempat sampah.\n\nBisa memakan beberapa menit.
+336	MALAM HARI
+337	KOSONGKAN RUANG
+339	Kotak surat tidak merespons: coba lagi nanti.
+340	Salinan di disk telah dihapus: Clean Smart menyalin semuanya lagi dari awal.
+341	Tempat sampah kosong.
+342	Ruang email dikosongkan saat tempat sampah emailmu dikosongkan (biasanya dalam 30 hari).
+343	Pencadangan tidak berhasil. Buka Clean Smart untuk memeriksa folder.
+344	Biarkan terhapus
+345	Bahasa
+346	Pembersihan terpandu melakukan semuanya dengan urutan yang benar. Tombol hijau selalu langkah berikutnya.
+347	Ringkasan, dan cara mengosongkan akun %1
+348	Kontak asli disimpan.
+349	Disk (atau ponsel) penuh: penyalinan berhenti dengan rapi.\n\nPasang disk yang lebih besar, pilih di langkah 2, lalu jalankan lagi mode otomatis: kami lanjut tanpa duplikat.
+350	Ruang disk tidak cukup: sisa %1, perlu sekitar %2 untuk file ini.\n\n• Kosongkan ruang di disk, atau\n• pasang disk yang lebih besar dan pilih di langkah «Disk» (kami lanjut dari posisi sekarang).\n\nTidak ada yang disentuh.
+351	Disk tidak bisa diakses.\n\n• Pastikan terpasang dengan benar (adaptor USB-C).\n• Di langkah «Disk», pilih folder lagi.
+352	Folder cadangan tidak bisa diakses. Buka Clean Smart > Opsi untuk memilihnya.
+353	Folder cadangan tidak bisa diakses lagi. Pilih lagi.
+354	Folder «%1» tidak ditemukan di disk. Pastikan disk terpasang (langkah 2).
+355	File saat ini diselesaikan dulu. File yang sudah tersalin aman; sisanya lain kali, tanpa duplikat.
+356	Link di email Google kedaluwarsa setelah sekitar seminggu: jika begitu, minta ekspor baru (tidak ada yang hilang, kami lanjut tanpa duplikat).
+357	Bulan lalu
+358	Pembersihan aman
+359	Tetap ulangi
+360	Unduhan gagal: kita coba lewat browser.
+361	Ponsel
+362	Ponsel hampir penuh (perlu minimal 300 MB kosong untuk bekerja).\n\n• Kosongkan tempat sampah Galeri.\n• Hapus file ZIP yang sudah diproses (Unduhan).\n• Lakukan pembersihan terpandu Clean Smart.\n\nTidak ada yang disentuh.
+363	Ponsel mati atau disk tercabut? Jalankan lagi ZIP yang sama: Clean Smart melanjutkan tanpa kehilangan atau menggandakan apa pun.
+364	Membaca galeri
+365	Membaca tanggal foto…
+366	Membaca video
+367	Tidak bisa membaca: %1
+368	.apk aplikasi yang sudah terinstal: tidak diperlukan lagi.
+369	200 email terakhir di tempat sampah emailmu. Centang yang ingin dikembalikan ke kotak masuk.
+370	30 foto dan video yang paling banyak memakan ruang
+371	Kotak lainnya: tidak perlu
+372	Favorit juga masuk ke “Terbaikku”.
+373	File Apple tersedia sekitar 2 minggu di privacy.apple.com: jika sudah lewat, buat permintaan baru (tidak ada yang hilang, kami lanjut tanpa duplikat).
+374	File yang sudah dibuang bisa dipulihkan dari Galeri.
+375	Email lebih dari %1 tahun masuk ke tempat sampah emailmu. Yang penting disimpan.
+376	Email lebih dari 2 tahun masuk ke tempat sampah emailmu.
+377	Email di atas 5 MB masuk ke tempat sampah emailmu.
+378	Email penting (bank, pajak, kesehatan…) tidak pernah disentuh.
+379	Buletin, iklan, notifikasi, dan email ganda masuk ke tempat sampah emailmu (seluruh kotak masuk).\n\nEmail penting tidak pernah disentuh.
+380	Foto dulu (pilah, simpan yang terbaik, cadangkan, kosongkan), lalu file tak berguna di ponsel, lalu email.
+381	Foto lebih dari %1 bulan yang sudah dicadangkan keluar dari ponsel (tempat sampah, 30 hari).
+382	Foto favorit (atau dilindungi dengan tombol 🛡️) tidak pernah diusulkan
+383	Foto kembali ke galeri dan email ke kotak masuk. File sampah tidak kembali (memang tidak berguna).
+384	Foto agak buram, WhatsApp, tangkapan layar baru: kamu yang memutuskan.
+385	Foto, video, dan musik tidak pernah disentuh.
+386	Yang lebih lama hanya diusulkan ke tempat sampah jika sudah ada di cadanganmu.
+387	Foto terindah bulan atau tahun ini, untuk dikirim ke orang tersayang
+388	Yang terbesar dan yang tidak lagi kamu buka: copot dengan satu gerakan
+389	Spam masuk ke tempat sampah emailmu. Hapus centang jika email bukan spam.
+390	Kosongkan
+391	Kosongkan %1?
+392	Mengosongkan %1 bersifat opsional. %2 tidak mengizinkan aplikasi apa pun menghapus fotomu: kamu sendiri yang melakukannya, saat yakin.
+393	Kosongkan kotak surat
+394	Mengosongkan kotak surat
+395	Kosongkan kotak surat?
+396	Kosongkan ruang
+397	Kosongkan ruang, PDF kenangan…
+398	Mendaftar foto di disk…
+399	SEKARANG
+400	Email (opsional, untuk emailmu)
+401	Email
+402	Email Gmail: %1
+403	Email dengan lampiran
+404	Email lebih dari 2 tahun
+405	Email ganda
+406	Email ganda…
+407	Rumah
+408	Beri tahu saya
+409	Terima kasih sudah mencoba Clean Smart! Instal versi lengkap untuk terus membersihkan ponselmu.
+410	Aplikasi saya
+411	Foto bagusku
+412	Email pentingku
+413	File terbesar saya
+414	Aturan saya
+415	Membuang ke tempat sampah foto lebih dari %1 bulan yang sudah dicadangkan
+416	Amankan
+417	Mengamankan yang penting
+418	Gambar mini
+419	Pembaruan
+420	Memindahkan ke tempat sampah…
+421	Panduan penggunaan
+422	Panduan penggunaan tidak ditemukan.
+423	Mode demo selesai
+424	Ubah ▼
+425	Menampilkan aplikasi dengan foto, email, dan kontak palsu. Tidak ada yang disentuh di ponsel: ideal untuk memperkenalkan Clean Smart.
+426	Sandi (kosong = pakai yang sekarang)
+427	Sandi aplikasi
+428	Media WhatsApp
+429	Pembersihan lengkap
+430	Sudah dibersihkan hari ini
+431	Dibersihkan %1 lalu
+432	Pembersihan terpandu
+433	Pembersihan email terpandu
+434	Pembersihan kotak surat yang aman
+435	Pembersihan selesai!
+436	BARU
+437	Membersihkan kotak surat
+438	Membersihkan file tak berguna
+439	Pembersihan tanpa risiko
+440	Bersihkan
+441	Bersihkan %1?
+442	Bersihkan ponsel
+443	Bersihkan file tak berguna?
+444	Buletin dan notifikasi…
+445	Buletin dan iklan
+446	Buletin, iklan, notifikasi, dan email ganda.
+447	Jumlah file di email
+448	Normal
+449	Versi baru %1 tersedia
+451	Lupakan
+452	Lupakan akun ini?
+453	Ya, sudah selesai
+454	Ya, setiap Minggu
+456	Dibuka hari ini
+457	Dibuka %1 lalu
+458	Membuka %1…
+459	Buka Clean Smart untuk melihat apa yang harus dilakukan. Tidak ada yang hilang.
+460	Buka halaman Google-mu dan lihat ruang yang dipakai Google Foto. Tulis di sini (dalam GB).
+461	Buka «Video besar», centang, lalu «Kompres»
+462	Buka
+463	Buka Google Foto
+464	Buka Google Takeout
+465	Buka Foto iCloud
+466	Buka halaman sandi aplikasi
+467	Buka privacy.apple.com
+468	Buka «Kosongkan ruang» Android
+469	PDF kenangan
+470	FOTO DAN VIDEO
+471	PERLINDUNGAN
+472	Tidak ada kabar selama %1 dtk: masih menunggu
+473	Tidak ada foto untuk periode ini.
+474	Belum ada pembersihan: sentuh di sini untuk mulai
+475	Belum diperiksa
+476	Tidak dibuka lebih dari setahun
+477	Lewati
+478	Lewati langkah ini ›
+480	Salinan kecil foto untuk tampilan. Dibuat ulang otomatis.
+481	Foto
+482	Foto: %1 · video: %2 · duplikat disisihkan: %3
+483	Foto akhir pekan
+484	Foto ganda, beruntun, foto gagal, video besar, email tak berguna… semuanya memakan ruang.
+485	Foto dan video yang diterima atau dikirim
+486	Foto buram atau gagal
+487	Foto iCloud
+488	Foto mirip
+489	Foto, ponsel, dan email, langkah demi langkah
+490	Foto, ponsel, email, cadangan, Google Foto…
+491	Ruang terpakai: %1
+492	Alat lainnya
+493	Masing-masing di atas 100 MB
+494	Nanti · Lanjut ›
+495	Untuk menambah poin: %1.
+496	Untuk mendapatkan versi lengkap Clean Smart, atau untuk pertanyaan apa pun, tulis kepada saya:
+497	Untuk mendapatkan versi lengkap, tulis kepada saya:
+498	Untuk menemukan file tak berguna, Clean Smart perlu melihat penyimpanan ponsel: izinkan «Akses semua file». Tidak ada yang dikirim ke mana pun.
+499	Untuk akun atau disk lain. File yang sudah disalin ke disk tidak disentuh.
+500	Lindungi favorit saya
+501	Hati-hati
+502	Hati-hati: lebih sedikit foto diusulkan. Ketat: lebih banyak.
+503	Persiapan
+504	Persiapan…
+505	Beri tahu saya jika ponsel hampir penuh (kurang dari 1 GB), dan ringkasan singkat setiap tanggal 1.
+506	Siapkan minimal %1 di flashdisk atau disk (cadangan 10 %).
+507	SIAPA YANG PALING SERING MENGIRIM EMAIL
+508	Saat email dari %1 sudah tiba
+509	Keluar
+510	Tinggalkan Google Foto
+511	Tinggalkan Foto iCloud
+512	MENCARI FOTO GAGAL
+513	Beruntun: kami simpan yang terbaik…
+514	Beruntun — yang paling tajam disimpan
+515	Merapikan: %1
+516	Mencari duplikat
+517	Mencari file tak berguna…
+518	Mencari email
+519	Mencari email dengan PDF
+520	Mencari email penting (%1 / %2)
+521	Mencari foto buram
+522	Mencari foto gagal
+523	Mencari foto mirip
+524	Mencari lampiran (%1 / %2)
+525	Cari pembaruan
+526	Mulai ulang
+527	Mulai ulang dengan akun lain
+528	Mulai lagi dari awal?
+529	Periksa
+530	Lihat ukuran %1
+531	Analisis lagi setelah ada perubahan.
+532	Kembalikan email
+533	Atur ulang penghitung
+534	Mengembalikan file
+535	Tutup ▲
+536	Sisa aplikasi yang dicopot
+537	Sisa aplikasi yang dicopot…
+538	Tinjau lagi yang kusimpan
+539	Diterima beberapa kali dalam selisih detik: %1
+540	Tidak ada
+541	Tidak ada yang dihapus.
+542	Tidak ada yang hilang
+543	Tidak ada yang dihapus tanpa persetujuanmu: semuanya lewat tempat sampah.
+544	Tidak ada yang bisa dikosongkan: belum ada foto lama di cadangan. Jalankan dulu «Cadangkan semua foto saya».
+545	Tidak ada yang perlu dibersihkan
+546	Tidak ada yang dibersihkan · Lanjut ›
+547	Tidak ada yang perlu disortir
+548	HASIL
+549	Aturan dihapus
+550	Pulihkan email dari tempat sampah emailmu
+551	Ambil foto iCloud saya (iPhone lama)
+552	Perkecil video saya
+553	Setelan lanjutan
+554	Setelan penyimpanan Android
+555	Balasan server: %1
+556	CADANGAN
+558	Tanpa akses ke foto, Clean Smart tidak bisa menganalisis apa pun.
+559	Tanpa risiko
+560	Kesehatan
+561	Cadangan %1 / %2
+562	Cadangan otomatis setiap malam
+563	Cadangan sebelum menghapus
+564	Mencadangkan foto bagus saya
+565	Mencadangkan email
+566	Mencadangkan email penting
+567	Menyimpan email %1 / %2
+568	Cadangkan
+569	Cadangkan sebelum menghapus
+570	Simpan email
+571	Cadangkan foto bagus saya
+572	Masuk dengan Apple ID-mu
+573	Server IMAP
+574	Server tidak ditemukan: periksa internet dan nama server.
+575	Email darinya masuk ke tempat sampah setiap malam, otomatis
+576	Hanya yang tanpa risiko (file sampah, spam, iklan). Kamu menerima notifikasi kecil berisi ruang yang didapat.
+577	Hanya foto bagus: tidak pernah duplikat, beruntun berlebih, atau gagal. Favorit juga masuk ke «Mes meilleures» (Terbaik saya).
+578	Hanya foto bagus yang dicadangkan, ke flashdisk, disk, atau Google Drive. Bahkan Google Foto bisa diambil kembali.
+579	Setiap kali hanya foto baru yang disalin.
+580	Hanya 20 file pertama yang dikirim.
+581	Jika login ditolak, buat sandi aplikasi di keamanan akun Microsoft (perlu verifikasi 2 langkah).
+582	Jika tidak, iPhone mengirim lagi foto ke iCloud, dan menghapus di iCloud bisa juga menghapusnya dari iPhone.
+583	Jika tidak, ponsel mengirim lagi foto ke Google, dan menghapus di Google bisa juga menghapusnya dari ponsel ini.
+584	Obral musim dingin
+585	Sering tidak berguna setelahnya
+587	Penyimpanan ponsel
+588	Ketat
+589	Berikutnya
+590	Lanjut ›
+591	Hapus sendiri file ini di Unduhan untuk mengosongkan ruang.
+592	Hapus
+593	Hapus %1?
+594	Hapus file ini dari ponsel?
+595	Hapus setiap file dari ponsel setelah disalin dan diperiksa (disarankan: menjaga ruang kosong)
+596	Hapus duplikat
+597	Di Gmail, email tetap di kotak masuk dan diberi label «Dilindungi». Diulang setiap malam.
+598	Di Google Takeout, dalam 1 menit
+599	Di account.apple.com → Sandi khusus aplikasi → buat satu.
+600	Di iPhone: Pengaturan › namamu › iCloud: ruang yang dipakai «Foto» ditampilkan. Atau lihat di icloud.com. Tulis di sini (dalam GB).
+601	Di iPhone atau di icloud.com/photos: pilih foto lalu «Hapus». Album «Baru Dihapus» menyimpannya 30 hari.
+602	Di halaman yang terbuka: Penyimpanan › «Hapus cache». Android mewajibkannya, Clean Smart tidak bisa melakukannya untukmu.
+603	Di ponsel, 2 sampai 3 GB kosong sudah cukup: satu file sekali proses. Kosong sekarang: %1.
+604	Di privacy.apple.com, dalam 2 menit
+605	Di privacy.apple.com, file bernama «iCloud Photos Part 1 of 12»: angka terakhir (di sini 12) adalah jumlah file. Clean Smart juga membacanya sendiri.
+606	Keamanan akun → Buat sandi aplikasi, lalu tempel di sini.
+607	Keamanan, foto gagal, demo…
+608	Tingkat ketelitian
+609	SELESAI
+610	Layanan emailmu
+611	Masa uji coba 30 harimu sudah berakhir.
+612	Ukuran %1 (GB)
+613	Ukuran teks
+614	Ukuran file maksimum: 1 GB atau 2 GB
+615	Waktu berlalu
+616	Sisa waktu
+617	Selesai
+618	Selesaikan permintaan
+619	Selesai
+620	Foto iPhone-mu di flashdisk atau disk, per tahun, tanpa duplikat
+621	Foto 2 bulan terakhirmu belum ada di disk. Minta salinan baru di Google Takeout, lalu mode otomatis hanya menambahkan foto baru, tanpa duplikat.
+622	Foto 2 bulan terakhirmu belum ada di disk. Minta salinan baru ke Apple: Clean Smart hanya menambahkan foto baru, tanpa duplikat.
+623	Fotomu aman
+624	Setelan dan kotak suratmu akan disimpan.
+625	Pesanmu sudah berisi nama aplikasi, versinya, dan model ponselmu: tulis saja masalahmu. Aku membalas dalam bahasa Prancis (pakai penerjemah untuk membaca balasanku).
+626	Ponselmu penuh?
+627	Ponselmu bersih dan fotomu aman
+628	Ponsel dan kotak suratmu bersih, fotomu aman
+629	Sentuh di sini: otomatis diunduh dan dipasang (Android hanya meminta “Perbarui”)
+630	Ketuk di sini untuk mengunduh, lalu buka file untuk menginstal
+631	Ketuk di sini untuk versi lengkap atau pertanyaan
+632	Sentuh foto yang mau dibuang. Semua yang lain disimpan. Tekan lama: lihat ukuran penuh.
+633	Sentuh untuk menutup
+634	Sentuh untuk memeriksa lagi
+635	Cukup ketuk link «Unduh» di email Google. Clean Smart menyalin setiap file ke disk begitu tiba di Download, bahkan saat yang lain masih diunduh.
+636	Ketuk pengirim: selalu buang, selalu simpan, beri tahu saya, berhenti berlangganan.
+637	Ketuk pengirim di «Siapa yang paling sering mengirim email» untuk memilih
+638	Sentuh file untuk membukanya. Hapus centang pada yang ingin disimpan.
+639	Sentuh email untuk menyimpannya.
+640	Ketuk gambar untuk mencentang · tekan lama untuk melihat besar
+641	Ketuk untuk menganalisis
+642	Ketuk untuk melihat
+643	Selalu simpan
+644	Selalu buang
+645	Semua file sudah diproses?
+646	Semua email dari %1 (minimal %2 email) masuk ke tempat sampah emailmu.
+647	Semua email dari %1 pengirim buletin masuk ke tempat sampah emailmu (seluruh kotak masuk, bukan hanya yang dianalisis).\n\nKamu bisa memulihkannya dari tempat sampah.
+648	Semua yang dihapus ada di sampah selama 30 hari. Kamu bisa mengembalikan semuanya sekali sentuh.
+649	Centang semua
+650	Hapus semua centang
+651	Batalkan semua pilihan
+652	Semua sudah bersih
+653	Buang semua ke tempat sampah
+654	Bersihkan semua
+655	Semua lewat tempat sampah: 30 hari untuk memulihkan. Dan «Saya keliru» membatalkan dengan satu ketukan.
+656	Mulai ulang semuanya
+657	Mulai ulang semuanya?
+658	Kembalikan semua
+659	Seluruh isinya sudah disalin dan diperiksa di disk. Menghapusnya memberi ruang untuk yang berikutnya.\n\nFotomu juga tetap ada di Google Foto.
+660	Semua baik, pertahankan!
+661	Semua sudah dicadangkan 👍
+662	Semua fotomu di flashdisk atau disk, per tahun, tanpa duplikat
+663	Memilah sebelum mencadangkan
+664	Memilah pengirim
+665	Pilah cepat
+666	Pemilahan selesai!
+667	Sortir
+668	Pilah dulu, simpan yang terbaik, cadangkan hanya foto bagus, kosongkan ruang, lalu bersihkan email.
+669	Pilah dulu, simpan yang terbaik, cadangkan hanya foto bagus, lalu kosongkan ruang.
+670	Pilah dulu, amankan yang penting, lalu kosongkan kotak surat. Email dari bank, pemerintahan, atau kesehatan tidak pernah dibuang.
+671	Pilah dengan menggeser
+672	Pilah pengirim
+673	Pilah, simpan, cadangkan, kosongkan
+674	Pilah, amankan yang penting, kosongkan kotak surat
+675	Pilah, lindungi
+676	Terlalu terang
+677	Terlalu kecil
+678	Terlalu gelap
+679	Sangat besar
+680	Kamu menghapus salinan di disk dan tidak ada yang tersalin lagi? Ketuk «Mulai ulang semuanya (saya menghapus salinan)» di bawah layar, lalu jalankan lagi file ZIP-mu.
+681	Dulu pakai iPhone? Foto iCloud-mu di flashdisk atau disk
+682	Kamu bisa keluar dari aplikasi untuk mengetuk link: penyalinan tetap berjalan (notifikasi «Salinan otomatis»).
+683	Jenis: .zip   ·   Ukuran: 2 GB
+684	Unduh SATU ZIP saja setiap kali, lewat Wi-Fi. Proses, hapus, lalu unduh yang berikutnya.
+685	Cukup unduh file di privacy.apple.com. Clean Smart menyalin setiap file ke disk begitu tiba di Download.
+686	Mengunduh: %1 dari %2
+687	Ponsel
+688	Ponsel penuh: kosongkan tempat sampah Galeri, hapus ZIP yang sudah diproses, lakukan pembersihan terpandu. Perlu minimal 300 MB kosong.
+689	Ponsel, foto, dan email: saya pandu, satu layar demi satu layar
+690	Satu tombol, dan beres
+691	Ada masalah? Tulis padaku
+692	Satu kartu per pengirim: geser ke kiri untuk membuang SEMUA emailnya, ke kanan untuk menyimpannya.
+693	Salinan hal penting, di kartu SD, flashdisk, atau Google Drive. Hanya foto bagus: tidak pernah duplikat atau yang gagal.
+694	Notifikasi saat dia mengirim email
+695	Satu foto setiap kali: geser ke kiri untuk membuang, ke kanan untuk menyimpan
+696	Ada pertanyaan, masalah, ingin versi lengkap? Tulis kepada saya:
+697	Gunakan alamat dan sandi Free-mu.
+698	Gunakan alamat dan sandi La Poste-mu.
+699	Gunakan alamat dan sandi Orange-mu.
+700	Gunakan alamat dan sandi SFR-mu.
+701	Sekitar pukul 2 pagi, foto baru disalin ke folder cadanganmu. Notifikasi memberi tahu jika gagal.
+702	Versi lengkap
+703	Versi terinstal: %1
+704	Kosongkan
+705	Kosongkan tempat sampah?
+706	Kosongkan tempat sampah Clean Smart
+707	Kosongkan tempat sampah Clean Smart?
+708	Kosongkan tempat sampah sekarang
+709	Kosongkan sekarang
+710	Email lama ke tempat sampah…
+711	Unduhan lama (lebih dari 6 bulan)
+712	Kecepatan
+713	Lihat
+714	Lihat dalam kisi ›
+715	Lihat daftar lalu buang
+716	Lihat daftar lalu kosongkan
+717	Lihat surat sampah, lalu buang ke tempat sampah
+718	Lihat tipsnya
+719	Lihat file ›
+720	Lihat ruang Google saya
+721	Lihat ruang iCloud saya
+722	Lihat satu per satu ›
+723	Tagihan Anda
+724	Perjalanan dan pemesanan
+725	Memeriksa cadangan
+726	Memeriksa disk
+727	Periksa di email Google bahwa setiap file (001, 002, 003…) sudah diproses.
+728	Periksa, lalu kosongkan %1 (jika mau)
+730	Mata tertutup
+731	aplikasi
+732	aplikasi
+733	menghitung…
+734	kompresi gagal
+735	kontak ganda
+736	kontak ganda
+737	salinan
+738	salinan
+739	dari pustaka fotomu aman
+740	file terakhir
+741	duplikat
+742	duplikat
+743	kesalahan
+744	kesalahan
+745	pengirim
+746	pengirim
+747	bersihkan kotak suratmu
 748	file
 749	file disalin
 750	file disalin dan diperiksa
 751	file tidak
-752	Foto iCloud
-753	hari
-754	hari tersisa
-755	hari
-756	hari tersisa
-757	paling mudah
-758	kosong · %1 % terpakai
-759	kosongkan ruang dengan Pembersihan lengkap
-760	dikosongkan
-761	email
-762	email dikembalikan
-763	email
-764	email dikembalikan
-765	email di sampah
-766	bersihkan file tak berguna di ponsel
-767	file baru
-768	file baru
-769	langkah demi langkah
-770	foto
-771	foto disimpan
-772	foto atau video
-773	foto atau video diambil
-774	foto dilindungi
+752	file
+753	file disalin
+754	file disalin dan diperiksa
+755	file tidak
+756	Foto iCloud
+757	%1 dtk lalu
+758	hari
+759	hari tersisa
+760	hari
+761	hari tersisa
+762	paling mudah
+763	kosong · %1 % terpakai
+764	kosongkan ruang dengan Pembersihan lengkap
+765	dikosongkan
+766	email
+767	email dikembalikan
+768	email
+769	email dikembalikan
+770	email di sampah
+771	bersihkan file tak berguna di ponsel
+772	file baru
+773	file baru
+774	langkah demi langkah
 775	foto
 776	foto disimpan
 777	foto atau video
 778	foto atau video diambil
 779	foto dilindungi
-780	lalu «Langkah berikutnya»:
-781	beruntun
-782	beruntun
-783	cadangkan fotomu ke flashdisk atau kartu SD
-784	sudah aman di cadanganmu (nama sama, ukuran sama).\n\nMasuk ke tempat sampah Galeri (bisa dipulihkan 30 hari). Yang terbaru tetap di ponsel.
-787	dari %1 kontak
-788	pilah fotomu (duplikat, beruntun, buram)
-789	unduhan
-790	unduhan
-791	terpakai
-792	video
-793	video dikompres
-794	video
-795	video dikompres
-796	email lama
-797	email lama
-798	«File rusak»: unduhan terputus. Unduh lagi ZIP ini dari email Google dan jalankan lagi: yang sudah tersalin tidak akan disalin ulang.
-799	«Kosongkan ruang»: simpan di ponsel foto dari … terakhir
-800	SIMPAN
-801	BUANG
-802	CEPAT DITEMUKAN
-803	Aman
-804	Untuk dibersihkan
-805	Kamu putuskan
-806	Kamu yang memutuskan
-807	Gunakan ini jika kamu menghapus salinan di disk: Clean Smart melupakan apa yang sudah disalin, dan file ZIP berikutnya akan disalin ulang seluruhnya.\n\nDisk yang dipilih dan setelanmu disimpan. Tidak ada yang dihapus di disk maupun di %1.
-808	Tidak bisa menulis
-809	Listrik
-810	Langkah %1 dari %2
-811	untuk dibuang
-812	item
-813	item
-814	… dan %1 email lain yang sejenis (dicentang).
-815	‹ Kembali
-816	ℹ️ %1 terbaca tanpa kesalahan. Sidik jari salinan sudah tidak ada di ponsel ini: tidak bisa dibandingkan.
-817	↩️ %1 di kotak masuk
-818	↩️ %1 dikembalikan ke galeri
-819	↩️ %1 dikembalikan ke tempatnya
-820	↩️ Batalkan
-821	↩️ Batalkan pembersihan hari ini
-822	↩️ Saya keliru: kembalikan %1
-823	↩️ Kembalikan ke galeri
-824	↩️ Email dikembalikan (demo)
-825	↩️ Pembersihan dibatalkan (demo)
-826	↩️ Kembalikan %1 ke kotak masuk
-827	↩️ Kembalikan email
-828	↩️ Kembalikan semua ke tempatnya
-829	⏳ Menunggu file berikutnya di Download. Ketuk link «Unduh» di email.
-830	⏳ Menunggu file berikutnya di Download…
-831	⏳ menyalin…
-832	⏳ nanti
-833	⏹ Hentikan
-834	☑️ Centang semua
-835	⚙️ Cache aplikasi dan file sistem
-836	⚙️ Opsi
-837	⚠️ %1: jalankan lagi.\n
-838	⚠️ %1 bermasalah: jalankan lagi ZIP bertanda «jalankan lagi» sebelum melanjutkan.
-839	⚠️ %1 email dilewati (terlalu lama diunduh atau tidak terbaca): ulangi langkah ini nanti.
-840	⚠️ %1 tidak bisa diamankan: tetap ada di ponsel.
-841	⚠️ %1 di disk tidak lagi identik atau tidak terbaca:\n
-842	⚠️ Tidak ada cadangan malam ini
-843	⚠️ File %1 perlu diulang
-844	⚠️ Perlu sekitar %1, tersisa %2. Kamu bisa mulai: saat penuh, pasang disk lain dan kami lanjut tanpa duplikat.
-845	⚠️ Penyalinan berhenti: %1\n\nTidak ada yang hilang: jalankan lagi mode otomatis, kami lanjut tanpa duplikat.
-846	⚠️ Folder cadangan tidak bisa diakses (flashdisk atau kartu dicabut?): tidak ada yang dihapus.
-847	⚠️ Belum mulai
-848	⚠️ Cadangan malam
-849	⚠️ rusak: unduh lagi dari email, akan disalin otomatis
-850	⚠️ disk penuh
-851	⚠️ belum mulai
-852	⚠️ jalankan lagi
-853	⚠️ jalankan lagi (%1)
-854	⚡ Kerjakan semuanya untukku
-855	⛔ Salinan belum lengkap (file rusak, perlu diulang, atau belum disalin). Selesaikan dulu salinannya: jangan hapus apa pun di %1.
-856	✅ %1: selesai dan diperiksa.\n
-857	✅ %1 duplikat dihapus
-858	✅ %1 email disimpan · %2 PDF · arsip CleanSmart/Mails/index.html diperbarui
-859	✅ %1 email penting aman · %2 PDF dikumpulkan · arsip index.html diperbarui
-860	✅ %1 foto baru dicadangkan
-861	✅ %1 · selama %2
-862	✅ %1 aman
-863	✅ 312 email penting aman (demo)
-864	✅ 7.958 foto bagus dicadangkan (demo)
-865	✅ Ruang cukup di «%1».
-866	✅ Kotak surat terhubung
-867	✅ Disk diperiksa: %1 dibaca ulang, tidak ada yang rusak.
-868	✅ Duplikat dihapus (demo)
-869	✅ File %1 selesai
-870	✅ Salinan di disk lengkap dan sudah diperiksa.
-871	✅ Email disimpan (demo)
-872	✅ salinan lengkap dan diperiksa\n✅ pencadangan ponsel dimatikan\n✅ foto dicek di disk\n\nBuka %1? Kamu sendiri yang memilih apa yang dihapus.
-873	✅ disalin dan diperiksa
-874	✅ disalin, diperiksa, dihapus dari ponsel
-875	✉️ %1 dibuang · %2 dikosongkan di kotak suratmu
-876	✉️ %1 email
-877	✉️ %1 email (folder «Mails Gmail», buka index.html)\n
-878	✉️ Kotak surat
-879	✉️ Email
-880	✉️ Email dari %1
-881	✉️ Email tanpa risiko
-882	✋ Simpan semua, jangan pilah (%1)
-883	✋ Simpan semua, jangan pilah ›
-884	✓ %1 dipilih
-885	✓ Oke
-886	✨ %1 dikosongkan (bisa dipulihkan 30 hari di tempat sampah Galeri)
-887	✨ %1 email dipindah ke tempat sampah
-888	✨ %1 dipindah ke tempat sampah (demo)
-889	✨ %1 dipindah ke tempat sampah emailmu (bisa dipulihkan dengan «Kembalikan email»)
-890	✨ %1 dibersihkan · %2 dikosongkan
-891	✨ %1 email lama ke tempat sampah (yang penting disimpan)
-892	✨ 1.249 email ke tempat sampah (demo)
-893	✨ 1,1 GB dikosongkan (demo)
-894	✨ 6,4 GB dikosongkan (demo)
-895	✨ Siap: setiap Minggu, pembersihan tanpa risiko berjalan sendiri.
-896	✨ Setiap Minggu saya kerjakan sendiri?
-897	✨ Email ke tempat sampah (demo)
-898	✨ Pembersihan otomatis hari Minggu
-899	✨ Pembersihan lengkap
-900	✨ Pembersihan lengkap terpandu
-901	✨ Pembersihan hari Minggu
-902	✨ Email lama ke tempat sampah (demo)
-903	❤️ Kesehatan ponsel: %1 / 100
-904	⬅ Geser ke kiri: semua emailnya ke tempat sampah   ·   Geser ke kanan: disimpan ➡
-905	⬅ Geser ke kiri untuk membuang   ·   Geser ke kanan untuk menyimpan ➡
-906	⬇️ %1 sedang berlangsung: penyalinan dimulai begitu selesai.
-907	⬜ Hapus semua centang
-908	⭐ Lindungi %1 saya
-911	🍏 Foto iCloud saya
-912	🍏 Saatnya salinan iCloud baru
-913	🍏 Tinggalkan Foto iCloud
-914	🎁 Versi uji coba · %1
-915	🎉 %1 dikosongkan total
-916	🎉 Tidak ada file tak berguna: ponsel bersih!
-917	🎉 Tidak ada email untuk dibuang di sini.
-918	🎉 Tidak ada aplikasi terlupa: semuanya kamu pakai!
-919	🎉 Tidak ada apa-apa lagi di sini.
-920	🎉 Tidak ada yang perlu dibersihkan, semua rapi!
-921	🎉 Selesai: %1 disalin dan diperiksa. Total di disk: %2 dan %3.
-922	🎉 Semua file selesai
-923	🎬 Demo
-924	🎬 MODE DEMO: tidak ada yang disentuh di ponsel
-925	🎬 Mode demo: tidak ada yang disentuh di ponsel
-926	👀 Setiap tombol menampilkan dulu daftar email: hapus centang yang ingin disimpan, lalu konfirmasi.
-927	👀 Lihat dan buang emailnya sekarang
-928	👆 Pengirim yang kamu buang
-929	👆 Memilah pengirim
-930	👆 Pilah cepat
-931	👉 Sekarang: di email Google, unduh file %1 (lewat Wi-Fi). Lalu ketuk tombol hijau dan pilih di Unduhan.
-932	👉 Sekarang: di privacy.apple.com, unduh «Part %1» (lewat Wi-Fi). Lalu ketuk tombol hijau dan pilih di Unduhan.
-933	👉 Yang harus dilakukan sekarang
-934	👉 unduh lalu proses
-935	👍 Kamu sudah punya versi terbaru (%1)
-936	👯 Email ganda
-937	💡 Bantuan
-938	💡 Tips: berhenti berlangganan agar tidak menerimanya lagi (tombol di daftar «Siapa yang paling sering mengirim email»).
-939	💡 Jika macet
-940	💡 Jika macet: semua tips
-941	💬 Ada masalah? Tulis padaku
-942	💾 %1 di «%2»
-943	💾 Cadangan malam
-944	💾 Simpan %1
-945	💾 Cadangkan semua foto saya
-946	💾 Simpan email
-947	📁 Pilih folder cadangan
-948	📁 Pilih folder
-949	📁 CleanSmart / Mails: email lengkap (.eml)\n📕 CleanSmart / PDF: semua PDF dikumpulkan\n📎 CleanSmart / Pieces jointes: file lainnya
-950	📁 Folder cadangan disimpan
-951	📂 Proses file ZIP
-952	📂 Proses file ZIP secara manual
-953	📅 Laporan bulananmu
-954	📎 Email besar
-955	📕 Centang PDF
-956	📕 PDF disimpan di Unduhan / Clean Smart
-957	📕 PDF kenangan dibuat (demo)
-958	📖 Panduan penggunaan
-959	📤 Kirim (%1)
-960	📦 Yang terbesar
-961	📦 Tinggalkan Google Foto
-962	📦 Salinan Google barumu mungkin sudah siap
-963	📧 Buka email Google
-964	📰 Buletin dan iklan
-965	📱 Aplikasi saya
-966	📱 Buka aplikasi Google Foto
-967	📱 Ponsel
-968	📱 Ponsel hampir penuh
-969	📸 %1 foto dan %2 video disalin dan diperiksa, diurutkan per tahun\n
-970	📸 Foto
-971	🔄 %1 dan %2 akan diusulkan lagi pada pembersihan berikutnya.
-972	🔄 Analisis lagi
-973	🔄 Cari lagi
-974	🔄 Mulai ulang semuanya (saya menghapus salinan)
-975	🔍 Analisis kotak surat saya
-976	🔍 Analisis ponsel saya
-977	🔍 Cari email dengan lampiran
-978	🔍 Mulai
-979	🔎 Periksa disk (membaca ulang setiap foto)
-980	🔑 Ubah kata sandi
-981	🔑 Layanan emailmu menolak kata sandi yang tersimpan
-982	🔒 Sandimu tetap terenkripsi di ponsel. Hanya dikirim ke server layanan emailmu.
-983	🔓 Izinkan
-984	🔓 Izinkan akses file
-985	🔓 Satu izin untuk tahu lebih banyak
-986	🔓 Satu izin, sekali saja
-987	🔓 Sekali saja: izinkan «Akses semua file» agar Clean Smart bisa melihat folder Download. Hanya file %1 yang dibaca.
-988	🔔 Email dari %1
-989	🔔 Kamu akan diberi tahu saat dia mengirim email
-990	🕰️ Email lama
-991	🕰️ Email lama (yang penting disimpan)
-992	🗑️ Segera terhapus permanen
-993	🗑️ Tempat sampah dikosongkan: %1 didapat kembali untuk selamanya
-994	🗑️ Copot
-995	🗑️ File dihapus dari ponsel: ada ruang untuk yang berikutnya
-996	🗑️ Pengirim «selalu buang» saya
-997	🗑️ Buang %1 ke tempat sampah
-998	🗑️ Buka %1 untuk menghapus
-999	🗑️ Foto segera terhapus permanen
-1000	🗑️ Emailnya akan masuk ke tempat sampah setiap malam
-1001	🗑️ Hapus ZIP ini dari ponsel (disarankan)
-1002	🗑️ Selalu buang: %1   🛡️ Selalu simpan: %2   🔔 Beri tahu saya: %3
-1003	🗑️ Kosongkan sampah (%1)
-1004	🗜️ Kompres (%1)
-1005	😴 Tidak dibuka selama 3 bulan
-1006	🚫 Berhenti berlangganan
-1008	🛟 Tidak ada yang hilang
-1009	🛡️ %1 (dijadikan favorit)
-1010	🛡️ %1 disimpan di folder «Dilindungi» kotak suratmu
-1011	🛡️ Pengirim penting (bank, pemerintahan, kesehatan…): emailnya tidak pernah dibuang.
-1012	🛡️ Tombol hapus muncul saat salinan lengkap dan kotak 1 dan 2 dicentang.
-1013	🛡️ Email dari bank, pemerintahan, atau kesehatan tidak pernah masuk ke tempat sampah.
-1014	🛡️ %1 tidak pernah dikosongkan sebelum salinan diperiksa: centang dulu kotak pertama.
-1015	🛡️ Lindungi (%1)
-1016	🛡️ Rapikan email penting saya
-1017	🛡️ Emailnya tidak akan pernah dibuang
-1018	🤖 Salinan otomatis fotomu
-1019	🤖 Mulai mode otomatis
-1020	🤖 Serba otomatis (paling mudah)
-1021	🧊 Kosongkan cache-nya
-1022	🧬 %1 duplikat dan 🎞️ %2 foto beruntun disisihkan\n
-1023	🧬 duplikat   🎞️ foto beruntun yang gagal\n📱 tangkapan layar   🎬 video besar\n💬 media WhatsApp   👥 kontak ganda\n✉️ buletin dan email besar
-1024	🧭 Bersih-bersih
-1025	🧭 Bersih-bersih email
-1026	🧭 Pembersihan terpandu
-1027	🧹 File tak berguna
-1028	🧹 Buang %1, simpan sisanya
-1029	🧹 Buang email dari %1
-1030	🧹 Pembersihan aman
-1031	🧹 Email dipilah malam ini
-1032	🧹 Buang %1 ke tempat sampah
-1033	🧹 Pembersihan aman
-1034	🧹 Pembersihan aman: buletin, notifikasi, duplikat
-1035	🧹 Bersihkan semua ini
-1036	🧹 Bersihkan · %1
-1037	🧹 Bersihkan · %1 · %2
-1038	🧹 Ponsel
+780	foto
+781	foto disimpan
+782	foto atau video
+783	foto atau video diambil
+784	foto dilindungi
+785	lalu «Langkah berikutnya»:
+786	beruntun
+787	beruntun
+788	cadangkan fotomu ke flashdisk atau kartu SD
+789	sudah aman di cadanganmu (nama sama, ukuran sama).\n\nMasuk ke tempat sampah Galeri (bisa dipulihkan 30 hari). Yang terbaru tetap di ponsel.
+792	dari %1 kontak
+793	pilah fotomu (duplikat, beruntun, buram)
+794	unduhan
+795	unduhan
+796	terpakai
+797	video
+798	video dikompres
+799	video
+800	video dikompres
+801	email lama
+802	email lama
+803	«File rusak»: unduhan terputus. Unduh lagi ZIP ini dari email Google dan jalankan lagi: yang sudah tersalin tidak akan disalin ulang.
+804	«Kosongkan ruang»: simpan di ponsel foto dari … terakhir
+805	SIMPAN
+806	BUANG
+807	CEPAT DITEMUKAN
+808	Aman
+809	Untuk dibersihkan
+810	Kamu putuskan
+811	Kamu yang memutuskan
+812	Gunakan ini jika kamu menghapus salinan di disk: Clean Smart melupakan apa yang sudah disalin, dan file ZIP berikutnya akan disalin ulang seluruhnya.\n\nDisk yang dipilih dan setelanmu disimpan. Tidak ada yang dihapus di disk maupun di %1.
+813	Bekerja dengan baik: kamu bisa menunggu
+814	Tidak bisa menulis
+815	Listrik
+816	Langkah %1 dari %2
+817	untuk dibuang
+818	baru saja
+819	item
+820	item
+821	… dan %1 email lain yang sejenis (dicentang).
+822	‹ Kembali
+823	ℹ️ %1 terbaca tanpa kesalahan. Sidik jari salinan sudah tidak ada di ponsel ini: tidak bisa dibandingkan.
+824	↩️ %1 di kotak masuk
+825	↩️ %1 dikembalikan ke galeri
+826	↩️ %1 dikembalikan ke tempatnya
+827	↩️ Batalkan
+828	↩️ Batalkan pembersihan hari ini
+829	↩️ Saya keliru: kembalikan %1
+830	↩️ Kembalikan ke galeri
+831	↩️ Email dikembalikan (demo)
+832	↩️ Pembersihan dibatalkan (demo)
+833	↩️ Kembalikan %1 ke kotak masuk
+834	↩️ Kembalikan email
+835	↩️ Kembalikan semua ke tempatnya
+836	⏳ Menunggu file berikutnya di Download. Ketuk link «Unduh» di email.
+837	⏳ Menunggu file berikutnya di Download…
+838	⏳ menyalin…
+839	⏳ nanti
+840	⏹ Hentikan
+841	☑️ Centang semua
+842	⚙️ Cache aplikasi dan file sistem
+843	⚙️ Opsi
+844	⚠️ %1: jalankan lagi.\n
+845	⚠️ %1 bermasalah: jalankan lagi ZIP bertanda «jalankan lagi» sebelum melanjutkan.
+846	⚠️ %1 email dilewati (terlalu lama diunduh atau tidak terbaca): ulangi langkah ini nanti.
+847	⚠️ %1 tidak bisa diamankan: tetap ada di ponsel.
+848	⚠️ %1 di disk tidak lagi identik atau tidak terbaca:\n
+849	⚠️ Tidak ada cadangan malam ini
+850	⚠️ File %1 perlu diulang
+851	⚠️ Perlu sekitar %1, tersisa %2. Kamu bisa mulai: saat penuh, pasang disk lain dan kami lanjut tanpa duplikat.
+852	⚠️ Penyalinan berhenti: %1\n\nTidak ada yang hilang: jalankan lagi mode otomatis, kami lanjut tanpa duplikat.
+853	⚠️ Folder cadangan tidak bisa diakses (flashdisk atau kartu dicabut?): tidak ada yang dihapus.
+854	⚠️ Belum mulai
+855	⚠️ Cadangan malam
+856	⚠️ rusak: unduh lagi dari email, akan disalin otomatis
+857	⚠️ disk penuh
+858	⚠️ belum mulai
+859	⚠️ jalankan lagi
+860	⚠️ jalankan lagi (%1)
+861	⚡ Kerjakan semuanya untukku
+862	⛔ Salinan belum lengkap (file rusak, perlu diulang, atau belum disalin). Selesaikan dulu salinannya: jangan hapus apa pun di %1.
+863	✅ %1: selesai dan diperiksa.\n
+864	✅ %1 duplikat dihapus
+865	✅ %1 email disimpan · %2 PDF · arsip CleanSmart/Mails/index.html diperbarui
+866	✅ %1 email penting aman · %2 PDF dikumpulkan · arsip index.html diperbarui
+867	✅ %1 foto baru dicadangkan
+868	✅ %1 · selama %2
+869	✅ %1 aman
+870	✅ 312 email penting aman (demo)
+871	✅ 7.958 foto bagus dicadangkan (demo)
+872	✅ Ruang cukup di «%1».
+873	✅ Kotak surat terhubung
+874	✅ Disk diperiksa: %1 dibaca ulang, tidak ada yang rusak.
+875	✅ Duplikat dihapus (demo)
+876	✅ File %1 selesai
+877	✅ Salinan di disk lengkap dan sudah diperiksa.
+878	✅ Email disimpan (demo)
+879	✅ salinan lengkap dan diperiksa\n✅ pencadangan ponsel dimatikan\n✅ foto dicek di disk\n\nBuka %1? Kamu sendiri yang memilih apa yang dihapus.
+880	✅ disalin dan diperiksa
+881	✅ disalin, diperiksa, dihapus dari ponsel
+882	✉️ %1 dibuang · %2 dikosongkan di kotak suratmu
+883	✉️ %1 email
+884	✉️ %1 email (folder «Mails Gmail», buka index.html)\n
+885	✉️ Kotak surat
+886	✉️ Email
+887	✉️ Email dari %1
+888	✉️ Email tanpa risiko
+889	✋ Simpan semua, jangan pilah (%1)
+890	✋ Simpan semua, jangan pilah ›
+891	✓ %1 dipilih
+892	✓ Oke
+893	✨ %1 dikosongkan (bisa dipulihkan 30 hari di tempat sampah Galeri)
+894	✨ %1 email dipindah ke tempat sampah
+895	✨ %1 dipindah ke tempat sampah (demo)
+896	✨ %1 dipindah ke tempat sampah emailmu (bisa dipulihkan dengan «Kembalikan email»)
+897	✨ %1 dibersihkan · %2 dikosongkan
+898	✨ %1 email lama ke tempat sampah (yang penting disimpan)
+899	✨ 1.249 email ke tempat sampah (demo)
+900	✨ 1,1 GB dikosongkan (demo)
+901	✨ 6,4 GB dikosongkan (demo)
+902	✨ Siap: setiap Minggu, pembersihan tanpa risiko berjalan sendiri.
+903	✨ Setiap Minggu saya kerjakan sendiri?
+904	✨ Email ke tempat sampah (demo)
+905	✨ Pembersihan otomatis hari Minggu
+906	✨ Pembersihan lengkap
+907	✨ Pembersihan lengkap terpandu
+908	✨ Pembersihan hari Minggu
+909	✨ Email lama ke tempat sampah (demo)
+910	❤️ Kesehatan ponsel: %1 / 100
+911	⬅ Geser ke kiri: semua emailnya ke tempat sampah   ·   Geser ke kanan: disimpan ➡
+912	⬅ Geser ke kiri untuk membuang   ·   Geser ke kanan untuk menyimpan ➡
+913	⬇️ %1 sedang berlangsung: penyalinan dimulai begitu selesai.
+914	⬜ Hapus semua centang
+915	⭐ Lindungi %1 saya
+918	🍏 Foto iCloud saya
+919	🍏 Saatnya salinan iCloud baru
+920	🍏 Tinggalkan Foto iCloud
+921	🎁 Versi uji coba · %1
+922	🎉 %1 dikosongkan total
+923	🎉 Tidak ada file tak berguna: ponsel bersih!
+924	🎉 Tidak ada email untuk dibuang di sini.
+925	🎉 Tidak ada aplikasi terlupa: semuanya kamu pakai!
+926	🎉 Tidak ada apa-apa lagi di sini.
+927	🎉 Tidak ada yang perlu dibersihkan, semua rapi!
+928	🎉 Selesai: %1 disalin dan diperiksa. Total di disk: %2 dan %3.
+929	🎉 Semua file selesai
+930	🎬 Demo
+931	🎬 MODE DEMO: tidak ada yang disentuh di ponsel
+932	🎬 Mode demo: tidak ada yang disentuh di ponsel
+933	👀 Setiap tombol menampilkan dulu daftar email: hapus centang yang ingin disimpan, lalu konfirmasi.
+934	👀 Lihat dan buang emailnya sekarang
+935	👁️ Lihat
+936	👁️ Lihat isinya
+937	👆 Pengirim yang kamu buang
+938	👆 Memilah pengirim
+939	👆 Pilah cepat
+940	👉 Sekarang: di email Google, unduh file %1 (lewat Wi-Fi). Lalu ketuk tombol hijau dan pilih di Unduhan.
+941	👉 Sekarang: di privacy.apple.com, unduh «Part %1» (lewat Wi-Fi). Lalu ketuk tombol hijau dan pilih di Unduhan.
+942	👉 Yang harus dilakukan sekarang
+943	👉 unduh lalu proses
+944	👍 Kamu sudah punya versi terbaru (%1)
+945	👯 Email ganda
+946	💡 Bantuan
+947	💡 Tips: berhenti berlangganan agar tidak menerimanya lagi (tombol di daftar «Siapa yang paling sering mengirim email»).
+948	💡 Jika macet
+949	💡 Jika macet: semua tips
+950	💬 Ada masalah? Tulis padaku
+951	💾 %1 di «%2»
+952	💾 Cadangan malam
+953	💾 Simpan %1
+954	💾 Cadangkan semua foto saya
+955	💾 Simpan email
+956	📁 Pilih folder cadangan
+957	📁 Pilih folder
+958	📁 CleanSmart / Mails: email lengkap (.eml)\n📕 CleanSmart / PDF: semua PDF dikumpulkan\n📎 CleanSmart / Pieces jointes: file lainnya
+959	📁 Folder cadangan disimpan
+960	📂 Proses file ZIP
+961	📂 Proses file ZIP secara manual
+962	📅 Laporan bulananmu
+963	📎 Email besar
+964	📕 Centang PDF
+965	📕 PDF disimpan di Unduhan / Clean Smart
+966	📕 PDF kenangan dibuat (demo)
+967	📖 Panduan penggunaan
+968	📤 Kirim (%1)
+969	📦 Yang terbesar
+970	📦 Tinggalkan Google Foto
+971	📦 Salinan Google barumu mungkin sudah siap
+972	📧 Buka email Google
+973	📰 Buletin dan iklan
+974	📱 Aplikasi saya
+975	📱 Buka aplikasi Google Foto
+976	📱 Ponsel
+977	📱 Ponsel hampir penuh
+978	📸 %1 foto dan %2 video disalin dan diperiksa, diurutkan per tahun\n
+979	📸 Foto
+980	🔄 %1 dan %2 akan diusulkan lagi pada pembersihan berikutnya.
+981	🔄 Analisis lagi
+982	🔄 Cari lagi
+983	🔄 Mulai ulang semuanya (saya menghapus salinan)
+984	🔍 Analisis kotak surat saya
+985	🔍 Analisis ponsel saya
+986	🔍 Cari email dengan lampiran
+987	🔍 Mulai
+988	🔎 Periksa disk (membaca ulang setiap foto)
+989	🔑 Ubah kata sandi
+990	🔑 Layanan emailmu menolak kata sandi yang tersimpan
+991	🔒 Sandimu tetap terenkripsi di ponsel. Hanya dikirim ke server layanan emailmu.
+992	🔓 Izinkan
+993	🔓 Izinkan akses file
+994	🔓 Satu izin untuk tahu lebih banyak
+995	🔓 Satu izin, sekali saja
+996	🔓 Sekali saja: izinkan «Akses semua file» agar Clean Smart bisa melihat folder Download. Hanya file %1 yang dibaca.
+997	🔔 Email dari %1
+998	🔔 Kamu akan diberi tahu saat dia mengirim email
+999	🕰️ Email lama
+1000	🕰️ Email lama (yang penting disimpan)
+1001	🗑️ Segera terhapus permanen
+1002	🗑️ Tempat sampah dikosongkan: %1 didapat kembali untuk selamanya
+1003	🗑️ Di tempat sampah
+1004	🗑️ Copot
+1005	🗑️ File dihapus dari ponsel: ada ruang untuk yang berikutnya
+1006	🗑️ Pengirim «selalu buang» saya
+1007	🗑️ Buang %1 ke tempat sampah
+1008	🗑️ Buka %1 untuk menghapus
+1009	🗑️ Foto segera terhapus permanen
+1010	🗑️ Emailnya akan masuk ke tempat sampah setiap malam
+1011	🗑️ Hapus ZIP ini dari ponsel (disarankan)
+1012	🗑️ Selalu buang: %1   🛡️ Selalu simpan: %2   🔔 Beri tahu saya: %3
+1013	🗑️ Kosongkan permanen
+1014	🗑️ Kosongkan sampah (%1)
+1015	🗜️ Kompres (%1)
+1016	😴 Tidak dibuka selama 3 bulan
+1017	🚫 Berhenti berlangganan
+1019	🛟 Tidak ada yang hilang
+1020	🛡️ %1 (dijadikan favorit)
+1021	🛡️ %1 disimpan di folder «Dilindungi» kotak suratmu
+1022	🛡️ Pengirim penting (bank, pemerintahan, kesehatan…): emailnya tidak pernah dibuang.
+1023	🛡️ Tombol hapus muncul saat salinan lengkap dan kotak 1 dan 2 dicentang.
+1024	🛡️ Email dari bank, pemerintahan, atau kesehatan tidak pernah masuk ke tempat sampah.
+1025	🛡️ %1 tidak pernah dikosongkan sebelum salinan diperiksa: centang dulu kotak pertama.
+1026	🛡️ Lindungi (%1)
+1027	🛡️ Rapikan email penting saya
+1028	🛡️ Emailnya tidak akan pernah dibuang
+1029	🤖 Salinan otomatis fotomu
+1030	🤖 Mulai mode otomatis
+1031	🤖 Serba otomatis (paling mudah)
+1032	🧊 Kosongkan cache-nya
+1033	🧬 %1 duplikat dan 🎞️ %2 foto beruntun disisihkan\n
+1034	🧬 duplikat   🎞️ foto beruntun yang gagal\n📱 tangkapan layar   🎬 video besar\n💬 media WhatsApp   👥 kontak ganda\n✉️ buletin dan email besar
+1035	🧭 Bersih-bersih
+1036	🧭 Bersih-bersih email
+1037	🧭 Pembersihan terpandu
+1038	🧹 File tak berguna
+1039	🧹 Buang %1, simpan sisanya
+1040	🧹 Buang email dari %1
+1041	🧹 Pembersihan aman
+1042	🧹 Email dipilah malam ini
+1043	🧹 Buang %1 ke tempat sampah
+1044	🧹 Pembersihan aman
+1045	🧹 Pembersihan aman: buletin, notifikasi, duplikat
+1046	🧹 Bersihkan semua ini
+1047	🧹 Bersihkan · %1
+1048	🧹 Bersihkan · %1 · %2
+1049	🧹 Ponsel

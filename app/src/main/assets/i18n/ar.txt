@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	تم الطلب · بانتظار رسالة 
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	منذ Android 11 لا يستطيع أي تطبيق تنظيف مسح ذاكرة التطبيقات الأخرى أو ملفات النظام. Android يفعل ذلك بنفسه: هذا الزر يفتح شاشته «تحرير المساحة».
 Depuis l'installation	منذ التثبيت
 Dernier ménage il y a %1	آخر تنظيف منذ %1
+Dernière nouvelle	آخر تحديث
 Dernière vérification	آخر فحص
 Des applis téléchargées mais pas installées. À vérifier.	تطبيقات مُنزّلة لكن غير مثبتة، للمراجعة.
 Disque	القرص
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	القرص غير معروف: استخدم محول USB-C (OTG). ذاكرة USB بتنسيق exFAT تعمل في كل مكان (FAT32 يرفض الملفات فوق 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	القرص ممتلئ: صِل قرصًا أكبر واختره في خطوة «القرص». نتابع من حيث توقفنا دون تكرار.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	مستندات في Download لم تُلمس منذ 6 أشهر، للمراجعة.
+Données traitées	البيانات المعالجة
 Dossier	مجلد
 Dossier Corbeille introuvable sur ce compte.	لم يُعثر على مجلد السلة في هذا الحساب
 Dossier Corbeille introuvable.	لم يُعثر على مجلد السلة
@@ -323,7 +325,7 @@ LA NUIT	ليلًا
 LIBÉRER LA PLACE	حرّر المساحة
 La boîte mail n'a pas répondu : réessaie plus tard.	لم يستجب البريد: حاول لاحقًا.
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	تم حذف النسخة على القرص: سينسخ Clean Smart كل شيء من البداية.
-La corbeille est vide.	السلة فارغة.
+La corbeille est vide.	سلة المهملات فارغة.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	تتحرر مساحة البريد عندما تُفرغ سلة البريد (عادةً خلال 30 يومًا).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	فشل النسخ الاحتياطي. افتح Clean Smart للتحقق من المجلد.
 Laisser partir	اتركها تُحذف
@@ -452,6 +454,7 @@ Ouvrir « Libérer de l'espace » d'Android	افتح «تحرير المساحة
 PDF souvenir	PDF الذكريات
 PHOTOS ET VIDÉOS	الصور والفيديوهات
 PROTECTION	الحماية
+Pas de nouvelle depuis %1 s : j'attends encore	لا جديد منذ %1 ث: ما زلت أنتظر
 Pas de photos pour cette période.	لا توجد صور في هذه الفترة
 Pas encore de ménage : touche ici pour commencer	لم يتم التنظيف بعد: المس هنا للبدء
 Pas encore regardé	لم يُفحص بعد
@@ -688,6 +691,7 @@ Vider la corbeille maintenant	أفرغ السلة الآن
 Vider maintenant	أفرغ الآن
 Vieux mails vers la corbeille…	الرسائل القديمة إلى السلة…
 Vieux téléchargements (plus de 6 mois)	تنزيلات قديمة (أكثر من 6 أشهر)
+Vitesse	السرعة
 Voir	عرض
 Voir en mosaïque ›	عرض كشبكة ›
 Voir la liste et jeter	اعرض القائمة واحذف
@@ -731,6 +735,7 @@ fichiers copiés	ملفات منسوخة
 fichiers copiés et vérifiés	ملفات منسوخة وتم التحقق منها
 fichiers n'ont	ملفات
 iCloud Photos	صور iCloud
+il y a %1 s	منذ %1 ث
 jour	يوم
 jour restant	يوم متبقٍ
 jours	أيام
@@ -784,10 +789,12 @@ vieux mails	رسائل قديمة
 À toi	قرارك
 À toi de décider	القرار لك
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	استخدمه عندما تحذف النسخة على القرص: ينسى Clean Smart ما تم نسخه، وستُنسخ ملفات ZIP التالية بالكامل من جديد.\n\nيبقى القرص المختار وإعداداتك. لا يُحذف شيء على القرص ولا في %1.
+Ça travaille bien : tu peux attendre	يعمل جيدًا: يمكنك الانتظار
 Écriture impossible	غير قابل للكتابة
 Électricité	فاتورة الكهرباء
 Étape %1 sur %2	الخطوة %1 من %2
 à jeter	للحذف
+à l'instant	الآن
 élément	عنصر
 éléments	عناصر
 … et %1 autres mails du même genre (cochés).	… و%1 رسائل أخرى من النوع نفسه (محددة بالفعل)
@@ -902,6 +909,8 @@ vieux mails	رسائل قديمة
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 وضع العرض: لا يُلمس شيء على الهاتف.
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 كل زر يعرض قائمة الرسائل أولًا: أزل العلامة عما تريد الاحتفاظ به، ثم أكّد.
 👀 Voir et jeter ses mails maintenant	👀 اعرض رسائله واحذفها الآن
+👁️ Voir	👁️ عرض
+👁️ Voir ce qu'il y a dedans	👁️ عرض ما بداخلها
 👆 Les expéditeurs que tu as jetés	👆 المرسلون الذين حذفتهم
 👆 Tri des expéditeurs	👆 فرز المرسلين
 👆 Tri rapide	👆 فرز سريع
@@ -968,6 +977,7 @@ vieux mails	رسائل قديمة
 🕰️ Vieux mails (les importants sont gardés)	🕰️ رسائل قديمة (المهمة محفوظة)
 🗑️ Bientôt effacées pour de bon	🗑️ ستُحذف نهائيًا قريبًا
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ السلة فارغة: تم تحرير %1 نهائيًا
+🗑️ Dans la corbeille	🗑️ في سلة المهملات
 🗑️ Désinstaller	🗑️ إلغاء التثبيت
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ حُذف الملف من الهاتف: مساحة للتالي
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ مرسلو «احذف دائمًا» لدي
@@ -977,6 +987,7 @@ vieux mails	رسائل قديمة
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ رسائله ستذهب إلى السلة كل ليلة
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ احذف ملف ZIP هذا من الهاتف (يُنصح)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ احذف دائمًا: %1   🛡️ احتفظ دائمًا: %2   🔔 نبّهني: %3
+🗑️ Vider définitivement	🗑️ إفراغ نهائي
 🗑️ Vider la corbeille (%1)	🗑️ إفراغ سلة المهملات (%1)
 🗜️ Compresser (%1)	🗜️ ضغط (%1)
 😴 Pas ouvertes depuis 3 mois	😴 لم يُفتح منذ 3 أشهر

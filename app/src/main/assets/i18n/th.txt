@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	ขอแล้ว · รออีเมล�
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	ตั้งแต่ Android 11 แอปทำความสะอาดไม่สามารถล้างแคชของแอปอื่นหรือไฟล์ระบบได้ Android ทำเอง: ปุ่มนี้เปิดหน้าจอ «เพิ่มพื้นที่ว่าง»
 Depuis l'installation	ตั้งแต่ติดตั้ง
 Dernier ménage il y a %1	ล้างครั้งล่าสุดเมื่อ %1 ที่แล้ว
+Dernière nouvelle	ความคืบหน้าล่าสุด
 Dernière vérification	ตรวจล่าสุด
 Des applis téléchargées mais pas installées. À vérifier.	แอปที่ดาวน์โหลดแต่ไม่ได้ติดตั้ง ต้องตรวจ
 Disque	ดิสก์
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	ไม่รู้จักดิสก์: ใช้อะแดปเตอร์ USB-C (OTG) แฟลชไดรฟ์ที่ฟอร์แมตเป็น exFAT ใช้ได้ทุกที่ (FAT32 ไม่รับไฟล์เกิน 4 GB)
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	ดิสก์เต็ม: เสียบดิสก์ที่ใหญ่กว่าแล้วเลือกในขั้นตอน «ดิสก์» เราทำต่อจากจุดเดิมโดยไม่ซ้ำ
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	เอกสารในดาวน์โหลดที่ไม่ได้แตะมา 6 เดือน ต้องตรวจ
+Données traitées	ข้อมูลที่ประมวลผลแล้ว
 Dossier	โฟลเดอร์
 Dossier Corbeille introuvable sur ce compte.	ไม่พบโฟลเดอร์ถังขยะในบัญชีนี้
 Dossier Corbeille introuvable.	ไม่พบโฟลเดอร์ถังขยะ
@@ -452,6 +454,7 @@ Ouvrir « Libérer de l'espace » d'Android	เปิด «เพิ่มพื
 PDF souvenir	PDF ความทรงจำ
 PHOTOS ET VIDÉOS	รูปและวิดีโอ
 PROTECTION	การปกป้อง
+Pas de nouvelle depuis %1 s : j'attends encore	ไม่มีความคืบหน้ามา %1 วินาที: ยังรออยู่
 Pas de photos pour cette période.	ไม่มีรูปในช่วงเวลานี้
 Pas encore de ménage : touche ici pour commencer	ยังไม่เคยล้าง: แตะที่นี่เพื่อเริ่ม
 Pas encore regardé	ยังไม่ได้ตรวจ
@@ -688,6 +691,7 @@ Vider la corbeille maintenant	ล้างถังขยะตอนนี้
 Vider maintenant	ล้างตอนนี้
 Vieux mails vers la corbeille…	ย้ายอีเมลเก่าไปถังขยะ…
 Vieux téléchargements (plus de 6 mois)	ไฟล์ดาวน์โหลดเก่า (มากกว่า 6 เดือน)
+Vitesse	ความเร็ว
 Voir	ดู
 Voir en mosaïque ›	ดูแบบตาราง ›
 Voir la liste et jeter	ดูรายการแล้วทิ้ง
@@ -731,6 +735,7 @@ fichiers copiés	ไฟล์ที่คัดลอกแล้ว
 fichiers copiés et vérifiés	ไฟล์ที่คัดลอกและตรวจแล้ว
 fichiers n'ont	ไฟล์
 iCloud Photos	รูปภาพ iCloud
+il y a %1 s	%1 วินาทีที่แล้ว
 jour	วัน
 jour restant	วันที่เหลือ
 jours	วัน
@@ -784,10 +789,12 @@ vieux mails	อีเมลเก่า
 À toi	คุณเลือก
 À toi de décider	คุณเป็นคนตัดสินใจ
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	ใช้เมื่อคุณลบสำเนาบนดิสก์: Clean Smart จะลืมสิ่งที่คัดลอกแล้ว และไฟล์ ZIP ถัดไปจะถูกคัดลอกใหม่ทั้งหมด\n\nดิสก์ที่เลือกและการตั้งค่าของคุณยังอยู่ ไม่มีอะไรถูกลบบนดิสก์หรือที่ %1
+Ça travaille bien : tu peux attendre	กำลังทำงานปกติ รอได้เลย
 Écriture impossible	เขียนไม่ได้
 Électricité	ค่าไฟ
 Étape %1 sur %2	ขั้นที่ %1 จาก %2
 à jeter	ที่จะทิ้ง
+à l'instant	เมื่อสักครู่
 élément	รายการ
 éléments	รายการ
 … et %1 autres mails du même genre (cochés).	… และอีเมลประเภทเดียวกันอีก %1 ฉบับ (เลือกไว้แล้ว)
@@ -902,6 +909,8 @@ vieux mails	อีเมลเก่า
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 โหมดสาธิต: ไม่แตะอะไรในโทรศัพท์
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 ทุกปุ่มจะแสดงรายการอีเมลก่อน: ยกเลิกเครื่องหมายฉบับที่ต้องการเก็บ แล้วยืนยัน
 👀 Voir et jeter ses mails maintenant	👀 ดูและทิ้งอีเมลของเขาตอนนี้
+👁️ Voir	👁️ ดู
+👁️ Voir ce qu'il y a dedans	👁️ ดูว่ามีอะไรอยู่ข้างใน
 👆 Les expéditeurs que tu as jetés	👆 ผู้ส่งที่คุณทิ้ง
 👆 Tri des expéditeurs	👆 กำลังจัดผู้ส่ง
 👆 Tri rapide	👆 จัดอย่างรวดเร็ว
@@ -968,6 +977,7 @@ vieux mails	อีเมลเก่า
 🕰️ Vieux mails (les importants sont gardés)	🕰️ อีเมลเก่า (เก็บอีเมลสำคัญไว้)
 🗑️ Bientôt effacées pour de bon	🗑️ ใกล้ถูกลบถาวร
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ ล้างถังขยะแล้ว: ได้คืน %1 ถาวร
+🗑️ Dans la corbeille	🗑️ ในถังขยะ
 🗑️ Désinstaller	🗑️ ถอนการติดตั้ง
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ ลบไฟล์ออกจากโทรศัพท์แล้ว: มีที่ว่างสำหรับไฟล์ถัดไป
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ ผู้ส่ง «ทิ้งเสมอ» ของฉัน
@@ -977,6 +987,7 @@ vieux mails	อีเมลเก่า
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ อีเมลของเขาจะไปที่ถังขยะทุกคืน
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ ลบ ZIP นี้ออกจากโทรศัพท์ (แนะนำ)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ ทิ้งเสมอ: %1   🛡️ เก็บเสมอ: %2   🔔 แจ้งฉัน: %3
+🗑️ Vider définitivement	🗑️ ล้างถาวร
 🗑️ Vider la corbeille (%1)	🗑️ ล้างถังขยะ (%1)
 🗜️ Compresser (%1)	🗜️ บีบอัด (%1)
 😴 Pas ouvertes depuis 3 mois	😴 ไม่ได้เปิดมา 3 เดือน

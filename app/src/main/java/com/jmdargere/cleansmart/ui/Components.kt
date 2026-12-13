@@ -28,6 +28,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.material3.OutlinedButton
+import com.jmdargere.cleansmart.data.fmtNum
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -287,6 +290,10 @@ fun BusyDialog(b: Busy, etat: EtatSablier) {
             lisse = if (lisse < 0) brut else ((lisse - dt).coerceAtLeast(0.0) * 0.97 + brut * 0.03)
         }
     }
+    // 2.3.12 : horloge de l'ecran (une valeur par image affichee). Le sablier en vit : il ne depend plus des animations du
+    // telephone (qui peuvent etre coupees par l'economie d'energie ou les options developpeur) ni du pourcentage.
+    val horloge = remember { mutableStateOf(0L) }
+    LaunchedEffect(Unit) { while (true) androidx.compose.runtime.withFrameMillis { horloge.value = it } }
     val passe = now - b.start
     // lisible : a la seconde sous 2 min (il descend en continu), a la minute au-dela
     val reste = if (lisse < 0) -1L else lisse.toLong().let { r ->
@@ -307,7 +314,7 @@ fun BusyDialog(b: Busy, etat: EtatSablier) {
             Column(Modifier.padding(22.dp).fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(b.title, fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Bleu, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(10.dp))
-                Sablier(affiche)
+                Sablier(affiche, horloge = { horloge.value })
                 Spacer(Modifier.height(10.dp))
                 Text("${(affiche * 100).toInt()} %", fontWeight = FontWeight.Black, fontSize = 34.sp, color = sableCouleur(affiche))
                 Text(b.step.ifEmpty { Tr.t("Préparation…") }, color = Gris, fontSize = 14.sp, textAlign = TextAlign.Center)
@@ -328,8 +335,57 @@ fun BusyDialog(b: Busy, etat: EtatSablier) {
                         Text(if (reste >= 0) "≈ ${duree(reste)}" else Tr.t("calcul…"), fontWeight = FontWeight.Bold, fontSize = 15.sp, color = Texte)
                     }
                 }
+                Spacer(Modifier.height(12.dp))
+                TableauActivite(b, now)
             }
         }
+    }
+}
+
+/**
+ * 2.3.12 : petit tableau pour ne pas s'inquiéter : il montre que le travail avance VRAIMENT (dernière nouvelle, données
+ * lues ou copiées, vitesse). Le point clignote en vert tant que ça travaille.
+ */
+@Composable
+private fun TableauActivite(b: Busy, now: Long) {
+    var octets by remember { mutableStateOf(com.jmdargere.cleansmart.data.Activite.octets()) }
+    var vitesse by remember { mutableStateOf(0L) }
+    LaunchedEffect(b.start) {
+        val echant = ArrayDeque<Pair<Long, Long>>()
+        while (true) {
+            val t = System.currentTimeMillis()
+            val o = com.jmdargere.cleansmart.data.Activite.octets()
+            echant.addLast(t to o)
+            while (echant.size > 2 && t - echant.first().first > 5000) echant.removeFirst()
+            val (t0, o0) = echant.first()
+            vitesse = if (t > t0) ((o - o0) * 1000 / (t - t0)).coerceAtLeast(0) else 0L
+            octets = o
+            kotlinx.coroutines.delay(500)
+        }
+    }
+    val silence = ((now - b.maj) / 1000).coerceAtLeast(0)
+    val vivant = silence < 15 || vitesse > 0
+    val couleur = if (vivant) Vert else Orange
+    val clignote = if (vivant && (now / 500) % 2 == 1L) 0.3f else 1f
+    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Carte2).padding(horizontal = 14.dp, vertical = 10.dp)) {
+        LigneTableau(Tr.t("Dernière nouvelle"), if (silence < 2) Tr.t("à l'instant") else Tr.t("il y a %1 s", fmtNum(silence)))
+        LigneTableau(Tr.t("Données traitées"), if (octets > 0) fmtBytes(octets) else "—")
+        LigneTableau(Tr.t("Vitesse"), if (vitesse > 0) fmtBytes(vitesse) + " / s" else "—")
+        Spacer(Modifier.height(6.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(11.dp).clip(androidx.compose.foundation.shape.CircleShape).background(couleur.copy(alpha = clignote)))
+            Spacer(Modifier.width(8.dp))
+            Text(if (vivant) Tr.t("Ça travaille bien : tu peux attendre") else Tr.t("Pas de nouvelle depuis %1 s : j'attends encore", fmtNum(silence)),
+                color = couleur, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+        }
+    }
+}
+
+@Composable
+private fun LigneTableau(nom: String, valeur: String) {
+    Row(Modifier.fillMaxWidth().padding(vertical = 2.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+        Text(nom, color = Gris, fontSize = 13.sp)
+        Text(valeur, color = Texte, fontWeight = FontWeight.Bold, fontSize = 13.sp)
     }
 }
 
@@ -339,7 +395,7 @@ fun BusyDialog(b: Busy, etat: EtatSablier) {
  * Dessine dans un repere de 150 x 220 (comme le dessin d'origine), mis a l'echelle.
  */
 @Composable
-fun Sablier(progress: Float, largeur: androidx.compose.ui.unit.Dp = 96.dp) {
+fun Sablier(progress: Float, largeur: androidx.compose.ui.unit.Dp = 96.dp, horloge: (() -> Long)? = null) {
     val p = progress.coerceIn(0f, 1f)
     val anim = androidx.compose.animation.core.rememberInfiniteTransition(label = "sablier")
     val flot by anim.animateFloat(
@@ -359,9 +415,12 @@ fun Sablier(progress: Float, largeur: androidx.compose.ui.unit.Dp = 96.dp) {
     val couleur = sableCouleur(p)
     androidx.compose.foundation.Canvas(
         Modifier.size(width = largeur, height = largeur * (220f / 150f))
-            .graphicsLayer { rotationZ = balance.value }
+            // 2.3.12 : avec l'horloge de l'ecran, le sablier se balance doucement en permanence
+            .graphicsLayer { rotationZ = balance.value + (if (horloge != null) 2.5f * kotlin.math.sin(horloge() / 450.0).toFloat() else 0f) }
     ) {
         val k = size.width / 150f
+        // phase de la chute du sable (0..1) : tiree de l'horloge de l'ecran si on l'a, sinon de l'animation habituelle
+        val ph = if (horloge != null) (horloge() % 1400L) / 1400f else flot / 7f
         fun X(v: Float) = v * k
         fun path(bloc: androidx.compose.ui.graphics.Path.() -> Unit) = androidx.compose.ui.graphics.Path().apply(bloc)
         val haut = path { // ampoule du haut
@@ -402,7 +461,17 @@ fun Sablier(progress: Float, largeur: androidx.compose.ui.unit.Dp = 96.dp) {
         // filet de sable qui coule (pointilles qui defilent)
         // 2.3.10 : le filet coule aussi à 0 % (la préparation ne doit pas avoir l'air figée)
         if (p < 1f) drawLine(couleur, Offset(X(75f), X(108f)), Offset(X(75f), X(192f - 70f * p - 6f)), strokeWidth = X(2.6f),
-            pathEffect = androidx.compose.ui.graphics.PathEffect.dashPathEffect(floatArrayOf(X(3f), X(4f)), -X(flot)))
+            pathEffect = androidx.compose.ui.graphics.PathEffect.dashPathEffect(floatArrayOf(X(3f), X(4f)), -X(ph * 7f)))
+        // 2.3.12 : des grains de sable qui tombent pour de vrai du goulot vers le tas (bien visibles meme si le % ne bouge pas)
+        if (p < 1f) {
+            val fond = 192f - 70f * p - 6f
+            for (i in 0 until 7) {
+                val f = (ph + i / 7f) % 1f
+                val y = 112f + (fond - 112f) * f * f
+                val x = 75f + kotlin.math.sin(i * 2.1f + f * 6f) * 1.4f
+                drawCircle(couleur, radius = X(2.1f), center = Offset(X(x), X(y)), alpha = 1f - 0.4f * f * f)
+            }
+        }
 
         // le verre (par-dessus) et ses reflets
         val verre = androidx.compose.ui.graphics.Brush.horizontalGradient(
@@ -448,7 +517,9 @@ fun DoneDialog(title: String, onClose: () -> Unit) {
 }
 
 /** Demande de confirmation. */
-data class Confirm(val title: String, val text: String, val ok: String, val danger: Boolean = true, val action: () -> Unit)
+data class Confirm(val title: String, val text: String, val ok: String, val danger: Boolean = true,
+                   /** 2.3.12 : si present, un bouton « Voir ce qu'il y a dedans » est propose avant de confirmer. */
+                   val voir: (() -> Unit)? = null, val action: () -> Unit)
 
 @Composable
 fun ConfirmDialog(c: Confirm, onClose: () -> Unit) {
@@ -456,13 +527,67 @@ fun ConfirmDialog(c: Confirm, onClose: () -> Unit) {
         onDismissRequest = onClose,
         containerColor = Carte,
         title = { Text(c.title, fontWeight = FontWeight.Bold) },
-        text = { Text(c.text, color = Gris) },
+        text = {
+            Column {
+                Text(c.text, color = Gris)
+                c.voir?.let { voir ->
+                    Spacer(Modifier.height(12.dp))
+                    OutlinedButton(onClick = { onClose(); voir() }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp)) {
+                        Text(Tr.t("👁️ Voir ce qu'il y a dedans"), color = Texte, fontWeight = FontWeight.Bold)
+                    }
+                }
+            }
+        },
         confirmButton = {
             Button(onClick = { onClose(); c.action() },
                 colors = ButtonDefaults.buttonColors(containerColor = if (c.danger) Rouge else Violet)) { Text(c.ok) }
         },
         dismissButton = { TextButton(onClick = onClose) { Text(Tr.t("Annuler"), color = Gris) } },
     )
+}
+
+/** 2.3.12 : une ligne de la liste « Voir la corbeille » (photo ou vidéo avec miniature, ou simple fichier). */
+data class LigneCorbeille(val titre: String, val detail: String, val item: MediaItem? = null)
+
+/** 2.3.12 : voir EXACTEMENT ce qu'il y a dans une corbeille, avant de la vider. */
+@Composable
+fun CorbeilleVue(titre: String, resume: String, lignes: List<LigneCorbeille>, onClose: () -> Unit, vider: (() -> Unit)? = null) {
+    Dialog(onDismissRequest = onClose) {
+        Card(shape = RoundedCornerShape(24.dp), colors = CardDefaults.cardColors(containerColor = Carte)) {
+            Column(Modifier.padding(18.dp).fillMaxWidth()) {
+                Text(titre, fontWeight = FontWeight.ExtraBold, fontSize = 19.sp, color = Bleu)
+                Text(resume, color = Gris, fontSize = 14.sp)
+                Spacer(Modifier.height(8.dp))
+                if (lignes.isEmpty()) Text(Tr.t("La corbeille est vide."), color = Texte, modifier = Modifier.padding(vertical = 16.dp))
+                else androidx.compose.foundation.lazy.LazyColumn(Modifier.fillMaxWidth().heightIn(max = 420.dp)) {
+                    items(lignes.size) { i -> LigneCorbeilleVue(lignes[i]) }
+                }
+                Spacer(Modifier.height(12.dp))
+                if (vider != null && lignes.isNotEmpty()) BigButton(Tr.t("🗑️ Vider définitivement"), color = Rouge) { onClose(); vider() }
+                TextButton(onClick = onClose, modifier = Modifier.fillMaxWidth()) { Text(Tr.t("Fermer"), color = Gris, fontWeight = FontWeight.Bold) }
+            }
+        }
+    }
+}
+
+@Composable
+private fun LigneCorbeilleVue(l: LigneCorbeille) {
+    val ctx = LocalContext.current
+    val m = l.item
+    var bmp by remember(m?.key) { mutableStateOf(m?.let { Thumbs.cached(it.key) }) }
+    LaunchedEffect(m?.key) { if (m != null && bmp == null) bmp = Thumbs.load(ctx, m) }
+    Row(Modifier.fillMaxWidth().padding(vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.size(52.dp).clip(RoundedCornerShape(10.dp)).background(Carte2), contentAlignment = Alignment.Center) {
+            val b = bmp
+            if (b != null) Image(b, null, Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+            else Text(if (m?.video == true) "🎬" else if (m != null) "🖼️" else "📄", fontSize = 22.sp)
+        }
+        Spacer(Modifier.width(10.dp))
+        Column(Modifier.weight(1f)) {
+            Text(l.titre, fontWeight = FontWeight.Bold, fontSize = 14.sp, color = Texte, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(l.detail, color = Gris, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        }
+    }
 }
 
 // ---------------------------------------------------------------- miniatures

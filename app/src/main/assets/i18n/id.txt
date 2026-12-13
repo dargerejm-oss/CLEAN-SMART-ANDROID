@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	Diminta · tunggu email dari %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Sejak Android 11, tidak ada aplikasi pembersih yang boleh mengosongkan cache aplikasi lain atau file sistem. Android melakukannya sendiri: tombol ini membuka layar «Kosongkan ruang».
 Depuis l'installation	Sejak instalasi
 Dernier ménage il y a %1	Pembersihan terakhir %1 lalu
+Dernière nouvelle	Kabar terakhir
 Dernière vérification	Pemeriksaan terakhir
 Des applis téléchargées mais pas installées. À vérifier.	Aplikasi yang diunduh tetapi tidak diinstal. Perlu dicek.
 Disque	Disk
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disk tidak dikenali: gunakan adaptor USB-C (OTG). Flashdisk berformat exFAT berfungsi di mana saja (FAT32 menolak file di atas 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disk penuh: pasang disk yang lebih besar dan pilih di langkah «Disk». Kami lanjut dari posisi terakhir, tanpa duplikat.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Dokumen di Unduhan yang tidak disentuh selama 6 bulan. Perlu dicek.
+Données traitées	Data diproses
 Dossier	Folder
 Dossier Corbeille introuvable sur ce compte.	Folder Sampah tidak ditemukan di akun ini.
 Dossier Corbeille introuvable.	Folder Sampah tidak ditemukan.
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	Buka «Kosongkan ruang» Android
 PDF souvenir	PDF kenangan
 PHOTOS ET VIDÉOS	FOTO DAN VIDEO
 PROTECTION	PERLINDUNGAN
+Pas de nouvelle depuis %1 s : j'attends encore	Tidak ada kabar selama %1 dtk: masih menunggu
 Pas de photos pour cette période.	Tidak ada foto untuk periode ini.
 Pas encore de ménage : touche ici pour commencer	Belum ada pembersihan: sentuh di sini untuk mulai
 Pas encore regardé	Belum diperiksa
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	Kosongkan tempat sampah sekarang
 Vider maintenant	Kosongkan sekarang
 Vieux mails vers la corbeille…	Email lama ke tempat sampah…
 Vieux téléchargements (plus de 6 mois)	Unduhan lama (lebih dari 6 bulan)
+Vitesse	Kecepatan
 Voir	Lihat
 Voir en mosaïque ›	Lihat dalam kisi ›
 Voir la liste et jeter	Lihat daftar lalu buang
@@ -732,6 +736,7 @@ fichiers copiés	file disalin
 fichiers copiés et vérifiés	file disalin dan diperiksa
 fichiers n'ont	file tidak
 iCloud Photos	Foto iCloud
+il y a %1 s	%1 dtk lalu
 jour	hari
 jour restant	hari tersisa
 jours	hari
@@ -785,10 +790,12 @@ vieux mails	email lama
 À toi	Kamu putuskan
 À toi de décider	Kamu yang memutuskan
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	Gunakan ini jika kamu menghapus salinan di disk: Clean Smart melupakan apa yang sudah disalin, dan file ZIP berikutnya akan disalin ulang seluruhnya.\n\nDisk yang dipilih dan setelanmu disimpan. Tidak ada yang dihapus di disk maupun di %1.
+Ça travaille bien : tu peux attendre	Bekerja dengan baik: kamu bisa menunggu
 Écriture impossible	Tidak bisa menulis
 Électricité	Listrik
 Étape %1 sur %2	Langkah %1 dari %2
 à jeter	untuk dibuang
+à l'instant	baru saja
 élément	item
 éléments	item
 … et %1 autres mails du même genre (cochés).	… dan %1 email lain yang sejenis (dicentang).
@@ -903,6 +910,8 @@ vieux mails	email lama
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Mode demo: tidak ada yang disentuh di ponsel
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Setiap tombol menampilkan dulu daftar email: hapus centang yang ingin disimpan, lalu konfirmasi.
 👀 Voir et jeter ses mails maintenant	👀 Lihat dan buang emailnya sekarang
+👁️ Voir	👁️ Lihat
+👁️ Voir ce qu'il y a dedans	👁️ Lihat isinya
 👆 Les expéditeurs que tu as jetés	👆 Pengirim yang kamu buang
 👆 Tri des expéditeurs	👆 Memilah pengirim
 👆 Tri rapide	👆 Pilah cepat
@@ -969,6 +978,7 @@ vieux mails	email lama
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Email lama (yang penting disimpan)
 🗑️ Bientôt effacées pour de bon	🗑️ Segera terhapus permanen
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Tempat sampah dikosongkan: %1 didapat kembali untuk selamanya
+🗑️ Dans la corbeille	🗑️ Di tempat sampah
 🗑️ Désinstaller	🗑️ Copot
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ File dihapus dari ponsel: ada ruang untuk yang berikutnya
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Pengirim «selalu buang» saya
@@ -978,6 +988,7 @@ vieux mails	email lama
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Emailnya akan masuk ke tempat sampah setiap malam
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Hapus ZIP ini dari ponsel (disarankan)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Selalu buang: %1   🛡️ Selalu simpan: %2   🔔 Beri tahu saya: %3
+🗑️ Vider définitivement	🗑️ Kosongkan permanen
 🗑️ Vider la corbeille (%1)	🗑️ Kosongkan sampah (%1)
 🗜️ Compresser (%1)	🗜️ Kompres (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Tidak dibuka selama 3 bulan

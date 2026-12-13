@@ -183,6 +183,12 @@ class Inutiles(private val ctx: Context) {
         return n
     }
 
+    /** 2.3.12 : ce qu'il y a dans la corbeille Clean Smart : (chemin d'origine, taille), les plus gros d'abord. */
+    fun contenuCorbeille(): List<Pair<String, Long>> =
+        (corbeille.listFiles()?.flatMap { lot ->
+            lot.walkTopDown().filter { it.isFile }.map { f -> f.path.removePrefix(lot.path).trimStart('/') to f.length() }.toList()
+        } ?: emptyList()).sortedByDescending { it.second }
+
     fun viderCorbeille(): Long { val t = tailleCorbeille(); corbeille.deleteRecursively(); return t }
 
     /** Les lots de plus de 7 jours sont supprimes pour de bon. */

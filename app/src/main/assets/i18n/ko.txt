@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	요청함 · %1의 메일을 기다리세요
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Android 11부터 정리 앱은 다른 앱의 캐시나 시스템 파일을 지울 수 없습니다. Android가 직접 합니다: 이 버튼은 「공간 확보」 화면을 엽니다.
 Depuis l'installation	설치 이후
 Dernier ménage il y a %1	마지막 정리는 %1 전
+Dernière nouvelle	마지막 업데이트
 Dernière vérification	마지막 확인
 Des applis téléchargées mais pas installées. À vérifier.	다운로드했지만 설치하지 않은 앱. 확인 필요.
 Disque	디스크
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	디스크를 인식하지 못합니다: USB-C(OTG) 어댑터를 사용하세요. exFAT로 포맷한 메모리는 어디서나 작동합니다(FAT32는 4GB 넘는 파일 불가).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	디스크가 가득 참: 더 큰 디스크를 연결하고 「디스크」 단계에서 선택하세요. 중복 없이 이어서 진행합니다.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	다운로드 폴더에서 6개월 동안 손대지 않은 문서. 확인 필요.
+Données traitées	처리된 데이터
 Dossier	폴더
 Dossier Corbeille introuvable sur ce compte.	이 계정에서 휴지통 폴더를 찾을 수 없습니다.
 Dossier Corbeille introuvable.	휴지통 폴더를 찾을 수 없습니다.
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	Android의 「공간 확보」 열�
 PDF souvenir	추억 PDF
 PHOTOS ET VIDÉOS	사진과 동영상
 PROTECTION	보호
+Pas de nouvelle depuis %1 s : j'attends encore	%1초째 소식이 없습니다: 계속 기다리는 중
 Pas de photos pour cette période.	이 기간에는 사진이 없습니다.
 Pas encore de ménage : touche ici pour commencer	아직 정리 전이에요: 여기를 눌러 시작하세요
 Pas encore regardé	아직 살펴보지 않았어요
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	지금 휴지통 비우기
 Vider maintenant	지금 비우기
 Vieux mails vers la corbeille…	오래된 메일을 휴지통으로…
 Vieux téléchargements (plus de 6 mois)	오래된 다운로드(6개월 이상)
+Vitesse	속도
 Voir	보기
 Voir en mosaïque ›	모아 보기 ›
 Voir la liste et jeter	목록 보고 버리기
@@ -732,6 +736,7 @@ fichiers copiés	파일 복사됨
 fichiers copiés et vérifiés	파일 복사 및 확인됨
 fichiers n'ont	파일
 iCloud Photos	iCloud 사진
+il y a %1 s	%1초 전
 jour	일
 jour restant	일 남음
 jours	일
@@ -785,10 +790,12 @@ vieux mails	통 오래된 메일
 À toi	직접 결정
 À toi de décider	직접 결정하세요
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	디스크의 사본을 지운 경우 사용하세요: Clean Smart가 이미 복사한 기록을 잊고 다음 ZIP 파일을 처음부터 전부 다시 복사합니다.\n\n선택한 디스크와 설정은 유지됩니다. 디스크나 %1에서는 아무것도 지우지 않습니다.
+Ça travaille bien : tu peux attendre	잘 진행 중입니다: 기다려 주세요
 Écriture impossible	쓸 수 없음
 Électricité	전기
 Étape %1 sur %2	%2단계 중 %1단계
 à jeter	버릴 항목
+à l'instant	방금
 élément	개
 éléments	개
 … et %1 autres mails du même genre (cochés).	… 같은 종류의 메일 %1통 더(체크됨).
@@ -903,6 +910,8 @@ vieux mails	통 오래된 메일
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 데모 모드: 휴대폰에는 아무것도 건드리지 않습니다
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 각 버튼은 먼저 메일 목록을 보여줍니다: 보관할 메일의 체크를 해제한 후 확인하세요.
 👀 Voir et jeter ses mails maintenant	👀 이 사람의 메일을 지금 보고 버리기
+👁️ Voir	👁️ 보기
+👁️ Voir ce qu'il y a dedans	👁️ 안에 뭐가 있는지 보기
 👆 Les expéditeurs que tu as jetés	👆 버린 보낸 사람
 👆 Tri des expéditeurs	👆 보낸 사람 정리
 👆 Tri rapide	👆 빠른 정리
@@ -969,6 +978,7 @@ vieux mails	통 오래된 메일
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 오래된 메일(중요한 메일은 보관)
 🗑️ Bientôt effacées pour de bon	🗑️ 곧 영구 삭제됩니다
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ 휴지통 비움: %1 완전히 확보
+🗑️ Dans la corbeille	🗑️ 휴지통 안
 🗑️ Désinstaller	🗑️ 제거
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ 휴대폰에서 파일 삭제: 다음 파일을 위한 공간 확보
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ 「항상 버리기」 보낸 사람
@@ -978,6 +988,7 @@ vieux mails	통 오래된 메일
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ 이 사람의 메일은 매일 밤 휴지통으로 갑니다
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ 이 ZIP을 휴대폰에서 삭제(권장)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 항상 버리기: %1   🛡️ 항상 보관: %2   🔔 알림 받기: %3
+🗑️ Vider définitivement	🗑️ 영구 삭제
 🗑️ Vider la corbeille (%1)	🗑️ 휴지통 비우기 (%1)
 🗜️ Compresser (%1)	🗜️ 압축(%1)
 😴 Pas ouvertes depuis 3 mois	😴 3개월 동안 열지 않음

@@ -145,6 +145,17 @@ fun Inutiles(vm: AppViewModel, ask: (Confirm) -> Unit, openApplis: () -> Unit) {
 
         // la corbeille Clean Smart (fichiers « a verifier » mis de cote)
         if (vm.junkCorbeille > 0) item {
+            var voirJunk by remember { mutableStateOf(false) }
+            if (voirJunk) {
+                val lignes by androidx.compose.runtime.produceState<List<LigneCorbeille>?>(null) {
+                    value = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+                        vm.junkContenu().map { (chemin, taille) ->
+                            LigneCorbeille(chemin.substringAfterLast('/'), fmtBytes(taille) + " · " + chemin.substringBeforeLast('/', "…"))
+                        }
+                    }
+                }
+                CorbeilleVue(Tr.t("🗑️ Dans la corbeille"), fmtBytes(vm.junkCorbeille), lignes ?: emptyList(), onClose = { voirJunk = false })
+            }
             BoxCard {
                 InfoRow("🗑️", Tr.t("Corbeille Clean Smart"), Tr.t("Fichiers mis de côté, vidée toute seule après 7 jours"), fmtBytes(vm.junkCorbeille))
                 Gap(4)
@@ -152,8 +163,13 @@ fun Inutiles(vm: AppViewModel, ask: (Confirm) -> Unit, openApplis: () -> Unit) {
                     Text(Tr.t("↩️ Tout remettre à sa place"), color = Texte)
                 }
                 Gap(4)
+                OutlinedButton(onClick = { voirJunk = true }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(14.dp)) {
+                    Text(Tr.t("👁️ Voir ce qu'il y a dedans"), color = Texte)
+                }
+                Gap(4)
                 BigButton(Tr.t("Vider maintenant"), color = Carte2) {
-                    ask(Confirm(Tr.t("Vider la corbeille Clean Smart ?"), Tr.t("%1 seront supprimés pour de bon.", fmtBytes(vm.junkCorbeille)), Tr.t("Vider")) { vm.junkViderCorbeille() })
+                    ask(Confirm(Tr.t("Vider la corbeille Clean Smart ?"), Tr.t("%1 seront supprimés pour de bon.", fmtBytes(vm.junkCorbeille)), Tr.t("Vider"),
+                        voir = { voirJunk = true }) { vm.junkViderCorbeille() })
                 }
             }
         }

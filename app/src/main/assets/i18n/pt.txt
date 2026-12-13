@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	Pedida · espere pelo e-mail de %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Desde o Android 11, nenhuma app de limpeza pode limpar a cache de outras apps nem os ficheiros do sistema. É o próprio Android que o faz: este botão abre o ecrã «Libertar espaço».
 Depuis l'installation	Desde a instalação
 Dernier ménage il y a %1	Última limpeza há %1
+Dernière nouvelle	Última novidade
 Dernière vérification	Última verificação
 Des applis téléchargées mais pas installées. À vérifier.	Apps descarregadas mas não instaladas. Para verificar.
 Disque	Disco
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disco não reconhecido: use um adaptador USB-C (OTG). Uma pen formatada em exFAT funciona em todo o lado (FAT32 recusa ficheiros com mais de 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disco cheio: ligue um disco maior e escolha-o no passo «O disco». Continuamos onde estávamos, sem duplicados.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Documentos de Transferências não alterados há 6 meses. Para verificar.
+Données traitées	Dados processados
 Dossier	Pasta
 Dossier Corbeille introuvable sur ce compte.	Pasta Lixeira não encontrada nesta conta.
 Dossier Corbeille introuvable.	Pasta Lixeira não encontrada.
@@ -324,7 +326,7 @@ LA NUIT	À NOITE
 LIBÉRER LA PLACE	LIBERTAR ESPAÇO
 La boîte mail n'a pas répondu : réessaie plus tard.	A caixa de e-mail não respondeu: tenta mais tarde.
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	A cópia no disco foi apagada: o Clean Smart copia tudo de novo desde o início.
-La corbeille est vide.	A lixeira está vazia.
+La corbeille est vide.	O lixo está vazio.
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	O espaço dos e-mails liberta-se quando a lixeira do seu correio é esvaziada (geralmente em 30 dias).
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	Não foi possível fazer a cópia. Abra o Clean Smart para verificar a pasta.
 Laisser partir	Deixar apagar
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	Abrir «Libertar espaço» do Androi
 PDF souvenir	PDF de recordação
 PHOTOS ET VIDÉOS	FOTOS E VÍDEOS
 PROTECTION	PROTEÇÃO
+Pas de nouvelle depuis %1 s : j'attends encore	Sem novidades há %1 s: ainda a aguardar
 Pas de photos pour cette période.	Não há fotos para este período.
 Pas encore de ménage : touche ici pour commencer	Ainda sem limpeza: toca aqui para começar
 Pas encore regardé	Ainda não verificado
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	Esvaziar a lixeira agora
 Vider maintenant	Esvaziar agora
 Vieux mails vers la corbeille…	E-mails antigos para a lixeira…
 Vieux téléchargements (plus de 6 mois)	Transferências antigas (mais de 6 meses)
+Vitesse	Velocidade
 Voir	Ver
 Voir en mosaïque ›	Ver em mosaico ›
 Voir la liste et jeter	Ver a lista e deitar fora
@@ -732,6 +736,7 @@ fichiers copiés	ficheiros copiados
 fichiers copiés et vérifiés	ficheiros copiados e verificados
 fichiers n'ont	ficheiros não foram
 iCloud Photos	Fotografias em iCloud
+il y a %1 s	há %1 s
 jour	dia
 jour restant	dia restante
 jours	dias
@@ -785,10 +790,12 @@ vieux mails	e-mails antigos
 À toi	Tu decides
 À toi de décider	Tu decides
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	Use isto se apagou a sua cópia do disco: o Clean Smart esquece o que já copiou e o próximo ficheiro ZIP será copiado de novo por inteiro.\n\nO disco escolhido e as suas definições são mantidos. Nada é apagado no disco nem em %1.
+Ça travaille bien : tu peux attendre	Está a trabalhar bem: podes esperar
 Écriture impossible	Escrita impossível
 Électricité	Eletricidade
 Étape %1 sur %2	Passo %1 de %2
 à jeter	para deitar fora
+à l'instant	agora mesmo
 élément	elemento
 éléments	elementos
 … et %1 autres mails du même genre (cochés).	… e mais %1 e-mails do mesmo tipo (marcados).
@@ -903,6 +910,8 @@ vieux mails	e-mails antigos
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Modo de demonstração: nada é tocado no telemóvel
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Cada botão mostra primeiro a lista dos e-mails: desmarca os que quer manter e valida.
 👀 Voir et jeter ses mails maintenant	👀 Ver e deitar fora os e-mails dele agora
+👁️ Voir	👁️ Ver
+👁️ Voir ce qu'il y a dedans	👁️ Ver o que está lá dentro
 👆 Les expéditeurs que tu as jetés	👆 Os remetentes que deitou fora
 👆 Tri des expéditeurs	👆 Ordenação dos remetentes
 👆 Tri rapide	👆 Ordenação rápida
@@ -969,6 +978,7 @@ vieux mails	e-mails antigos
 🕰️ Vieux mails (les importants sont gardés)	🕰️ E-mails antigos (os importantes são mantidos)
 🗑️ Bientôt effacées pour de bon	🗑️ Em breve apagadas de vez
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Lixeira esvaziada: %1 recuperados de vez
+🗑️ Dans la corbeille	🗑️ No lixo
 🗑️ Désinstaller	🗑️ Desinstalar
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Ficheiro apagado do telemóvel: espaço livre para o seguinte
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Os meus remetentes «deitar sempre fora»
@@ -978,6 +988,7 @@ vieux mails	e-mails antigos
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Os e-mails dele irão para a lixeira todas as noites
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Apagar este ZIP do telemóvel (recomendado)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Deitar sempre fora: %1   🛡️ Manter sempre: %2   🔔 Avisar-me: %3
+🗑️ Vider définitivement	🗑️ Esvaziar definitivamente
 🗑️ Vider la corbeille (%1)	🗑️ Esvaziar o lixo (%1)
 🗜️ Compresser (%1)	🗜️ Comprimir (%1)
 😴 Pas ouvertes depuis 3 mois	😴 Não abertas há 3 meses

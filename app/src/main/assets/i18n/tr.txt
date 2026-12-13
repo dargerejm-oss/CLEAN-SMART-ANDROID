@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	İstendi · %1 e-postasını bekle
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Android 11'den beri hiçbir temizleme uygulaması diğer uygulamaların önbelleğini veya sistem dosyalarını temizleyemez. Bunu Android kendisi yapar: bu düğme «Yer aç» ekranını açar.
 Depuis l'installation	Kurulumdan beri
 Dernier ménage il y a %1	Son temizlik %1 önce
+Dernière nouvelle	Son haber
 Dernière vérification	Son kontrol
 Des applis téléchargées mais pas installées. À vérifier.	İndirilmiş ama kurulmamış uygulamalar. Kontrol edilecek.
 Disque	Disk
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disk tanınmadı: USB-C (OTG) adaptör kullan. exFAT biçimli bir bellek her yerde çalışır (FAT32 4 GB üzeri dosyaları reddeder).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disk dolu: daha büyük bir disk tak ve «Disk» adımında seç. Kaldığımız yerden kopyasız devam ederiz.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	İndirilenler'de 6 aydır dokunulmamış belgeler. Kontrol edilecek.
+Données traitées	İşlenen veri
 Dossier	Klasör
 Dossier Corbeille introuvable sur ce compte.	Bu hesapta Çöp kutusu klasörü bulunamadı.
 Dossier Corbeille introuvable.	Çöp kutusu klasörü bulunamadı.
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	Android'in «Yer aç» ekranını a�
 PDF souvenir	Anı PDF'i
 PHOTOS ET VIDÉOS	FOTOĞRAFLAR VE VİDEOLAR
 PROTECTION	KORUMA
+Pas de nouvelle depuis %1 s : j'attends encore	%1 sn'dir haber yok: hâlâ bekliyorum
 Pas de photos pour cette période.	Bu dönem için fotoğraf yok.
 Pas encore de ménage : touche ici pour commencer	Henüz temizlik yok: başlamak için buraya dokun
 Pas encore regardé	Henüz bakılmadı
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	Çöp kutusunu şimdi boşalt
 Vider maintenant	Şimdi boşalt
 Vieux mails vers la corbeille…	Eski e-postalar çöp kutusuna…
 Vieux téléchargements (plus de 6 mois)	Eski indirmeler (6 aydan eski)
+Vitesse	Hız
 Voir	Gör
 Voir en mosaïque ›	Izgara olarak gör ›
 Voir la liste et jeter	Listeyi gör ve at
@@ -732,6 +736,7 @@ fichiers copiés	dosya kopyalandı
 fichiers copiés et vérifiés	dosya kopyalandı ve doğrulandı
 fichiers n'ont	dosya
 iCloud Photos	iCloud Fotoğrafları
+il y a %1 s	%1 sn önce
 jour	gün
 jour restant	gün kaldı
 jours	gün
@@ -785,10 +790,12 @@ vieux mails	eski e-posta
 À toi	Sen karar ver
 À toi de décider	Karar senin
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	Diskteki kopyanı sildiysen bunu kullan: Clean Smart kopyaladıklarını unutur ve sonraki ZIP dosyası tamamen yeniden kopyalanır.\n\nSeçilen disk ve ayarların korunur. Diskte veya %1 tarafında hiçbir şey silinmez.
+Ça travaille bien : tu peux attendre	İyi çalışıyor: bekleyebilirsin
 Écriture impossible	Yazılamıyor
 Électricité	Elektrik
 Étape %1 sur %2	Adım %1 / %2
 à jeter	atılacak
+à l'instant	az önce
 élément	öğe
 éléments	öğe
 … et %1 autres mails du même genre (cochés).	… ve aynı türden %1 e-posta daha (işaretli).
@@ -903,6 +910,8 @@ vieux mails	eski e-posta
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Tanıtım modu: telefonda hiçbir şeye dokunulmaz
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Her düğme önce e-posta listesini gösterir: tutmak istediklerinin işaretini kaldırır, sonra onaylarsın.
 👀 Voir et jeter ses mails maintenant	👀 E-postalarını şimdi gör ve at
+👁️ Voir	👁️ Gör
+👁️ Voir ce qu'il y a dedans	👁️ İçindekileri gör
 👆 Les expéditeurs que tu as jetés	👆 Attığın gönderenler
 👆 Tri des expéditeurs	👆 Gönderenler ayıklanıyor
 👆 Tri rapide	👆 Hızlı ayıklama
@@ -969,6 +978,7 @@ vieux mails	eski e-posta
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Eski e-postalar (önemliler korunur)
 🗑️ Bientôt effacées pour de bon	🗑️ Yakında kalıcı olarak silinecek
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Çöp kutusu boşaltıldı: %1 kalıcı olarak kazanıldı
+🗑️ Dans la corbeille	🗑️ Çöp kutusunda
 🗑️ Désinstaller	🗑️ Kaldır
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Dosya telefondan silindi: sonraki için yer açıldı
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ «Her zaman at» gönderenlerim
@@ -978,6 +988,7 @@ vieux mails	eski e-posta
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ E-postaları her gece çöp kutusuna gidecek
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Bu ZIP'i telefondan sil (önerilen)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Her zaman at: %1   🛡️ Her zaman tut: %2   🔔 Bana haber ver: %3
+🗑️ Vider définitivement	🗑️ Kalıcı olarak boşalt
 🗑️ Vider la corbeille (%1)	🗑️ Çöpü boşalt (%1)
 🗜️ Compresser (%1)	🗜️ Sıkıştır (%1)
 😴 Pas ouvertes depuis 3 mois	😴 3 aydır açılmadı

@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	已申请 · 请等待 %1 的邮件
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	从 Android 11 开始，清理类应用不能清除其他应用的缓存或系统文件。由 Android 自己完成：此按钮会打开「释放空间」页面。
 Depuis l'installation	自安装以来
 Dernier ménage il y a %1	上次清理是 %1前
+Dernière nouvelle	最近更新
 Dernière vérification	最后检查
 Des applis téléchargées mais pas installées. À vérifier.	已下载但未安装的应用。待检查。
 Disque	磁盘
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	无法识别磁盘：请使用 USB-C（OTG）转接头。exFAT 格式的 U 盘到处可用（FAT32 不支持超过 4 GB 的文件）。
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	磁盘已满：插上更大的磁盘并在「磁盘」步骤中选择。我们会从中断处继续，不会重复。
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	下载中 6 个月未动过的文件。待检查。
+Données traitées	已处理数据
 Dossier	文件夹
 Dossier Corbeille introuvable sur ce compte.	此账号中找不到回收站文件夹。
 Dossier Corbeille introuvable.	找不到回收站文件夹。
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	打开 Android 的「释放空间」
 PDF souvenir	纪念 PDF
 PHOTOS ET VIDÉOS	照片和视频
 PROTECTION	保护
+Pas de nouvelle depuis %1 s : j'attends encore	已有 %1 秒没有新进展：仍在等待
 Pas de photos pour cette période.	这个时段没有照片。
 Pas encore de ménage : touche ici pour commencer	还没清理过：点这里开始
 Pas encore regardé	还没查看
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	立即清空回收站
 Vider maintenant	立即清空
 Vieux mails vers la corbeille…	旧邮件移至回收站…
 Vieux téléchargements (plus de 6 mois)	旧下载（超过 6 个月）
+Vitesse	速度
 Voir	查看
 Voir en mosaïque ›	网格查看 ›
 Voir la liste et jeter	查看列表并删除
@@ -732,6 +736,7 @@ fichiers copiés	个文件已复制
 fichiers copiés et vérifiés	个文件已复制并核对
 fichiers n'ont	个文件
 iCloud Photos	iCloud 照片
+il y a %1 s	%1 秒前
 jour	天
 jour restant	天剩余
 jours	天
@@ -785,10 +790,12 @@ vieux mails	封旧邮件
 À toi	你来定
 À toi de décider	由你决定
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	如果你删除了磁盘上的副本，请使用此功能：Clean Smart 会忘记已复制的记录，下一个 ZIP 文件将重新完整复制。\n\n已选择的磁盘和你的设置会保留。不会删除磁盘或 %1 上的任何内容。
+Ça travaille bien : tu peux attendre	运行正常：请耐心等待
 Écriture impossible	无法写入
 Électricité	电费
 Étape %1 sur %2	第 %1 步，共 %2 步
 à jeter	待删除
+à l'instant	刚刚
 élément	项
 éléments	项
 … et %1 autres mails du même genre (cochés).	… 以及另外 %1 封同类邮件（已勾选）。
@@ -903,6 +910,8 @@ vieux mails	封旧邮件
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 演示模式：不会触碰手机上的任何内容
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 每个按钮都会先显示邮件列表：取消勾选要保留的，然后确认。
 👀 Voir et jeter ses mails maintenant	👀 立即查看并删除其邮件
+👁️ Voir	👁️ 查看
+👁️ Voir ce qu'il y a dedans	👁️ 查看里面有什么
 👆 Les expéditeurs que tu as jetés	👆 你删除的发件人
 👆 Tri des expéditeurs	👆 正在整理发件人
 👆 Tri rapide	👆 快速整理
@@ -969,6 +978,7 @@ vieux mails	封旧邮件
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 旧邮件（保留重要邮件）
 🗑️ Bientôt effacées pour de bon	🗑️ 即将被永久删除
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ 回收站已清空：彻底回收 %1
+🗑️ Dans la corbeille	🗑️ 回收站里
 🗑️ Désinstaller	🗑️ 卸载
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ 已从手机删除文件：为下一个腾出空间
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ 我的「总是删除」发件人
@@ -978,6 +988,7 @@ vieux mails	封旧邮件
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ 此人的邮件每晚都会进入回收站
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ 从手机删除这个 ZIP（推荐）
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 总是删除：%1   🛡️ 总是保留：%2   🔔 提醒我：%3
+🗑️ Vider définitivement	🗑️ 彻底清空
 🗑️ Vider la corbeille (%1)	🗑️ 清空回收站（%1）
 🗜️ Compresser (%1)	🗜️ 压缩（%1）
 😴 Pas ouvertes depuis 3 mois	😴 3 个月未打开

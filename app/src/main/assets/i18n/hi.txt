@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	माँगी गई · %1 के ईमे
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Android 11 से कोई क्लीनर ऐप दूसरे ऐप्स का कैश या सिस्टम फ़ाइलें साफ़ नहीं कर सकता। यह Android खुद करता है: यह बटन उसकी «जगह खाली करें» स्क्रीन खोलता है।
 Depuis l'installation	इंस्टॉल होने के बाद से
 Dernier ménage il y a %1	आख़िरी सफ़ाई %1 पहले
+Dernière nouvelle	आख़िरी अपडेट
 Dernière vérification	आखिरी जाँच
 Des applis téléchargées mais pas installées. À vérifier.	डाउनलोड किए गए पर इंस्टॉल न हुए ऐप्स, जाँचने योग्य।
 Disque	डिस्क
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	डिस्क पहचानी नहीं गई: USB-C (OTG) एडेप्टर इस्तेमाल करें। exFAT में फ़ॉर्मेट की USB हर जगह काम करती है (FAT32 में 4 GB से बड़ी फ़ाइलें नहीं जातीं)।
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	डिस्क भरी है: बड़ी डिस्क लगाएँ और «डिस्क» चरण में चुनें। हम वहीं से बिना दोहराव के आगे बढ़ते हैं।
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Download में 6 महीने से न छुए दस्तावेज़, जाँचने योग्य।
+Données traitées	संसाधित डेटा
 Dossier	फ़ोल्डर
 Dossier Corbeille introuvable sur ce compte.	इस खाते में कूड़ेदान फ़ोल्डर नहीं मिला
 Dossier Corbeille introuvable.	कूड़ेदान फ़ोल्डर नहीं मिला
@@ -323,7 +325,7 @@ LA NUIT	रात में
 LIBÉRER LA PLACE	जगह खाली करें
 La boîte mail n'a pas répondu : réessaie plus tard.	मेलबॉक्स ने जवाब नहीं दिया: बाद में फिर कोशिश करें।
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	डिस्क की कॉपी हट गई: Clean Smart सब कुछ शुरू से फिर कॉपी करेगा।
-La corbeille est vide.	कूड़ेदान खाली है।
+La corbeille est vide.	कचरा खाली है।
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	ईमेल की जगह तब खाली होती है जब ईमेल कूड़ेदान खाली होता है (आमतौर पर 30 दिन में)।
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	बैकअप विफल। फ़ोल्डर जाँचने के लिए Clean Smart खोलें।
 Laisser partir	जाने दें
@@ -452,6 +454,7 @@ Ouvrir « Libérer de l'espace » d'Android	Android की «जगह खाल
 PDF souvenir	यादों की PDF
 PHOTOS ET VIDÉOS	फ़ोटो और वीडियो
 PROTECTION	सुरक्षा
+Pas de nouvelle depuis %1 s : j'attends encore	%1 सेकंड से कोई खबर नहीं: अभी इंतज़ार कर रहा हूँ
 Pas de photos pour cette période.	इस अवधि में कोई फ़ोटो नहीं
 Pas encore de ménage : touche ici pour commencer	अभी तक सफ़ाई नहीं: शुरू करने के लिए यहाँ टैप करें
 Pas encore regardé	अभी देखा नहीं गया
@@ -688,6 +691,7 @@ Vider la corbeille maintenant	अभी कूड़ेदान खाली �
 Vider maintenant	अभी खाली करें
 Vieux mails vers la corbeille…	पुराने ईमेल कूड़ेदान में…
 Vieux téléchargements (plus de 6 mois)	पुराने डाउनलोड (6 महीने से ज़्यादा)
+Vitesse	गति
 Voir	देखें
 Voir en mosaïque ›	ग्रिड में देखें ›
 Voir la liste et jeter	सूची देखें और फेंकें
@@ -731,6 +735,7 @@ fichiers copiés	फ़ाइलें कॉपी हुईं
 fichiers copiés et vérifiés	फ़ाइलें कॉपी और जाँची गईं
 fichiers n'ont	फ़ाइलें
 iCloud Photos	iCloud फ़ोटो
+il y a %1 s	%1 सेकंड पहले
 jour	दिन
 jour restant	दिन बचा
 jours	दिन
@@ -784,10 +789,12 @@ vieux mails	पुराने ईमेल
 À toi	आप तय करें
 À toi de décider	आप तय करें
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	जब आपने डिस्क की कॉपी हटा दी हो तब इस्तेमाल करें: Clean Smart भूल जाता है कि क्या कॉपी हो चुका है, और अगली ZIP फ़ाइलें पूरी फिर कॉपी होंगी।\n\nचुनी गई डिस्क और आपकी सेटिंग बनी रहती हैं। डिस्क पर या %1 पर कुछ नहीं हटता।
+Ça travaille bien : tu peux attendre	सब ठीक चल रहा है: आप इंतज़ार कर सकते हैं
 Écriture impossible	लिखा नहीं जा सकता
 Électricité	बिजली का बिल
 Étape %1 sur %2	चरण %1 / %2
 à jeter	फेंकने को
+à l'instant	अभी-अभी
 élément	आइटम
 éléments	आइटम
 … et %1 autres mails du même genre (cochés).	… और इसी तरह के %1 और ईमेल (पहले से चुने)
@@ -902,6 +909,8 @@ vieux mails	पुराने ईमेल
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 डेमो मोड: फ़ोन पर कुछ नहीं छुआ जाता।
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 हर बटन पहले ईमेल की सूची दिखाता है: रखने वालों का निशान हटाएँ, फिर पुष्टि करें।
 👀 Voir et jeter ses mails maintenant	👀 उसके ईमेल अभी देखें और फेंकें
+👁️ Voir	👁️ देखें
+👁️ Voir ce qu'il y a dedans	👁️ देखें अंदर क्या है
 👆 Les expéditeurs que tu as jetés	👆 आपने जो प्रेषक फेंके
 👆 Tri des expéditeurs	👆 प्रेषक छाँटे जा रहे हैं
 👆 Tri rapide	👆 झटपट छँटाई
@@ -968,6 +977,7 @@ vieux mails	पुराने ईमेल
 🕰️ Vieux mails (les importants sont gardés)	🕰️ पुराने ईमेल (ज़रूरी रखे जाते हैं)
 🗑️ Bientôt effacées pour de bon	🗑️ जल्द ही हमेशा के लिए हट जाएँगी
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ कूड़ेदान खाली: %1 हमेशा के लिए बचे
+🗑️ Dans la corbeille	🗑️ कचरे में
 🗑️ Désinstaller	🗑️ अनइंस्टॉल करें
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ फ़ाइल फ़ोन से हटाई गई: अगली के लिए जगह
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ मेरे «हमेशा फेंकें» प्रेषक
@@ -977,6 +987,7 @@ vieux mails	पुराने ईमेल
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ उसके ईमेल हर रात कूड़ेदान में जाएँगे
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ यह ZIP फ़ोन से हटाएँ (सुझाव)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ हमेशा फेंकें: %1   🛡️ हमेशा रखें: %2   🔔 मुझे बताएँ: %3
+🗑️ Vider définitivement	🗑️ हमेशा के लिए खाली करें
 🗑️ Vider la corbeille (%1)	🗑️ रीसायकल बिन खाली करें (%1)
 🗜️ Compresser (%1)	🗜️ कंप्रेस करें (%1)
 😴 Pas ouvertes depuis 3 mois	😴 3 महीने से नहीं खोला

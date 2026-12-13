@@ -96,6 +96,8 @@ fun CleanSmartApp(vm: AppViewModel) {
     var ecran by rememberSaveable { mutableStateOf(Ecran.ACCUEIL) }
     var cat by rememberSaveable { mutableStateOf(Cat.DUPLICATES) }
     var confirm by remember { mutableStateOf<Confirm?>(null) }
+    // 2.3.12 : voir ce qu'il y a dans la corbeille de la Galerie (0 = ferme, 1 = tout, 2 = ce qui sera bientot efface)
+    var vueCorbeille by remember { mutableStateOf(0) }
     val snack = remember { SnackbarHostState() }
     val joursEssai = remember { Essai.joursRestants(ctx) }
 
@@ -186,6 +188,7 @@ fun CleanSmartApp(vm: AppViewModel) {
             Tr.t("Vider la corbeille ?"),
             Tr.t("%1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.", plural(n, Tr.t("élément")), fmtBytes(vm.trash.sumOf { it.size })),
             Tr.t("Vider"),
+            voir = { vueCorbeille = 1 },
         ) { vm.prepareEmptyTrash { s -> emptyTrashLauncher.launch(IntentSenderRequest.Builder(s).build()) } }
     }
     LaunchedEffect(Unit) { if (granted(ctx, mediaPerms())) vm.refreshTrash() }
@@ -336,6 +339,8 @@ fun CleanSmartApp(vm: AppViewModel) {
             when (ecran) {
                 Ecran.ACCUEIL -> Accueil(vm, ::analyser, joursEssai, ::viderCorbeille, ::annuler, ::souvenir,
                     remettreBientot = ::remettreBientot,
+                    voirCorbeille = { vueCorbeille = 1 },
+                    voirBientot = { vueCorbeille = 2 },
                     toutFaire = ::ouvrirParcours,
                     openCat = { cat = it; ecran = Ecran.CATEGORIE },
                     openGuide = ::ouvrirParcours,
@@ -423,6 +428,20 @@ fun CleanSmartApp(vm: AppViewModel) {
         if (revueParcours) revueParcours = false
         else vm.guideClean { s -> trashLauncher.launch(IntentSenderRequest.Builder(s).build()) }
     }
+    if (vueCorbeille != 0) {
+        val bientot = vm.corbeilleBientot
+        val liste = if (vueCorbeille == 2 && bientot != null) vm.trash.filter { it.uri in bientot.uris }.ifEmpty { vm.trash } else vm.trash
+        val formatDate = remember { java.text.SimpleDateFormat("d MMM yyyy", java.util.Locale.getDefault()) }
+        CorbeilleVue(
+            Tr.t("🗑️ Dans la corbeille"),
+            plural(liste.size, Tr.t("élément")) + " · " + fmtBytes(liste.sumOf { it.size }),
+            liste.sortedByDescending { it.size }.map {
+                LigneCorbeille(it.name, fmtBytes(it.size) + if (it.date > 0) " · " + formatDate.format(java.util.Date(it.date)) else "", it)
+            },
+            onClose = { vueCorbeille = 0 },
+            vider = if (vueCorbeille == 1) ({ vm.prepareEmptyTrash { s -> emptyTrashLauncher.launch(IntentSenderRequest.Builder(s).build()) } }) else null,
+        )
+    }
     vm.busy?.let { BusyDialog(it, vm.etatPour(it.start)) }
     vm.done?.let { DoneDialog(it) { vm.done = null } }
     confirm?.let { ConfirmDialog(it) { confirm = null } }
@@ -441,6 +460,8 @@ private fun Accueil(
     annuler: () -> Unit,
     souvenir: (Int) -> Unit,
     remettreBientot: () -> Unit,
+    voirCorbeille: () -> Unit,
+    voirBientot: () -> Unit,
     toutFaire: () -> Unit,
     openCat: (Cat) -> Unit,
     openGuide: () -> Unit,
@@ -496,6 +517,8 @@ private fun Accueil(
                         color = Texte, fontSize = 14.sp, lineHeight = 20.sp)
                     Gap(8)
                     BigButton(Tr.t("↩️ Les remettre dans la galerie"), color = Vert, onClick = remettreBientot)
+                    Text(Tr.t("👁️ Voir"), color = Violet, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth().clickable { voirBientot() }.padding(10.dp))
                     Text(Tr.t("Laisser partir"), color = Gris, fontWeight = FontWeight.Bold, fontSize = 14.sp, textAlign = TextAlign.Center,
                         modifier = Modifier.fillMaxWidth().clickable { vm.laisserPartirBientot() }.padding(10.dp))
                 }
@@ -511,6 +534,9 @@ private fun Accueil(
                 Row(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalArrangement = Arrangement.SpaceEvenly) {
                     if (vm.lastTrashed.isNotEmpty()) TextButton(onClick = annuler) {
                         Text(Tr.t("↩️ Annuler"), color = Rouge, fontWeight = FontWeight.Bold)
+                    }
+                    if (vm.trash.isNotEmpty()) TextButton(onClick = voirCorbeille) {
+                        Text(Tr.t("👁️ Voir"), color = Violet, fontWeight = FontWeight.Bold)
                     }
                     if (vm.trash.isNotEmpty()) TextButton(onClick = viderCorbeille) {
                         Text(Tr.t("🗑️ Vider la corbeille (%1)", fmtBytes(vm.trash.sumOf { it.size })), color = Gris, fontWeight = FontWeight.Bold)

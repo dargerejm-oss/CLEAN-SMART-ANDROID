@@ -213,12 +213,14 @@ Demandée · attends le mail de %1	依頼済み · %1 からのメールを待�
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Android 11 以降、クリーニングアプリは他のアプリのキャッシュやシステムファイルを削除できません。Android 自体が行います：このボタンで「空き容量を増やす」画面を開きます。
 Depuis l'installation	インストール以降
 Dernier ménage il y a %1	最後のお掃除は%1前
+Dernière nouvelle	最後の更新
 Dernière vérification	最終確認
 Des applis téléchargées mais pas installées. À vérifier.	ダウンロードしたが未インストールのアプリ。要確認。
 Disque	ディスク
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	ディスクが認識されません：USB-C（OTG）アダプタを使ってください。exFAT でフォーマットしたメモリはどこでも使えます（FAT32 は 4 GB を超えるファイル不可）。
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	ディスクがいっぱい：もっと大きなディスクをつなぎ、手順「ディスク」で選んでください。重複なしで続きから再開します。
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	ダウンロード内の 6 か月間触れていない書類。要確認。
+Données traitées	処理したデータ
 Dossier	フォルダ
 Dossier Corbeille introuvable sur ce compte.	このアカウントにごみ箱フォルダが見つかりません。
 Dossier Corbeille introuvable.	ごみ箱フォルダが見つかりません。
@@ -324,7 +326,7 @@ LA NUIT	夜間
 LIBÉRER LA PLACE	空き容量を作る
 La boîte mail n'a pas répondu : réessaie plus tard.	メールボックスが応答しません。後でもう一度お試しください。
 La copie sur le disque a été effacée : Clean Smart recopie tout depuis le début.	ディスク上のコピーが消されました：Clean Smart が最初からすべてコピーし直します。
-La corbeille est vide.	ごみ箱は空です。
+La corbeille est vide.	ゴミ箱は空です。
 La place des mails se libère quand la corbeille de ta messagerie se vide (en général sous 30 jours).	メールの容量は、メールのごみ箱が空になると空きます（通常 30 日以内）。
 La sauvegarde n'a pas pu se faire. Ouvre Clean Smart pour vérifier le dossier.	バックアップできませんでした。Clean Smart を開いてフォルダを確認してください。
 Laisser partir	そのまま削除する
@@ -453,6 +455,7 @@ Ouvrir « Libérer de l'espace » d'Android	Android の「空き容量を増や�
 PDF souvenir	思い出 PDF
 PHOTOS ET VIDÉOS	写真と動画
 PROTECTION	保護
+Pas de nouvelle depuis %1 s : j'attends encore	%1 秒間進展がありません：まだ待っています
 Pas de photos pour cette période.	この期間の写真はありません。
 Pas encore de ménage : touche ici pour commencer	まだお掃除していません：ここをタップして開始
 Pas encore regardé	まだ確認していません
@@ -689,6 +692,7 @@ Vider la corbeille maintenant	今すぐごみ箱を空にする
 Vider maintenant	今すぐ空にする
 Vieux mails vers la corbeille…	古いメールをごみ箱へ…
 Vieux téléchargements (plus de 6 mois)	古いダウンロード（6 か月以上）
+Vitesse	速度
 Voir	見る
 Voir en mosaïque ›	一覧で見る ›
 Voir la liste et jeter	一覧を見て削除
@@ -732,6 +736,7 @@ fichiers copiés	ファイルをコピー
 fichiers copiés et vérifiés	ファイルをコピー・確認
 fichiers n'ont	ファイルが
 iCloud Photos	iCloud 写真
+il y a %1 s	%1 秒前
 jour	日
 jour restant	日残り
 jours	日
@@ -785,10 +790,12 @@ vieux mails	通の古いメール
 À toi	あなたが決める
 À toi de décider	あなたが決めます
 À utiliser si tu as effacé ta copie sur le disque : Clean Smart oublie ce qu'il a déjà copié, et le prochain fichier ZIP sera entièrement recopié.\n\nLe disque choisi et tes réglages sont gardés. Rien n'est effacé sur le disque ni chez %1.	ディスクのコピーを消した場合に使います：Clean Smart はコピー済みの記録を忘れ、次の ZIP ファイルを最初から全部コピーします。\n\n選んだディスクと設定は残ります。ディスクや %1 では何も消しません。
+Ça travaille bien : tu peux attendre	順調に動いています。お待ちください
 Écriture impossible	書き込めません
 Électricité	電気
 Étape %1 sur %2	ステップ %1 / %2
 à jeter	削除候補
+à l'instant	たった今
 élément	件
 éléments	件
 … et %1 autres mails du même genre (cochés).	…ほか同じ種類のメール %1 通（チェック済み）。
@@ -903,6 +910,8 @@ vieux mails	通の古いメール
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 デモモード：スマホには何も触れません
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 どのボタンもまずメールの一覧を表示：残したいもののチェックを外してから確定します。
 👀 Voir et jeter ses mails maintenant	👀 この送信者のメールを今すぐ見て削除
+👁️ Voir	👁️ 見る
+👁️ Voir ce qu'il y a dedans	👁️ 中身を見る
 👆 Les expéditeurs que tu as jetés	👆 削除した送信者
 👆 Tri des expéditeurs	👆 送信者を整理
 👆 Tri rapide	👆 クイック整理
@@ -969,6 +978,7 @@ vieux mails	通の古いメール
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 古いメール（重要なものは残します）
 🗑️ Bientôt effacées pour de bon	🗑️ まもなく完全に削除されます
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ ごみ箱を空にしました：%1 を完全に回収
+🗑️ Dans la corbeille	🗑️ ゴミ箱の中
 🗑️ Désinstaller	🗑️ アンインストール
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ スマホからファイルを削除：次のための空きができました
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ 「常に削除」の送信者
@@ -978,6 +988,7 @@ vieux mails	通の古いメール
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ この送信者のメールは毎晩ごみ箱へ入ります
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ この ZIP をスマホから削除（おすすめ）
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 常に削除：%1   🛡️ 常に残す：%2   🔔 知らせる：%3
+🗑️ Vider définitivement	🗑️ 完全に空にする
 🗑️ Vider la corbeille (%1)	🗑️ ゴミ箱を空にする（%1）
 🗜️ Compresser (%1)	🗜️ 圧縮（%1）
 😴 Pas ouvertes depuis 3 mois	😴 3 か月開いていない

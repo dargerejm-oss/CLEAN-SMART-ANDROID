@@ -12,6 +12,14 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.12 : (1) mails beaucoup plus rapides : JavaMail lisait par morceaux de 16 Ko (`mail.imaps.fetchsize` = 256 Ko dans `connect()`).
+  (2) sablier vivant : `BusyDialog` lui donne l'horloge de l'écran (`withFrameMillis`, indépendante des animations coupées par le
+  téléphone et du pourcentage) ; `Sablier(horloge = …)` dessine des grains qui tombent et un léger balancement.
+  (3) petit tableau d'activité sous la barre (`TableauActivite` : dernière nouvelle, données traitées, vitesse, point vert qui clignote),
+  alimenté par `data/Activite.kt` (octets lus/copiés, remis à zéro dans `run()`) et `Busy.maj`.
+  (4) « 👁️ Voir ce qu'il y a dedans » avant de vider une corbeille : `CorbeilleVue` + `LigneCorbeille` (Components.kt), bouton « Voir » sur la
+  ligne de l'accueil, dans la confirmation « Vider la corbeille ? » (`Confirm.voir`), dans la carte orange « Bientôt effacées » et dans
+  « Corbeille Clean Smart » (`Inutiles.contenuCorbeille`). Non compilé en local : à vérifier sur le build GitHub, puis sur un téléphone.
 - 2.3.11 : sauvegarde des mails importants qui ne bloque plus (étape 4 du Ménage complet, « Sauvegarde des mails » choisis).
   `Backup.saveMail` télécharge le mail UNE seule fois (fichier temporaire, puis `SharedFileInputStream`) au lieu d'une fois + une par
   pièce jointe ; les noms de fichiers déjà présents sont lus une fois par dossier (`nomsDans`, `nouveauLot()`), car `DocumentFile.findFile`

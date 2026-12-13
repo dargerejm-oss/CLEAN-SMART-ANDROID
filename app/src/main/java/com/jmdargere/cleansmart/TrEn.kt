@@ -1042,5 +1042,16 @@ object TrEn {
         put("Un souci ? Écris-moi", "A problem? Write to me")
         put("Ton message est déjà prêt avec le nom de l'appli, sa version et ton modèle de téléphone : écris juste ton souci. Je réponds en français.", "Your message is already filled in with the app name, its version and your phone model: just write your problem. I reply in French (use a translator to read my answer).")
         put("⚠️ %1 mail(s) sautés (trop longs à télécharger ou illisibles) : relance cette étape plus tard.", "⚠️ %1 email(s) skipped (too slow to download or unreadable): run this step again later.")
+        put("Dernière nouvelle", "Last update")
+        put("à l'instant", "just now")
+        put("il y a %1 s", "%1 s ago")
+        put("Données traitées", "Data processed")
+        put("Vitesse", "Speed")
+        put("Ça travaille bien : tu peux attendre", "Working fine: you can wait")
+        put("Pas de nouvelle depuis %1 s : j'attends encore", "No news for %1 s: still waiting")
+        put("👁️ Voir ce qu'il y a dedans", "👁️ See what's inside")
+        put("👁️ Voir", "👁️ View")
+        put("🗑️ Dans la corbeille", "🗑️ In the trash")
+        put("🗑️ Vider définitivement", "🗑️ Empty for good")
     } }
 }

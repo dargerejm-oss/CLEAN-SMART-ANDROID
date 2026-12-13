@@ -122,6 +122,7 @@ class Backup(private val ctx: Context) {
             throw x
         }
         content[dest.name ?: it.name] = it.size
+        Activite.ajouter(it.size)
         return true
     }
 
@@ -164,7 +165,7 @@ class Backup(private val ctx: Context) {
         val tmp = java.io.File.createTempFile("mail", ".eml", ctx.cacheDir)
         var local: java.io.Closeable? = null
         try {
-            java.io.FileOutputStream(tmp).buffered(1 shl 16).use { msg.writeTo(it) }
+            java.io.FileOutputStream(tmp).buffered(1 shl 16).use { msg.writeTo(SortieCompteuse(it)) }
             // si ce mail a ete abandonne (trop long), on n'ecrit plus rien dans la sauvegarde
             if (Thread.currentThread().isInterrupted) throw InterruptedException()
 
@@ -173,7 +174,7 @@ class Backup(private val ctx: Context) {
             val deja = nomsDans(mails)
             if (emlName !in deja) {
                 val f = mails.createFile("message/rfc822", emlName) ?: throw IllegalStateException("Impossible d'écrire ${emlName}")
-                cr.openOutputStream(f.uri)?.use { out -> tmp.inputStream().use { it.copyTo(out, 1 shl 16) } }
+                cr.openOutputStream(f.uri)?.use { out -> Activite.ajouter(tmp.inputStream().use { it.copyTo(out, 1 shl 16) }) }
                 deja += emlName
             }
 
@@ -194,7 +195,7 @@ class Backup(private val ctx: Context) {
                     if (name !in presents) {
                         val mime = if (isPdf) "application/pdf" else "application/octet-stream"
                         val f = folder.createFile(mime, name) ?: throw IllegalStateException("Impossible d'écrire ${name}")
-                        cr.openOutputStream(f.uri)?.use { out -> p.inputStream.use { it.copyTo(out, 1 shl 16) } }
+                        cr.openOutputStream(f.uri)?.use { out -> Activite.ajouter(p.inputStream.use { it.copyTo(out, 1 shl 16) }) }
                         presents += name
                     }
                     files += (if (isPdf) "../PDF/" else "../Pieces jointes/") + name

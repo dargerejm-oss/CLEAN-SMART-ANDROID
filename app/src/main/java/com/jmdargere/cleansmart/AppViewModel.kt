@@ -54,7 +54,9 @@ enum class Cat(val emoji: String, private val titreFr: String, private val aideF
 }
 
 /** Travail en cours : affiche le sablier avec le temps passe et le temps restant estime. */
-data class Busy(val title: String, val step: String = "", val pct: Int = 0, val start: Long = System.currentTimeMillis())
+data class Busy(val title: String, val step: String = "", val pct: Int = 0, val start: Long = System.currentTimeMillis(),
+                /** 2.3.12 : heure de la derniere nouvelle du travail (pour le tableau « Dernière nouvelle »). */
+                val maj: Long = System.currentTimeMillis())
 
 /** 2.3.8 : etat du sablier (temps restant, avancement affiche) garde d'une etape a l'autre d'un meme enchainement. */
 class EtatSablier(val start: Long) {
@@ -184,7 +186,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** Met a jour la fenetre du sablier en gardant l'heure de depart (pour le temps passe / restant). */
     private fun upd(title: String, step: String, pct: Int) {
         val b = busy ?: return
-        busy = b.copy(title = title, step = step, pct = pct.coerceIn(0, 100))
+        busy = b.copy(title = title, step = step, pct = pct.coerceIn(0, 100), maj = System.currentTimeMillis())
     }
 
     /** Bandeau vert « TERMINÉ » affiche a la fin d'un travail long. */
@@ -201,6 +203,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun run(title: String, bandeau: Boolean = true, apres: () -> Unit = {}, block: suspend () -> Unit) {
         if (busy != null) return
+        com.jmdargere.cleansmart.data.Activite.remettre()
         busy = Busy(title, start = if (pcAuto && chaineDebut > 0) chaineDebut else System.currentTimeMillis())
         viewModelScope.launch {
             val start = System.currentTimeMillis()
@@ -841,6 +844,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         junkCorbeille = 0
         say(Tr.t("↩️ %1 remis à leur place", plural(n, Tr.t("fichier"))))
     }
+
+    /** 2.3.12 : contenu de la corbeille Clean Smart (a lire hors du fil principal). */
+    fun junkContenu() = inutiles.contenuCorbeille()
 
     fun junkViderCorbeille() = run(Tr.t("Vider la corbeille Clean Smart")) {
         val t = withContext(Dispatchers.IO) { inutiles.viderCorbeille() }

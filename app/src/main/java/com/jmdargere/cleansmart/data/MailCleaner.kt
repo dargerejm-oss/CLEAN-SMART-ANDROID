@@ -248,6 +248,9 @@ class MailCleaner(private val ctx: Context) {
             put("mail.imaps.ssl.checkserveridentity", "true")
             put("mail.imaps.connectiontimeout", "20000")
             put("mail.imaps.timeout", "60000")
+            // 2.3.12 : JavaMail lit les mails par morceaux de 16 Ko par defaut : un mail de 5 Mo = plus de 300 allers-retours
+            // avec la messagerie (tres lent depuis un telephone). Morceaux de 256 Ko : ~20 allers-retours.
+            put("mail.imaps.fetchsize", "262144")
         }
         val st = Session.getInstance(pr).getStore("imaps")
         try {
