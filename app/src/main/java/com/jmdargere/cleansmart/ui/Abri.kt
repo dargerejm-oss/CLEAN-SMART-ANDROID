@@ -56,6 +56,22 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
     var mesProteges by remember { mutableStateOf(false) }
     var voir by remember { mutableStateOf<String?>(null) }
     var voirMails by remember { mutableStateOf<String?>(null) }
+    val trashLauncher = androidx.activity.compose.rememberLauncherForActivityResult(androidx.activity.result.contract.ActivityResultContracts.StartIntentSenderForResult()) {
+        vm.onTrashResult(it.resultCode == android.app.Activity.RESULT_OK)
+    }
+    val effacerPhotos: (List<com.jmdargere.cleansmart.data.MediaItem>) -> Unit = { l ->
+        vm.trashOriginals(l) { s -> trashLauncher.launch(androidx.activity.result.IntentSenderRequest.Builder(s).build()) }
+    }
+    var confirmer by remember { mutableStateOf<Confirm?>(null) }
+    LaunchedEffect(vm.abriEnleverPhotos, vm.abriEnleverMails, vm.busy) {
+        val p = vm.abriEnleverPhotos; val m = vm.abriEnleverMails
+        if (vm.busy == null && (p.isNotEmpty() || m.isNotEmpty()) && confirmer == null) {
+            confirmer = Confirm(Tr.t("Enlever du téléphone ?"),
+                Tr.t("%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.", fmtNum(p.size), fmtNum(m.size)),
+                Tr.t("Oui, enlever")) { if (p.isNotEmpty()) effacerPhotos(p); vm.abriEffacerMails(m) }
+        }
+    }
+    confirmer?.let { ConfirmDialog(it) { confirmer = null; vm.abriEnleverFait() } }
     LaunchedEffect(Unit) { if (!vm.abriPret && vm.busy == null) vm.abriPreparer() else vm.abriRafraichir() }
     val v = vm.protegesVersion   // lu pour redessiner quand un 🛡️ change
     val dossiersProteges = remember(v) { Proteges.dossiers(ctx) }
@@ -148,6 +164,11 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
                     modifier = Modifier.fillMaxWidth().clickable { mesProteges = true }.padding(14.dp))
             }
         }
+        Row(Modifier.fillMaxWidth().padding(16.dp, 4.dp, 16.dp, 0.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(Tr.t("Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)"),
+                Modifier.weight(1f), fontSize = 13.sp, lineHeight = 18.sp, color = Texte)
+            Switch(vm.abriEnlever, { vm.abriEnlever = it })
+        }
         Box(Modifier.fillMaxWidth().padding(16.dp, 8.dp)) {
             BigButton(if (pret) Tr.t("🛟 Mettre à l'abri") else Tr.t("📁 Choisir d'abord le dossier"), color = Vert) {
                 if (pret) vm.abriLancer() else chooseFolder()
@@ -155,7 +176,7 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
         }
     }
     if (mesProteges) MesProteges(vm) { mesProteges = false }
-    voir?.let { PhotosDossier(vm, it) { voir = null } }
+    voir?.let { PhotosDossier(vm, it, effacerPhotos) { voir = null } }
     voirMails?.let { MailsExpediteur(vm, it) { voirMails = null } }
 }
 
@@ -231,18 +252,25 @@ private fun LigneRetirer(texte: String, retirer: () -> Unit) {
 /** 👁️ Les photos d'un dossier : touche une photo pour la protéger (🛡️) ou la retirer ; appui long = en grand. */
 @OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
-private fun PhotosDossier(vm: AppViewModel, dossier: String, fermer: () -> Unit) {
+private fun PhotosDossier(vm: AppViewModel, dossier: String, effacer: (List<com.jmdargere.cleansmart.data.MediaItem>) -> Unit, fermer: () -> Unit) {
     val ctx = LocalContext.current
     val v = vm.protegesVersion
     val protegees = remember(v) { Proteges.photosCles(ctx) }
     val dossierProtege = remember(v) { dossier in Proteges.dossiers(ctx) }
     val liste = vm.abriParDossier[dossier].orEmpty()
     var grand by remember { mutableStateOf<com.jmdargere.cleansmart.data.MediaItem?>(null) }
+    var effacerMode by remember { mutableStateOf(false) }
+    var aEffacer by remember { mutableStateOf<Set<String>>(emptySet()) }
     androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
         properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
         Column(Modifier.fillMaxSize().background(Carte).padding(12.dp)) {
             Text("📁 $dossier", fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = Bleu)
-            Text(Tr.t("Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.") +
+            Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Box(Modifier.weight(1f)) { BigButton(Tr.t("🛡️ Protéger"), color = if (!effacerMode) Vert else Gris) { effacerMode = false } }
+                Box(Modifier.weight(1f)) { BigButton(Tr.t("🗑️ Effacer"), color = if (effacerMode) Rouge else Gris) { effacerMode = true } }
+            }
+            Text(if (effacerMode) Tr.t("Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.")
+                 else Tr.t("Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.") +
                 (if (dossierProtege) "  " + Tr.t("Le dossier entier est déjà protégé.") else ""),
                 color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(vertical = 6.dp))
             androidx.compose.foundation.lazy.grid.LazyVerticalGrid(
@@ -251,8 +279,12 @@ private fun PhotosDossier(vm: AppViewModel, dossier: String, fermer: () -> Unit)
                 gridItems(liste.take(600), key = { it.key }) { m ->
                     val prot = m.favorite || dossierProtege || m.key in protegees
                     Box(Modifier.fillMaxWidth().aspectRatio(1f).background(Gris.copy(alpha = 0.15f))
-                        .combinedClickable(onClick = { if (!dossierProtege && !m.favorite) vm.abriProtegerPhoto(m) }, onLongClick = { grand = m })) {
+                        .combinedClickable(onClick = {
+                            if (effacerMode) { if (!prot) aEffacer = if (m.key in aEffacer) aEffacer - m.key else aEffacer + m.key }
+                            else if (!dossierProtege && !m.favorite) vm.abriProtegerPhoto(m)
+                        }, onLongClick = { grand = m })) {
                         Vignette(m, 256, Modifier.fillMaxSize())
+                        if (m.key in aEffacer) Box(Modifier.fillMaxSize().background(Color(0x88C62828)), contentAlignment = Alignment.Center) { Text("🗑️", fontSize = 28.sp) }
                         if (prot) Box(Modifier.align(Alignment.TopEnd).padding(4.dp).background(Vert, RoundedCornerShape(50)).padding(5.dp, 1.dp)) {
                             Text("🛡️", fontSize = 16.sp)
                         }
@@ -260,6 +292,12 @@ private fun PhotosDossier(vm: AppViewModel, dossier: String, fermer: () -> Unit)
                 }
             }
             Gap(8)
+            if (effacerMode && aEffacer.isNotEmpty()) {
+                BigButton(Tr.t("🗑️ Effacer %1 photo(s)", fmtNum(aEffacer.size)), color = Rouge) {
+                    effacer(liste.filter { it.key in aEffacer }); aEffacer = emptySet()
+                }
+                Gap(6)
+            }
             BigButton(Tr.t("Fermer"), color = Vert, onClick = fermer)
         }
     }
@@ -281,13 +319,21 @@ private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit)
     val protegesUid = remember(v) { Proteges.mailsUid(ctx, vm.mailAccount.email) }
     val expProtege = remember(v) { email.lowercase() in Proteges.mails(ctx) }
     var liste by remember { mutableStateOf<List<com.jmdargere.cleansmart.data.BigMail>?>(null) }
+    var effacerMode by remember { mutableStateOf(false) }
+    var aEffacer by remember { mutableStateOf<Set<Long>>(emptySet()) }
+    var sur by remember { mutableStateOf(false) }
     LaunchedEffect(email) { liste = vm.abriMailsDe(email) }
     val fmt = remember { java.text.SimpleDateFormat("dd/MM/yyyy", java.util.Locale.getDefault()) }
     androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
         properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
         Column(Modifier.fillMaxSize().background(Carte).padding(12.dp)) {
             Text("✉️ $email", fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, color = Bleu, maxLines = 1, overflow = TextOverflow.Ellipsis)
-            Text(Tr.t("Touche un mail pour le protéger (🛡️) ou retirer la protection.") +
+            if (!expProtege) Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Box(Modifier.weight(1f)) { BigButton(Tr.t("🛡️ Protéger"), color = if (!effacerMode) Vert else Gris) { effacerMode = false } }
+                Box(Modifier.weight(1f)) { BigButton(Tr.t("🗑️ Effacer"), color = if (effacerMode) Rouge else Gris) { effacerMode = true } }
+            }
+            Text((if (effacerMode) Tr.t("Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.")
+                  else Tr.t("Touche un mail pour le protéger (🛡️) ou retirer la protection.")) +
                 (if (expProtege) "  " + Tr.t("Cet expéditeur est déjà protégé en entier.") else ""),
                 color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(vertical = 6.dp))
             val l = liste
@@ -297,17 +343,29 @@ private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit)
                 items(l.orEmpty(), key = { it.uid }) { m ->
                     val prot = expProtege || m.uid in protegesUid
                     Row(Modifier.fillMaxWidth().padding(vertical = 3.dp).background(Carte2, RoundedCornerShape(12.dp))
-                        .clickable(enabled = !expProtege) { vm.abriProtegerMail(m) }.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                        .clickable(enabled = !expProtege) {
+                            if (effacerMode) { if (m.uid !in protegesUid) aEffacer = if (m.uid in aEffacer) aEffacer - m.uid else aEffacer + m.uid }
+                            else vm.abriProtegerMail(m)
+                        }.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text(m.subject.ifBlank { Tr.t("(sans objet)") }, fontWeight = FontWeight.Bold, fontSize = 14.sp, maxLines = 2, overflow = TextOverflow.Ellipsis, color = Texte)
                             Text(fmt.format(java.util.Date(m.date)), color = Gris, fontSize = 12.sp)
                         }
-                        if (prot) Text("🛡️", fontSize = 22.sp, color = Vert)
+                        if (m.uid in aEffacer) Text("🗑️", fontSize = 22.sp) else if (prot) Text("🛡️", fontSize = 22.sp, color = Vert)
                     }
                 }
             }
             Gap(8)
+            if (effacerMode && aEffacer.isNotEmpty()) {
+                BigButton(Tr.t("🗑️ Mettre %1 mail(s) à la corbeille", fmtNum(aEffacer.size)), color = Rouge) { sur = true }
+                Gap(6)
+            }
             BigButton(Tr.t("Fermer"), color = Vert, onClick = fermer)
         }
     }
+    if (sur) ConfirmDialog(Confirm(Tr.t("Mettre à la corbeille ?"), Tr.t("Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours."),
+        Tr.t("Oui, enlever")) {
+        val l = aEffacer.toList(); aEffacer = emptySet(); vm.abriEffacerMails(l)
+        liste = liste?.filter { it.uid !in l }
+    }) { sur = false }
 }

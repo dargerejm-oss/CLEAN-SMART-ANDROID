@@ -332,6 +332,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 blurry = r.blurry.clean(), biggest = r.biggest.clean())
         }
         selected = selected - gone
+        if (abriParDossier.isNotEmpty()) {
+            abriParDossier = abriParDossier.mapValues { e -> e.value.filter { it.key !in gone } }
+            abriDossiers = abriDossiers.map { (n, _) -> n to (abriParDossier[n]?.size ?: 0) }
+        }
         saveLastTrashed(pendingTrashDone)
         swipeList?.let { l ->
             swipeIndex = (swipeIndex - l.take(swipeIndex).count { it.key in gone }).coerceAtLeast(0)
@@ -1471,13 +1475,26 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun abriProtegerDossier(nom: String) { com.jmdargere.cleansmart.data.Proteges.dossierBasculer(ctx, nom); abriRafraichir() }
     fun abriProtegerPhoto(m: MediaItem) { com.jmdargere.cleansmart.data.Proteges.photoBasculer(ctx, m.key, m.name); abriRafraichir() }
     /** Photos de chaque dossier, pour les voir et en protéger une par une. */
-    var abriParDossier: Map<String, List<MediaItem>> = emptyMap(); private set
+    var abriParDossier by mutableStateOf<Map<String, List<MediaItem>>>(emptyMap()); private set
     fun abriProtegerMail(m: com.jmdargere.cleansmart.data.BigMail) {
         com.jmdargere.cleansmart.data.Proteges.mailUidBasculer(ctx, mailAccount.email, m.uid, m.subject.ifBlank { m.from }); abriRafraichir()
     }
     /** Les mails d'un expéditeur (pour 👁️), lus sur le serveur. */
     suspend fun abriMailsDe(email: String): List<com.jmdargere.cleansmart.data.BigMail> =
         if (demo) emptyList() else withContext(Dispatchers.IO) { runCatching { mail.mailsDe(email) }.getOrDefault(emptyList()) }
+    /** « Après la copie, enlever du téléphone ce qui est bien copié » (jamais les 🛡️, les contacts ni les mails importants). */
+    var abriEnlever by mutableStateOf(false)
+    var abriEnleverPhotos by mutableStateOf<List<MediaItem>>(emptyList()); private set
+    var abriEnleverMails by mutableStateOf<List<Long>>(emptyList()); private set
+    fun abriEnleverFait() { abriEnleverPhotos = emptyList(); abriEnleverMails = emptyList() }
+    /** Met ces mails dans la corbeille du compte (récupérables ~30 jours). Les mails protégés un par un restent. */
+    fun abriEffacerMails(uids: List<Long>) {
+        if (uids.isEmpty() || demo) return
+        viewModelScope.launch {
+            val n = withContext(Dispatchers.IO) { runCatching { mail.trash(MailCriteria.Uids(uids)) }.getOrDefault(0) }
+            say(Tr.t("✅ %1 mail(s) mis à la corbeille", fmtNum(n)))
+        }
+    }
     fun abriProtegerExp(email: String) { com.jmdargere.cleansmart.data.Proteges.mailBasculer(ctx, email); abriRafraichir() }
 
     /** Prépare les listes : dossiers de photos, expéditeurs (tes contacts, les importants et les protégés sont cochés d'office). */
@@ -1528,6 +1545,15 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 backup.saveMedia(tree!!, keep, progress(titre))
             }
             prefs.edit().putLong("lastBackup", System.currentTimeMillis()).apply()
+            if (abriEnlever) {
+                val cand = withContext(Dispatchers.IO) {
+                    scanner.allMedia().filter { m ->
+                        !com.jmdargere.cleansmart.data.Proteges.photo(ctx, m) && m.bucket.ifBlank { "—" } in abriDossiersSel && m.key !in skip
+                    }
+                }
+                // seulement les photos RELUES dans la sauvegarde
+                abriEnleverPhotos = withContext(Dispatchers.IO) { backup.alreadySaved(tree!!, cand, progress(Tr.t("Vérification de la sauvegarde"))) }
+            }
         }
         var texteMails = ""
         if (mailAccount.ready) {
@@ -1549,6 +1575,16 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 runCatching {
                     val contacts = withContext(Dispatchers.IO) { com.jmdargere.cleansmart.data.Regles.emailsContacts(ctx) }
                     mailProteges = withContext(Dispatchers.IO) { mail.proteger(contacts, progress(Tr.t("Boîte protégée"))) }
+                }
+                if (abriEnlever && !abriTout && lot.sautes.isEmpty()) {
+                    val P = com.jmdargere.cleansmart.data.Proteges
+                    val contacts = withContext(Dispatchers.IO) { com.jmdargere.cleansmart.data.Regles.emailsContacts(ctx) }.map { it.lowercase() }.toSet()
+                    val gardes = P.mails(ctx).map { it.lowercase() }.toSet()
+                    val vers = abriExp.filter { it.email in abriExpSel && !it.important && it.email.lowercase() !in contacts && it.email.lowercase() !in gardes }.map { it.email }
+                    if (vers.isNotEmpty()) {
+                        val interdits = P.mailsUid(ctx, mailAccount.email) + (r?.aGarder ?: emptyList())
+                        abriEnleverMails = withContext(Dispatchers.IO) { mail.uidsDe(vers, progress(titre)) }.filter { it !in interdits }
+                    }
                 }
                 texteMails = "\n" + Tr.t("✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })) + texteLot(lot)
             }

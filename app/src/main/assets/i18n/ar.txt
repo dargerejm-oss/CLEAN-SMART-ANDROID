@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 نقلها Clean Smart إلى سلة المهملات ستُحذف خلال %2. المس هنا لإعادتها إن أردت الاحتفاظ بها.
 %1 newsletters · %2 gros mails	%1 نشرات · %2 رسائل كبيرة
 %1 newsletters, %2 gros mails (%3).	%1 نشرات، %2 رسائل كبيرة (%3)
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	سيغادر الهاتفَ %1 صورة و%2 رسالة نُسخت بأمان. يمكن استعادتها نحو 30 يومًا من السلال.
 %1 photos et vidéos	%1 صورة وفيديو
 %1 photos trouvées	تم العثور على %1 صورة
 %1 photos · %2 vidéos analysées	تحليل %1 صورة · %2 فيديو
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · البيانات والخصوصية
 Appli %1 sur %2	التطبيق %1 من %2
 Appliquer « toujours jeter » maintenant	طبّق «احذف دائمًا» الآن
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	بعد النسخ، أزل من الهاتف ما نُسخ بأمان (ليس أبدًا عناصر 🛡️ ولا جهات اتصالك ولا الرسائل المهمة)
 Arrêt après le fichier en cours…	سيتوقف بعد الملف الحالي…
 Arrêter	إيقاف
 Arrêter le mode automatique ?	إيقاف الوضع التلقائي؟
@@ -159,6 +161,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	هذا الشهر
 Ce que je nettoie tout seul	ما أنظفه بنفسي
 Ces 6 mois : %1	هذه الأشهر الستة: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	ستذهب هذه الرسائل إلى سلة حسابك ويمكن استعادتها نحو 30 يومًا.
 Cet expéditeur est déjà protégé en entier.	هذا المرسل محمي بالكامل بالفعل.
 Cette année	هذه السنة
 Changer	تغيير
@@ -272,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	كل الصور مفضلة بالفعل 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	في وضع العرض لا تتم معالجة أي ملف. اخرج من وضع العرض (الخيارات) للعمل الحقيقي.
 En pleine forme	بحالة ممتازة
+Enlever du téléphone ?	إزالة من الهاتف؟
 Envoyer %1	أرسل %1
 Envoyer le PDF souvenir	أرسل PDF الذكريات
 Envoyer le lien par e-mail · Exporter une fois	يرسل رابط تنزيل بالبريد · تصدير لمرة واحدة
@@ -450,6 +454,7 @@ Mes règles	قواعدي
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	انقل إلى السلة الصور الأقدم من %1 أشهر المنسوخة احتياطيًا
 Mettre à l'abri	ضع في أمان
 Mettre à l'abri l'important	وضع المهم في أمان
+Mettre à la corbeille ?	نقل إلى السلة؟
 Miniatures	صور مصغرة
 Mise à jour	تحديث
 Mise à l'abri	وضع في مكان آمن
@@ -490,6 +495,7 @@ Oublier	حذف الحساب
 Oublier ce compte ?	حذف هذا الحساب؟
 Oui, c'est fini	نعم، تم
 Oui, chaque dimanche	نعم، كل يوم أحد
+Oui, enlever	نعم، أزل
 Oui, vas-y	نعم، هيا
 Ouverte aujourd'hui	فُتح اليوم
 Ouverte il y a %1	فُتح قبل %1
@@ -686,6 +692,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	المس هنا للتنزيل، ثم افتح الملف للتثبيت
 Touche ici pour la version complète ou une question	المس هنا للنسخة الكاملة أو لطرح سؤال
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	المس الزر الأخضر الكبير: يرشدك Clean Smart شاشة بعد شاشة. لا يُمحى شيء نهائيًا قبل 30 يومًا.
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	المس الرسائل المراد حذفها. ستذهب إلى سلة حسابك (30 يومًا). لا يمكن حذف رسالة محمية.
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	المس الصور المراد حذفها. ستذهب إلى سلة Android (30 يومًا). لا يمكن حذف صورة محمية: أزل حمايتها أولًا.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	المس الصور التي تريد حذفها. كل الباقي يُحتفظ به. ضغطة مطولة: عرضها بالحجم الكامل.
 Touche pour fermer	المس للإغلاق
 Touche pour vérifier à nouveau	المس للفحص من جديد
@@ -939,6 +947,7 @@ vieux mails	رسائل قديمة
 ✅ %1 : %2 récupérés	✅ %1: تم استرجاع %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: مكتمل وتم التحقق منه\n
 ✅ %1 doublon(s) supprimé(s)	✅ تم حذف %1 مكررات
+✅ %1 mail(s) mis à la corbeille	✅ نُقلت %1 رسالة إلى السلة
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ حُفظت %1 رسائل · %2 PDF · تم تحديث الأرشيف CleanSmart/Mails/index.html
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 رسائل مهمة في أمان · %2 PDF مجمعة · تم تحديث الأرشيف index.html
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 رسالة في مكان آمن · جُمع %2 ملف PDF · أرشيف index.html محدَّث
@@ -1096,8 +1105,11 @@ vieux mails	رسائل قديمة
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ السلة فارغة: تم تحرير %1 نهائيًا
 🗑️ Dans la corbeille	🗑️ في سلة المهملات
 🗑️ Désinstaller	🗑️ إلغاء التثبيت
+🗑️ Effacer	🗑️ حذف
+🗑️ Effacer %1 photo(s)	🗑️ حذف %1 صورة
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ حُذف الملف من الهاتف: مساحة للتالي
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ مرسلو «احذف دائمًا» لدي
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ نقل %1 رسالة إلى السلة
 🗑️ Mettre %1 à la corbeille	🗑️ انقل %1 إلى السلة
 🗑️ Ouvrir %1 pour effacer	🗑️ افتح %1 للحذف
 🗑️ Photos bientôt effacées pour de bon	🗑️ صور ستُحذف نهائيًا قريبًا
@@ -1125,6 +1137,7 @@ vieux mails	رسائل قديمة
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ رسائل البنك أو الإدارات أو الصحة لا تذهب إلى السلة أبدًا.
 🛡️ Mes protégés	🛡️ محمياتي
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ لن نُنظف %1 دون التحقق من النسخة: علّم الخانة الأولى أولًا.
+🛡️ Protéger	🛡️ حماية
 🛡️ Protéger (%1)	🛡️ حماية (%1)
 🛡️ Ranger mes mails importants	🛡️ رتّب رسائلي المهمة
 🛡️ Ses mails ne seront jamais jetés	🛡️ رسائله لن تُحذف أبدًا

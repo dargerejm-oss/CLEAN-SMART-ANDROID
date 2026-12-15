@@ -1187,5 +1187,18 @@ object TrEn {
         put("Cet expéditeur est déjà protégé en entier.", "This sender is already fully protected.")
         put("Je lis les mails…", "Reading the mails…")
         put("Aucun mail trouvé.", "No mail found.")
+        put("🛡️ Protéger", "🛡️ Protect")
+        put("🗑️ Effacer", "🗑️ Delete")
+        put("Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.", "Tap the photos to delete. They go to Android's bin (30 days). A protected photo cannot be deleted: remove its protection first.")
+        put("🗑️ Effacer %1 photo(s)", "🗑️ Delete %1 photo(s)")
+        put("Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.", "Tap the mails to delete. They go to your account's bin (30 days). A protected mail cannot be deleted.")
+        put("🗑️ Mettre %1 mail(s) à la corbeille", "🗑️ Move %1 mail(s) to the bin")
+        put("Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)", "After copying, remove from the phone what is safely copied (never 🛡️ items, your contacts or important mails)")
+        put("Enlever du téléphone ?", "Remove from the phone?")
+        put("%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.", "%1 photo(s) and %2 mail(s) safely copied will leave the phone. They can be recovered for about 30 days in the bins.")
+        put("Oui, enlever", "Yes, remove")
+        put("Mettre à la corbeille ?", "Move to the bin?")
+        put("Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.", "These mails go to your account's bin, recoverable for about 30 days.")
+        put("✅ %1 mail(s) mis à la corbeille", "✅ %1 mail(s) moved to the bin")
     } }
 }
