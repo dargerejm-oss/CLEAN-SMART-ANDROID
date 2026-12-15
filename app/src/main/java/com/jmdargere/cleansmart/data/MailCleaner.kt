@@ -75,8 +75,10 @@ object MailTri {
         "banque", "bank", "credit", "bnpparibas", "societegenerale", "labanquepostale", "lcl.fr", "boursorama",
         "caisse-epargne", "creditmutuel", "cic.fr", "hellobank", "fortuneo", "revolut", "paypal", "notaire",
         "mutuelle", "assurance", "doctolib", "hopital", "chu-", "edf.fr", "engie", "trésor", "tresor",
+        "avocat", "huissier", "tribunal", "prefecture", "mairie", "syndic", "bailleur", "foncia", "nexity", "universite", "crous",
+        "axa", "maif", "macif", "matmut", "groupama", "allianz", "generali", "malakoff", "harmonie", "swisslife", "cpam", "msa.fr",
     )
-    private val FACTURE = Regex("(?i)facture|invoice|re[çc]u de paiement|avis d'[ée]ch[ée]ance|relev[ée]|quittance|bulletin de (salaire|paie)|avis d'imp[oô]t")
+    private val FACTURE = Regex("(?i)facture|invoice|re[çc]u de paiement|avis d'[ée]ch[ée]ance|relev[ée]|quittance|bulletin de (salaire|paie)|avis d'imp[oô]t|attestation|contrat|devis|convocation|certificat|[ée]ch[ée]ancier|bail\\b|ordonnance|r[ée]sultats? d'analyse")
     private val COLIS = Regex("(?i)colis|livraison|exp[ée]di|suivi de (commande|votre)|tracking|colissimo|chronopost|mondial relay|ups |dhl|dpd|gls|votre commande")
     private val VOYAGE = Regex("(?i)r[ée]servation|billet|booking|e-ticket|boarding|embarquement|vol |flight|sncf|ouigo|airbnb|h[ôo]tel|itin[ée]raire|check-in")
 
@@ -641,6 +643,43 @@ class MailCleaner(private val ctx: Context) {
     // ---------- Sauvegarde de mails choisis ----------
 
     /** Les mails recents qui ont des pieces jointes (sans telecharger les fichiers). */
+    /** 2.3.14 : les UID de TOUS les mails de ces expediteurs (toute la boite de reception, pas seulement les 3000 derniers). */
+    fun uidsDe(emails: List<String>, progress: (String, Int) -> Unit): List<Long> {
+        progress(Tr.t("Connexion au serveur"), 2)
+        val st = connect()
+        var inbox: IMAPFolder? = null
+        try {
+            inbox = (st.getFolder("INBOX") as IMAPFolder).apply { open(Folder.READ_ONLY) }
+            val out = LinkedHashSet<Long>()
+            val liste = emails.filter { it.isNotBlank() }
+            liste.forEachIndexed { i, e ->
+                progress(e, 5 + 90 * i / liste.size.coerceAtLeast(1))
+                inbox.search(FromStringTerm(e.trim())).forEach { m -> out += inbox.getUID(m) }
+            }
+            return out.toList()
+        } finally {
+            runCatching { if (inbox?.isOpen == true) inbox.close(false) }
+            runCatching { st.close() }
+        }
+    }
+
+    /** 2.3.14 : les UID de tous les mails de la boite de reception (option « Tout sauvegarder »). */
+    fun tousUids(progress: (String, Int) -> Unit): List<Long> {
+        progress(Tr.t("Connexion au serveur"), 2)
+        val st = connect()
+        var inbox: IMAPFolder? = null
+        try {
+            inbox = (st.getFolder("INBOX") as IMAPFolder).apply { open(Folder.READ_ONLY) }
+            val msgs = inbox.messages
+            inbox.fetch(msgs, FetchProfile().apply { add(UIDFolder.FetchProfileItem.UID) })
+            progress(Tr.t("Connexion au serveur"), 60)
+            return msgs.map { inbox.getUID(it) }
+        } finally {
+            runCatching { if (inbox?.isOpen == true) inbox.close(false) }
+            runCatching { st.close() }
+        }
+    }
+
     fun listWithAttachments(max: Int, progress: (String, Int) -> Unit): List<MailWithFiles> {
         progress(Tr.t("Connexion au serveur"), 2)
         val st = connect()

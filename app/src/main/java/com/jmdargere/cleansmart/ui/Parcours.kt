@@ -55,6 +55,7 @@ class ParcoursActions(
     val connecterMail: () -> Unit,
     val voirFichiers: () -> Unit,
     val viderCaches: () -> Unit,
+    val abri: () -> Unit,
     val trierPhotos: () -> Unit,
     val trierMails: () -> Unit,
     val choisirDossier: () -> Unit,
@@ -293,6 +294,7 @@ private fun Etape4(vm: AppViewModel, a: ParcoursActions) {
         if (pret) Tr.t("Sauvegarder") else null, fait = 3 in vm.guideDone) { vm.backupEverything() }
     if (vm.mailAccount.ready) Ligne("✉️", Tr.t("Mes mails importants"), Tr.t("Banque, impôts, santé, factures et tous les mails avec un PDF."),
         if (pret) Tr.t("Mettre à l'abri") else null, fait = 3 in vm.mailGuideDone) { vm.mailGuideSave() }
+    Ligne("🛟", Tr.t("Choisir précisément"), Tr.t("Quels dossiers de photos, quels expéditeurs de mails, et ce que tu protèges pour toujours (🛡️)."), Tr.t("Choisir"), onClick = a.abri)
     CarteSautes(vm)
     Gap(8)
     val fini = 3 in vm.guideDone && (!vm.mailAccount.ready || 3 in vm.mailGuideDone)

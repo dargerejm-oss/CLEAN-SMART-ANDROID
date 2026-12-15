@@ -1,0 +1,220 @@
+package com.jmdargere.cleansmart.ui
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.CheckboxDefaults
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
+import com.jmdargere.cleansmart.AppViewModel
+import com.jmdargere.cleansmart.Tr
+import com.jmdargere.cleansmart.data.Proteges
+import com.jmdargere.cleansmart.data.Regles
+import com.jmdargere.cleansmart.data.fmtNum
+
+/**
+ * 2.3.14 : « 🛟 Mettre à l'abri » : tu choisis le dossier, les photos (par dossier), les mails (par expéditeur),
+ * tu poses des 🛡️ (jamais effacé) puis tu lances. Tout est regroupé ici.
+ */
+@Composable
+fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
+    val ctx = LocalContext.current
+    var filtre by remember { mutableStateOf("") }
+    var mesProteges by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) { if (!vm.abriPret && vm.busy == null) vm.abriPreparer() else vm.abriRafraichir() }
+    val v = vm.protegesVersion   // lu pour redessiner quand un 🛡️ change
+    val dossiersProteges = remember(v) { Proteges.dossiers(ctx) }
+    val mailsProteges = remember(v) { Proteges.mails(ctx) }
+    val pret = vm.backupReady()
+    val exp = remember(vm.abriExp, filtre) {
+        val f = filtre.trim().lowercase()
+        (if (f.isEmpty()) vm.abriExp else vm.abriExp.filter { f in it.email.lowercase() || f in it.name.lowercase() }).take(120)
+    }
+
+    Column(Modifier.fillMaxSize()) {
+        LazyColumn(Modifier.weight(1f), contentPadding = PaddingValues(16.dp, 4.dp, 16.dp, 12.dp)) {
+            // 1. deux protections, bien distinguees
+            item {
+                BoxCard {
+                    Text(Tr.t("🛡️ Déjà protégé par Clean Smart"), fontWeight = FontWeight.Black, fontSize = 16.sp, color = Vert)
+                    Gap(4)
+                    Text(Tr.t("Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression."),
+                        fontSize = 14.sp, lineHeight = 20.sp, color = Texte)
+                    Gap(12)
+                    Text(Tr.t("🛟 À l'abri : protégé même des autres applis"), fontWeight = FontWeight.Black, fontSize = 16.sp, color = Violet)
+                    Gap(4)
+                    Text(Tr.t("Une copie est mise en dehors du téléphone. Si une autre appli (galerie, nettoyeur, cloud…) efface un fichier, si le téléphone tombe en panne ou se perd, ta copie est là."),
+                        fontSize = 14.sp, lineHeight = 20.sp, color = Texte)
+                }
+            }
+            // 2. dossier de sauvegarde
+            item {
+                BoxCard {
+                    InfoRow("📁", Tr.t("Où mettre à l'abri"), if (pret) vm.backupFolderLabel() else Tr.t("Choisis une carte SD, une clé USB ou un cloud"),
+                        value = if (pret) Tr.t("Changer") else Tr.t("Choisir"), onClick = chooseFolder)
+                    vm.backupCloud()?.let {
+                        Text(Tr.t("☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.", it),
+                            color = Gris, fontSize = 12.sp, lineHeight = 17.sp)
+                    }
+                }
+            }
+            if (vm.abriNouveaux > 0) item {
+                Text(Tr.t("🔔 Depuis ta dernière mise à l'abri, tu as protégé %1 élément(s) de plus : lance la mise à l'abri pour les copier.", fmtNum(vm.abriNouveaux)),
+                    color = Orange, fontWeight = FontWeight.Bold, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(4.dp, 8.dp))
+            }
+            // 3. photos
+            item { SectionTitle(Tr.t("📸 PHOTOS : QUELS DOSSIERS")) }
+            item {
+                Text(Tr.t("Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés."),
+                    color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(4.dp, 0.dp, 4.dp, 6.dp))
+            }
+            if (!vm.abriPret) item { Text(Tr.t("Je prépare la liste…"), color = Gris, modifier = Modifier.padding(8.dp)) }
+            items(vm.abriDossiers.take(80), key = { "d" + it.first }) { (nom, n) ->
+                val on = nom in vm.abriDossiersSel
+                val prot = nom in dossiersProteges
+                LigneAbri(on, { vm.abriDossiersSel = if (on) vm.abriDossiersSel - nom else vm.abriDossiersSel + nom },
+                    nom, Tr.t("%1 photos et vidéos", fmtNum(n)), prot) { vm.abriProtegerDossier(nom) }
+            }
+            // 4. mails
+            item { SectionTitle(Tr.t("✉️ MAILS : QUELS EXPÉDITEURS")) }
+            if (!vm.mailAccount.ready) item {
+                Text(Tr.t("Connecte ta boîte mail dans « Mails » pour choisir ici les expéditeurs à mettre à l'abri."), color = Gris, fontSize = 13.sp, modifier = Modifier.padding(4.dp))
+            } else {
+                item {
+                    BoxCard {
+                        Option(Tr.t("Tout sauvegarder (toute la boîte de réception)"), vm.abriTout) { vm.abriTout = it }
+                        if (!vm.abriTout) {
+                            Option(Tr.t("Tous les mails avec un PDF"), vm.abriPdf) { vm.abriPdf = it }
+                            Option(Tr.t("Factures et papiers (impôts, contrats, attestations…)"), vm.abriFactures) { vm.abriFactures = it }
+                        }
+                    }
+                }
+                if (!vm.abriTout) {
+                    item {
+                        Text(Tr.t("Tes contacts, les banques, l'administration, la santé et tes expéditeurs protégés sont cochés d'office. Coche ou décoche les autres. Le bouclier 🛡️ garde l'expéditeur pour toujours."),
+                            color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(4.dp, 6.dp))
+                        OutlinedTextField(filtre, { filtre = it }, singleLine = true, label = { Text(Tr.t("Chercher un expéditeur")) },
+                            modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
+                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
+                            TextButton(onClick = { vm.abriExpSel = vm.abriExpSel + exp.map { it.email } }) { Text(Tr.t("Tout cocher"), color = Violet) }
+                            TextButton(onClick = { vm.abriExpSel = vm.abriExpSel - exp.map { it.email }.toSet() }) { Text(Tr.t("Rien"), color = Violet) }
+                        }
+                    }
+                    items(exp, key = { "e" + it.email }) { s ->
+                        val on = s.email in vm.abriExpSel
+                        val prot = s.email in mailsProteges
+                        LigneAbri(on, { vm.abriExpSel = if (on) vm.abriExpSel - s.email else vm.abriExpSel + s.email },
+                            s.name.ifBlank { s.email }, s.email + " · " + Tr.t("%1 mails", fmtNum(s.count)), prot) { vm.abriProtegerExp(s.email) }
+                    }
+                }
+            }
+            item {
+                Text(Tr.t("🛡️ Voir mes protégés"), color = Violet, fontWeight = FontWeight.Bold, fontSize = 14.sp,
+                    modifier = Modifier.fillMaxWidth().clickable { mesProteges = true }.padding(14.dp))
+            }
+        }
+        Box(Modifier.fillMaxWidth().padding(16.dp, 8.dp)) {
+            BigButton(if (pret) Tr.t("🛟 Mettre à l'abri") else Tr.t("📁 Choisir d'abord le dossier"), color = Vert) {
+                if (pret) vm.abriLancer() else chooseFolder()
+            }
+        }
+    }
+    if (mesProteges) MesProteges(vm) { mesProteges = false }
+}
+
+@Composable
+private fun Option(texte: String, on: Boolean, change: (Boolean) -> Unit) {
+    Row(Modifier.fillMaxWidth().padding(vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text(texte, Modifier.weight(1f), fontSize = 14.sp, color = Texte)
+        Switch(on, change)
+    }
+}
+
+@Composable
+private fun LigneAbri(coche: Boolean, bascule: () -> Unit, titre: String, sous: String, protege: Boolean, bouclier: () -> Unit) {
+    Row(Modifier.fillMaxWidth().padding(vertical = 3.dp).background(Carte, RoundedCornerShape(14.dp)).clickable(onClick = bascule).padding(horizontal = 6.dp, vertical = 4.dp),
+        verticalAlignment = Alignment.CenterVertically) {
+        Checkbox(coche, { bascule() }, colors = CheckboxDefaults.colors(checkedColor = Violet))
+        Column(Modifier.weight(1f)) {
+            Text(titre, fontWeight = FontWeight.Bold, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis, color = Texte)
+            Text(sous, color = Gris, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        }
+        TextButton(onClick = bouclier) {
+            Text(if (protege) "🛡️" else "🛡", fontSize = 22.sp, color = if (protege) Vert else Gris.copy(alpha = 0.5f))
+        }
+    }
+}
+
+/** 🛡️ Mes protégés : dossiers de photos et expéditeurs protégés (avec « Retirer »), et le petit journal. */
+@Composable
+private fun MesProteges(vm: AppViewModel, fermer: () -> Unit) {
+    val ctx = LocalContext.current
+    val v = vm.protegesVersion
+    val dossiers = remember(v) { Proteges.dossiers(ctx).sorted() }
+    val mails = remember(v) { Proteges.mails(ctx).sorted() }
+    val journal = remember(v) { Proteges.journal(ctx).reversed().take(10) }
+    Dialog(onDismissRequest = fermer) {
+        androidx.compose.material3.Card(shape = RoundedCornerShape(24.dp),
+            colors = androidx.compose.material3.CardDefaults.cardColors(containerColor = Carte)) {
+            LazyColumn(Modifier.padding(20.dp)) {
+                item {
+                    Text(Tr.t("🛡️ Mes protégés"), fontWeight = FontWeight.ExtraBold, fontSize = 20.sp, color = Bleu)
+                    Gap(4)
+                    Text(Tr.t("Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi."),
+                        color = Gris, fontSize = 13.sp, lineHeight = 18.sp)
+                    Gap(10)
+                }
+                if (dossiers.isEmpty() && mails.isEmpty()) item { Text(Tr.t("Rien n'est protégé pour l'instant."), color = Texte, fontSize = 14.sp) }
+                items(dossiers, key = { "pd" + it }) { d ->
+                    LigneRetirer("📁 $d") { vm.abriProtegerDossier(d) }
+                }
+                items(mails, key = { "pm" + it }) { m ->
+                    LigneRetirer("✉️ $m") { vm.abriProtegerExp(m) }
+                }
+                if (journal.isNotEmpty()) item {
+                    Gap(12)
+                    Text(Tr.t("Journal"), fontWeight = FontWeight.Bold, fontSize = 14.sp, color = Texte)
+                    Text(journal.joinToString("\n"), color = Gris, fontSize = 12.sp, lineHeight = 17.sp)
+                }
+                item { Gap(12); BigButton(Tr.t("J'ai compris"), color = Vert, onClick = fermer) }
+            }
+        }
+    }
+}
+
+@Composable
+private fun LigneRetirer(texte: String, retirer: () -> Unit) {
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Text(texte, Modifier.weight(1f), fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis, color = Texte)
+        TextButton(onClick = retirer) { Text(Tr.t("Retirer"), color = Rouge, fontWeight = FontWeight.Bold) }
+    }
+}

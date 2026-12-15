@@ -41,11 +41,13 @@
 %1 jetés	%1 버림
 %1 libres sur %2	%2 중 %1 남음
 %1 libérés sur le téléphone	휴대폰에서 %1 확보
+%1 mails	%1통
 %1 mails dans la boîte · %2 analysés	메일함에 메일 %1통 · %2 분석
 %1 min %2 s	%1분 %2초
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart가 휴지통에 넣은 %1이(가) %2 후 삭제됩니다. 보관하려면 여기를 눌러 되돌리세요.
 %1 newsletters · %2 gros mails	뉴스레터 %1 · 큰 메일 %2
 %1 newsletters, %2 gros mails (%3).	뉴스레터 %1, 큰 메일 %2(%3).
+%1 photos et vidéos	사진·동영상 %1개
 %1 photos trouvées	사진 %1장을 찾았습니다
 %1 photos · %2 vidéos analysées	사진 %1장 · 동영상 %2개 분석
 %1 photos · %2 vidéos · %3 doublons et rafales écartés	사진 %1 · 동영상 %2 · 중복과 연속 촬영 %3 제외
@@ -164,8 +166,10 @@ Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une 
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	매주 일요일, 안전한 불필요 파일, 스팸, 광고, 뉴스레터가 자동으로 정리돼요 (30일간 복구 가능). 확보된 공간과 정리할 사진이 있는지 알림으로 알려 드려요.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	선택한 각 메일은 백업 폴더에 저장됩니다:
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	각 동영상을 720p로 다시 만들어(보통 3~5배 가벼움) 동영상 / Clean Smart에 저장합니다.
+Chercher un expéditeur	보낸 사람 검색
 Choisir	선택
 Choisir le dossier sur le disque	디스크의 폴더 선택
+Choisir précisément	세부 선택
 Choisir un dossier	폴더 선택
 Choisis d'abord le dossier sur ta clé ou ton disque (étape 2).	먼저 USB 메모리나 디스크의 폴더를 선택하세요(2단계).
 Choisis d'abord le dossier sur ta clé ou ton disque (étape « Le disque »).	먼저 USB 메모리나 디스크의 폴더를 선택하세요(「디스크」 단계).
@@ -175,19 +179,24 @@ Choisis d'abord un dossier de sauvegarde (carte SD, clé USB, Drive).	먼저 백
 Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	먼저 백업 폴더를 선택하고 백업하세요.
 Choisis d'abord un dossier de sauvegarde.	먼저 백업 폴더를 선택하세요.
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	메일 선택: 첨부 파일과 함께 보관되며 PDF는 별도 폴더에
+Choisis tes photos et tes mails à protéger, même des autres applis.	보호할 사진과 메일을 고르세요. 다른 앱으로부터도 안전해요.
 Choisis une carte SD, une clé USB ou Google Drive	SD 카드, USB 메모리 또는 Google Drive를 선택하세요
+Choisis une carte SD, une clé USB ou un cloud	SD 카드, USB 또는 클라우드를 선택하세요
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	카테고리(중복, 실패한 사진, 스크린샷…)를 선택해 Clean Smart의 제안을 확인하세요. "정리"를 누르기 전에는 아무것도 지워지지 않습니다.
 Choix des plus belles photos…	가장 멋진 사진을 고르는 중…
 Clean Smart : copie automatique	Clean Smart: 자동 복사
 Clean Smart attend les fichiers dans Download…	Clean Smart가 Download의 파일을 기다리는 중…
 Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart는 임시 파일과 불필요한 파일을 찾습니다. 사진, 동영상, 음악은 절대 건드리지 않습니다. 애매한 파일은 휴지통에서 7일 기다립니다.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart가 최근 메일 3,000통을 읽습니다(아무것도 삭제하지 않음).
+Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart는 동의 없이 아무것도 삭제하지 않습니다. 모두 휴지통을 거치며, 보호한 항목은 삭제 대상으로 제안되지 않아요.
+Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart는 절대 삭제하지 않으며 안전 보관에 항상 포함돼요. ⭐ 사진도 보호됩니다.
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart가 휴대폰, 사진, 메일함을 살펴봐요. 이 단계에서는 아무것도 삭제하지 않아요.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart가 모든 사진을 살펴봅니다(아무것도 삭제하지 않음).
 Clean Smart trouve en un clic :	Clean Smart가 한 번의 탭으로 찾아냅니다:
 Clé USB (démonstration)	USB 메모리(데모)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB 메모리 또는 외장 하드, USB-C 어댑터 사용
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	보관할 메일을 체크하세요. 첨부 파일과 함께 백업 폴더로 복사됩니다. 중단되면 다음에 멈춘 곳부터 이어집니다.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	체크하면 보관합니다. 방패 🛡️는 폴더를 영구히 보호해요(Clean Smart는 절대 삭제하지 않음). 사진 한 장은 갤러리에서 ⭐(즐겨찾기)로 보호하세요. 중복·실패한 사진은 복사하지 않아요.
 Colis et livraisons	택배 및 배송
 Combien de place faut-il ?	공간이 얼마나 필요할까요?
 Comme le téléphone	휴대폰과 동일
@@ -197,6 +206,7 @@ Compresser %1 ?	%1 압축할까요?
 Compression des vidéos	동영상 압축 중
 Compris	알겠습니다
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	메일함 연결(Gmail, Outlook, Yahoo, Orange, Free 등): 뉴스레터, 큰 메일과 오래된 메일을 정리하고 중요한 메일은 항상 보관합니다.
+Connecte ta boîte mail dans « Mails » pour choisir ici les expéditeurs à mettre à l'abri.	‘메일’에서 메일함을 연결하면 여기서 보관할 보낸 사람을 고를 수 있어요.
 Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	메일을 연결한 뒤 선택하세요: 보낸 사람 정리, 중요한 메일 안전 보관, 오래된 메일 비우기. 은행, 세무, 건강 관련 메일은 절대 건드리지 않습니다.
 Connecter	연결
 Connecter ma boîte mail	내 메일함 연결
@@ -273,6 +283,7 @@ Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de 
 Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome 등은 저절로 다시 만들어지는 임시 복사본을 보관해요. Clean Smart > 휴대폰 > 캐시 삭제를 열면 앱을 하나씩 안내해 드려요.
 Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome 등은 임시 복사본을 보관합니다. ‘사용 기록 접근’을 한 번 허용하면 확인하고 지울 수 있어요.
 Factures et papiers	청구서와 서류
+Factures et papiers (impôts, contrats, attestations…)	청구서와 서류 (세금, 계약, 증명서…)
 Faire le ménage sûr ?	안전한 정리를 할까요?
 Fait ✔	완료 ✔
 Famille	가족
@@ -329,6 +340,8 @@ Je mets l'important à l'abri	중요한 것 지키기
 Je mets à l'abri	안전하게 보관해요
 Je mets à l'abri les bonnes	좋은 사진 지키기
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	위험 없는 것만 정리하고 나머지는 모두 보관한 뒤 결과를 보여 드립니다. 모두 되돌릴 수 있습니다.
+Je prépare la liste	목록을 준비하는 중
+Je prépare la liste…	목록을 준비하는 중…
 Je regarde	살펴보기
 Je regarde le cache de tes applis…	앱의 캐시를 확인하는 중…
 Je regarde tout	모두 살펴볼게요
@@ -342,6 +355,7 @@ Jeter les gros mails ?	큰 메일을 버릴까요?
 Jeter les newsletters ?	뉴스레터를 버릴까요?
 Jeter les originaux ?	원본을 버릴까요?
 Jeter les vieux mails ?	오래된 메일을 버릴까요?
+Journal	기록
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	로그, 임시 백업, 중단된 다운로드. 더 이상 필요 없습니다.
 L'adresse et le mot de passe seront effacés du téléphone.	주소와 비밀번호가 휴대폰에서 지워집니다.
 L'important est à l'abri, le reste est parti	중요한 것은 안전하고, 나머지는 정리되었습니다
@@ -434,6 +448,7 @@ Mettre à l'abri	안전하게 보관
 Mettre à l'abri l'important	중요한 것을 안전하게 보관하는 중
 Miniatures	썸네일
 Mise à jour	업데이트 중
+Mise à l'abri	안전하게 보관
 Mise à la corbeille…	휴지통으로 이동 중…
 Mode d'emploi	사용 설명서
 Mode d'emploi introuvable.	사용 설명서를 찾을 수 없습니다.
@@ -486,6 +501,7 @@ Ouvrir la page de %1	%1 페이지 열기
 Ouvrir la page du mot de passe d'application	앱 비밀번호 페이지 열기
 Ouvrir privacy.apple.com	privacy.apple.com 열기
 Ouvrir « Libérer de l'espace » d'Android	Android의 「공간 확보」 열기
+Où mettre à l'abri	어디에 보관할까요
 PDF souvenir	추억 PDF
 PHOTOS ET VIDÉOS	사진과 동영상
 PROTECTION	보호
@@ -532,6 +548,7 @@ Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	USB 메모리나
 QUI T'ÉCRIT LE PLUS	나에게 가장 많이 보내는 사람
 Quand le mail de %1 est arrivé	%1의 메일이 도착하면
 Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	깔끔한 메일함을 위한 네 단계. 삭제한 메일은 메일 휴지통에 30일간 남습니다.
+Quels dossiers de photos, quels expéditeurs de mails, et ce que tu protèges pour toujours (🛡️).	어떤 사진 폴더, 어떤 메일 보낸 사람, 그리고 영구히 보호할 항목(🛡️)을 고릅니다.
 Quitter	종료
 Quitter Google Photos	Google 포토 떠나기
 Quitter iCloud Photos	iCloud 사진 떠나기
@@ -561,6 +578,7 @@ Remettre les fichiers	파일을 되돌리는 중
 Replier ▲	접기 ▲
 Restes d'applis désinstallées	삭제한 앱의 잔여물
 Restes d'applis désinstallées…	삭제한 앱의 잔여물…
+Retirer	해제
 Revenu : +%1 en %2	다시 늘어남: +%1 (%2 동안)
 Revoir ce que j'ai gardé	보관한 항목 다시 보기
 Revoir les caches ›	캐시 다시 보기 ›
@@ -569,6 +587,7 @@ Rien	없음
 Rien n'a été supprimé.	아무것도 삭제하지 않았습니다.
 Rien n'a été vidé	아무것도 지워지지 않았어요
 Rien n'est perdu	잃는 것은 없습니다
+Rien n'est protégé pour l'instant.	아직 보호한 항목이 없어요.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	동의 없이는 아무것도 삭제하지 않습니다: 모두 휴지통을 거칩니다.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	확보할 것이 없습니다: 아직 백업에 오래된 사진이 없습니다. 먼저 「모든 사진 백업」을 실행하세요.
 Rien à nettoyer	정리할 게 없어요
@@ -649,6 +668,7 @@ Temps restant	남은 시간
 Terminer	마치기
 Terminer la demande	요청 완료
 Terminé	완료
+Tes contacts, les banques, l'administration, la santé et tes expéditeurs protégés sont cochés d'office. Coche ou décoche les autres. Le bouclier 🛡️ garde l'expéditeur pour toujours.	연락처, 은행, 행정, 의료 및 보호한 보낸 사람은 미리 체크돼 있어요. 나머지는 체크하거나 해제하세요. 방패 🛡️는 보낸 사람을 영구히 지켜요.
 Tes photos d'iPhone sur une clé ou un disque, par année, sans doublon	iPhone 사진을 USB 메모리나 디스크에, 연도별로, 중복 없이
 Tes photos des 2 derniers mois ne sont pas encore sur le disque. Demande une nouvelle copie sur Google Takeout, puis le mode automatique n'ajoutera que les nouvelles photos, sans doublon.	최근 2개월 사진이 아직 디스크에 없습니다. Google 테이크아웃에서 새 사본을 요청하면 자동 모드가 새 사진만 중복 없이 추가합니다.
 Tes photos des 2 derniers mois ne sont pas encore sur le disque. Demande une nouvelle copie à Apple : Clean Smart n'ajoutera que les nouvelles photos, sans doublon.	최근 2개월 사진이 아직 디스크에 없습니다. Apple에 새 사본을 요청하세요: Clean Smart가 새 사진만 중복 없이 추가합니다.
@@ -678,6 +698,7 @@ Toucher pour voir	탭해서 보기
 Toujours garder	항상 보관
 Toujours jeter	항상 버리기
 Tous les fichiers sont traités ?	모든 파일을 처리했나요?
+Tous les mails avec un PDF	PDF가 있는 모든 메일
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	%1의 모든 메일(최소 %2통)이 메일 휴지통으로 갑니다.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	뉴스레터 보낸 사람 %1명의 모든 메일이 메일 휴지통으로 갑니다(분석한 메일만이 아니라 받은편지함 전체).\n\n휴지통에서 되돌릴 수 있습니다.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	지운 건 모두 30일 동안 휴지통에 있어요. 한 번에 모두 되돌릴 수 있어요.
@@ -691,6 +712,7 @@ Tout passe par la corbeille : 30 jours pour récupérer. Et « J'ai fait une bê
 Tout recommencer	모두 다시 시작
 Tout recommencer ?	모두 다시 시작할까요?
 Tout remettre	모두 되돌리기
+Tout sauvegarder (toute la boîte de réception)	전부 보관 (받은편지함 전체)
 Tout son contenu est copié et vérifié sur le disque. Le supprimer fait de la place pour le suivant.\n\nTes photos restent aussi dans Google Photos.	모든 내용이 디스크에 복사 및 확인되었습니다. 삭제하면 다음 파일을 위한 공간이 생깁니다.\n\n사진은 Google 포토에도 남아 있습니다.
 Tout va bien, continue comme ça !	모두 좋아요, 이대로 계속하세요!
 Tout était déjà sauvegardé 👍	이미 모두 백업되어 있었습니다 👍
@@ -728,6 +750,7 @@ Un souci ? Écris-moi	문제가 있나요? 연락 주세요
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	보낸 사람마다 카드 한 장: 왼쪽으로 밀면 그 사람의 메일을 모두 버리고, 오른쪽으로 밀면 보관.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	보낸 사람마다 카드 한 장: 왼쪽으로 밀면 그 사람의 메일을 모두 버리고, 오른쪽은 보관합니다.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	중요한 것을 SD 카드, USB, Google 드라이브에 복사해요. 좋은 사진만: 중복이나 실패한 사진은 절대 안 넣어요.
+Une copie est mise en dehors du téléphone. Si une autre appli (galerie, nettoyeur, cloud…) efface un fichier, si le téléphone tombe en panne ou se perd, ta copie est là.	복사본을 휴대폰 밖에 보관합니다. 다른 앱(갤러리, 클리너, 클라우드 등)이 파일을 지우거나 휴대폰이 고장 나거나 분실돼도 복사본은 남아 있어요.
 Une notification quand il t'écrit	그 사람이 메일을 보내면 알림
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	한 번에 한 장: 왼쪽으로 밀면 버리고, 오른쪽으로 밀면 보관
 Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	한 번에 한 장: 왼쪽으로 밀면 버리고, 오른쪽으로 밀면 보관합니다.
@@ -912,7 +935,9 @@ vieux mails	통 오래된 메일
 ✅ %1 doublon(s) supprimé(s)	✅ 중복 %1개 삭제
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 메일 %1통 저장 · PDF %2 · CleanSmart/Mails/index.html 보관함 업데이트
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ 중요한 메일 %1통 안전 · PDF %2개 모음 · index.html 보관함 업데이트
+✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ 메일 %1통 보관 · PDF %2개 모음 · index.html 보관함 갱신
 ✅ %1 nouvelle(s) photo(s) sauvegardée(s)	✅ 새 사진 %1장 백업
+✅ %1 photos copiées à l'abri	✅ 사진 %1장을 안전하게 복사했어요
 ✅ %1 · depuis %2	✅ %1 · %2째
 ✅ %1 à l'abri	✅ %1 안전
 ✅ 312 mails importants à l'abri (démonstration)	✅ 중요한 메일 312통 안전(데모)
@@ -924,6 +949,7 @@ vieux mails	통 오래된 메일
 ✅ Fichier %1 terminé	✅ 파일 %1 완료
 ✅ La copie sur le disque est complète et vérifiée.	✅ 디스크의 사본이 완전하며 확인되었습니다.
 ✅ Mails sauvegardés (démonstration)	✅ 메일 저장(데모)
+✅ Mise à l'abri terminée (démonstration)	✅ 안전 보관 완료 (데모)
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ 사본 완전 및 확인됨\n✅ 휴대폰 백업 꺼짐\n✅ 디스크에서 사진 확인함\n\n%1을(를) 열까요? 무엇을 지울지는 직접 선택합니다.
 ✅ copié et vérifié	✅ 복사 및 확인됨
 ✅ copié, vérifié, supprimé du téléphone	✅ 복사, 확인, 휴대폰에서 삭제됨
@@ -931,6 +957,7 @@ vieux mails	통 오래된 메일
 ✉️ %1 mails	✉️ 메일 %1통
 ✉️ %1 mails (dossier « Mails Gmail », ouvre index.html)\n	✉️ 메일 %1통(「Mails Gmail」 폴더, index.html 열기)\n
 ✉️ Boîte mail	✉️ 메일함
+✉️ MAILS : QUELS EXPÉDITEURS	✉️ 메일: 어떤 보낸 사람
 ✉️ Mails	✉️ 메일
 ✉️ Mails de %1	✉️ %1의 메일
 ✉️ Mails sans risque	✉️ 위험 없는 메일
@@ -1007,6 +1034,7 @@ vieux mails	통 오래된 메일
 💾 Sauvegarder %1	💾 %1 저장
 💾 Sauvegarder toutes mes photos	💾 모든 사진 백업
 💾 Sauver des mails	💾 메일 저장
+📁 Choisir d'abord le dossier	📁 먼저 폴더를 선택
 📁 Choisir le dossier de sauvegarde	📁 백업 폴더 선택
 📁 Choisir un dossier	📁 폴더 선택
 📁 CleanSmart / Mails : le mail complet (.eml)\n📕 CleanSmart / PDF : tous les PDF réunis\n📎 CleanSmart / Pieces jointes : les autres fichiers	📁 CleanSmart / Mails: 메일 전체(.eml)\n📕 CleanSmart / PDF: 모든 PDF 모음\n📎 CleanSmart / Pieces jointes: 기타 파일
@@ -1033,6 +1061,7 @@ vieux mails	통 오래된 메일
 📱 Téléphone	📱 휴대폰
 📱 Téléphone presque plein	📱 휴대폰 공간 부족
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 사진 %1장과 동영상 %2개를 복사 및 확인하고 연도별로 정리\n
+📸 PHOTOS : QUELS DOSSIERS	📸 사진: 어떤 폴더
 📸 Photos	📸 사진
 🔄 %1 et %2 seront reproposés au prochain ménage.	🔄 %1과(와) %2은(는) 다음 정리 때 다시 제안됩니다.
 🔄 Analyser à nouveau	🔄 다시 분석
@@ -1051,6 +1080,7 @@ vieux mails	통 오래된 메일
 🔓 Une autorisation pour en savoir plus	🔓 더 알기 위한 권한
 🔓 Une autorisation, une seule fois	🔓 권한은 한 번만
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 한 번만: Clean Smart가 Download 폴더를 볼 수 있도록 「모든 파일에 대한 접근」을 허용하세요. %1 파일만 읽습니다.
+🔔 Depuis ta dernière mise à l'abri, tu as protégé %1 élément(s) de plus : lance la mise à l'abri pour les copier.	🔔 지난 보관 이후 %1개를 더 보호했어요. 실행해서 복사하세요.
 🔔 Mail de %1	🔔 %1의 메일
 🔔 Tu seras prévenu quand il t'écrit	🔔 이 사람이 메일을 보내면 알려 드립니다
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 캐시가 1GB를 넘으면 한 달에 한 번 알려 드리고, 위젯에 ‘🧊 캐시’ 버튼이 생겼어요.
@@ -1076,16 +1106,22 @@ vieux mails	통 오래된 메일
 🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 주의: 중요한 메일 %1개를 백업하지 못했습니다.
 🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 중요한 메일을 백업하지 못하면 알려 주고 다시 시도할 수 있습니다.
 🚫 Se désabonner	🚫 구독 취소
+🛟 Mettre à l'abri	🛟 안전하게 보관
+🛟 Mettre à l'abri ce qui compte	🛟 중요한 것을 안전하게 보관
 🛟 Rien n'est perdu	🛟 잃어버린 건 없어요
+🛟 À l'abri : protégé même des autres applis	🛟 안전 보관: 다른 앱으로부터도 보호
 🛡️ %1 (mises en favori)	🛡️ %1(즐겨찾기에 추가)
 🛡️ %1 rangés dans le dossier « Protégés » de ta messagerie	🛡️ %1을(를) 메일함의 「보호됨」 폴더에 정리
+🛡️ Déjà protégé par Clean Smart	🛡️ Clean Smart가 이미 보호 중
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ 중요한 보낸 사람(은행, 관공서, 건강 등): 메일을 절대 버리지 않습니다.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ 사본이 완전하고 1번과 2번이 체크되면 삭제 버튼이 나타납니다.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ 은행, 관공서, 건강 관련 메일은 절대 휴지통으로 가지 않습니다.
+🛡️ Mes protégés	🛡️ 보호한 항목
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ 사본을 확인하기 전에는 %1을(를) 비우지 않습니다: 먼저 첫 번째 항목을 체크하세요.
 🛡️ Protéger (%1)	🛡️ 보호(%1)
 🛡️ Ranger mes mails importants	🛡️ 중요한 메일 정리
 🛡️ Ses mails ne seront jamais jetés	🛡️ 이 사람의 메일은 절대 버리지 않습니다
+🛡️ Voir mes protégés	🛡️ 보호한 항목 보기
 🤖 Copie automatique de tes photos	🤖 사진 자동 복사
 🤖 Démarrer le mode automatique	🤖 자동 모드 시작
 🤖 Tout automatique (le plus simple)	🤖 완전 자동(가장 쉬움)

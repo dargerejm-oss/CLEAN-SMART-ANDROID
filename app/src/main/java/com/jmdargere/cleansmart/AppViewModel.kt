@@ -288,7 +288,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     private fun trashItemsVrai(items: List<MediaItem>, onReady: (IntentSender) -> Unit) = run(Tr.t("Préparation")) {
-        var items = items
+        var items = items.filterNot { com.jmdargere.cleansmart.data.Proteges.photo(ctx, it) }   // 2.3.14 : 🛡️ jamais jetées
         if (items.isEmpty()) return@run
         val tree = settings.backupTree
         if (settings.backupBeforeDelete) {
@@ -1446,6 +1446,105 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     // ------------------------------------------------------------------ sauvegarde & options
+
+    // ------------------------------------------------------------------ 🛟 À l'abri (2.3.14)
+
+    /** Dossiers de photos (nom, nombre) proposés à la mise à l'abri, et ceux qui sont cochés. */
+    var abriDossiers by mutableStateOf<List<Pair<String, Int>>>(emptyList()); private set
+    var abriDossiersSel by mutableStateOf<Set<String>>(emptySet())
+    /** Expéditeurs de mails proposés, et ceux qui sont cochés. */
+    var abriExp by mutableStateOf<List<com.jmdargere.cleansmart.data.Sender>>(emptyList()); private set
+    var abriExpSel by mutableStateOf<Set<String>>(emptySet())
+    var abriPdf by mutableStateOf(true)
+    var abriFactures by mutableStateOf(true)
+    var abriTout by mutableStateOf(false)
+    var abriPret by mutableStateOf(false); private set
+    /** Change à chaque 🛡️ posé ou retiré, pour redessiner l'écran. */
+    var protegesVersion by mutableStateOf(0); private set
+    var abriNouveaux by mutableStateOf(0); private set
+
+    fun abriRafraichir() {
+        abriNouveaux = com.jmdargere.cleansmart.data.Proteges.nouveauxDepuisAbri(ctx)
+        protegesVersion++
+    }
+
+    fun abriProtegerDossier(nom: String) { com.jmdargere.cleansmart.data.Proteges.dossierBasculer(ctx, nom); abriRafraichir() }
+    fun abriProtegerExp(email: String) { com.jmdargere.cleansmart.data.Proteges.mailBasculer(ctx, email); abriRafraichir() }
+
+    /** Prépare les listes : dossiers de photos, expéditeurs (tes contacts, les importants et les protégés sont cochés d'office). */
+    fun abriPreparer() = run(Tr.t("Je prépare la liste"), bandeau = false) {
+        if (demo) {
+            abriDossiers = listOf("Camera" to 2480, "Voyage 2024" to 312, "WhatsApp Images" to 1210)
+            abriDossiersSel = abriDossiers.map { it.first }.toSet()
+            abriPret = true; abriRafraichir(); return@run
+        }
+        val dossiers = withContext(Dispatchers.IO) {
+            scanner.allMedia().groupBy { it.bucket.ifBlank { "—" } }.map { it.key to it.value.size }.sortedByDescending { it.second }
+        }
+        abriDossiers = dossiers
+        abriDossiersSel = dossiers.map { it.first }.toSet()
+        if (mailAccount.ready) {
+            if (mailResult == null) {
+                mailResult = withContext(Dispatchers.IO) { runCatching { mail.scan(3000, settings, progress(Tr.t("Analyse de la boîte mail"))) }.getOrNull() }
+            }
+            val contacts = withContext(Dispatchers.IO) { com.jmdargere.cleansmart.data.Regles.emailsContacts(ctx) }
+            val gardes = com.jmdargere.cleansmart.data.Proteges.mails(ctx)
+            val liste = mailResult?.senders.orEmpty()
+                .sortedWith(compareByDescending<com.jmdargere.cleansmart.data.Sender> { it.email in gardes }
+                    .thenByDescending { it.email in contacts }.thenByDescending { it.important }.thenByDescending { it.count })
+            abriExp = liste
+            abriExpSel = liste.filter { it.email in contacts || it.important || it.email in gardes }.map { it.email }.toSet()
+        }
+        abriPret = true
+        abriRafraichir()
+    }
+
+    /** Copie ce qui est choisi (photos, mails) dans le dossier de sauvegarde, puis note la date. */
+    fun abriLancer() = run(Tr.t("Mise à l'abri")) {
+        if (demo) { demoAttente(Tr.t("Mise à l'abri")); say(Tr.t("✅ Mise à l'abri terminée (démonstration)")); return@run }
+        val tree = settings.backupTree
+        if (!backup.isUsable(tree)) { say(Tr.t("Choisis d'abord un dossier de sauvegarde (Options).")); return@run }
+        val titre = Tr.t("Mise à l'abri")
+        var nPhotos = 0
+        if (abriDossiersSel.isNotEmpty() || com.jmdargere.cleansmart.data.Proteges.dossiers(ctx).isNotEmpty()) {
+            if (media == null) media = withContext(Dispatchers.IO) { scanner.scan(settings, progress(Tr.t("Tri avant la sauvegarde"))) }
+            val skip = discardKeys()
+            saveExcluded(skip)
+            nPhotos = withContext(Dispatchers.IO) {
+                val keep = scanner.allMedia().filter { m ->
+                    com.jmdargere.cleansmart.data.Proteges.photo(ctx, m) || (m.bucket.ifBlank { "—" } in abriDossiersSel && m.key !in skip)
+                }
+                backup.saveMedia(tree!!, keep, progress(titre))
+            }
+            prefs.edit().putLong("lastBackup", System.currentTimeMillis()).apply()
+        }
+        var texteMails = ""
+        if (mailAccount.ready) {
+            val r = mailResult
+            val uids = LinkedHashSet<Long>()
+            if (abriTout) uids += withContext(Dispatchers.IO) { mail.tousUids(progress(titre)) }
+            else {
+                val exp = (abriExpSel + com.jmdargere.cleansmart.data.Proteges.mails(ctx)).toList()
+                if (exp.isNotEmpty()) uids += withContext(Dispatchers.IO) { mail.uidsDe(exp, progress(titre)) }
+                if (abriPdf) uids += withContext(Dispatchers.IO) {
+                    mail.listWithAttachments(3000, progress(Tr.t("Recherche des mails avec PDF"))).filter { it.hasPdf }.map { it.uid }
+                }
+                if (abriFactures && r != null) uids += r.aGarder
+            }
+            if (uids.isNotEmpty()) {
+                val saved = java.util.concurrent.CopyOnWriteArrayList<com.jmdargere.cleansmart.data.SavedMail>()
+                val lot = sauverMails(tree!!, uids.toList(), Tr.t("Sauvegarde des mails importants"), saved, r?.aGarder?.toSet() ?: emptySet())
+                runCatching {
+                    val contacts = withContext(Dispatchers.IO) { com.jmdargere.cleansmart.data.Regles.emailsContacts(ctx) }
+                    mailProteges = withContext(Dispatchers.IO) { mail.proteger(contacts, progress(Tr.t("Boîte protégée"))) }
+                }
+                texteMails = "\n" + Tr.t("✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour", fmtNum(saved.size), fmtNum(saved.sumOf { it.pdf })) + texteLot(lot)
+            }
+        }
+        com.jmdargere.cleansmart.data.Proteges.marquerAbri(ctx)
+        abriRafraichir()
+        say(Tr.t("✅ %1 photos copiées à l'abri", fmtNum(nPhotos)) + texteMails)
+    }
 
     fun backupFolderLabel(): String = if (demo) Tr.t("Clé USB (démonstration)") else backup.folderLabel(settings.backupTree)
     fun backupReady(): Boolean = demo || backup.isUsable(settings.backupTree)

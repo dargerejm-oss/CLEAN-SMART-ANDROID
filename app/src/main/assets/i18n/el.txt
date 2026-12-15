@@ -41,11 +41,13 @@
 %1 jetés	%1 πετάχτηκαν
 %1 libres sur %2	%1 ελεύθερα από %2
 %1 libérés sur le téléphone	%1 ελευθερώθηκαν στο τηλέφωνο
+%1 mails	%1 email
 %1 mails dans la boîte · %2 analysés	%1 email στο γραμματοκιβώτιο · %2 αναλύθηκαν
 %1 min %2 s	%1 λεπ. %2 δευτ.
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 που έβαλε το Clean Smart στον κάδο θα διαγραφούν σε %2. Πάτησε εδώ για να τις επαναφέρεις αν θέλεις να τις κρατήσεις.
 %1 newsletters · %2 gros mails	%1 ενημερωτικά · %2 μεγάλα email
 %1 newsletters, %2 gros mails (%3).	%1 ενημερωτικά, %2 μεγάλα email (%3).
+%1 photos et vidéos	%1 φωτογραφίες και βίντεο
 %1 photos trouvées	Βρέθηκαν %1 φωτογραφίες
 %1 photos · %2 vidéos analysées	%1 φωτογραφίες · %2 βίντεο αναλύθηκαν
 %1 photos · %2 vidéos · %3 doublons et rafales écartés	%1 φωτογραφίες · %2 βίντεο · %3 διπλότυπα και ριπές παραμερίστηκαν
@@ -164,8 +166,10 @@ Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une 
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	Κάθε Κυριακή, τα ασφαλή άχρηστα αρχεία, το spam, οι διαφημίσεις και τα newsletter φεύγουν μόνα τους (ανακτήσιμα για 30 ημέρες). Μια ειδοποίηση σου λέει πόσος χώρος ελευθερώθηκε και αν υπάρχουν φωτογραφίες για τακτοποίηση.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	Κάθε επιλεγμένο email αποθηκεύεται στον φάκελο αντιγράφων σου:
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	Κάθε βίντεο ξαναφτιάχνεται σε 720p, συχνά 3 έως 5 φορές ελαφρύτερο, και αποθηκεύεται στις Ταινίες / Clean Smart.
+Chercher un expéditeur	Αναζήτηση αποστολέα
 Choisir	Επιλογή
 Choisir le dossier sur le disque	Επιλογή φακέλου στον δίσκο
+Choisir précisément	Επιλογή με ακρίβεια
 Choisir un dossier	Επιλογή φακέλου
 Choisis d'abord le dossier sur ta clé ou ton disque (étape 2).	Διάλεξε πρώτα τον φάκελο στο στικάκι ή στον δίσκο (βήμα 2).
 Choisis d'abord le dossier sur ta clé ou ton disque (étape « Le disque »).	Διάλεξε πρώτα τον φάκελο στο στικάκι ή στον δίσκο (βήμα «Ο δίσκος»).
@@ -175,19 +179,24 @@ Choisis d'abord un dossier de sauvegarde (carte SD, clé USB, Drive).	Διάλε
 Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	Διάλεξε πρώτα φάκελο αντιγράφων και κάνε ένα αντίγραφο.
 Choisis d'abord un dossier de sauvegarde.	Διάλεξε πρώτα φάκελο αντιγράφων.
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	Διάλεξε τα email σου: κρατιούνται με τα συνημμένα τους, τα PDF σε ξεχωριστό φάκελο
+Choisis tes photos et tes mails à protéger, même des autres applis.	Διάλεξε τις φωτογραφίες και τα email που θα προστατευτούν, ακόμη και από άλλες εφαρμογές.
 Choisis une carte SD, une clé USB ou Google Drive	Διάλεξε κάρτα SD, στικάκι USB ή Google Drive
+Choisis une carte SD, une clé USB ou un cloud	Διάλεξε κάρτα SD, USB ή cloud
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Διάλεξε μια κατηγορία (διπλότυπα, αποτυχημένες φωτογραφίες, στιγμιότυπα…) για να δεις τι προτείνει το Clean Smart. Τίποτα δεν διαγράφεται μέχρι να πατήσεις «Καθάρισμα».
 Choix des plus belles photos…	Επιλογή των ωραιότερων φωτογραφιών…
 Clean Smart : copie automatique	Clean Smart: αυτόματη αντιγραφή
 Clean Smart attend les fichiers dans Download…	Το Clean Smart περιμένει τα αρχεία στο Download…
 Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Το Clean Smart ψάχνει προσωρινά και άχρηστα αρχεία. Οι φωτογραφίες, τα βίντεο και η μουσική σου δεν αγγίζονται ποτέ. Τα αμφίβολα περιμένουν 7 ημέρες σε έναν κάδο.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Το Clean Smart διαβάζει τα τελευταία 3.000 email (δεν διαγράφεται τίποτα).
+Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Το Clean Smart δεν διαγράφει τίποτα χωρίς την έγκρισή σου: όλα περνούν από κάδο και ό,τι προστατεύεις δεν προτείνεται ποτέ για διαγραφή.
+Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Το Clean Smart δεν τα διαγράφει ποτέ και το ασφαλές αντίγραφο τα περιλαμβάνει πάντα. Οι φωτογραφίες με ⭐ προστατεύονται επίσης.
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Το Clean Smart κοιτάζει το κινητό, τις φωτογραφίες και το email σου. Σε αυτό το βήμα δεν διαγράφεται τίποτα.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Το Clean Smart κοιτάζει όλες τις φωτογραφίες σου (δεν διαγράφεται τίποτα).
 Clean Smart trouve en un clic :	Το Clean Smart βρίσκει με ένα πάτημα:
 Clé USB (démonstration)	Στικάκι USB (επίδειξη)
 Clé USB ou disque dur, avec un adaptateur USB-C	Στικάκι USB ή σκληρός δίσκος, με αντάπτορα USB-C
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Επίλεξε τα μηνύματα που θες να κρατήσεις: αντιγράφονται με τα συνημμένα στον φάκελο αντιγράφων. Αν διακοπεί, την επόμενη φορά συνεχίζει από εκεί που έμεινε.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	Τσέκαρε για ασφάλεια. Η ασπίδα 🛡️ προστατεύει τον φάκελο για πάντα: το Clean Smart δεν τον διαγράφει ποτέ. Μία φωτογραφία προστατεύεται με ⭐ (αγαπημένο) στη γκαλερί. Τα διπλότυπα και οι αποτυχημένες φωτογραφίες δεν αντιγράφονται.
 Colis et livraisons	Δέματα και παραδόσεις
 Combien de place faut-il ?	Πόσος χώρος χρειάζεται;
 Comme le téléphone	Όπως το τηλέφωνο
@@ -197,6 +206,7 @@ Compresser %1 ?	Συμπίεση %1;
 Compression des vidéos	Συμπίεση βίντεο
 Compris	Κατάλαβα
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	Σύνδεσε το γραμματοκιβώτιό σου (Gmail, Outlook, Yahoo, Orange, Free…): ενημερωτικά, μεγάλα και παλιά email για ταξινόμηση, τα σημαντικά κρατιούνται πάντα.
+Connecte ta boîte mail dans « Mails » pour choisir ici les expéditeurs à mettre à l'abri.	Σύνδεσε το γραμματοκιβώτιό σου στα «Email» για να επιλέξεις εδώ τους αποστολείς.
 Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	Σύνδεσε το email σου και διάλεξε: ταξινόμηση αποστολέων, ασφάλιση των σημαντικών ή άδειασμα παλιών μηνυμάτων. Τα μηνύματα τράπεζας, εφορίας και υγείας δεν αγγίζονται ποτέ.
 Connecter	Σύνδεση
 Connecter ma boîte mail	Σύνδεση του γραμματοκιβωτίου μου
@@ -273,6 +283,7 @@ Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de 
 Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Το Facebook, το WhatsApp, το Chrome… κρατούν προσωρινά αντίγραφα που ξαναδημιουργούνται μόνα τους. Άνοιξε Clean Smart > Τηλέφωνο > Καθάρισμα προσωρινών μνημών: σε οδηγώ εφαρμογή-εφαρμογή.
 Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Το Facebook, το WhatsApp, το Chrome… κρατούν προσωρινά αντίγραφα. Δώσε μία φορά «Πρόσβαση σε δεδομένα χρήσης» για να τα δεις και να τα καθαρίσεις.
 Factures et papiers	Λογαριασμοί και έγγραφα
+Factures et papiers (impôts, contrats, attestations…)	Τιμολόγια και χαρτιά (φόροι, συμβόλαια, βεβαιώσεις…)
 Faire le ménage sûr ?	Να γίνει ο ασφαλής καθαρισμός;
 Fait ✔	Έγινε ✔
 Famille	Οικογένεια
@@ -328,6 +339,8 @@ Je mets l'important à l'abri	Βάζω τα σημαντικά σε ασφαλέ
 Je mets à l'abri	Κρατάω ασφαλές αντίγραφο
 Je mets à l'abri les bonnes	Βάζω τις καλές σε ασφαλές μέρος
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Καθαρίζω μόνο ό,τι είναι χωρίς ρίσκο, κρατάω όλα τα υπόλοιπα και σου δείχνω τον απολογισμό. Μπορείς να τα αναιρέσεις όλα.
+Je prépare la liste	Ετοιμάζω τη λίστα
+Je prépare la liste…	Ετοιμάζω τη λίστα…
 Je regarde	Κοιτάζω
 Je regarde le cache de tes applis…	Κοιτάω την προσωρινή μνήμη των εφαρμογών σου…
 Je regarde tout	Κοιτάζω τα πάντα
@@ -341,6 +354,7 @@ Jeter les gros mails ?	Πέταμα των μεγάλων email;
 Jeter les newsletters ?	Πέταμα των ενημερωτικών;
 Jeter les originaux ?	Πέταμα των πρωτοτύπων;
 Jeter les vieux mails ?	Πέταμα των παλιών email;
+Journal	Ιστορικό
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	Αρχεία καταγραφής, προσωρινά αντίγραφα, εγκαταλειμμένες λήψεις. Δεν χρειάζονται πια.
 L'adresse et le mot de passe seront effacés du téléphone.	Η διεύθυνση και ο κωδικός θα σβηστούν από το τηλέφωνο.
 L'important est à l'abri, le reste est parti	Τα σημαντικά είναι ασφαλή, τα υπόλοιπα έφυγαν
@@ -433,6 +447,7 @@ Mettre à l'abri	Σε ασφαλές μέρος
 Mettre à l'abri l'important	Τα σημαντικά μπαίνουν σε ασφαλές μέρος
 Miniatures	Μικρογραφίες
 Mise à jour	Ενημέρωση
+Mise à l'abri	Θέση σε ασφάλεια
 Mise à la corbeille…	Μεταφορά στον κάδο…
 Mode d'emploi	Οδηγίες χρήσης
 Mode d'emploi introuvable.	Οι οδηγίες χρήσης δεν βρέθηκαν.
@@ -485,6 +500,7 @@ Ouvrir la page de %1	Άνοιγμα της σελίδας του %1
 Ouvrir la page du mot de passe d'application	Άνοιγμα της σελίδας κωδικού εφαρμογής
 Ouvrir privacy.apple.com	Άνοιγμα του privacy.apple.com
 Ouvrir « Libérer de l'espace » d'Android	Άνοιγμα της «Απελευθέρωσης χώρου» του Android
+Où mettre à l'abri	Πού να μπει σε ασφάλεια
 PDF souvenir	Αναμνηστικό PDF
 PHOTOS ET VIDÉOS	ΦΩΤΟΓΡΑΦΙΕΣ ΚΑΙ ΒΙΝΤΕΟ
 PROTECTION	ΠΡΟΣΤΑΣΙΑ
@@ -531,6 +547,7 @@ Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	Πρόβλεψε
 QUI T'ÉCRIT LE PLUS	ΠΟΙΟΣ ΣΟΥ ΓΡΑΦΕΙ ΠΙΟ ΣΥΧΝΑ
 Quand le mail de %1 est arrivé	Όταν έρθει το email της %1
 Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	Τέσσερα βήματα για ένα τακτοποιημένο γραμματοκιβώτιο. Τα διαγραμμένα μηνύματα μένουν στον κάδο του email σου 30 ημέρες.
+Quels dossiers de photos, quels expéditeurs de mails, et ce que tu protèges pour toujours (🛡️).	Ποιοι φάκελοι φωτογραφιών, ποιοι αποστολείς και τι προστατεύεις για πάντα (🛡️).
 Quitter	Έξοδος
 Quitter Google Photos	Αποχώρηση από το Google Photos
 Quitter iCloud Photos	Αποχώρηση από τις Φωτογραφίες iCloud
@@ -560,6 +577,7 @@ Remettre les fichiers	Επαναφορά των αρχείων
 Replier ▲	Σύμπτυξη ▲
 Restes d'applis désinstallées	Υπολείμματα απεγκατεστημένων εφαρμογών
 Restes d'applis désinstallées…	Υπολείμματα απεγκατεστημένων εφαρμογών…
+Retirer	Αφαίρεση
 Revenu : +%1 en %2	Επέστρεψε: +%1 σε %2
 Revoir ce que j'ai gardé	Ξαναδές ό,τι κράτησα
 Revoir les caches ›	Δες ξανά τις προσωρινές μνήμες ›
@@ -568,6 +586,7 @@ Rien	Τίποτα
 Rien n'a été supprimé.	Δεν διαγράφηκε τίποτα.
 Rien n'a été vidé	Δεν καθαρίστηκε τίποτα
 Rien n'est perdu	Δεν χάνεται τίποτα
+Rien n'est protégé pour l'instant.	Δεν υπάρχει ακόμη τίποτα προστατευμένο.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	Τίποτα δεν διαγράφεται χωρίς τη συγκατάθεσή σου: όλα περνούν από τον κάδο.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Τίποτα για ελευθέρωση: καμία παλιά φωτογραφία δεν είναι ακόμα στο αντίγραφο. Τρέξε πρώτα «Αντίγραφο όλων των φωτογραφιών μου».
 Rien à nettoyer	Τίποτα για καθάρισμα
@@ -648,6 +667,7 @@ Temps restant	Χρόνος που απομένει
 Terminer	Τέλος
 Terminer la demande	Ολοκλήρωση αιτήματος
 Terminé	Τέλος
+Tes contacts, les banques, l'administration, la santé et tes expéditeurs protégés sont cochés d'office. Coche ou décoche les autres. Le bouclier 🛡️ garde l'expéditeur pour toujours.	Οι επαφές σου, οι τράπεζες, οι υπηρεσίες, η υγεία και οι προστατευμένοι αποστολείς είναι ήδη τσεκαρισμένοι. Τσέκαρε ή ξε-τσέκαρε τους άλλους. Η ασπίδα 🛡️ κρατά τον αποστολέα για πάντα.
 Tes photos d'iPhone sur une clé ou un disque, par année, sans doublon	Οι φωτογραφίες του iPhone σου σε στικάκι ή δίσκο, ανά έτος, χωρίς διπλότυπα
 Tes photos des 2 derniers mois ne sont pas encore sur le disque. Demande une nouvelle copie sur Google Takeout, puis le mode automatique n'ajoutera que les nouvelles photos, sans doublon.	Οι φωτογραφίες σου των 2 τελευταίων μηνών δεν είναι ακόμα στον δίσκο. Ζήτα νέο αντίγραφο στο Google Takeout και η αυτόματη λειτουργία θα προσθέσει μόνο τις νέες, χωρίς διπλότυπα.
 Tes photos des 2 derniers mois ne sont pas encore sur le disque. Demande une nouvelle copie à Apple : Clean Smart n'ajoutera que les nouvelles photos, sans doublon.	Οι φωτογραφίες σου των 2 τελευταίων μηνών δεν είναι ακόμα στον δίσκο. Ζήτα νέο αντίγραφο από την Apple: το Clean Smart θα προσθέσει μόνο τις νέες, χωρίς διπλότυπα.
@@ -677,6 +697,7 @@ Toucher pour voir	Πάτα για να δεις
 Toujours garder	Πάντα κράτημα
 Toujours jeter	Πάντα πέταμα
 Tous les fichiers sont traités ?	Επεξεργάστηκαν όλα τα αρχεία;
+Tous les mails avec un PDF	Όλα τα email με PDF
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	Όλα τα email του %1 (τουλάχιστον %2 email) πάνε στον κάδο του email σου.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	Όλα τα email από %1 αποστολέα(είς) ενημερωτικών πάνε στον κάδο του email σου (όλα τα εισερχόμενα, όχι μόνο όσα αναλύθηκαν).\n\nΜπορείς να τα επαναφέρεις από τον κάδο.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	Ό,τι έφυγε είναι σε κάδο για 30 ημέρες. Μπορείς να τα επαναφέρεις όλα με ένα πάτημα.
@@ -690,6 +711,7 @@ Tout passe par la corbeille : 30 jours pour récupérer. Et « J'ai fait une bê
 Tout recommencer	Όλα από την αρχή
 Tout recommencer ?	Όλα από την αρχή;
 Tout remettre	Επαναφορά όλων
+Tout sauvegarder (toute la boîte de réception)	Αποθήκευση όλων (ολόκληρο το εισερχόμενο)
 Tout son contenu est copié et vérifié sur le disque. Le supprimer fait de la place pour le suivant.\n\nTes photos restent aussi dans Google Photos.	Όλο το περιεχόμενό του έχει αντιγραφεί και ελεγχθεί στον δίσκο. Η διαγραφή του κάνει χώρο για το επόμενο.\n\nΟι φωτογραφίες σου μένουν και στο Google Photos.
 Tout va bien, continue comme ça !	Όλα καλά, συνέχισε έτσι!
 Tout était déjà sauvegardé 👍	Όλα είχαν ήδη αποθηκευτεί 👍
@@ -727,6 +749,7 @@ Un souci ? Écris-moi	Κάποιο πρόβλημα; Γράψε μου
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Μία κάρτα ανά αποστολέα: σύρε αριστερά για να πετάξεις ΟΛΑ του τα email, δεξιά για να τον κρατήσεις.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Μία κάρτα ανά αποστολέα: σύρε αριστερά για να πετάξεις ΟΛΑ τα μηνύματά του, δεξιά για να τα κρατήσεις.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Ένα αντίγραφο όσων μετράνε, σε κάρτα SD, στικάκι USB ή Google Drive. Μόνο οι καλές φωτογραφίες: ποτέ διπλότυπα ή αποτυχημένες.
+Une copie est mise en dehors du téléphone. Si une autre appli (galerie, nettoyeur, cloud…) efface un fichier, si le téléphone tombe en panne ou se perd, ta copie est là.	Ένα αντίγραφο φυλάσσεται εκτός τηλεφώνου. Αν μια άλλη εφαρμογή (γκαλερί, καθαριστής, cloud…) σβήσει ένα αρχείο ή το τηλέφωνο χαλάσει ή χαθεί, το αντίγραφό σου υπάρχει.
 Une notification quand il t'écrit	Μια ειδοποίηση όταν σου γράφει
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	Μία φωτογραφία τη φορά: σύρε αριστερά για πέταμα, δεξιά για κράτημα
 Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	Μία φωτογραφία τη φορά: σύρε αριστερά για πέταμα, δεξιά για να τη κρατήσεις.
@@ -911,7 +934,9 @@ vieux mails	παλιά email
 ✅ %1 doublon(s) supprimé(s)	✅ %1 διπλότυπο(α) διαγράφηκαν
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 email αποθηκεύτηκαν · %2 PDF · αρχείο CleanSmart/Mails/index.html ενημερωμένο
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 σημαντικά email ασφαλή · %2 PDF μαζεμένα · αρχείο index.html ενημερωμένο
+✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 email ασφαλή · %2 PDF συγκεντρώθηκαν · το αρχείο index.html ενημερώθηκε
 ✅ %1 nouvelle(s) photo(s) sauvegardée(s)	✅ %1 νέα(ες) φωτογραφία(ες) αποθηκεύτηκαν
+✅ %1 photos copiées à l'abri	✅ %1 φωτογραφίες αντιγράφηκαν σε ασφαλές μέρος
 ✅ %1 · depuis %2	✅ %1 · εδώ και %2
 ✅ %1 à l'abri	✅ %1 ασφαλή
 ✅ 312 mails importants à l'abri (démonstration)	✅ 312 σημαντικά email ασφαλή (επίδειξη)
@@ -923,6 +948,7 @@ vieux mails	παλιά email
 ✅ Fichier %1 terminé	✅ Το αρχείο %1 ολοκληρώθηκε
 ✅ La copie sur le disque est complète et vérifiée.	✅ Το αντίγραφο στον δίσκο είναι πλήρες και ελεγμένο.
 ✅ Mails sauvegardés (démonstration)	✅ Τα email αποθηκεύτηκαν (επίδειξη)
+✅ Mise à l'abri terminée (démonstration)	✅ Η θέση σε ασφάλεια ολοκληρώθηκε (επίδειξη)
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ αντίγραφο πλήρες και ελεγμένο\n✅ το αντίγραφο του τηλεφώνου απενεργοποιήθηκε\n✅ οι φωτογραφίες ελέγχθηκαν στον δίσκο\n\nΆνοιγμα του %1; Εσύ διαλέγεις τι θα σβήσεις.
 ✅ copié et vérifié	✅ αντιγράφηκε και ελέγχθηκε
 ✅ copié, vérifié, supprimé du téléphone	✅ αντιγράφηκε, ελέγχθηκε, διαγράφηκε από το τηλέφωνο
@@ -930,6 +956,7 @@ vieux mails	παλιά email
 ✉️ %1 mails	✉️ %1 email
 ✉️ %1 mails (dossier « Mails Gmail », ouvre index.html)\n	✉️ %1 email (φάκελος «Mails Gmail», άνοιξε το index.html)\n
 ✉️ Boîte mail	✉️ Γραμματοκιβώτιο
+✉️ MAILS : QUELS EXPÉDITEURS	✉️ EMAIL: ΠΟΙΟΙ ΑΠΟΣΤΟΛΕΙΣ
 ✉️ Mails	✉️ Email
 ✉️ Mails de %1	✉️ Email από %1
 ✉️ Mails sans risque	✉️ Email χωρίς κίνδυνο
@@ -1006,6 +1033,7 @@ vieux mails	παλιά email
 💾 Sauvegarder %1	💾 Αποθήκευση %1
 💾 Sauvegarder toutes mes photos	💾 Αντίγραφο όλων των φωτογραφιών μου
 💾 Sauver des mails	💾 Αποθήκευση email
+📁 Choisir d'abord le dossier	📁 Διάλεξε πρώτα φάκελο
 📁 Choisir le dossier de sauvegarde	📁 Επιλογή φακέλου αντιγράφων
 📁 Choisir un dossier	📁 Επιλογή φακέλου
 📁 CleanSmart / Mails : le mail complet (.eml)\n📕 CleanSmart / PDF : tous les PDF réunis\n📎 CleanSmart / Pieces jointes : les autres fichiers	📁 CleanSmart / Mails: όλο το email (.eml)\n📕 CleanSmart / PDF: όλα τα PDF μαζί\n📎 CleanSmart / Pieces jointes: τα άλλα αρχεία
@@ -1032,6 +1060,7 @@ vieux mails	παλιά email
 📱 Téléphone	📱 Τηλέφωνο
 📱 Téléphone presque plein	📱 Το τηλέφωνο σχεδόν γέμισε
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 %1 φωτογραφίες και %2 βίντεο αντιγράφηκαν και ελέγχθηκαν, ταξινομημένα ανά έτος\n
+📸 PHOTOS : QUELS DOSSIERS	📸 ΦΩΤΟΓΡΑΦΙΕΣ: ΠΟΙΟΙ ΦΑΚΕΛΟΙ
 📸 Photos	📸 Φωτογραφίες
 🔄 %1 et %2 seront reproposés au prochain ménage.	🔄 %1 και %2 θα ξαναπροταθούν στο επόμενο καθάρισμα.
 🔄 Analyser à nouveau	🔄 Νέα ανάλυση
@@ -1050,6 +1079,7 @@ vieux mails	παλιά email
 🔓 Une autorisation pour en savoir plus	🔓 Μία άδεια για περισσότερα
 🔓 Une autorisation, une seule fois	🔓 Μία άδεια, μία φορά μόνο
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 Μία φορά μόνο: επίτρεψε την «Πρόσβαση σε όλα τα αρχεία» για να βλέπει το Clean Smart τον φάκελο Download. Διαβάζει μόνο τα αρχεία του %1.
+🔔 Depuis ta dernière mise à l'abri, tu as protégé %1 élément(s) de plus : lance la mise à l'abri pour les copier.	🔔 Από την τελευταία σου θέση σε ασφάλεια, προστάτευσες άλλα %1 στοιχεία: τρέξ' την για να αντιγραφούν.
 🔔 Mail de %1	🔔 Email από %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Θα ειδοποιηθείς όταν σου γράψει
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Μια υπενθύμιση τον μήνα αν οι προσωρινές μνήμες ξεπερνούν το 1 GB και ένα κουμπί «🧊 Cache» στο widget.
@@ -1075,16 +1105,22 @@ vieux mails	παλιά email
 🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 Προσοχή: %1 σημαντικά email ΔΕΝ αντιγράφηκαν.
 🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 Αν ένα σημαντικό email δεν αποθηκευτεί, ειδοποιείσαι και μπορείς να ξαναδοκιμάσεις.
 🚫 Se désabonner	🚫 Κατάργηση εγγραφής
+🛟 Mettre à l'abri	🛟 Θέσε σε ασφάλεια
+🛟 Mettre à l'abri ce qui compte	🛟 Βάλε σε ασφάλεια ό,τι μετράει
 🛟 Rien n'est perdu	🛟 Τίποτα δεν χάνεται
+🛟 À l'abri : protégé même des autres applis	🛟 Σε ασφάλεια: προστατεύεται ακόμη και από άλλες εφαρμογές
 🛡️ %1 (mises en favori)	🛡️ %1 (έγιναν αγαπημένες)
 🛡️ %1 rangés dans le dossier « Protégés » de ta messagerie	🛡️ %1 μπήκαν στον φάκελο «Προστατευμένα» του email σου
+🛡️ Déjà protégé par Clean Smart	🛡️ Ήδη προστατευμένο από το Clean Smart
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ Σημαντικός αποστολέας (τράπεζα, δημόσιο, υγεία…): τα email του δεν πετιούνται ποτέ.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ Το κουμπί διαγραφής εμφανίζεται όταν το αντίγραφο είναι πλήρες και τα κουτάκια 1 και 2 είναι επιλεγμένα.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Τα email της τράπεζας, του δημοσίου ή της υγείας δεν πάνε ποτέ στον κάδο.
+🛡️ Mes protégés	🛡️ Τα προστατευμένα μου
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ Δεν ελευθερώνεται ποτέ το %1 πριν ελεγχθεί το αντίγραφο: επίλεξε πρώτα το πρώτο κουτάκι.
 🛡️ Protéger (%1)	🛡️ Προστασία (%1)
 🛡️ Ranger mes mails importants	🛡️ Τακτοποίηση των σημαντικών email μου
 🛡️ Ses mails ne seront jamais jetés	🛡️ Τα email του δεν θα πεταχτούν ποτέ
+🛡️ Voir mes protégés	🛡️ Δες τα προστατευμένα
 🤖 Copie automatique de tes photos	🤖 Αυτόματη αντιγραφή των φωτογραφιών σου
 🤖 Démarrer le mode automatique	🤖 Έναρξη αυτόματης λειτουργίας
 🤖 Tout automatique (le plus simple)	🤖 Όλα αυτόματα (το πιο απλό)

@@ -78,7 +78,7 @@ import com.jmdargere.cleansmart.data.fmtNum
 import com.jmdargere.cleansmart.data.plural
 
 /** Les ecrans de l'appli (navigation simple, sans bibliotheque). */
-private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS, CACHES }
+private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS, CACHES, ABRI }
 
 private fun mediaPerms(): Array<String> =
     if (Build.VERSION.SDK_INT >= 33) arrayOf(Manifest.permission.READ_MEDIA_IMAGES, Manifest.permission.READ_MEDIA_VIDEO)
@@ -124,7 +124,7 @@ fun CleanSmartApp(vm: AppViewModel) {
     var revueSure by rememberSaveable { mutableStateOf(false) }
     fun retour() {
         ecran = when {
-            (ecran == Ecran.TRI || ecran == Ecran.MAIL_TRI || ecran == Ecran.INUTILES || ecran == Ecran.MAILS || ecran == Ecran.CACHES) && depuisParcours -> Ecran.PARCOURS
+            (ecran == Ecran.TRI || ecran == Ecran.MAIL_TRI || ecran == Ecran.INUTILES || ecran == Ecran.MAILS || ecran == Ecran.CACHES || ecran == Ecran.ABRI) && depuisParcours -> Ecran.PARCOURS
             ecran == Ecran.TRI && depuisGuide -> Ecran.GUIDE
             ecran == Ecran.TRI || ecran == Ecran.CATEGORIE -> Ecran.PHOTOS
             ecran == Ecran.APPLIS || ecran == Ecran.CACHES -> Ecran.INUTILES
@@ -326,6 +326,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                         Ecran.PHOTOS -> Tr.t("📸 Photos")
                         Ecran.APPLIS -> Tr.t("📱 Mes applis")
                         Ecran.CACHES -> Tr.t("🧊 Vider les caches")
+                        Ecran.ABRI -> Tr.t("🛟 Mettre à l'abri")
                     }, fontWeight = FontWeight.ExtraBold)
                 },
                 navigationIcon = {
@@ -361,6 +362,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                     openManual = { ecran = Ecran.MANUEL },
                     openInutiles = { ecran = Ecran.INUTILES },
                     openPhotos = { ecran = Ecran.PHOTOS },
+                    openAbri = { ecran = Ecran.ABRI },
                     chooseFolder = { folderLauncher.launch(null) },
                     ask = { confirm = it })
                 Ecran.CATEGORIE -> Categorie(vm, cat, envoyer = ::envoyer, proteger = ::proteger, compresser = ::compresser)
@@ -377,6 +379,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                     connecterMail = { depuisParcours = true; ecran = Ecran.MAILS },
                     voirFichiers = { depuisParcours = true; ecran = Ecran.INUTILES },
                     viderCaches = { depuisParcours = true; ecran = Ecran.CACHES },
+                    abri = { depuisParcours = true; ecran = Ecran.ABRI },
                     trierPhotos = { vm.guideReview(); depuisParcours = true; ecran = Ecran.TRI },
                     trierMails = { vm.mailGuideReview(); depuisParcours = true; ecran = Ecran.MAIL_TRI },
                     choisirDossier = { folderLauncher.launch(null) },
@@ -425,6 +428,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                 Ecran.INUTILES -> Inutiles(vm, ask = { confirm = it }, openApplis = { ecran = Ecran.APPLIS }, openCaches = { ecran = Ecran.CACHES })
                 Ecran.APPLIS -> Applis(vm)
                 Ecran.CACHES -> Caches(vm, fermer = { retour() })
+                Ecran.ABRI -> Abri(vm, chooseFolder = { folderLauncher.launch(null) })
                 Ecran.PHOTOS -> Photos(vm, ::analyser, ::souvenir,
                     openCat = { cat = it; ecran = Ecran.CATEGORIE },
                     openTri = { if (granted(ctx, mediaPerms())) ecran = Ecran.TRI else permLauncher.launch(mediaPerms() + contactPerms) },
@@ -488,6 +492,7 @@ private fun Accueil(
     openManual: () -> Unit,
     openInutiles: () -> Unit,
     openPhotos: () -> Unit,
+    openAbri: () -> Unit,
     chooseFolder: () -> Unit,
     ask: (Confirm) -> Unit,
 ) {
@@ -548,6 +553,11 @@ private fun Accueil(
             MonTelephone(vm, toutFaire)
             Gap(10)
             GrosBouton(vm, toutFaire)
+            Gap(8)
+            // 2.3.14 : la mise a l'abri a son propre bouton, bien visible
+            BigButton(Tr.t("🛟 Mettre à l'abri ce qui compte"), color = Violet, onClick = openAbri)
+            Text(Tr.t("Choisis tes photos et tes mails à protéger, même des autres applis."), color = Gris, fontSize = 13.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().padding(top = 2.dp))
             // seulement apres un menage : annuler / vider la corbeille, sur une petite ligne
             if (vm.lastTrashed.isNotEmpty() || vm.trash.isNotEmpty()) {
                 Row(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalArrangement = Arrangement.SpaceEvenly) {

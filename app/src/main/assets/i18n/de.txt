@@ -41,11 +41,13 @@
 %1 jetés	%1 weggeworfen
 %1 libres sur %2	%1 frei von %2
 %1 libérés sur le téléphone	%1 auf dem Handy freigegeben
+%1 mails	%1 Mails
 %1 mails dans la boîte · %2 analysés	%1 Mails im Postfach · %2 analysiert
 %1 min %2 s	%1 min %2 s
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1, die Clean Smart in den Papierkorb gelegt hat, werden in %2 gelöscht. Tippe hier, um sie zurückzuholen, wenn du sie behalten willst.
 %1 newsletters · %2 gros mails	%1 Newsletter · %2 große Mails
 %1 newsletters, %2 gros mails (%3).	%1 Newsletter, %2 große Mails (%3).
+%1 photos et vidéos	%1 Fotos und Videos
 %1 photos trouvées	%1 Fotos gefunden
 %1 photos · %2 vidéos analysées	%1 Fotos · %2 Videos analysiert
 %1 photos · %2 vidéos · %3 doublons et rafales écartés	%1 Fotos · %2 Videos · %3 Duplikate und Serien aussortiert
@@ -164,8 +166,10 @@ Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une 
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	Jeden Sonntag verschwinden sichere unnütze Dateien, Spam, Werbung und Newsletter von selbst (30 Tage wiederherstellbar). Eine Benachrichtigung sagt dir, wie viel Platz frei wurde und ob Fotos zu sortieren sind.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	Jede gewählte Mail wird in deinem Sicherungsordner gespeichert:
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	Jedes Video wird in 720p neu erstellt, oft 3- bis 5-mal kleiner, und unter Filme / Clean Smart gespeichert.
+Chercher un expéditeur	Absender suchen
 Choisir	Wählen
 Choisir le dossier sur le disque	Ordner auf dem Datenträger wählen
+Choisir précisément	Genau auswählen
 Choisir un dossier	Ordner wählen
 Choisis d'abord le dossier sur ta clé ou ton disque (étape 2).	Wähle zuerst den Ordner auf deinem USB-Stick oder Datenträger (Schritt 2).
 Choisis d'abord le dossier sur ta clé ou ton disque (étape « Le disque »).	Wähle zuerst den Ordner auf deinem USB-Stick oder Datenträger (Schritt „Der Datenträger“).
@@ -175,19 +179,24 @@ Choisis d'abord un dossier de sauvegarde (carte SD, clé USB, Drive).	Wähle zue
 Choisis d'abord un dossier de sauvegarde et fais une sauvegarde.	Wähle zuerst einen Sicherungsordner und mach eine Sicherung.
 Choisis d'abord un dossier de sauvegarde.	Wähle zuerst einen Sicherungsordner.
 Choisis tes mails : ils sont gardés avec leurs pièces jointes, les PDF dans un dossier à part	Wähle deine Mails: Sie werden mit ihren Anhängen gespeichert, die PDFs in einem eigenen Ordner
+Choisis tes photos et tes mails à protéger, même des autres applis.	Wähle Fotos und Mails zum Schutz, auch vor anderen Apps.
 Choisis une carte SD, une clé USB ou Google Drive	Wähle eine SD-Karte, einen USB-Stick oder Google Drive
+Choisis une carte SD, une clé USB ou un cloud	Wähle eine SD-Karte, einen USB-Stick oder eine Cloud
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Wähle eine Kategorie (Duplikate, misslungene Fotos, Screenshots …), um zu sehen, was Clean Smart vorschlägt. Nichts wird gelöscht, bis du „Bereinigen“ tippst.
 Choix des plus belles photos…	Die schönsten Fotos werden ausgewählt…
 Clean Smart : copie automatique	Clean Smart: automatische Kopie
 Clean Smart attend les fichiers dans Download…	Clean Smart wartet auf die Dateien in Download…
 Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart sucht temporäre und unnötige Dateien. Deine Fotos, Videos und Musik werden nie angefasst. Zweifelhaftes wartet 7 Tage in einem Papierkorb.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart liest die letzten 3.000 Mails (nichts wird gelöscht).
+Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart löscht nichts ohne dein Einverständnis: Alles geht erst in einen Papierkorb, und Geschütztes wird nie zum Löschen vorgeschlagen.
+Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart löscht sie nie, und die Sicherung enthält sie immer. Fotos mit ⭐ sind ebenfalls geschützt.
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart schaut sich dein Telefon, deine Fotos und dein Postfach an. In diesem Schritt wird nichts gelöscht.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart schaut sich alle deine Fotos an (nichts wird gelöscht).
 Clean Smart trouve en un clic :	Clean Smart findet mit einem Tipp:
 Clé USB (démonstration)	USB-Stick (Demo)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB-Stick oder Festplatte, mit einem USB-C-Adapter
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Hake die Mails an, die du behalten willst: Sie werden mit Anhängen in deinen Sicherungsordner kopiert. Bricht es ab, macht der nächste Lauf dort weiter.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	Ankreuzen zum Sichern. Das Schild 🛡️ schützt den Ordner für immer: Clean Smart löscht ihn nie. Ein einzelnes Foto schützt du mit ⭐ (Favorit) in der Galerie. Duplikate und misslungene Fotos werden nicht kopiert.
 Colis et livraisons	Pakete und Lieferungen
 Combien de place faut-il ?	Wie viel Platz wird gebraucht?
 Comme le téléphone	Wie das Handy
@@ -197,6 +206,7 @@ Compresser %1 ?	%1 komprimieren?
 Compression des vidéos	Videos werden komprimiert
 Compris	Verstanden
 Connecte ta boîte mail (Gmail, Outlook, Yahoo, Orange, Free…) : newsletters, gros mails et vieux mails à trier, les importants sont toujours gardés.	Verbinde dein Postfach (Gmail, Outlook, Yahoo, Orange, Free…): Newsletter, große und alte Mails zum Sortieren, wichtige bleiben immer erhalten.
+Connecte ta boîte mail dans « Mails » pour choisir ici les expéditeurs à mettre à l'abri.	Verbinde dein Postfach unter „Mails“, um hier die Absender zum Sichern zu wählen.
 Connecte ta messagerie, puis choisis : trier les expéditeurs, mettre l'important à l'abri ou vider les vieux mails. Tes mails de banque, d'impôts et de santé ne sont jamais touchés.	Verbinde dein Postfach und wähle: Absender sortieren, Wichtiges in Sicherheit bringen oder alte Mails leeren. Mails von Bank, Finanzamt und Gesundheit werden nie angefasst.
 Connecter	Verbinden
 Connecter ma boîte mail	Mein Postfach verbinden
@@ -273,6 +283,7 @@ Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de 
 Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome… behalten temporäre Kopien, die von selbst neu entstehen. Öffne Clean Smart > Telefon > Caches leeren: Ich führe dich, App für App.
 Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome… behalten temporäre Kopien. Erlaube einmal den „Zugriff auf Nutzungsdaten“, um sie zu sehen und zu leeren.
 Factures et papiers	Rechnungen und Unterlagen
+Factures et papiers (impôts, contrats, attestations…)	Rechnungen und Unterlagen (Steuern, Verträge, Bescheinigungen…)
 Faire le ménage sûr ?	Sichere Reinigung durchführen?
 Fait ✔	Erledigt ✔
 Famille	Familie
@@ -329,6 +340,8 @@ Je mets l'important à l'abri	Ich bringe das Wichtige in Sicherheit
 Je mets à l'abri	Ich sichere
 Je mets à l'abri les bonnes	Ich bringe die guten in Sicherheit
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Ich räume nur auf, was ohne Risiko ist, behalte alles andere und zeige dir die Bilanz. Du kannst alles rückgängig machen.
+Je prépare la liste	Ich bereite die Liste vor
+Je prépare la liste…	Ich bereite die Liste vor…
 Je regarde	Ich schaue
 Je regarde le cache de tes applis…	Ich sehe mir den Cache deiner Apps an…
 Je regarde tout	Ich schaue mir alles an
@@ -342,6 +355,7 @@ Jeter les gros mails ?	Die großen Mails wegwerfen?
 Jeter les newsletters ?	Die Newsletter wegwerfen?
 Jeter les originaux ?	Die Originale wegwerfen?
 Jeter les vieux mails ?	Die alten Mails wegwerfen?
+Journal	Protokoll
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	Protokolle, temporäre Sicherungen, abgebrochene Downloads. Werden nicht mehr gebraucht.
 L'adresse et le mot de passe seront effacés du téléphone.	Adresse und Passwort werden vom Handy gelöscht.
 L'important est à l'abri, le reste est parti	Das Wichtige ist sicher, der Rest ist weg
@@ -434,6 +448,7 @@ Mettre à l'abri	In Sicherheit bringen
 Mettre à l'abri l'important	Das Wichtige wird in Sicherheit gebracht
 Miniatures	Vorschaubilder
 Mise à jour	Aktualisierung
+Mise à l'abri	In Sicherheit bringen
 Mise à la corbeille…	In den Papierkorb…
 Mode d'emploi	Anleitung
 Mode d'emploi introuvable.	Anleitung nicht gefunden.
@@ -486,6 +501,7 @@ Ouvrir la page de %1	Seite von %1 öffnen
 Ouvrir la page du mot de passe d'application	Seite für das App-Passwort öffnen
 Ouvrir privacy.apple.com	privacy.apple.com öffnen
 Ouvrir « Libérer de l'espace » d'Android	„Speicherplatz freigeben“ von Android öffnen
+Où mettre à l'abri	Wo in Sicherheit bringen
 PDF souvenir	Erinnerungs-PDF
 PHOTOS ET VIDÉOS	FOTOS UND VIDEOS
 PROTECTION	SCHUTZ
@@ -532,6 +548,7 @@ Prévois au moins %1 sur la clé ou le disque (10 % de marge). 	Plane mindestens
 QUI T'ÉCRIT LE PLUS	WER DIR AM MEISTEN SCHREIBT
 Quand le mail de %1 est arrivé	Wenn die Mail von %1 angekommen ist
 Quatre étapes pour une boîte mail en ordre. Les mails jetés vont dans la corbeille de ta messagerie, 30 jours.	Vier Schritte zu einem aufgeräumten Postfach. Gelöschte Mails liegen 30 Tage im Papierkorb deines Postfachs.
+Quels dossiers de photos, quels expéditeurs de mails, et ce que tu protèges pour toujours (🛡️).	Welche Fotoordner, welche Absender und was du für immer schützt (🛡️).
 Quitter	Beenden
 Quitter Google Photos	Google Fotos verlassen
 Quitter iCloud Photos	iCloud-Fotos verlassen
@@ -561,6 +578,7 @@ Remettre les fichiers	Dateien werden zurückgelegt
 Replier ▲	Einklappen ▲
 Restes d'applis désinstallées	Reste deinstallierter Apps
 Restes d'applis désinstallées…	Reste deinstallierter Apps…
+Retirer	Entfernen
 Revenu : +%1 en %2	Zurück: +%1 in %2
 Revoir ce que j'ai gardé	Behaltenes erneut prüfen
 Revoir les caches ›	Caches noch einmal ansehen ›
@@ -569,6 +587,7 @@ Rien	Nichts
 Rien n'a été supprimé.	Nichts wurde gelöscht.
 Rien n'a été vidé	Nichts wurde geleert
 Rien n'est perdu	Nichts geht verloren
+Rien n'est protégé pour l'instant.	Noch nichts geschützt.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	Nichts wird ohne deine Zustimmung gelöscht: Alles geht über den Papierkorb.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Nichts freizugeben: Noch kein altes Foto ist in der Sicherung. Starte zuerst „Alle meine Fotos sichern“.
 Rien à nettoyer	Nichts zu reinigen
@@ -649,6 +668,7 @@ Temps restant	Verbleibende Zeit
 Terminer	Fertig
 Terminer la demande	Anfrage abschließen
 Terminé	Fertig
+Tes contacts, les banques, l'administration, la santé et tes expéditeurs protégés sont cochés d'office. Coche ou décoche les autres. Le bouclier 🛡️ garde l'expéditeur pour toujours.	Deine Kontakte, Banken, Behörden, Gesundheit und geschützte Absender sind schon angekreuzt. Kreuze die anderen an oder ab. Das Schild 🛡️ behält den Absender für immer.
 Tes photos d'iPhone sur une clé ou un disque, par année, sans doublon	Deine iPhone-Fotos auf einem Stick oder Datenträger, nach Jahr, ohne Duplikate
 Tes photos des 2 derniers mois ne sont pas encore sur le disque. Demande une nouvelle copie sur Google Takeout, puis le mode automatique n'ajoutera que les nouvelles photos, sans doublon.	Deine Fotos der letzten 2 Monate sind noch nicht auf dem Datenträger. Fordere bei Google Takeout eine neue Kopie an, dann fügt der Automatikmodus nur die neuen Fotos hinzu, ohne Duplikate.
 Tes photos des 2 derniers mois ne sont pas encore sur le disque. Demande une nouvelle copie à Apple : Clean Smart n'ajoutera que les nouvelles photos, sans doublon.	Deine Fotos der letzten 2 Monate sind noch nicht auf dem Datenträger. Fordere bei Apple eine neue Kopie an: Clean Smart fügt nur die neuen Fotos hinzu, ohne Duplikate.
@@ -678,6 +698,7 @@ Toucher pour voir	Tippen zum Ansehen
 Toujours garder	Immer behalten
 Toujours jeter	Immer wegwerfen
 Tous les fichiers sont traités ?	Sind alle Dateien verarbeitet?
+Tous les mails avec un PDF	Alle Mails mit PDF
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	Alle Mails von %1 (mindestens %2 Mails) kommen in den Papierkorb deines Postfachs.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	Alle Mails von %1 Newsletter-Absender(n) kommen in den Papierkorb deines Postfachs (der ganze Posteingang, nicht nur die analysierten Mails).\n\nDu kannst sie aus dem Papierkorb zurückholen.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	Alles, was weg ist, liegt 30 Tage im Papierkorb. Du kannst alles mit einem Tipp zurückholen.
@@ -691,6 +712,7 @@ Tout passe par la corbeille : 30 jours pour récupérer. Et « J'ai fait une bê
 Tout recommencer	Alles neu beginnen
 Tout recommencer ?	Alles neu beginnen?
 Tout remettre	Alles zurückholen
+Tout sauvegarder (toute la boîte de réception)	Alles sichern (den ganzen Posteingang)
 Tout son contenu est copié et vérifié sur le disque. Le supprimer fait de la place pour le suivant.\n\nTes photos restent aussi dans Google Photos.	Der ganze Inhalt ist auf dem Datenträger kopiert und geprüft. Löschen schafft Platz für die nächste.\n\nDeine Fotos bleiben auch in Google Fotos.
 Tout va bien, continue comme ça !	Alles gut, mach weiter so!
 Tout était déjà sauvegardé 👍	Alles war schon gesichert 👍
@@ -728,6 +750,7 @@ Un souci ? Écris-moi	Ein Problem? Schreib mir
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Eine Karte pro Absender: nach links wischen, um ALLE seine Mails wegzuwerfen, nach rechts, um ihn zu behalten.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Eine Karte pro Absender: nach links wischen wirft ALLE seine Mails weg, nach rechts behält sie.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Eine Kopie dessen, was zählt, auf SD-Karte, USB-Stick oder Google Drive. Nur die guten Fotos: nie Duplikate oder misslungene.
+Une copie est mise en dehors du téléphone. Si une autre appli (galerie, nettoyeur, cloud…) efface un fichier, si le téléphone tombe en panne ou se perd, ta copie est là.	Eine Kopie liegt außerhalb des Telefons. Löscht eine andere App (Galerie, Reiniger, Cloud…) eine Datei oder geht das Telefon kaputt oder verloren, ist deine Kopie noch da.
 Une notification quand il t'écrit	Eine Benachrichtigung, wenn er dir schreibt
 Une photo à la fois : glisse à gauche pour jeter, à droite pour garder	Ein Foto nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten
 Une photo à la fois : glisse à gauche pour la jeter, à droite pour la garder.	Ein Foto nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten.
@@ -912,7 +935,9 @@ vieux mails	alte Mails
 ✅ %1 doublon(s) supprimé(s)	✅ %1 Duplikat(e) gelöscht
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 Mail(s) gesichert · %2 PDF · Archiv CleanSmart/Mails/index.html aktuell
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 wichtige Mails sicher · %2 PDFs gesammelt · Archiv index.html aktuell
+✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 Mails gesichert · %2 PDFs gesammelt · index.html-Archiv aktuell
 ✅ %1 nouvelle(s) photo(s) sauvegardée(s)	✅ %1 neue(s) Foto(s) gesichert
+✅ %1 photos copiées à l'abri	✅ %1 Fotos in Sicherheit kopiert
 ✅ %1 · depuis %2	✅ %1 · seit %2
 ✅ %1 à l'abri	✅ %1 in Sicherheit
 ✅ 312 mails importants à l'abri (démonstration)	✅ 312 wichtige Mails sicher (Demo)
@@ -924,6 +949,7 @@ vieux mails	alte Mails
 ✅ Fichier %1 terminé	✅ Datei %1 fertig
 ✅ La copie sur le disque est complète et vérifiée.	✅ Die Kopie auf dem Datenträger ist vollständig und geprüft.
 ✅ Mails sauvegardés (démonstration)	✅ Mails gesichert (Demo)
+✅ Mise à l'abri terminée (démonstration)	✅ In Sicherheit gebracht (Demo)
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ Kopie vollständig und geprüft\n✅ Sicherung am Handy ausgeschaltet\n✅ Fotos auf dem Datenträger angesehen\n\n%1 öffnen? Du entscheidest selbst, was du löschst.
 ✅ copié et vérifié	✅ kopiert und geprüft
 ✅ copié, vérifié, supprimé du téléphone	✅ kopiert, geprüft, vom Handy gelöscht
@@ -931,6 +957,7 @@ vieux mails	alte Mails
 ✉️ %1 mails	✉️ %1 Mails
 ✉️ %1 mails (dossier « Mails Gmail », ouvre index.html)\n	✉️ %1 Mails (Ordner „Mails Gmail“, öffne index.html)\n
 ✉️ Boîte mail	✉️ Postfach
+✉️ MAILS : QUELS EXPÉDITEURS	✉️ MAILS: WELCHE ABSENDER
 ✉️ Mails	✉️ Mails
 ✉️ Mails de %1	✉️ Mails von %1
 ✉️ Mails sans risque	✉️ Risikolose Mails
@@ -1007,6 +1034,7 @@ vieux mails	alte Mails
 💾 Sauvegarder %1	💾 %1 sichern
 💾 Sauvegarder toutes mes photos	💾 Alle meine Fotos sichern
 💾 Sauver des mails	💾 Mails sichern
+📁 Choisir d'abord le dossier	📁 Wähle zuerst den Ordner
 📁 Choisir le dossier de sauvegarde	📁 Sicherungsordner wählen
 📁 Choisir un dossier	📁 Ordner wählen
 📁 CleanSmart / Mails : le mail complet (.eml)\n📕 CleanSmart / PDF : tous les PDF réunis\n📎 CleanSmart / Pieces jointes : les autres fichiers	📁 CleanSmart / Mails: die ganze Mail (.eml)\n📕 CleanSmart / PDF: alle PDFs gesammelt\n📎 CleanSmart / Pieces jointes: die anderen Dateien
@@ -1033,6 +1061,7 @@ vieux mails	alte Mails
 📱 Téléphone	📱 Handy
 📱 Téléphone presque plein	📱 Handy fast voll
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 %1 Fotos und %2 Videos kopiert und geprüft, nach Jahr geordnet\n
+📸 PHOTOS : QUELS DOSSIERS	📸 FOTOS: WELCHE ORDNER
 📸 Photos	📸 Fotos
 🔄 %1 et %2 seront reproposés au prochain ménage.	🔄 %1 und %2 werden beim nächsten Aufräumen wieder vorgeschlagen.
 🔄 Analyser à nouveau	🔄 Neu analysieren
@@ -1051,6 +1080,7 @@ vieux mails	alte Mails
 🔓 Une autorisation pour en savoir plus	🔓 Eine Berechtigung für mehr Infos
 🔓 Une autorisation, une seule fois	🔓 Eine Berechtigung, nur einmal
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 Nur einmal: Erlaube „Zugriff auf alle Dateien“, damit Clean Smart den Ordner Download sieht. Es liest nur die Dateien von %1.
+🔔 Depuis ta dernière mise à l'abri, tu as protégé %1 élément(s) de plus : lance la mise à l'abri pour les copier.	🔔 Seit deiner letzten Sicherung hast du %1 Element(e) mehr geschützt: Starte sie, um sie zu kopieren.
 🔔 Mail de %1	🔔 Mail von %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Du wirst benachrichtigt, wenn er dir schreibt
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Eine Erinnerung pro Monat, wenn die Caches über 1 GB wiegen, und eine Schaltfläche „🧊 Caches“ im Widget.
@@ -1076,16 +1106,23 @@ vieux mails	alte Mails
 🚨 Attention : %1 mail(s) important(s) n'ont PAS pu être sauvegardés.	🚨 Achtung: %1 wichtige Mail(s) konnten NICHT gesichert werden.
 🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer.	🚨 Konnte eine wichtige Mail nicht gesichert werden, wirst du gewarnt und kannst es erneut versuchen.
 🚫 Se désabonner	🚫 Abmelden
+🛟 Mettre à l'abri	🛟 In Sicherheit bringen
+🛟 Mettre à l'abri ce qui compte	🛟 Wichtiges in Sicherheit bringen
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 Neu: „In Sicherheit bringen“. Du wählst Fotos und Mails zum Schutz, auch vor anderen Apps, mit einem Schild 🛡️, damit sie nie gelöscht werden.
 🛟 Rien n'est perdu	🛟 Nichts ist verloren
+🛟 À l'abri : protégé même des autres applis	🛟 In Sicherheit: auch vor anderen Apps geschützt
 🛡️ %1 (mises en favori)	🛡️ %1 (als Favorit markiert)
 🛡️ %1 rangés dans le dossier « Protégés » de ta messagerie	🛡️ %1 im Ordner „Geschützt“ deines Postfachs abgelegt
+🛡️ Déjà protégé par Clean Smart	🛡️ Schon von Clean Smart geschützt
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ Wichtiger Absender (Bank, Behörde, Gesundheit…): Seine Mails werden nie weggeworfen.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ Die Löschtaste erscheint, wenn die Kopie vollständig ist und die Felder 1 und 2 angekreuzt sind.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Mails von deiner Bank, von Behörden oder zur Gesundheit kommen nie in den Papierkorb.
+🛡️ Mes protégés	🛡️ Meine geschützten Elemente
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ %1 wird nie freigeräumt, bevor die Kopie geprüft ist: Kreuze zuerst das erste Feld an.
 🛡️ Protéger (%1)	🛡️ Schützen (%1)
 🛡️ Ranger mes mails importants	🛡️ Meine wichtigen Mails ablegen
 🛡️ Ses mails ne seront jamais jetés	🛡️ Seine Mails werden nie weggeworfen
+🛡️ Voir mes protégés	🛡️ Meine geschützten Elemente
 🤖 Copie automatique de tes photos	🤖 Automatische Kopie deiner Fotos
 🤖 Démarrer le mode automatique	🤖 Automatikmodus starten
 🤖 Tout automatique (le plus simple)	🤖 Ganz automatisch (am einfachsten)
