@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2)이(가) 바로 공간을 확보하기 위해 영구 삭제됩니다.\n\n복원할 수 없습니다.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  버릴 항목 %3
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2 (%3 동안).
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: 뉴스레터와 광고(보낸 사람 %2), 알림, 중복 메일.
 %1 : pubs, newsletters, notifications, doublons.	%1: 광고, 뉴스레터, 알림, 중복.
+%1 : rien n'a changé (cache pas vidé)	%1: 변화 없음(캐시를 지우지 않음)
 %1 Go · prévois %2	%1 GB · %2 준비
 %1 analysées	%1 분석함
 %1 attendent ta décision	%1이(가) 결정을 기다려요
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	위험 없이 정리할 %1 · %2이(가) 결정을 기다려요
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	볼 것 %1: 조금 흐린 사진, WhatsApp으로 받은 사진, 최근 스크린샷.
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	%1을(를) 한 장씩 확인하세요. 왼쪽으로 밀면 버리고, 오른쪽으로 밀면 보관(즐겨찾기 ⭐).
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	%2에서 %1을(를) 확보할 수 있어요(Facebook, WhatsApp, Chrome 등). 앱을 하나씩 안내해 드릴게요. 2분이면 됩니다. 잃는 것은 없고 저절로 다시 만들어져요.
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	정리할 %1: 그 메일을 모두 보관하거나 버려요.
 %1, %2, %3 copiés · %4 et %5 écartés.	%1, %2, %3 복사 · %4와(과) %5 제외.
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1%2년이 지난 메일은 휴지통으로(중요한 메일 제외).
@@ -93,6 +96,7 @@ Analyse du téléphone	휴대폰 분석 중
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	「%1」 메일함 분석: 뉴스레터, 큰 메일, 오래된 메일. 중요한 메일은 항상 보관됩니다.
 Analyser ma boîte mail	내 메일함 분석
 Analyser mon téléphone	내 휴대폰 분석
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android는 앱이 다른 앱의 캐시를 지우는 것을 허용하지 않아요. 그래서 앱을 하나씩 안내해 드려요. 각 페이지에서 2번 누르고(저장공간 → 캐시 삭제) 돌아오면 다음 앱으로 넘어갑니다.
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	사진은 Android가 확인을 요청해요. “허용”을 누르세요.
 Annuler	취소
 Annuler le ménage d'aujourd'hui	오늘 정리 되돌리기
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	취소, 아무것도 버리지 않기
 Appeler	전화하기
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple이 요청을 확인한 후 보통 3~7일 안에 메일을 보냅니다. 그다음 privacy.apple.com에서 파일을 다운로드합니다(휴대폰에서 로그인).
 Apple · Données et confidentialité	Apple · 데이터 및 개인정보 보호
+Appli %1 sur %2	앱 %1 / %2
 Appliquer « toujours jeter » maintenant	「항상 버리기」 지금 적용
 Arrêt après le fichier en cours…	현재 파일 이후 중지합니다…
 Arrêter	중지
@@ -143,6 +148,7 @@ C'est noté	알겠습니다
 CONSEILLÉ	추천
 CONTACT	문의
 CONTACTS	연락처
+Cache : %1	캐시: %1
 Captures d'écran	스크린샷
 Carte SD, clé USB, Drive… choisis où tu veux	SD 카드, USB 메모리, Drive… 원하는 곳을 선택
 Carte SD, clé USB, Google Drive…	SD 카드, USB 메모리, Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	요청함 · %1의 메일을 기다리세요
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Android 11부터 정리 앱은 다른 앱의 캐시나 시스템 파일을 지울 수 없습니다. Android가 직접 합니다: 이 버튼은 「공간 확보」 화면을 엽니다.
 Depuis l'installation	설치 이후
 Dernier ménage il y a %1	마지막 정리는 %1 전
+Dernière : %1 (%2)	마지막: %1(%2)
 Dernière nouvelle	마지막 업데이트
 Dernière vérification	마지막 확인
 Des applis téléchargées mais pas installées. À vérifier.	다운로드했지만 설치하지 않은 앱. 확인 필요.
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	처음부터 확보�
 Espace à récupérer	확보할 수 있는 공간
 Et %1 dans le dossier Spam.	그리고 스팸함에 %1.
 Et tes mails	그리고 메일
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook, WhatsApp, Chrome 등: 앱을 하나씩 안내해 공간을 확보해요
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome 등은 저절로 다시 만들어지는 임시 복사본을 보관해요. Clean Smart > 휴대폰 > 캐시 삭제를 열면 앱을 하나씩 안내해 드려요.
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome 등은 임시 복사본을 보관합니다. ‘사용 기록 접근’을 한 번 허용하면 확인하고 지울 수 있어요.
 Factures et papiers	청구서와 서류
 Faire le ménage sûr ?	안전한 정리를 할까요?
 Fait ✔	완료 ✔
@@ -316,7 +326,9 @@ Je mets à l'abri	안전하게 보관해요
 Je mets à l'abri les bonnes	좋은 사진 지키기
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	위험 없는 것만 정리하고 나머지는 모두 보관한 뒤 결과를 보여 드립니다. 모두 되돌릴 수 있습니다.
 Je regarde	살펴보기
+Je regarde le cache de tes applis…	앱의 캐시를 확인하는 중…
 Je regarde tout	모두 살펴볼게요
+Je t'emmène sur la page de %1 dans un instant…	잠시 후 %1 페이지로 안내할게요…
 Je trie par expéditeur	보낸 사람별 정리
 Je vérifie le douteux	애매한 것 확인
 Jeter %1 ?	%1 버릴까요?
@@ -447,12 +459,14 @@ Newsletters et pubs	뉴스레터와 광고
 Newsletters, pubs, notifications et mails en double.	뉴스레터, 광고, 알림, 중복 메일.
 Nombre de fichiers dans le mail	메일의 파일 수
 Normale	보통
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6개월 넘게 전에 WhatsApp이나 Telegram으로 받은 음성 메모, 오디오, 문서입니다. 사진과 동영상은 ‘WhatsApp 미디어’에 있어요. 확인이 필요해요.
 Nouveautés de la version %1	버전 %1의 새 소식
 Nouvelle version %1 disponible	새 버전 %1 이용 가능
 Oublier	삭제
 Oublier ce compte ?	이 계정을 삭제할까요?
 Oui, c'est fini	네, 끝났어요
 Oui, chaque dimanche	네, 매주 일요일
+Oui, vas-y	네, 시작해 주세요
 Ouverte aujourd'hui	오늘 열었음
 Ouverte il y a %1	%1 전에 열었음
 Ouverture de %1…	%1 여는 중…
@@ -463,6 +477,7 @@ Ouvrir	열기
 Ouvrir Google Photos	Google 포토 열기
 Ouvrir Google Takeout	Google 테이크아웃 열기
 Ouvrir iCloud Photos	iCloud 사진 열기
+Ouvrir la page de %1	%1 페이지 열기
 Ouvrir la page du mot de passe d'application	앱 비밀번호 페이지 열기
 Ouvrir privacy.apple.com	privacy.apple.com 열기
 Ouvrir « Libérer de l'espace » d'Android	Android의 「공간 확보」 열기
@@ -473,8 +488,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	%1초째 소식이 없습니다: 
 Pas de photos pour cette période.	이 기간에는 사진이 없습니다.
 Pas encore de ménage : touche ici pour commencer	아직 정리 전이에요: 여기를 눌러 시작하세요
 Pas encore regardé	아직 살펴보지 않았어요
+Pas maintenant	나중에
 Pas ouverte depuis plus d'un an	1년 넘게 열지 않음
 Passer	건너뛰기
+Passer cette appli ›	이 앱 건너뛰기 ›
 Passer cette étape ›	이 단계 건너뛰기 ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	보기용 사진의 작은 사본. 자동으로 다시 만들어집니다.
 Photos	사진
@@ -487,6 +504,7 @@ Photos iCloud	iCloud 사진
 Photos similaires	비슷한 사진
 Photos, téléphone et mails, étape par étape	사진, 휴대폰, 메일을 단계별로
 Photos, téléphone, mails, sauvegarde, Google Photos…	사진, 휴대폰, 메일, 백업, Google 포토…
+Place libre sur le téléphone : %1 → %2	휴대폰 여유 공간: %1 → %2
 Place prise : %1	사용 공간: %1
 Plus d'outils	도구 더 보기
 Plus de 100 Mo chacune	각 100MB 이상
@@ -496,6 +514,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	정식 버전은 여기로 연락하세요:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	불필요한 파일을 찾으려면 Clean Smart가 휴대폰 저장공간을 볼 수 있어야 합니다: 「모든 파일에 대한 접근」을 허용하세요. 아무것도 전송되지 않습니다.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	다른 계정이나 다른 디스크용. 디스크에 이미 복사된 파일은 건드리지 않습니다.
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	각 앱의 캐시를 보려면 Clean Smart에 ‘사용 기록 접근’ 권한이 필요합니다. 어디로도 전송되지 않습니다.
 Protéger mes favoris	즐겨찾기 보호
 Prudente	신중
 Prudente : moins de photos proposées. Stricte : davantage.	신중: 제안하는 사진이 적음. 엄격: 더 많음.
@@ -535,10 +554,13 @@ Remettre les fichiers	파일을 되돌리는 중
 Replier ▲	접기 ▲
 Restes d'applis désinstallées	삭제한 앱의 잔여물
 Restes d'applis désinstallées…	삭제한 앱의 잔여물…
+Revenu : +%1 en %2	다시 늘어남: +%1 (%2 동안)
 Revoir ce que j'ai gardé	보관한 항목 다시 보기
+Revoir les caches ›	캐시 다시 보기 ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	몇 초 간격으로 여러 번 받음: %1
 Rien	없음
 Rien n'a été supprimé.	아무것도 삭제하지 않았습니다.
+Rien n'a été vidé	아무것도 지워지지 않았어요
 Rien n'est perdu	잃는 것은 없습니다
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	동의 없이는 아무것도 삭제하지 않습니다: 모두 휴지통을 거칩니다.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	확보할 것이 없습니다: 아직 백업에 오래된 사진이 없습니다. 먼저 「모든 사진 백업」을 실행하세요.
@@ -600,7 +622,9 @@ Sur Google Takeout, en 1 minute	Google 테이크아웃에서 1분
 Sur account.apple.com → Mots de passe pour applications → en créer un.	account.apple.com → 앱 암호 → 하나 만들기.
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	iPhone에서: 설정 › 내 이름 › iCloud: 「사진」이 쓰는 공간이 표시됩니다. 또는 icloud.com에서 확인하세요. 여기에 입력하세요(GB).
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	iPhone 또는 icloud.com/photos에서: 사진을 선택한 후 「삭제」. 「최근 삭제된 항목」 앨범에 30일 동안 보관됩니다.
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	각 앱의 페이지에서 ‘저장공간’을 누르고 ‘캐시 삭제’를 눌러야 해요. 언제든 다시 시작할 수 있어요.
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	열린 페이지에서: 저장공간 › 「캐시 지우기」. Android 규칙이라 Clean Smart가 대신할 수 없습니다.
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	열린 페이지에서 ‘저장공간’을 누르고 ‘캐시 삭제’를 누른 다음 Clean Smart로 돌아오세요.
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	휴대폰에는 2~3GB 여유면 충분합니다: 한 번에 파일 하나. 현재 여유: %1.
 Sur privacy.apple.com, en 2 minutes	privacy.apple.com에서 2분
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	privacy.apple.com에서 파일 이름은 「iCloud Photos Part 1 of 12」: 마지막 숫자(여기서는 12)가 파일 수입니다. Clean Smart도 자동으로 읽습니다.
@@ -641,6 +665,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	파일을 누르면 �
 Touche un mail pour le garder.	남길 메일을 누르세요.
 Touche une image pour la cocher · appui long pour la voir en grand	이미지를 탭해 체크 · 길게 눌러 크게 보기
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	사진을 눌러 선택한 뒤 "정리"를 누르세요. 길게 누르면 크게 보입니다. 모두 휴지통으로 가며 되돌릴 수 있습니다.
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	‘저장공간’을 누르고 ‘캐시 삭제’를 누른 다음 Clean Smart로 돌아오세요.
 Toucher pour analyser	탭해서 분석
 Toucher pour voir	탭해서 보기
 Toujours garder	항상 보관
@@ -691,6 +716,7 @@ Téléphone	휴대폰
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	휴대폰이 가득 참: 갤러리 휴지통을 비우고, 처리한 ZIP을 삭제하고, 가이드 정리를 하세요. 최소 300MB 여유가 필요합니다.
 Téléphone, photos et mails : je te guide, un écran après l'autre	휴대폰, 사진, 메일: 한 화면씩 안내해 드릴게요
 Un bouton, et c'est trié	버튼 하나로 정리 끝
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	캐시는 앱이 더 빠르게 동작하려고 보관하는 임시 복사본입니다(Facebook 이미지, WhatsApp 미디어, Chrome 페이지 등). 저절로 다시 만들어지므로 사진, 메시지, 비밀번호는 사라지지 않아요. 앱을 처음 열 때만 조금 느립니다.
 Un souci ? Écris-moi	문제가 있나요? 연락 주세요
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	보낸 사람마다 카드 한 장: 왼쪽으로 밀면 그 사람의 메일을 모두 버리고, 오른쪽으로 밀면 보관.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	보낸 사람마다 카드 한 장: 왼쪽으로 밀면 그 사람의 메일을 모두 버리고, 오른쪽은 보관합니다.
@@ -711,7 +737,10 @@ Vider la corbeille ?	휴지통을 비울까요?
 Vider la corbeille Clean Smart	Clean Smart 휴지통 비우기
 Vider la corbeille Clean Smart ?	Clean Smart 휴지통을 비울까요?
 Vider la corbeille maintenant	지금 휴지통 비우기
+Vider les caches	캐시 삭제
 Vider maintenant	지금 비우기
+Vieux fichiers de messagerie (plus de 6 mois)	오래된 메신저 파일(6개월 이상)
+Vieux fichiers de messagerie…	오래된 메신저 파일…
 Vieux mails vers la corbeille…	오래된 메일을 휴지통으로…
 Vieux téléchargements (plus de 6 mois)	오래된 다운로드(6개월 이상)
 Vitesse	속도
@@ -789,6 +818,7 @@ photos protégées	장 보호
 puis « Étape suivante » :	그다음 「다음 단계」:
 rafale	개 연속 촬영
 rafales	개 연속 촬영
+récupérés dans %1	%1에서 확보
 sauvegarde tes photos sur une clé ou une carte SD	사진을 USB 메모리나 SD 카드에 백업하세요
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	이(가) 이미 백업에 안전하게 있습니다(같은 이름, 같은 크기).\n\n갤러리 휴지통으로 갑니다(30일 동안 복원 가능). 최근 사진은 휴대폰에 남습니다.
 sur %1 contacts	(연락처 %1개 중)
@@ -818,6 +848,7 @@ vieux mails	통 오래된 메일
 Étape %1 sur %2	%2단계 중 %1단계
 à jeter	버릴 항목
 à l'instant	방금
+à récupérer dans %1	%1에서 확보 가능
 élément	개
 éléments	개
 … et %1 autres mails du même genre (cochés).	… 같은 종류의 메일 %1통 더(체크됨).
@@ -867,6 +898,7 @@ vieux mails	통 오래된 메일
 ⚡ Fais tout pour moi	⚡ 모두 알아서 해 줘
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ 메일 백업이 더 빨라지고, 모래시계도 실제로 움직입니다.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ 사본이 완전하지 않습니다(손상, 다시 실행 필요 또는 아직 복사 안 됨). 먼저 복사를 끝내세요: %1에서는 아무것도 지우지 마세요.
+✅ %1 : %2 récupérés	✅ %1: %2 확보
 ✅ %1 : terminé et vérifié.\n	✅ %1: 완료 및 확인.\n
 ✅ %1 doublon(s) supprimé(s)	✅ 중복 %1개 삭제
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 메일 %1통 저장 · PDF %2 · CleanSmart/Mails/index.html 보관함 업데이트
@@ -925,13 +957,16 @@ vieux mails	통 오래된 메일
 🍏 Mes photos iCloud	🍏 내 iCloud 사진
 🍏 Pense à une nouvelle copie iCloud	🍏 새 iCloud 사본을 만들 때예요
 🍏 Quitter iCloud Photos	🍏 iCloud 사진 떠나기
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 전체 정리 마지막에 보너스가 있어요. ‘전부 알아서 해줘’는 계속 100% 자동입니다.
 🎁 Version d'essai · %1	🎁 체험판 · %1
 🎉 %1 libérés au total	🎉 총 %1 확보
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 50MB를 넘는 캐시가 없습니다. 삭제할 것이 없어요.
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 불필요한 파일 없음: 휴대폰이 깨끗해요!
 🎉 Aucun mail à jeter ici.	🎉 여기에는 버릴 메일이 없습니다.
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 잊힌 앱 없음: 모두 사용 중이에요!
 🎉 Plus rien ici.	🎉 여기에는 더 이상 아무것도 없습니다.
 🎉 Rien à nettoyer, tout est propre !	🎉 정리할 것이 없어요, 모두 깨끗합니다!
+🎉 Terminé !	🎉 완료!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 완료: %1 복사 및 확인. 디스크 전체: %2, %3.
 🎉 Tous les fichiers sont faits	🎉 모든 파일 완료
 🎬 Démonstration	🎬 데모
@@ -955,6 +990,7 @@ vieux mails	통 오래된 메일
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 팁: 구독을 취소하면 더 이상 받지 않습니다(「나에게 가장 많이 보내는 사람」 목록의 버튼).
 💡 Si ça bloque	💡 막힐 때
 💡 Si ça bloque : tous les conseils	💡 막힐 때: 모든 팁
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 오래된 메신저 파일(WhatsApp, Telegram)이 ‘휴대폰’에 표시됩니다.
 💬 Un souci ? Écris-moi	💬 문제가 있나요? 연락 주세요
 💾 %1 sur « %2 »	💾 「%2」에 %1
 💾 Sauvegarde de la nuit	💾 야간 백업
@@ -1006,6 +1042,7 @@ vieux mails	통 오래된 메일
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 한 번만: Clean Smart가 Download 폴더를 볼 수 있도록 「모든 파일에 대한 접근」을 허용하세요. %1 파일만 읽습니다.
 🔔 Mail de %1	🔔 %1의 메일
 🔔 Tu seras prévenu quand il t'écrit	🔔 이 사람이 메일을 보내면 알려 드립니다
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 캐시가 1GB를 넘으면 한 달에 한 번 알려 드리고, 위젯에 ‘🧊 캐시’ 버튼이 생겼어요.
 🕰️ Vieux mails	🕰️ 오래된 메일
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 오래된 메일(중요한 메일은 보관)
 🗑️ Bientôt effacées pour de bon	🗑️ 곧 영구 삭제됩니다
@@ -1041,6 +1078,13 @@ vieux mails	통 오래된 메일
 🤖 Copie automatique de tes photos	🤖 사진 자동 복사
 🤖 Démarrer le mode automatique	🤖 자동 모드 시작
 🤖 Tout automatique (le plus simple)	🤖 완전 자동(가장 쉬움)
+🧊 Bonus : les caches de tes applis	🧊 보너스: 앱 캐시
+🧊 Caches	🧊 캐시
+🧊 Les caches de tes applis	🧊 앱 캐시
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 새 기능: ‘캐시 삭제’(Facebook, WhatsApp, Chrome 등). 앱을 하나씩 안내해 공간을 확보해요.
+🧊 Tes caches pèsent %1	🧊 캐시가 %1이나 돼요
+🧊 Vider les caches	🧊 캐시 삭제
+🧊 Vider les caches pas à pas	🧊 캐시를 차례로 삭제
 🧊 Vider son cache	🧊 캐시 지우기
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 중복 %1개와 🎞️ 연속 촬영 사진 %2장 제외\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 중복   🎞️ 실패한 연속 촬영\n📱 스크린샷   🎬 큰 동영상\n💬 WhatsApp 미디어   👥 중복 연락처\n✉️ 뉴스레터와 큰 메일

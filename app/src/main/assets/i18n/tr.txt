@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) yeri hemen açmak için KALICI olarak silinecek.\n\nGeri alınamazlar.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 atılacak
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2, %3 içinde.
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: bültenler ve reklamlar (%2 gönderen), bildirimler, kopya e-postalar.
 %1 : pubs, newsletters, notifications, doublons.	%1: reklamlar, bültenler, bildirimler, kopyalar.
+%1 : rien n'a changé (cache pas vidé)	%1: bir şey değişmedi (önbellek temizlenmedi)
 %1 Go · prévois %2	%1 GB · %2 öngör
 %1 analysées	%1 incelendi
 %1 attendent ta décision	%1 kararını bekliyor
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	Risksiz temizlenecek %1 · %2 kararını bekliyor
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	Bakılacak %1: biraz bulanık, WhatsApp'tan gelen, yeni ekran görüntüleri.
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	Tek tek bakılacak %1. Atmak için sola, tutmak için sağa kaydır (favori olur ⭐).
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	%2 içinden %1 geri kazanılabilir (Facebook, WhatsApp, Chrome…). Seni uygulama uygulama yönlendiririm, 2 dakika sürer. Hiçbir şey kaybolmaz: kendiliğinden yeniden oluşur.
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	Ayıklanacak %1: tüm e-postalarını saklar ya da atarsın.
 %1, %2, %3 copiés · %4 et %5 écartés.	%1, %2, %3 kopyalandı · %4 ve %5 ayrıldı.
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1%2 yıldan eski e-postalar çöp kutusuna gider (önemliler hariç).
@@ -93,6 +96,7 @@ Analyse du téléphone	Telefon inceleniyor
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	«%1» kutunu incele: bültenler, büyük e-postalar, eski e-postalar. Önemliler her zaman korunur.
 Analyser ma boîte mail	Posta kutumu incele
 Analyser mon téléphone	Telefonumu incele
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android, bir uygulamanın diğer uygulamaların önbelleğini temizlemesine izin vermez. Bu yüzden seni uygulama uygulama götürüyorum: her sayfada 2 dokunuş (Depolama, sonra Önbelleği temizle), sonra geri dönüyorsun ve ben sıradakine geçiyorum.
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Android fotoğraflar için onay isteyecek: “İzin ver” de.
 Annuler	İptal
 Annuler le ménage d'aujourd'hui	Bugünkü temizliği geri al
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	İptal, hiçbir şey atma
 Appeler	Ara
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple talebi kontrol eder ve genellikle 3-7 gün içinde e-posta gönderir. Dosyalar sonra privacy.apple.com'dan indirilir (telefondan oturum aç).
 Apple · Données et confidentialité	Apple · Veriler ve Gizlilik
+Appli %1 sur %2	Uygulama %1 / %2
 Appliquer « toujours jeter » maintenant	«Her zaman at»ı şimdi uygula
 Arrêt après le fichier en cours…	Geçerli dosyadan sonra durduruluyor…
 Arrêter	Durdur
@@ -143,6 +148,7 @@ C'est noté	Not edildi
 CONSEILLÉ	ÖNERİLEN
 CONTACT	İLETİŞİM
 CONTACTS	KİŞİLER
+Cache : %1	Önbellek: %1
 Captures d'écran	Ekran görüntüleri
 Carte SD, clé USB, Drive… choisis où tu veux	SD kart, USB bellek, Drive… istediğin yeri seç
 Carte SD, clé USB, Google Drive…	SD kart, USB bellek, Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	İstendi · %1 e-postasını bekle
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Android 11'den beri hiçbir temizleme uygulaması diğer uygulamaların önbelleğini veya sistem dosyalarını temizleyemez. Bunu Android kendisi yapar: bu düğme «Yer aç» ekranını açar.
 Depuis l'installation	Kurulumdan beri
 Dernier ménage il y a %1	Son temizlik %1 önce
+Dernière : %1 (%2)	Sonuncusu: %1 (%2)
 Dernière nouvelle	Son haber
 Dernière vérification	Son kontrol
 Des applis téléchargées mais pas installées. À vérifier.	İndirilmiş ama kurulmamış uygulamalar. Kontrol edilecek.
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	Baştan beri açıla
 Espace à récupérer	Kazanılacak yer
 Et %1 dans le dossier Spam.	Ve Spam klasöründe %1.
 Et tes mails	Ve e-postaların
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook, WhatsApp, Chrome…: yer açmak için seni uygulama uygulama yönlendiririm
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome… kendiliğinden yeniden oluşan geçici kopyalar saklar. Clean Smart > Telefon > Önbellekleri temizle’yi aç: seni uygulama uygulama yönlendiririm.
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome… geçici kopyalar saklar. Bunları görmek ve temizlemek için “Kullanım verilerine erişim”e bir kez izin ver.
 Factures et papiers	Faturalar ve belgeler
 Faire le ménage sûr ?	Güvenli temizlik yapılsın mı?
 Fait ✔	Tamam ✔
@@ -316,7 +326,9 @@ Je mets à l'abri	Güvene alıyorum
 Je mets à l'abri les bonnes	İyileri güvene alıyorum
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Yalnızca risksiz olanları temizler, gerisini saklar ve sana özeti gösteririm. Hepsini geri alabilirsin.
 Je regarde	Bakıyorum
+Je regarde le cache de tes applis…	Uygulamalarının önbelleğine bakıyorum…
 Je regarde tout	Her şeye bakıyorum
+Je t'emmène sur la page de %1 dans un instant…	Birazdan seni %1 sayfasına götürüyorum…
 Je trie par expéditeur	Gönderene göre ayıklıyorum
 Je vérifie le douteux	Şüphelileri kontrol ediyorum
 Jeter %1 ?	%1 atılsın mı?
@@ -447,12 +459,14 @@ Newsletters et pubs	Bültenler ve reklamlar
 Newsletters, pubs, notifications et mails en double.	Bültenler, reklamlar, bildirimler ve kopya e-postalar.
 Nombre de fichiers dans le mail	E-postadaki dosya sayısı
 Normale	Normal
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 aydan daha önce WhatsApp veya Telegram ile alınan sesli notlar, ses dosyaları ve belgeler. Fotoğraf ve videolar “WhatsApp medyaları”nda. Kontrol edilmeli.
 Nouveautés de la version %1	%1 sürümünün yenilikleri
 Nouvelle version %1 disponible	Yeni sürüm %1 hazır
 Oublier	Unut
 Oublier ce compte ?	Bu hesap unutulsun mu?
 Oui, c'est fini	Evet, bitti
 Oui, chaque dimanche	Evet, her pazar
+Oui, vas-y	Evet, başla
 Ouverte aujourd'hui	Bugün açıldı
 Ouverte il y a %1	%1 önce açıldı
 Ouverture de %1…	%1 açılıyor…
@@ -463,6 +477,7 @@ Ouvrir	Aç
 Ouvrir Google Photos	Google Fotoğraflar'ı aç
 Ouvrir Google Takeout	Google Takeout'u aç
 Ouvrir iCloud Photos	iCloud Fotoğrafları'nı aç
+Ouvrir la page de %1	%1 sayfasını aç
 Ouvrir la page du mot de passe d'application	Uygulama şifresi sayfasını aç
 Ouvrir privacy.apple.com	privacy.apple.com'u aç
 Ouvrir « Libérer de l'espace » d'Android	Android'in «Yer aç» ekranını aç
@@ -473,8 +488,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	%1 sn'dir haber yok: hâlâ bekli
 Pas de photos pour cette période.	Bu dönem için fotoğraf yok.
 Pas encore de ménage : touche ici pour commencer	Henüz temizlik yok: başlamak için buraya dokun
 Pas encore regardé	Henüz bakılmadı
+Pas maintenant	Şimdi değil
 Pas ouverte depuis plus d'un an	Bir yıldan fazladır açılmadı
 Passer	Atla
+Passer cette appli ›	Bu uygulamayı atla ›
 Passer cette étape ›	Bu adımı atla ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	Gösterim için fotoğrafların küçük kopyaları. Kendiliğinden yeniden oluşurlar.
 Photos	Fotoğraflar
@@ -487,6 +504,7 @@ Photos iCloud	iCloud Fotoğrafları
 Photos similaires	Benzer fotoğraflar
 Photos, téléphone et mails, étape par étape	Fotoğraflar, telefon ve e-postalar, adım adım
 Photos, téléphone, mails, sauvegarde, Google Photos…	Fotoğraflar, telefon, e-postalar, yedek, Google Fotoğraflar…
+Place libre sur le téléphone : %1 → %2	Telefondaki boş alan: %1 → %2
 Place prise : %1	Kapladığı yer: %1
 Plus d'outils	Daha fazla araç
 Plus de 100 Mo chacune	Her biri 100 MB'tan büyük
@@ -496,6 +514,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	Tam sürüm için bana yaz:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Gereksiz dosyaları bulmak için Clean Smart'ın telefon deposunu görebilmesi gerekir: «Tüm dosyalara erişim»e izin ver. Hiçbir şey hiçbir yere gönderilmez.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Başka bir hesap veya disk için. Diske kopyalanmış dosyalara dokunulmaz.
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Her uygulamanın önbelleğini görmek için Clean Smart’ın “Kullanım verilerine erişim” iznine ihtiyacı var. Hiçbir şey hiçbir yere gönderilmez.
 Protéger mes favoris	Favorilerimi koru
 Prudente	Temkinli
 Prudente : moins de photos proposées. Stricte : davantage.	Temkinli: daha az fotoğraf önerilir. Katı: daha fazla.
@@ -535,10 +554,13 @@ Remettre les fichiers	Dosyalar geri konuyor
 Replier ▲	Daralt ▲
 Restes d'applis désinstallées	Kaldırılmış uygulama kalıntıları
 Restes d'applis désinstallées…	Kaldırılmış uygulama kalıntıları…
+Revenu : +%1 en %2	Geri geldi: +%1, %2 içinde
 Revoir ce que j'ai gardé	Sakladıklarımı yeniden gözden geçir
+Revoir les caches ›	Önbellekleri tekrar gör ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	Saniyeler arayla birkaç kez alındı: %1
 Rien	Hiçbiri
 Rien n'a été supprimé.	Hiçbir şey silinmedi.
+Rien n'a été vidé	Hiçbir şey temizlenmedi
 Rien n'est perdu	Hiçbir şey kaybolmaz
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	İznin olmadan hiçbir şey silinmez: her şey çöp kutusundan geçer.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Açılacak yer yok: hiçbir eski fotoğraf henüz yedekte değil. Önce «Tüm fotoğraflarımı yedekle»yi çalıştır.
@@ -600,7 +622,9 @@ Sur Google Takeout, en 1 minute	Google Takeout'ta, 1 dakikada
 Sur account.apple.com → Mots de passe pour applications → en créer un.	account.apple.com → Uygulamaya özel parolalar → bir tane oluştur.
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	iPhone'da: Ayarlar › adın › iCloud: «Fotoğraflar»ın kullandığı yer görünür. Ya da icloud.com'a bak. Buraya yaz (GB olarak).
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	iPhone'da veya icloud.com/photos'ta: fotoğrafları seç, sonra «Sil». «Son Silinenler» albümü onları 30 gün saklar.
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	Her uygulamanın sayfasında “Depolama”ya, sonra “Önbelleği temizle”ye dokunman gerekir. İstediğin zaman yeniden başlayabilirsin.
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	Açılan sayfada: Depolama › «Önbelleği temizle». Android bunu ister, Clean Smart senin yerine yapamaz.
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Açılan sayfada: “Depolama”ya, sonra “Önbelleği temizle”ye dokun, sonra Clean Smart’a dön.
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	Telefonda 2-3 GB boş yer yeter: bir seferde tek dosya. Şu an boş: %1.
 Sur privacy.apple.com, en 2 minutes	privacy.apple.com'da, 2 dakikada
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	privacy.apple.com'da dosyaların adı «iCloud Photos Part 1 of 12»: son sayı (burada 12) dosya sayısıdır. Clean Smart bunu kendisi de okur.
@@ -641,6 +665,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Açmak için bir dosya
 Touche un mail pour le garder.	Saklamak için bir e-postaya dokun.
 Touche une image pour la cocher · appui long pour la voir en grand	İşaretlemek için bir resme dokun · büyük görmek için uzun bas
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Bir fotoğrafa dokunup işaretle, sonra "Temizle". Uzun basınca büyük görünür. Her şey çöpe gider ve geri alabilirsin.
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	“Depolama”ya, sonra “Önbelleği temizle”ye dokun, sonra Clean Smart’a dön.
 Toucher pour analyser	İncelemek için dokun
 Toucher pour voir	Görmek için dokun
 Toujours garder	Her zaman tut
@@ -691,6 +716,7 @@ Téléphone	Telefon
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	Telefon dolu: Galeri çöp kutusunu boşalt, işlenmiş ZIP'leri sil, rehberli temizliği yap. En az 300 MB boş yer gerekir.
 Téléphone, photos et mails : je te guide, un écran après l'autre	Telefon, fotoğraflar ve e-postalar: sana ekran ekran rehberlik ederim
 Un bouton, et c'est trié	Tek düğme, ve ayıklandı
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Önbellek, uygulamaların daha hızlı çalışmak için sakladığı geçici kopyalardır (Facebook görselleri, WhatsApp medyaları, Chrome sayfaları…). Kendiliğinden yeniden oluşur: ne fotoğraf, ne mesaj, ne de şifre kaybedersin. Bir uygulamanın ilk açılışı sadece biraz daha yavaştır.
 Un souci ? Écris-moi	Bir sorun mu var? Bana yaz
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Her gönderen için bir kart: TÜM e-postalarını atmak için sola, tutmak için sağa kaydır.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Gönderici başına bir kart: tüm postalarını atmak için sola, tutmak için sağa kaydır.
@@ -711,7 +737,10 @@ Vider la corbeille ?	Çöp kutusu boşaltılsın mı?
 Vider la corbeille Clean Smart	Clean Smart çöp kutusunu boşalt
 Vider la corbeille Clean Smart ?	Clean Smart çöp kutusu boşaltılsın mı?
 Vider la corbeille maintenant	Çöp kutusunu şimdi boşalt
+Vider les caches	Önbellekleri temizle
 Vider maintenant	Şimdi boşalt
+Vieux fichiers de messagerie (plus de 6 mois)	Eski mesajlaşma dosyaları (6 aydan eski)
+Vieux fichiers de messagerie…	Eski mesajlaşma dosyaları…
 Vieux mails vers la corbeille…	Eski e-postalar çöp kutusuna…
 Vieux téléchargements (plus de 6 mois)	Eski indirmeler (6 aydan eski)
 Vitesse	Hız
@@ -789,6 +818,7 @@ photos protégées	korunan fotoğraf
 puis « Étape suivante » :	sonra «Sonraki adım»:
 rafale	seri çekim
 rafales	seri çekim
+récupérés dans %1	%1 içinden geri kazanıldı
 sauvegarde tes photos sur une clé ou une carte SD	fotoğraflarını USB belleğe veya SD karta yedekle
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	zaten yedeğinde güvende (aynı ad, aynı boyut).\n\nGaleri çöp kutusuna giderler (30 gün geri alınabilir). En yeniler telefonda kalır.
 sur %1 contacts	%1 kişiden
@@ -818,6 +848,7 @@ vieux mails	eski e-posta
 Étape %1 sur %2	Adım %1 / %2
 à jeter	atılacak
 à l'instant	az önce
+à récupérer dans %1	%1 içinde geri kazanılabilir
 élément	öğe
 éléments	öğe
 … et %1 autres mails du même genre (cochés).	… ve aynı türden %1 e-posta daha (işaretli).
@@ -867,6 +898,7 @@ vieux mails	eski e-posta
 ⚡ Fais tout pour moi	⚡ Hepsini benim için yap
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Postalar daha hızlı yedekleniyor ve kum saati gerçekten hareket ediyor.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Kopya tam değil (bozuk dosya, yeniden başlatılacak veya henüz kopyalanmadı). Önce kopyayı bitir: %1 tarafında hiçbir şey silme.
+✅ %1 : %2 récupérés	✅ %1: %2 geri kazanıldı
 ✅ %1 : terminé et vérifié.\n	✅ %1: bitti ve doğrulandı.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 kopya silindi
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 e-posta kaydedildi · %2 PDF · CleanSmart/Mails/index.html arşivi güncel
@@ -925,13 +957,16 @@ vieux mails	eski e-posta
 🍏 Mes photos iCloud	🍏 iCloud fotoğraflarım
 🍏 Pense à une nouvelle copie iCloud	🍏 Yeni bir iCloud kopyası zamanı
 🍏 Quitter iCloud Photos	🍏 iCloud Fotoğrafları'ndan ayrıl
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 Tam temizliğin sonunda bir bonus: “Hepsini benim için yap” yüzde 100 otomatik kalır.
 🎁 Version d'essai · %1	🎁 Deneme sürümü · %1
 🎉 %1 libérés au total	🎉 Toplam %1 açıldı
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 50 MB’ı aşan önbellek yok: temizlenecek bir şey yok.
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 Gereksiz dosya yok: telefon temiz!
 🎉 Aucun mail à jeter ici.	🎉 Burada atılacak e-posta yok.
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 Unutulmuş uygulama yok: hepsini kullanıyorsun!
 🎉 Plus rien ici.	🎉 Burada artık hiçbir şey yok.
 🎉 Rien à nettoyer, tout est propre !	🎉 Temizlenecek bir şey yok, her şey temiz!
+🎉 Terminé !	🎉 Bitti!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 Bitti: %1 kopyalandı ve doğrulandı. Diskte toplam: %2 ve %3.
 🎉 Tous les fichiers sont faits	🎉 Tüm dosyalar tamam
 🎬 Démonstration	🎬 Tanıtım
@@ -955,6 +990,7 @@ vieux mails	eski e-posta
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 İpucu: artık almamak için abonelikten çık («Sana en çok kim yazıyor» listesindeki düğme).
 💡 Si ça bloque	💡 Takılırsan
 💡 Si ça bloque : tous les conseils	💡 Takılırsan: tüm ipuçları
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 Eski mesajlaşma dosyaları (WhatsApp, Telegram) artık “Telefon”da görünüyor.
 💬 Un souci ? Écris-moi	💬 Bir sorun mu var? Bana yaz
 💾 %1 sur « %2 »	💾 «%2» üzerinde %1
 💾 Sauvegarde de la nuit	💾 Gece yedeği
@@ -1006,6 +1042,7 @@ vieux mails	eski e-posta
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 Yalnızca bir kez: Clean Smart'ın Download klasörünü görmesi için «Tüm dosyalara erişim»e izin ver. Yalnızca %1 dosyalarını okur.
 🔔 Mail de %1	🔔 %1 e-postası
 🔔 Tu seras prévenu quand il t'écrit	🔔 Sana yazdığında haber verilecek
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Önbellekler 1 GB’ı aşarsa ayda bir hatırlatma ve widget’ta “🧊 Önbellek” düğmesi.
 🕰️ Vieux mails	🕰️ Eski e-postalar
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Eski e-postalar (önemliler korunur)
 🗑️ Bientôt effacées pour de bon	🗑️ Yakında kalıcı olarak silinecek
@@ -1041,6 +1078,13 @@ vieux mails	eski e-posta
 🤖 Copie automatique de tes photos	🤖 Fotoğraflarının otomatik kopyası
 🤖 Démarrer le mode automatique	🤖 Otomatik modu başlat
 🤖 Tout automatique (le plus simple)	🤖 Tamamen otomatik (en kolayı)
+🧊 Bonus : les caches de tes applis	🧊 Bonus: uygulamalarının önbellekleri
+🧊 Caches	🧊 Önbellek
+🧊 Les caches de tes applis	🧊 Uygulamalarının önbellekleri
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 Yeni: “Önbellekleri temizle” (Facebook, WhatsApp, Chrome…). Yer açmak için seni uygulama uygulama yönlendiririm.
+🧊 Tes caches pèsent %1	🧊 Önbelleklerin %1 yer kaplıyor
+🧊 Vider les caches	🧊 Önbellekleri temizle
+🧊 Vider les caches pas à pas	🧊 Önbellekleri adım adım temizle
 🧊 Vider son cache	🧊 Önbelleğini temizle
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 kopya ve 🎞️ %2 seri çekim fotoğrafı ayrıldı\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 kopyalar   🎞️ başarısız seri çekimler\n📱 ekran görüntüleri   🎬 büyük videolar\n💬 WhatsApp medyası   👥 kopya kişiler\n✉️ bültenler ve büyük e-postalar

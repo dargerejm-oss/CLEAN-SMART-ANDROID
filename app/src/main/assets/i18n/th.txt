@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) จะถูกลบถาวรเพื่อเพิ่มพื้นที่ทันที\n\nกู้คืนไม่ได้
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  ทิ้ง %3
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2 ใน %3
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: จดหมายข่าวและโฆษณา (ผู้ส่ง %2 ราย) การแจ้งเตือน อีเมลซ้ำ
 %1 : pubs, newsletters, notifications, doublons.	%1: โฆษณา จดหมายข่าว การแจ้งเตือน รายการซ้ำ
+%1 : rien n'a changé (cache pas vidé)	%1: ไม่มีอะไรเปลี่ยน (ยังไม่ได้ล้างแคช)
 %1 Go · prévois %2	%1 GB · เตรียม %2
 %1 analysées	วิเคราะห์แล้ว %1
 %1 attendent ta décision	%1 รอการตัดสินใจของคุณ
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 ล้างได้โดยไม่มีความเสี่ยง · %2 รอการตัดสินใจของคุณ
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 ให้ดู: เบลอเล็กน้อย ได้รับจาก WhatsApp ภาพหน้าจอล่าสุด
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	ดู %1 ทีละรูป ปัดซ้ายเพื่อทิ้ง ปัดขวาเพื่อเก็บ (เป็นรายการโปรด ⭐)
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	ได้คืน %1 จาก %2 (Facebook, WhatsApp, Chrome…) ฉันจะพาไปทีละแอป ใช้เวลา 2 นาที ไม่มีอะไรสูญหาย เพราะแคชจะสร้างขึ้นใหม่เอง
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 ให้คัด: เก็บหรือทิ้งอีเมลทั้งหมดของพวกเขา
 %1, %2, %3 copiés · %4 et %5 écartés.	คัดลอก %1, %2, %3 · คัดออก %4 และ %5
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1อีเมลที่เก่ากว่า %2 ปีจะไปที่ถังขยะ (ยกเว้นอีเมลสำคัญ)
@@ -93,6 +96,7 @@ Analyse du téléphone	กำลังวิเคราะห์โทรศั
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	วิเคราะห์กล่องจดหมาย «%1»: จดหมายข่าว อีเมลขนาดใหญ่ อีเมลเก่า อีเมลสำคัญจะถูกเก็บไว้เสมอ
 Analyser ma boîte mail	วิเคราะห์กล่องจดหมายของฉัน
 Analyser mon téléphone	วิเคราะห์โทรศัพท์ของฉัน
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android ไม่อนุญาตให้แอปล้างแคชของแอปอื่น ฉันจึงพาคุณไปทีละแอป ในแต่ละหน้าแตะ 2 ครั้ง (พื้นที่เก็บข้อมูล แล้วล้างแคช) จากนั้นกลับมา แล้วฉันจะไปแอปถัดไป
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Android จะขอให้ยืนยันสำหรับรูปภาพ: ตอบ “อนุญาต”
 Annuler	ยกเลิก
 Annuler le ménage d'aujourd'hui	ยกเลิกการล้างวันนี้
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	ยกเลิก ไม่ทิ้งอะไร
 Appeler	โทร
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple จะตรวจสอบคำขอแล้วส่งอีเมล ปกติภายใน 3 ถึง 7 วัน จากนั้นดาวน์โหลดไฟล์ที่ privacy.apple.com (ลงชื่อเข้าใช้จากโทรศัพท์)
 Apple · Données et confidentialité	Apple · ข้อมูลและความเป็นส่วนตัว
+Appli %1 sur %2	แอปที่ %1 จาก %2
 Appliquer « toujours jeter » maintenant	ใช้ «ทิ้งเสมอ» ตอนนี้
 Arrêt après le fichier en cours…	จะหยุดหลังไฟล์ปัจจุบัน…
 Arrêter	หยุด
@@ -143,6 +148,7 @@ C'est noté	รับทราบ
 CONSEILLÉ	แนะนำ
 CONTACT	ติดต่อ
 CONTACTS	รายชื่อติดต่อ
+Cache : %1	แคช: %1
 Captures d'écran	ภาพหน้าจอ
 Carte SD, clé USB, Drive… choisis où tu veux	การ์ด SD, แฟลชไดรฟ์ USB, Drive… เลือกได้ตามใจ
 Carte SD, clé USB, Google Drive…	การ์ด SD, แฟลชไดรฟ์ USB, Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	ขอแล้ว · รออีเมล�
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	ตั้งแต่ Android 11 แอปทำความสะอาดไม่สามารถล้างแคชของแอปอื่นหรือไฟล์ระบบได้ Android ทำเอง: ปุ่มนี้เปิดหน้าจอ «เพิ่มพื้นที่ว่าง»
 Depuis l'installation	ตั้งแต่ติดตั้ง
 Dernier ménage il y a %1	ล้างครั้งล่าสุดเมื่อ %1 ที่แล้ว
+Dernière : %1 (%2)	ล่าสุด: %1 (%2)
 Dernière nouvelle	ความคืบหน้าล่าสุด
 Dernière vérification	ตรวจล่าสุด
 Des applis téléchargées mais pas installées. À vérifier.	แอปที่ดาวน์โหลดแต่ไม่ได้ติดตั้ง ต้องตรวจ
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	พื้นที�
 Espace à récupérer	พื้นที่ที่จะได้คืน
 Et %1 dans le dossier Spam.	และ %1 ในโฟลเดอร์สแปม
 Et tes mails	และอีเมลของคุณ
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook, WhatsApp, Chrome…: พาคุณไปทีละแอปเพื่อเพิ่มพื้นที่
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome… เก็บสำเนาชั่วคราวที่สร้างขึ้นใหม่เอง เปิด Clean Smart > โทรศัพท์ > ล้างแคช แล้วฉันจะพาไปทีละแอป
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome… เก็บสำเนาชั่วคราวไว้ อนุญาต “สิทธิ์เข้าถึงข้อมูลการใช้งาน” หนึ่งครั้งเพื่อดูและล้างแคช
 Factures et papiers	ใบแจ้งหนี้และเอกสาร
 Faire le ménage sûr ?	ล้างแบบปลอดภัยไหม?
 Fait ✔	เสร็จ ✔
@@ -315,7 +325,9 @@ Je mets à l'abri	ฉันสำรองไว้
 Je mets à l'abri les bonnes	ฉันเก็บรูปดีให้ปลอดภัย
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	ฉันจะล้างเฉพาะสิ่งที่ไม่มีความเสี่ยง เก็บที่เหลือไว้ทั้งหมด แล้วแสดงสรุปให้ดู ยกเลิกได้ทั้งหมด
 Je regarde	ตรวจดู
+Je regarde le cache de tes applis…	กำลังดูแคชของแอปของคุณ…
 Je regarde tout	ฉันตรวจดูทั้งหมด
+Je t'emmène sur la page de %1 dans un instant…	อีกสักครู่จะพาคุณไปที่หน้าของ %1…
 Je trie par expéditeur	ฉันจัดตามผู้ส่ง
 Je vérifie le douteux	ฉันตรวจรูปที่ไม่แน่ใจ
 Jeter %1 ?	ทิ้ง %1 ไหม?
@@ -446,12 +458,14 @@ Newsletters et pubs	จดหมายข่าวและโฆษณา
 Newsletters, pubs, notifications et mails en double.	จดหมายข่าว โฆษณา การแจ้งเตือน และอีเมลซ้ำ
 Nombre de fichiers dans le mail	จำนวนไฟล์ในอีเมล
 Normale	ปกติ
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	โน้ตเสียง ไฟล์เสียง และเอกสารที่ได้รับทาง WhatsApp หรือ Telegram เมื่อเกิน 6 เดือนก่อน รูปและวิดีโออยู่ใน “สื่อ WhatsApp” ควรตรวจสอบ
 Nouveautés de la version %1	มีอะไรใหม่ในเวอร์ชัน %1
 Nouvelle version %1 disponible	มีเวอร์ชันใหม่ %1
 Oublier	ลบบัญชี
 Oublier ce compte ?	ลบบัญชีนี้ไหม?
 Oui, c'est fini	ใช่ เสร็จแล้ว
 Oui, chaque dimanche	ใช่ ทุกวันอาทิตย์
+Oui, vas-y	ได้ เริ่มเลย
 Ouverte aujourd'hui	เปิดวันนี้
 Ouverte il y a %1	เปิดเมื่อ %1 ที่แล้ว
 Ouverture de %1…	กำลังเปิด %1…
@@ -462,6 +476,7 @@ Ouvrir	เปิด
 Ouvrir Google Photos	เปิด Google Photos
 Ouvrir Google Takeout	เปิด Google Takeout
 Ouvrir iCloud Photos	เปิดรูปภาพ iCloud
+Ouvrir la page de %1	เปิดหน้าของ %1
 Ouvrir la page du mot de passe d'application	เปิดหน้ารหัสผ่านสำหรับแอป
 Ouvrir privacy.apple.com	เปิด privacy.apple.com
 Ouvrir « Libérer de l'espace » d'Android	เปิด «เพิ่มพื้นที่ว่าง» ของ Android
@@ -472,8 +487,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	ไม่มีความคื
 Pas de photos pour cette période.	ไม่มีรูปในช่วงเวลานี้
 Pas encore de ménage : touche ici pour commencer	ยังไม่เคยล้าง: แตะที่นี่เพื่อเริ่ม
 Pas encore regardé	ยังไม่ได้ตรวจ
+Pas maintenant	ไม่ใช่ตอนนี้
 Pas ouverte depuis plus d'un an	ไม่ได้เปิดมากกว่าหนึ่งปี
 Passer	ข้าม
+Passer cette appli ›	ข้ามแอปนี้ ›
 Passer cette étape ›	ข้ามขั้นนี้ ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	สำเนาขนาดเล็กของรูปสำหรับแสดงผล สร้างใหม่เองได้
 Photos	รูป
@@ -486,6 +503,7 @@ Photos iCloud	รูปภาพ iCloud
 Photos similaires	รูปที่คล้ายกัน
 Photos, téléphone et mails, étape par étape	รูป โทรศัพท์ และอีเมล ทีละขั้นตอน
 Photos, téléphone, mails, sauvegarde, Google Photos…	รูป โทรศัพท์ อีเมล สำรองข้อมูล Google Photos…
+Place libre sur le téléphone : %1 → %2	พื้นที่ว่างในโทรศัพท์: %1 → %2
 Place prise : %1	พื้นที่ที่ใช้: %1
 Plus d'outils	เครื่องมือเพิ่มเติม
 Plus de 100 Mo chacune	แต่ละไฟล์มากกว่า 100 MB
@@ -495,6 +513,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	หากต้องการเวอร์ชันเต็ม เขียนถึงฉัน:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	เพื่อหาไฟล์ไม่จำเป็น Clean Smart ต้องดูพื้นที่ของโทรศัพท์ได้: อนุญาต «การเข้าถึงไฟล์ทั้งหมด» ไม่มีการส่งข้อมูลไปที่ใด
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	สำหรับบัญชีหรือดิสก์อื่น ไฟล์ที่คัดลอกไปที่ดิสก์แล้วจะไม่ถูกแตะ
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	เพื่อดูแคชของแต่ละแอป Clean Smart ต้องได้รับ “สิทธิ์เข้าถึงข้อมูลการใช้งาน” ไม่มีข้อมูลถูกส่งไปที่ไหน
 Protéger mes favoris	ปกป้องรูปโปรดของฉัน
 Prudente	ระมัดระวัง
 Prudente : moins de photos proposées. Stricte : davantage.	ระมัดระวัง: เสนอรูปน้อยลง เข้มงวด: มากขึ้น
@@ -534,10 +553,13 @@ Remettre les fichiers	กำลังนำไฟล์กลับที่เ�
 Replier ▲	ย่อ ▲
 Restes d'applis désinstallées	ไฟล์ที่แอปซึ่งถอนแล้วทิ้งไว้
 Restes d'applis désinstallées…	ไฟล์ที่แอปซึ่งถอนแล้วทิ้งไว้…
+Revenu : +%1 en %2	กลับมา: +%1 ใน %2
 Revoir ce que j'ai gardé	ดูสิ่งที่เก็บไว้อีกครั้ง
+Revoir les caches ›	ดูแคชอีกครั้ง ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	ได้รับหลายครั้งห่างกันไม่กี่วินาที: %1
 Rien	ไม่มี
 Rien n'a été supprimé.	ไม่ได้ลบอะไร
+Rien n'a été vidé	ยังไม่ได้ล้างอะไร
 Rien n'est perdu	ไม่มีอะไรหาย
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	ไม่มีอะไรถูกลบโดยไม่ได้รับความยินยอม: ทุกอย่างผ่านถังขยะ
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	ไม่มีอะไรให้เพิ่มพื้นที่: ยังไม่มีรูปเก่าในสำรองข้อมูล เรียกใช้ «สำรองรูปทั้งหมดของฉัน» ก่อน
@@ -599,7 +621,9 @@ Sur Google Takeout, en 1 minute	ที่ Google Takeout ใน 1 นาที
 Sur account.apple.com → Mots de passe pour applications → en créer un.	ที่ account.apple.com → รหัสผ่านเฉพาะแอป → สร้างหนึ่งรหัส
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	บน iPhone: การตั้งค่า › ชื่อของคุณ › iCloud: จะแสดงพื้นที่ที่ «รูปภาพ» ใช้ หรือดูที่ icloud.com กรอกที่นี่ (เป็น GB)
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	บน iPhone หรือ icloud.com/photos: เลือกรูปแล้ว «ลบ» อัลบั้ม «ที่เพิ่งลบ» เก็บไว้ 30 วัน
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	ในหน้าของแต่ละแอปต้องแตะ “พื้นที่เก็บข้อมูล” แล้วแตะ “ล้างแคช” คุณเริ่มใหม่ได้ทุกเมื่อ
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	ในหน้าที่เปิดขึ้น: พื้นที่เก็บข้อมูล › «ล้างแคช» Android กำหนดไว้ Clean Smart ทำแทนคุณไม่ได้
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	ในหน้าที่เปิดขึ้น: แตะ “พื้นที่เก็บข้อมูล” แล้วแตะ “ล้างแคช” จากนั้นกลับมาที่ Clean Smart
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	บนโทรศัพท์ ที่ว่าง 2 ถึง 3 GB ก็พอ: ครั้งละไฟล์เดียว ว่างตอนนี้: %1
 Sur privacy.apple.com, en 2 minutes	ที่ privacy.apple.com ใน 2 นาที
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	ที่ privacy.apple.com ไฟล์ชื่อ «iCloud Photos Part 1 of 12»: ตัวเลขสุดท้าย (ที่นี่คือ 12) คือจำนวนไฟล์ Clean Smart อ่านเองได้ด้วย
@@ -640,6 +664,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	แตะไฟล์�
 Touche un mail pour le garder.	แตะอีเมลเพื่อเก็บไว้
 Touche une image pour la cocher · appui long pour la voir en grand	แตะรูปเพื่อเลือก · กดค้างเพื่อดูขนาดใหญ่
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	แตะรูปเพื่อเลือก แล้วแตะ "ล้าง" กดค้างเพื่อดูรูปใหญ่ ทุกอย่างไปที่ถังขยะ และกู้คืนได้ทั้งหมด
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	แตะ “พื้นที่เก็บข้อมูล” แล้วแตะ “ล้างแคช” จากนั้นกลับมาที่ Clean Smart
 Toucher pour analyser	แตะเพื่อวิเคราะห์
 Toucher pour voir	แตะเพื่อดู
 Toujours garder	เก็บเสมอ
@@ -690,6 +715,7 @@ Téléphone	โทรศัพท์
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	โทรศัพท์เต็ม: ล้างถังขยะของแกลเลอรี ลบ ZIP ที่จัดการแล้ว ใช้การล้างแบบมีคำแนะนำ ต้องมีที่ว่างอย่างน้อย 300 MB
 Téléphone, photos et mails : je te guide, un écran après l'autre	โทรศัพท์ รูป และอีเมล: ฉันพาทำทีละหน้าจอ
 Un bouton, et c'est trié	ปุ่มเดียว จัดเรียบร้อย
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	แคชคือสำเนาชั่วคราวที่แอปเก็บไว้เพื่อให้ทำงานเร็วขึ้น (รูปจาก Facebook สื่อของ WhatsApp หน้าเว็บของ Chrome…) แคชจะสร้างขึ้นใหม่เอง คุณไม่เสียทั้งรูป ข้อความ หรือรหัสผ่าน การเปิดแอปครั้งแรกหลังล้างจะช้าลงเล็กน้อยเท่านั้น
 Un souci ? Écris-moi	มีปัญหา? เขียนถึงฉัน
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	หนึ่งการ์ดต่อผู้ส่ง: ปัดซ้ายเพื่อทิ้งอีเมลทั้งหมดของเขา ปัดขวาเพื่อเก็บ
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	หนึ่งการ์ดต่อผู้ส่ง: ปัดซ้ายเพื่อทิ้งอีเมลทั้งหมดของเขา ปัดขวาเพื่อเก็บไว้
@@ -710,7 +736,10 @@ Vider la corbeille ?	ล้างถังขยะไหม?
 Vider la corbeille Clean Smart	ล้างถังขยะของ Clean Smart
 Vider la corbeille Clean Smart ?	ล้างถังขยะของ Clean Smart ไหม?
 Vider la corbeille maintenant	ล้างถังขยะตอนนี้
+Vider les caches	ล้างแคช
 Vider maintenant	ล้างตอนนี้
+Vieux fichiers de messagerie (plus de 6 mois)	ไฟล์แชตเก่า (เกิน 6 เดือน)
+Vieux fichiers de messagerie…	ไฟล์แชตเก่า…
 Vieux mails vers la corbeille…	ย้ายอีเมลเก่าไปถังขยะ…
 Vieux téléchargements (plus de 6 mois)	ไฟล์ดาวน์โหลดเก่า (มากกว่า 6 เดือน)
 Vitesse	ความเร็ว
@@ -788,6 +817,7 @@ photos protégées	รูปที่ปกป้อง
 puis « Étape suivante » :	แล้ว «ขั้นตอนถัดไป»:
 rafale	ชุดถ่ายต่อเนื่อง
 rafales	ชุดถ่ายต่อเนื่อง
+récupérés dans %1	ที่ได้คืนจาก %1
 sauvegarde tes photos sur une clé ou une carte SD	สำรองรูปไปที่แฟลชไดรฟ์หรือการ์ด SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	ปลอดภัยอยู่ในสำรองข้อมูลแล้ว (ชื่อเดียวกัน ขนาดเท่ากัน)\n\nจะไปที่ถังขยะของแกลเลอรี (กู้คืนได้ 30 วัน) รูปล่าสุดยังอยู่ในโทรศัพท์
 sur %1 contacts	จาก %1 รายชื่อ
@@ -817,6 +847,7 @@ vieux mails	อีเมลเก่า
 Étape %1 sur %2	ขั้นที่ %1 จาก %2
 à jeter	ที่จะทิ้ง
 à l'instant	เมื่อสักครู่
+à récupérer dans %1	ที่ได้คืนจาก %1
 élément	รายการ
 éléments	รายการ
 … et %1 autres mails du même genre (cochés).	… และอีเมลประเภทเดียวกันอีก %1 ฉบับ (เลือกไว้แล้ว)
@@ -866,6 +897,7 @@ vieux mails	อีเมลเก่า
 ⚡ Fais tout pour moi	⚡ ทำทั้งหมดให้ฉัน
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ สำรองอีเมลเร็วขึ้น และนาฬิกาทรายขยับจริง ๆ
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ สำเนายังไม่ครบ (ไฟล์เสีย ต้องเปิดใหม่ หรือยังไม่ได้คัดลอก) ทำการคัดลอกให้เสร็จก่อน: อย่าลบอะไรที่ %1
+✅ %1 : %2 récupérés	✅ %1: ได้คืน %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: เสร็จและตรวจแล้ว\n
 ✅ %1 doublon(s) supprimé(s)	✅ ลบรูปซ้ำ %1 แล้ว
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ บันทึกอีเมล %1 ฉบับ · PDF %2 · อัปเดตไฟล์เก็บ CleanSmart/Mails/index.html แล้ว
@@ -924,13 +956,16 @@ vieux mails	อีเมลเก่า
 🍏 Mes photos iCloud	🍏 รูป iCloud ของฉัน
 🍏 Pense à une nouvelle copie iCloud	🍏 ถึงเวลาทำสำเนา iCloud ใหม่
 🍏 Quitter iCloud Photos	🍏 ย้ายออกจากรูปภาพ iCloud
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 โบนัสท้ายการทำความสะอาดแบบครบ: “ทำให้ทั้งหมด” ยังคงอัตโนมัติ 100%
 🎁 Version d'essai · %1	🎁 เวอร์ชันทดลอง · %1
 🎉 %1 libérés au total	🎉 ได้พื้นที่คืนทั้งหมด %1
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 ไม่มีแคชใดเกิน 50 MB ไม่มีอะไรต้องล้าง
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 ไม่มีไฟล์ไม่จำเป็น: โทรศัพท์สะอาด!
 🎉 Aucun mail à jeter ici.	🎉 ไม่มีอีเมลให้ทิ้งที่นี่
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 ไม่มีแอปที่ถูกลืม: คุณใช้ทุกแอป!
 🎉 Plus rien ici.	🎉 ที่นี่ไม่เหลืออะไรแล้ว
 🎉 Rien à nettoyer, tout est propre !	🎉 ไม่มีอะไรต้องล้าง ทุกอย่างสะอาด!
+🎉 Terminé !	🎉 เสร็จแล้ว!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 เสร็จแล้ว: คัดลอกและตรวจ %1 รวมบนดิสก์: %2 และ %3
 🎉 Tous les fichiers sont faits	🎉 ทุกไฟล์เสร็จแล้ว
 🎬 Démonstration	🎬 สาธิต
@@ -954,6 +989,7 @@ vieux mails	อีเมลเก่า
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 เคล็ดลับ: ยกเลิกการติดตามเพื่อไม่ให้ได้รับอีก (ปุ่มในรายการ «ใครส่งอีเมลถึงคุณมากที่สุด»)
 💡 Si ça bloque	💡 ถ้าติดขัด
 💡 Si ça bloque : tous les conseils	💡 ถ้าติดขัด: คำแนะนำทั้งหมด
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 ไฟล์แชตเก่า (WhatsApp, Telegram) จะแสดงใน “โทรศัพท์”
 💬 Un souci ? Écris-moi	💬 มีปัญหา? เขียนถึงฉัน
 💾 %1 sur « %2 »	💾 %1 บน «%2»
 💾 Sauvegarde de la nuit	💾 สำรองข้อมูลตอนกลางคืน
@@ -1005,6 +1041,7 @@ vieux mails	อีเมลเก่า
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 ครั้งเดียว: อนุญาต «การเข้าถึงไฟล์ทั้งหมด» เพื่อให้ Clean Smart เห็นโฟลเดอร์ Download อ่านเฉพาะไฟล์ของ %1
 🔔 Mail de %1	🔔 อีเมลจาก %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 คุณจะได้รับแจ้งเมื่อเขาส่งอีเมลถึงคุณ
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 แจ้งเตือนเดือนละครั้งหากแคชเกิน 1 GB และมีปุ่ม “🧊 แคช” ในวิดเจ็ต
 🕰️ Vieux mails	🕰️ อีเมลเก่า
 🕰️ Vieux mails (les importants sont gardés)	🕰️ อีเมลเก่า (เก็บอีเมลสำคัญไว้)
 🗑️ Bientôt effacées pour de bon	🗑️ ใกล้ถูกลบถาวร
@@ -1040,6 +1077,13 @@ vieux mails	อีเมลเก่า
 🤖 Copie automatique de tes photos	🤖 คัดลอกรูปของคุณอัตโนมัติ
 🤖 Démarrer le mode automatique	🤖 เริ่มโหมดอัตโนมัติ
 🤖 Tout automatique (le plus simple)	🤖 อัตโนมัติทั้งหมด (ง่ายที่สุด)
+🧊 Bonus : les caches de tes applis	🧊 โบนัส: แคชของแอปของคุณ
+🧊 Caches	🧊 แคช
+🧊 Les caches de tes applis	🧊 แคชของแอปของคุณ
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 ใหม่: “ล้างแคช” (Facebook, WhatsApp, Chrome…) ฉันพาคุณไปทีละแอปเพื่อเพิ่มพื้นที่
+🧊 Tes caches pèsent %1	🧊 แคชของคุณหนัก %1
+🧊 Vider les caches	🧊 ล้างแคช
+🧊 Vider les caches pas à pas	🧊 ล้างแคชทีละขั้น
 🧊 Vider son cache	🧊 ล้างแคช
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 คัดรูปซ้ำ %1 และ 🎞️ รูปถ่ายต่อเนื่อง %2 ออก\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 รูปซ้ำ   🎞️ รูปถ่ายต่อเนื่องที่เสีย\n📱 ภาพหน้าจอ   🎬 วิดีโอขนาดใหญ่\n💬 สื่อ WhatsApp   👥 รายชื่อติดต่อซ้ำ\n✉️ จดหมายข่าวและอีเมลขนาดใหญ่

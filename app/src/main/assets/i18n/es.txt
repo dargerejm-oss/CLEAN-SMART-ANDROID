@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) se borrarán DEFINITIVAMENTE para liberar el espacio ya.\n\nNo se podrán recuperar.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 para tirar
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2 en %3.
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: boletines y publicidad (%2 remitentes), notificaciones, correos duplicados.
 %1 : pubs, newsletters, notifications, doublons.	%1: publicidad, boletines, notificaciones, duplicados.
+%1 : rien n'a changé (cache pas vidé)	%1: nada ha cambiado (caché sin borrar)
 %1 Go · prévois %2	%1 GB · prevé %2
 %1 analysées	%1 analizadas
 %1 attendent ta décision	%1 esperan tu decisión
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 para limpiar sin riesgo · %2 esperan tu decisión
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 por revisar: algo borrosas, recibidas por WhatsApp, capturas recientes.
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	%1 para mirar una a una. Desliza a la izquierda para tirar, a la derecha para conservar (pasa a favorita ⭐).
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	%1 por recuperar en %2 (Facebook, WhatsApp, Chrome…). Te guío aplicación por aplicación, son 2 minutos. No se pierde nada: se vuelve a crear solo.
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 por ordenar: conservas o tiras todos sus correos.
 %1, %2, %3 copiés · %4 et %5 écartés.	%1, %2, %3 copiados · %4 y %5 descartados.
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1los correos de más de %2 años van a la papelera (excepto los importantes).
@@ -93,6 +96,7 @@ Analyse du téléphone	Análisis del teléfono
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	Analiza tu buzón «%1»: boletines, correos grandes, correos antiguos. Los importantes siempre se conservan.
 Analyser ma boîte mail	Analizar mi buzón
 Analyser mon téléphone	Analizar mi teléfono
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android no deja que una aplicación borre el caché de las demás. Por eso te llevo aplicación por aplicación: en cada página, 2 toques (Almacenamiento y luego Borrar caché), y vuelves para que pase a la siguiente.
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Android te pedirá una confirmación para las fotos: responde «Permitir».
 Annuler	Cancelar
 Annuler le ménage d'aujourd'hui	Deshacer la limpieza de hoy
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	Cancelar, no tirar nada
 Appeler	Llamar
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple revisa la solicitud y luego envía un correo, normalmente en 3 a 7 días. Los archivos se descargan después en privacy.apple.com (inicia sesión desde el teléfono).
 Apple · Données et confidentialité	Apple · Datos y privacidad
+Appli %1 sur %2	Aplicación %1 de %2
 Appliquer « toujours jeter » maintenant	Aplicar «tirar siempre» ahora
 Arrêt après le fichier en cours…	Parada tras el archivo en curso…
 Arrêter	Detener
@@ -143,6 +148,7 @@ C'est noté	Anotado
 CONSEILLÉ	RECOMENDADO
 CONTACT	CONTACTO
 CONTACTS	CONTACTOS
+Cache : %1	Caché: %1
 Captures d'écran	Capturas de pantalla
 Carte SD, clé USB, Drive… choisis où tu veux	Tarjeta SD, memoria USB, Drive… elige dónde quieras
 Carte SD, clé USB, Google Drive…	Tarjeta SD, memoria USB, Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	Pedida · espera el correo de %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Desde Android 11, ninguna app de limpieza puede vaciar la caché de otras apps ni los archivos del sistema. Android lo hace él mismo: este botón abre su pantalla «Liberar espacio».
 Depuis l'installation	Desde la instalación
 Dernier ménage il y a %1	Última limpieza hace %1
+Dernière : %1 (%2)	Última: %1 (%2)
 Dernière nouvelle	Última novedad
 Dernière vérification	Última comprobación
 Des applis téléchargées mais pas installées. À vérifier.	Apps descargadas pero no instaladas. Por revisar.
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	Espacio liberado des
 Espace à récupérer	Espacio para recuperar
 Et %1 dans le dossier Spam.	Y %1 en la carpeta Spam.
 Et tes mails	Y tus correos
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook, WhatsApp, Chrome…: te guío aplicación por aplicación para liberar espacio
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome… guardan copias temporales que se vuelven a crear solas. Abre Clean Smart > Teléfono > Borrar cachés: te guío, aplicación por aplicación.
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome… guardan copias temporales. Autoriza una vez el «Acceso a datos de uso» para verlas y borrarlas.
 Factures et papiers	Facturas y papeles
 Faire le ménage sûr ?	¿Hacer la limpieza segura?
 Fait ✔	Hecho ✔
@@ -316,7 +326,9 @@ Je mets à l'abri	Pongo a salvo
 Je mets à l'abri les bonnes	Pongo a salvo las buenas
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Solo limpio lo que no tiene riesgo, conservo todo lo demás y te muestro el resumen. Podrás deshacerlo todo.
 Je regarde	Reviso
+Je regarde le cache de tes applis…	Estoy mirando el caché de tus aplicaciones…
 Je regarde tout	Lo reviso todo
+Je t'emmène sur la page de %1 dans un instant…	Te llevo a la página de %1 en un momento…
 Je trie par expéditeur	Ordeno por remitente
 Je vérifie le douteux	Reviso lo dudoso
 Jeter %1 ?	¿Tirar %1?
@@ -447,12 +459,14 @@ Newsletters et pubs	Boletines y publicidad
 Newsletters, pubs, notifications et mails en double.	Boletines, publicidad, notificaciones y correos duplicados.
 Nombre de fichiers dans le mail	Número de archivos en el correo
 Normale	Normal
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	Notas de voz, audios y documentos recibidos por WhatsApp o Telegram hace más de 6 meses. Las fotos y los vídeos están en «Archivos de WhatsApp». A revisar.
 Nouveautés de la version %1	Novedades de la versión %1
 Nouvelle version %1 disponible	Nueva versión %1 disponible
 Oublier	Olvidar
 Oublier ce compte ?	¿Olvidar esta cuenta?
 Oui, c'est fini	Sí, terminado
 Oui, chaque dimanche	Sí, cada domingo
+Oui, vas-y	Sí, adelante
 Ouverte aujourd'hui	Abierta hoy
 Ouverte il y a %1	Abierta hace %1
 Ouverture de %1…	Abriendo %1…
@@ -463,6 +477,7 @@ Ouvrir	Abrir
 Ouvrir Google Photos	Abrir Google Fotos
 Ouvrir Google Takeout	Abrir Google Takeout
 Ouvrir iCloud Photos	Abrir Fotos de iCloud
+Ouvrir la page de %1	Abrir la página de %1
 Ouvrir la page du mot de passe d'application	Abrir la página de contraseña de aplicación
 Ouvrir privacy.apple.com	Abrir privacy.apple.com
 Ouvrir « Libérer de l'espace » d'Android	Abrir «Liberar espacio» de Android
@@ -473,8 +488,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	Sin novedades desde hace %1 s: si
 Pas de photos pour cette période.	No hay fotos para este periodo.
 Pas encore de ménage : touche ici pour commencer	Aún no hay limpieza: toca aquí para empezar
 Pas encore regardé	Aún no revisado
+Pas maintenant	Ahora no
 Pas ouverte depuis plus d'un an	No abierta desde hace más de un año
 Passer	Saltar
+Passer cette appli ›	Saltar esta aplicación ›
 Passer cette étape ›	Saltar este paso ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	Pequeñas copias de las fotos para mostrarlas. Se vuelven a crear solas.
 Photos	Fotos
@@ -487,6 +504,7 @@ Photos iCloud	Fotos de iCloud
 Photos similaires	Fotos parecidas
 Photos, téléphone et mails, étape par étape	Fotos, teléfono y correos, paso a paso
 Photos, téléphone, mails, sauvegarde, Google Photos…	Fotos, teléfono, correos, copia, Google Fotos…
+Place libre sur le téléphone : %1 → %2	Espacio libre en el teléfono: %1 → %2
 Place prise : %1	Espacio ocupado: %1
 Plus d'outils	Más herramientas
 Plus de 100 Mo chacune	Más de 100 MB cada uno
@@ -496,6 +514,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	Para obtener la versión completa, escríbeme:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Para encontrar los archivos inútiles, Clean Smart debe poder ver el almacenamiento del teléfono: autoriza «Acceso a todos los archivos». No se envía nada a ningún sitio.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Para otra cuenta u otro disco. Los archivos ya copiados en el disco no se tocan.
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Para ver el caché de cada aplicación, Clean Smart necesita «Acceso a datos de uso». No se envía nada a ningún sitio.
 Protéger mes favoris	Proteger mis favoritas
 Prudente	Prudente
 Prudente : moins de photos proposées. Stricte : davantage.	Prudente: se proponen menos fotos. Estricta: más.
@@ -535,10 +554,13 @@ Remettre les fichiers	Devolviendo los archivos
 Replier ▲	Plegar ▲
 Restes d'applis désinstallées	Restos de apps desinstaladas
 Restes d'applis désinstallées…	Restos de apps desinstaladas…
+Revenu : +%1 en %2	Ha vuelto: +%1 en %2
 Revoir ce que j'ai gardé	Revisar lo que conservé
+Revoir les caches ›	Volver a ver los cachés ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	Recibidos varias veces con segundos de diferencia: %1
 Rien	Nada
 Rien n'a été supprimé.	No se ha borrado nada.
+Rien n'a été vidé	No se ha borrado nada
 Rien n'est perdu	No se pierde nada
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	No se borra nada sin tu permiso: todo pasa por la papelera.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Nada que liberar: ninguna foto antigua está aún en la copia. Lanza primero «Guardar todas mis fotos».
@@ -600,7 +622,9 @@ Sur Google Takeout, en 1 minute	En Google Takeout, en 1 minuto
 Sur account.apple.com → Mots de passe pour applications → en créer un.	En account.apple.com → Contraseñas de apps → crear una.
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	En el iPhone: Ajustes › tu nombre › iCloud: se muestra el espacio usado por «Fotos». O mira en icloud.com. Escríbelo aquí (en GB).
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	En el iPhone o en icloud.com/photos: selecciona fotos y luego «Eliminar». El álbum «Eliminado» las guarda 30 días.
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	En la página de cada aplicación hay que tocar «Almacenamiento» y luego «Borrar caché». Puedes volver a empezar cuando quieras.
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	En la página que se abre: Almacenamiento › «Borrar caché». Android lo exige, Clean Smart no puede hacerlo por ti.
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	En la página que se abre: toca «Almacenamiento», luego «Borrar caché» y vuelve a Clean Smart.
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	En el teléfono bastan 2 o 3 GB libres: un solo archivo a la vez. Libre ahora: %1.
 Sur privacy.apple.com, en 2 minutes	En privacy.apple.com, en 2 minutos
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	En privacy.apple.com, los archivos se llaman «iCloud Photos Part 1 of 12»: el último número (aquí 12) es el número de archivos. Clean Smart también lo lee solo.
@@ -641,6 +665,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Toca un archivo para a
 Touche un mail pour le garder.	Toca un correo para conservarlo.
 Touche une image pour la cocher · appui long pour la voir en grand	Toca una imagen para marcarla · pulsación larga para verla en grande
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Toca una foto para marcarla y luego "Limpiar". Una pulsación larga la muestra grande. Todo va a la papelera y puedes recuperarlo.
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Toca «Almacenamiento», luego «Borrar caché» y vuelve a Clean Smart.
 Toucher pour analyser	Tocar para analizar
 Toucher pour voir	Tocar para ver
 Toujours garder	Conservar siempre
@@ -691,6 +716,7 @@ Téléphone	Teléfono
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	Teléfono lleno: vacía la papelera de la Galería, borra los ZIP ya tratados, haz la limpieza guiada. Hacen falta al menos 300 MB libres.
 Téléphone, photos et mails : je te guide, un écran après l'autre	Teléfono, fotos y correos: te guío, una pantalla tras otra
 Un bouton, et c'est trié	Un botón y está ordenado
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Un caché son copias temporales que las aplicaciones guardan para ir más rápido (imágenes de Facebook, archivos de WhatsApp, páginas de Chrome…). Se vuelven a crear solas: no pierdes ni fotos, ni mensajes, ni contraseñas. La primera apertura de una aplicación es solo un poco más lenta.
 Un souci ? Écris-moi	¿Algún problema? Escríbeme
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Una tarjeta por remitente: desliza a la izquierda para tirar TODOS sus correos, a la derecha para conservarlo.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Una tarjeta por remitente: desliza a la izquierda para tirar TODOS sus correos, a la derecha para conservarlos.
@@ -711,7 +737,10 @@ Vider la corbeille ?	¿Vaciar la papelera?
 Vider la corbeille Clean Smart	Vaciar la papelera de Clean Smart
 Vider la corbeille Clean Smart ?	¿Vaciar la papelera de Clean Smart?
 Vider la corbeille maintenant	Vaciar la papelera ahora
+Vider les caches	Borrar cachés
 Vider maintenant	Vaciar ahora
+Vieux fichiers de messagerie (plus de 6 mois)	Archivos antiguos de mensajería (más de 6 meses)
+Vieux fichiers de messagerie…	Archivos antiguos de mensajería…
 Vieux mails vers la corbeille…	Correos antiguos a la papelera…
 Vieux téléchargements (plus de 6 mois)	Descargas antiguas (más de 6 meses)
 Vitesse	Velocidad
@@ -789,6 +818,7 @@ photos protégées	fotos protegidas
 puis « Étape suivante » :	luego «Paso siguiente»:
 rafale	ráfaga
 rafales	ráfagas
+récupérés dans %1	recuperados en %1
 sauvegarde tes photos sur une clé ou une carte SD	guarda tus fotos en una memoria o tarjeta SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	ya están a salvo en tu copia (mismo nombre, mismo tamaño).\n\nVan a la papelera de la Galería (recuperables 30 días). Las más recientes se quedan en el teléfono.
 sur %1 contacts	de %1 contactos
@@ -818,6 +848,7 @@ vieux mails	correos antiguos
 Étape %1 sur %2	Paso %1 de %2
 à jeter	para tirar
 à l'instant	ahora mismo
+à récupérer dans %1	a recuperar en %1
 élément	elemento
 éléments	elementos
 … et %1 autres mails du même genre (cochés).	… y %1 correos más del mismo tipo (marcados).
@@ -867,6 +898,7 @@ vieux mails	correos antiguos
 ⚡ Fais tout pour moi	⚡ Hazlo todo por mí
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Los correos se guardan más rápido y el reloj de arena se mueve de verdad.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ La copia no está completa (archivo dañado, por repetir o aún sin copiar). Termina primero la copia: no borres nada en %1.
+✅ %1 : %2 récupérés	✅ %1: %2 recuperados
 ✅ %1 : terminé et vérifié.\n	✅ %1: terminado y verificado.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplicado(s) borrado(s)
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 correo(s) guardado(s) · %2 PDF · archivo CleanSmart/Mails/index.html al día
@@ -925,13 +957,16 @@ vieux mails	correos antiguos
 🍏 Mes photos iCloud	🍏 Mis fotos de iCloud
 🍏 Pense à une nouvelle copie iCloud	🍏 Piensa en una nueva copia de iCloud
 🍏 Quitter iCloud Photos	🍏 Dejar Fotos de iCloud
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 Un extra al final de la Limpieza completa: «Hazlo todo por mí» sigue siendo 100 % automático.
 🎁 Version d'essai · %1	🎁 Versión de prueba · %1
 🎉 %1 libérés au total	🎉 %1 liberados en total
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 Ningún caché supera los 50 MB: no hay nada que borrar.
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 Ningún archivo inútil: ¡el teléfono está limpio!
 🎉 Aucun mail à jeter ici.	🎉 Ningún correo que tirar aquí.
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 Ninguna app olvidada: ¡las usas todas!
 🎉 Plus rien ici.	🎉 Ya no queda nada aquí.
 🎉 Rien à nettoyer, tout est propre !	🎉 Nada que limpiar, ¡todo está limpio!
+🎉 Terminé !	🎉 ¡Listo!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 Terminado: %1 copiados y verificados. En total en el disco: %2 y %3.
 🎉 Tous les fichiers sont faits	🎉 Todos los archivos están hechos
 🎬 Démonstration	🎬 Demostración
@@ -955,6 +990,7 @@ vieux mails	correos antiguos
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Consejo: date de baja para no recibirlos más (botón en la lista «Quién te escribe más»).
 💡 Si ça bloque	💡 Si se bloquea
 💡 Si ça bloque : tous les conseils	💡 Si se bloquea: todos los consejos
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 Los archivos antiguos de mensajería (WhatsApp, Telegram) aparecen ahora en «Teléfono».
 💬 Un souci ? Écris-moi	💬 ¿Algún problema? Escríbeme
 💾 %1 sur « %2 »	💾 %1 en «%2»
 💾 Sauvegarde de la nuit	💾 Copia de la noche
@@ -1006,6 +1042,7 @@ vieux mails	correos antiguos
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 Una sola vez: autoriza «Acceso a todos los archivos» para que Clean Smart vea la carpeta Download. Solo lee los archivos de %1.
 🔔 Mail de %1	🔔 Correo de %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Te avisaremos cuando te escriba
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Un aviso al mes si los cachés pesan más de 1 GB y un botón «🧊 Cachés» en el widget.
 🕰️ Vieux mails	🕰️ Correos antiguos
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Correos antiguos (se conservan los importantes)
 🗑️ Bientôt effacées pour de bon	🗑️ Pronto se borrarán para siempre
@@ -1041,6 +1078,13 @@ vieux mails	correos antiguos
 🤖 Copie automatique de tes photos	🤖 Copia automática de tus fotos
 🤖 Démarrer le mode automatique	🤖 Iniciar el modo automático
 🤖 Tout automatique (le plus simple)	🤖 Todo automático (lo más sencillo)
+🧊 Bonus : les caches de tes applis	🧊 Extra: los cachés de tus aplicaciones
+🧊 Caches	🧊 Cachés
+🧊 Les caches de tes applis	🧊 Los cachés de tus aplicaciones
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 Novedad: «Borrar cachés» (Facebook, WhatsApp, Chrome…). Te guío aplicación por aplicación para liberar espacio.
+🧊 Tes caches pèsent %1	🧊 Tus cachés pesan %1
+🧊 Vider les caches	🧊 Borrar cachés
+🧊 Vider les caches pas à pas	🧊 Borrar cachés paso a paso
 🧊 Vider son cache	🧊 Vaciar su caché
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 duplicados y 🎞️ %2 fotos de ráfaga descartados\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 los duplicados   🎞️ las fotos fallidas en ráfaga\n📱 las capturas de pantalla   🎬 los vídeos grandes\n💬 los archivos de WhatsApp   👥 los contactos duplicados\n✉️ los boletines y correos grandes

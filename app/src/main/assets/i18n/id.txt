@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) akan dihapus PERMANEN untuk mengosongkan ruang sekarang.\n\nTidak bisa dipulihkan.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 untuk dibuang
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2 dalam %3.
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: buletin dan iklan (%2 pengirim), notifikasi, email ganda.
 %1 : pubs, newsletters, notifications, doublons.	%1: iklan, buletin, notifikasi, duplikat.
+%1 : rien n'a changé (cache pas vidé)	%1: tidak ada perubahan (cache belum dihapus)
 %1 Go · prévois %2	%1 GB · siapkan %2
 %1 analysées	%1 dianalisis
 %1 attendent ta décision	%1 menunggu keputusanmu
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 bisa dibersihkan tanpa risiko · %2 menunggu keputusanmu
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 untuk dilihat: agak buram, diterima di WhatsApp, tangkapan layar terbaru.
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	%1 untuk dilihat satu per satu. Geser ke kiri untuk membuang, ke kanan untuk menyimpan (jadi favorit ⭐).
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	%1 bisa dipulihkan dari %2 (Facebook, WhatsApp, Chrome…). Saya pandu aplikasi demi aplikasi, hanya 2 menit. Tidak ada yang hilang: dibuat ulang sendiri.
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 untuk disortir: simpan atau buang semua email mereka.
 %1, %2, %3 copiés · %4 et %5 écartés.	%1, %2, %3 disalin · %4 dan %5 disisihkan.
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1email lebih dari %2 tahun masuk ke tempat sampah (kecuali yang penting).
@@ -93,6 +96,7 @@ Analyse du téléphone	Menganalisis ponsel
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	Analisis kotak surat «%1»: buletin, email besar, email lama. Yang penting selalu disimpan.
 Analyser ma boîte mail	Analisis kotak surat saya
 Analyser mon téléphone	Analisis ponsel saya
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android tidak mengizinkan sebuah aplikasi menghapus cache aplikasi lain. Jadi saya mengantarmu aplikasi demi aplikasi: di tiap halaman, 2 ketukan (Penyimpanan, lalu Hapus cache), lalu kamu kembali dan saya lanjut ke berikutnya.
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Android akan meminta konfirmasi untuk foto: jawab “Izinkan”.
 Annuler	Batal
 Annuler le ménage d'aujourd'hui	Batalkan pembersihan hari ini
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	Batal, jangan buang apa pun
 Appeler	Telepon
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple memeriksa permintaan lalu mengirim email, biasanya dalam 3 sampai 7 hari. File kemudian diunduh di privacy.apple.com (masuk dari ponsel).
 Apple · Données et confidentialité	Apple · Data dan Privasi
+Appli %1 sur %2	Aplikasi %1 dari %2
 Appliquer « toujours jeter » maintenant	Terapkan «selalu buang» sekarang
 Arrêt après le fichier en cours…	Berhenti setelah file saat ini…
 Arrêter	Hentikan
@@ -143,6 +148,7 @@ C'est noté	Dicatat
 CONSEILLÉ	DISARANKAN
 CONTACT	KONTAK
 CONTACTS	KONTAK
+Cache : %1	Cache: %1
 Captures d'écran	Tangkapan layar
 Carte SD, clé USB, Drive… choisis où tu veux	Kartu SD, flashdisk USB, Drive… pilih sesukamu
 Carte SD, clé USB, Google Drive…	Kartu SD, flashdisk USB, Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	Diminta · tunggu email dari %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Sejak Android 11, tidak ada aplikasi pembersih yang boleh mengosongkan cache aplikasi lain atau file sistem. Android melakukannya sendiri: tombol ini membuka layar «Kosongkan ruang».
 Depuis l'installation	Sejak instalasi
 Dernier ménage il y a %1	Pembersihan terakhir %1 lalu
+Dernière : %1 (%2)	Terakhir: %1 (%2)
 Dernière nouvelle	Kabar terakhir
 Dernière vérification	Pemeriksaan terakhir
 Des applis téléchargées mais pas installées. À vérifier.	Aplikasi yang diunduh tetapi tidak diinstal. Perlu dicek.
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	Ruang yang dikosongk
 Espace à récupérer	Ruang yang bisa didapat
 Et %1 dans le dossier Spam.	Dan %1 di folder Spam.
 Et tes mails	Dan emailmu
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook, WhatsApp, Chrome…: saya pandu aplikasi demi aplikasi untuk menambah ruang
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome… menyimpan salinan sementara yang dibuat ulang sendiri. Buka Clean Smart > Ponsel > Hapus cache: saya pandu aplikasi demi aplikasi.
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome… menyimpan salinan sementara. Izinkan “Akses data penggunaan” satu kali untuk melihat dan menghapusnya.
 Factures et papiers	Tagihan dan dokumen
 Faire le ménage sûr ?	Lakukan pembersihan aman?
 Fait ✔	Selesai ✔
@@ -316,7 +326,9 @@ Je mets à l'abri	Saya amankan
 Je mets à l'abri les bonnes	Saya mengamankan yang bagus
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Aku hanya membersihkan yang tanpa risiko, menyimpan sisanya, lalu menunjukkan ringkasannya. Semua bisa dibatalkan.
 Je regarde	Periksa
+Je regarde le cache de tes applis…	Saya sedang melihat cache aplikasimu…
 Je regarde tout	Saya periksa semuanya
+Je t'emmène sur la page de %1 dans un instant…	Sebentar lagi saya antar ke halaman %1…
 Je trie par expéditeur	Saya memilah per pengirim
 Je vérifie le douteux	Saya mengecek yang meragukan
 Jeter %1 ?	Buang %1?
@@ -447,12 +459,14 @@ Newsletters et pubs	Buletin dan iklan
 Newsletters, pubs, notifications et mails en double.	Buletin, iklan, notifikasi, dan email ganda.
 Nombre de fichiers dans le mail	Jumlah file di email
 Normale	Normal
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	Pesan suara, audio, dan dokumen yang diterima lewat WhatsApp atau Telegram lebih dari 6 bulan lalu. Foto dan video ada di “Media WhatsApp”. Perlu diperiksa.
 Nouveautés de la version %1	Yang baru di versi %1
 Nouvelle version %1 disponible	Versi baru %1 tersedia
 Oublier	Lupakan
 Oublier ce compte ?	Lupakan akun ini?
 Oui, c'est fini	Ya, sudah selesai
 Oui, chaque dimanche	Ya, setiap Minggu
+Oui, vas-y	Ya, silakan
 Ouverte aujourd'hui	Dibuka hari ini
 Ouverte il y a %1	Dibuka %1 lalu
 Ouverture de %1…	Membuka %1…
@@ -463,6 +477,7 @@ Ouvrir	Buka
 Ouvrir Google Photos	Buka Google Foto
 Ouvrir Google Takeout	Buka Google Takeout
 Ouvrir iCloud Photos	Buka Foto iCloud
+Ouvrir la page de %1	Buka halaman %1
 Ouvrir la page du mot de passe d'application	Buka halaman sandi aplikasi
 Ouvrir privacy.apple.com	Buka privacy.apple.com
 Ouvrir « Libérer de l'espace » d'Android	Buka «Kosongkan ruang» Android
@@ -473,8 +488,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	Tidak ada kabar selama %1 dtk: ma
 Pas de photos pour cette période.	Tidak ada foto untuk periode ini.
 Pas encore de ménage : touche ici pour commencer	Belum ada pembersihan: sentuh di sini untuk mulai
 Pas encore regardé	Belum diperiksa
+Pas maintenant	Nanti saja
 Pas ouverte depuis plus d'un an	Tidak dibuka lebih dari setahun
 Passer	Lewati
+Passer cette appli ›	Lewati aplikasi ini ›
 Passer cette étape ›	Lewati langkah ini ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	Salinan kecil foto untuk tampilan. Dibuat ulang otomatis.
 Photos	Foto
@@ -487,6 +504,7 @@ Photos iCloud	Foto iCloud
 Photos similaires	Foto mirip
 Photos, téléphone et mails, étape par étape	Foto, ponsel, dan email, langkah demi langkah
 Photos, téléphone, mails, sauvegarde, Google Photos…	Foto, ponsel, email, cadangan, Google Foto…
+Place libre sur le téléphone : %1 → %2	Ruang kosong di ponsel: %1 → %2
 Place prise : %1	Ruang terpakai: %1
 Plus d'outils	Alat lainnya
 Plus de 100 Mo chacune	Masing-masing di atas 100 MB
@@ -496,6 +514,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	Untuk mendapatkan versi lengkap, tulis kepada saya:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Untuk menemukan file tak berguna, Clean Smart perlu melihat penyimpanan ponsel: izinkan «Akses semua file». Tidak ada yang dikirim ke mana pun.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Untuk akun atau disk lain. File yang sudah disalin ke disk tidak disentuh.
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Untuk melihat cache tiap aplikasi, Clean Smart membutuhkan “Akses data penggunaan”. Tidak ada yang dikirim ke mana pun.
 Protéger mes favoris	Lindungi favorit saya
 Prudente	Hati-hati
 Prudente : moins de photos proposées. Stricte : davantage.	Hati-hati: lebih sedikit foto diusulkan. Ketat: lebih banyak.
@@ -535,10 +554,13 @@ Remettre les fichiers	Mengembalikan file
 Replier ▲	Tutup ▲
 Restes d'applis désinstallées	Sisa aplikasi yang dicopot
 Restes d'applis désinstallées…	Sisa aplikasi yang dicopot…
+Revenu : +%1 en %2	Kembali: +%1 dalam %2
 Revoir ce que j'ai gardé	Tinjau lagi yang kusimpan
+Revoir les caches ›	Lihat cache lagi ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	Diterima beberapa kali dalam selisih detik: %1
 Rien	Tidak ada
 Rien n'a été supprimé.	Tidak ada yang dihapus.
+Rien n'a été vidé	Tidak ada yang dihapus
 Rien n'est perdu	Tidak ada yang hilang
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	Tidak ada yang dihapus tanpa persetujuanmu: semuanya lewat tempat sampah.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Tidak ada yang bisa dikosongkan: belum ada foto lama di cadangan. Jalankan dulu «Cadangkan semua foto saya».
@@ -600,7 +622,9 @@ Sur Google Takeout, en 1 minute	Di Google Takeout, dalam 1 menit
 Sur account.apple.com → Mots de passe pour applications → en créer un.	Di account.apple.com → Sandi khusus aplikasi → buat satu.
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	Di iPhone: Pengaturan › namamu › iCloud: ruang yang dipakai «Foto» ditampilkan. Atau lihat di icloud.com. Tulis di sini (dalam GB).
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	Di iPhone atau di icloud.com/photos: pilih foto lalu «Hapus». Album «Baru Dihapus» menyimpannya 30 hari.
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	Di halaman tiap aplikasi, ketuk “Penyimpanan”, lalu “Hapus cache”. Kamu bisa mulai lagi kapan saja.
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	Di halaman yang terbuka: Penyimpanan › «Hapus cache». Android mewajibkannya, Clean Smart tidak bisa melakukannya untukmu.
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Di halaman yang terbuka: ketuk “Penyimpanan”, lalu “Hapus cache”, lalu kembali ke Clean Smart.
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	Di ponsel, 2 sampai 3 GB kosong sudah cukup: satu file sekali proses. Kosong sekarang: %1.
 Sur privacy.apple.com, en 2 minutes	Di privacy.apple.com, dalam 2 menit
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	Di privacy.apple.com, file bernama «iCloud Photos Part 1 of 12»: angka terakhir (di sini 12) adalah jumlah file. Clean Smart juga membacanya sendiri.
@@ -641,6 +665,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Sentuh file untuk memb
 Touche un mail pour le garder.	Sentuh email untuk menyimpannya.
 Touche une image pour la cocher · appui long pour la voir en grand	Ketuk gambar untuk mencentang · tekan lama untuk melihat besar
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Ketuk foto untuk mencentangnya, lalu "Bersihkan". Tekan lama untuk melihatnya besar. Semua masuk ke tempat sampah dan bisa dikembalikan.
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Ketuk “Penyimpanan”, lalu “Hapus cache”, lalu kembali ke Clean Smart.
 Toucher pour analyser	Ketuk untuk menganalisis
 Toucher pour voir	Ketuk untuk melihat
 Toujours garder	Selalu simpan
@@ -691,6 +716,7 @@ Téléphone	Ponsel
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	Ponsel penuh: kosongkan tempat sampah Galeri, hapus ZIP yang sudah diproses, lakukan pembersihan terpandu. Perlu minimal 300 MB kosong.
 Téléphone, photos et mails : je te guide, un écran après l'autre	Ponsel, foto, dan email: saya pandu, satu layar demi satu layar
 Un bouton, et c'est trié	Satu tombol, dan beres
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Cache adalah salinan sementara yang disimpan aplikasi agar lebih cepat (gambar Facebook, media WhatsApp, halaman Chrome…). Cache dibuat ulang sendiri: kamu tidak kehilangan foto, pesan, atau kata sandi. Pembukaan pertama sebuah aplikasi hanya sedikit lebih lambat.
 Un souci ? Écris-moi	Ada masalah? Tulis padaku
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Satu kartu per pengirim: geser ke kiri untuk membuang SEMUA emailnya, ke kanan untuk menyimpannya.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Satu kartu per pengirim: geser ke kiri untuk membuang SEMUA emailnya, ke kanan untuk menyimpannya.
@@ -711,7 +737,10 @@ Vider la corbeille ?	Kosongkan tempat sampah?
 Vider la corbeille Clean Smart	Kosongkan tempat sampah Clean Smart
 Vider la corbeille Clean Smart ?	Kosongkan tempat sampah Clean Smart?
 Vider la corbeille maintenant	Kosongkan tempat sampah sekarang
+Vider les caches	Hapus cache
 Vider maintenant	Kosongkan sekarang
+Vieux fichiers de messagerie (plus de 6 mois)	File lama aplikasi pesan (lebih dari 6 bulan)
+Vieux fichiers de messagerie…	File lama aplikasi pesan…
 Vieux mails vers la corbeille…	Email lama ke tempat sampah…
 Vieux téléchargements (plus de 6 mois)	Unduhan lama (lebih dari 6 bulan)
 Vitesse	Kecepatan
@@ -789,6 +818,7 @@ photos protégées	foto dilindungi
 puis « Étape suivante » :	lalu «Langkah berikutnya»:
 rafale	beruntun
 rafales	beruntun
+récupérés dans %1	dipulihkan dari %1
 sauvegarde tes photos sur une clé ou une carte SD	cadangkan fotomu ke flashdisk atau kartu SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	sudah aman di cadanganmu (nama sama, ukuran sama).\n\nMasuk ke tempat sampah Galeri (bisa dipulihkan 30 hari). Yang terbaru tetap di ponsel.
 sur %1 contacts	dari %1 kontak
@@ -818,6 +848,7 @@ vieux mails	email lama
 Étape %1 sur %2	Langkah %1 dari %2
 à jeter	untuk dibuang
 à l'instant	baru saja
+à récupérer dans %1	bisa dipulihkan dari %1
 élément	item
 éléments	item
 … et %1 autres mails du même genre (cochés).	… dan %1 email lain yang sejenis (dicentang).
@@ -867,6 +898,7 @@ vieux mails	email lama
 ⚡ Fais tout pour moi	⚡ Kerjakan semuanya untukku
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Email dicadangkan lebih cepat, dan jam pasir benar-benar bergerak.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Salinan belum lengkap (file rusak, perlu diulang, atau belum disalin). Selesaikan dulu salinannya: jangan hapus apa pun di %1.
+✅ %1 : %2 récupérés	✅ %1: %2 dipulihkan
 ✅ %1 : terminé et vérifié.\n	✅ %1: selesai dan diperiksa.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplikat dihapus
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 email disimpan · %2 PDF · arsip CleanSmart/Mails/index.html diperbarui
@@ -925,13 +957,16 @@ vieux mails	email lama
 🍏 Mes photos iCloud	🍏 Foto iCloud saya
 🍏 Pense à une nouvelle copie iCloud	🍏 Saatnya salinan iCloud baru
 🍏 Quitter iCloud Photos	🍏 Tinggalkan Foto iCloud
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 Bonus di akhir Pembersihan lengkap: “Lakukan semuanya untukku” tetap 100% otomatis.
 🎁 Version d'essai · %1	🎁 Versi uji coba · %1
 🎉 %1 libérés au total	🎉 %1 dikosongkan total
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 Tidak ada cache yang melebihi 50 MB: tidak ada yang perlu dihapus.
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 Tidak ada file tak berguna: ponsel bersih!
 🎉 Aucun mail à jeter ici.	🎉 Tidak ada email untuk dibuang di sini.
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 Tidak ada aplikasi terlupa: semuanya kamu pakai!
 🎉 Plus rien ici.	🎉 Tidak ada apa-apa lagi di sini.
 🎉 Rien à nettoyer, tout est propre !	🎉 Tidak ada yang perlu dibersihkan, semua rapi!
+🎉 Terminé !	🎉 Selesai!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 Selesai: %1 disalin dan diperiksa. Total di disk: %2 dan %3.
 🎉 Tous les fichiers sont faits	🎉 Semua file selesai
 🎬 Démonstration	🎬 Demo
@@ -955,6 +990,7 @@ vieux mails	email lama
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Tips: berhenti berlangganan agar tidak menerimanya lagi (tombol di daftar «Siapa yang paling sering mengirim email»).
 💡 Si ça bloque	💡 Jika macet
 💡 Si ça bloque : tous les conseils	💡 Jika macet: semua tips
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 File lama aplikasi pesan (WhatsApp, Telegram) kini muncul di “Ponsel”.
 💬 Un souci ? Écris-moi	💬 Ada masalah? Tulis padaku
 💾 %1 sur « %2 »	💾 %1 di «%2»
 💾 Sauvegarde de la nuit	💾 Cadangan malam
@@ -1006,6 +1042,7 @@ vieux mails	email lama
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 Sekali saja: izinkan «Akses semua file» agar Clean Smart bisa melihat folder Download. Hanya file %1 yang dibaca.
 🔔 Mail de %1	🔔 Email dari %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Kamu akan diberi tahu saat dia mengirim email
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Pengingat sebulan sekali jika cache lebih dari 1 GB, dan tombol “🧊 Cache” di widget.
 🕰️ Vieux mails	🕰️ Email lama
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Email lama (yang penting disimpan)
 🗑️ Bientôt effacées pour de bon	🗑️ Segera terhapus permanen
@@ -1041,6 +1078,13 @@ vieux mails	email lama
 🤖 Copie automatique de tes photos	🤖 Salinan otomatis fotomu
 🤖 Démarrer le mode automatique	🤖 Mulai mode otomatis
 🤖 Tout automatique (le plus simple)	🤖 Serba otomatis (paling mudah)
+🧊 Bonus : les caches de tes applis	🧊 Bonus: cache aplikasimu
+🧊 Caches	🧊 Cache
+🧊 Les caches de tes applis	🧊 Cache aplikasimu
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 Baru: “Hapus cache” (Facebook, WhatsApp, Chrome…). Saya pandu aplikasi demi aplikasi untuk menambah ruang.
+🧊 Tes caches pèsent %1	🧊 Cache-mu seberat %1
+🧊 Vider les caches	🧊 Hapus cache
+🧊 Vider les caches pas à pas	🧊 Hapus cache selangkah demi selangkah
 🧊 Vider son cache	🧊 Kosongkan cache-nya
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 duplikat dan 🎞️ %2 foto beruntun disisihkan\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 duplikat   🎞️ foto beruntun yang gagal\n📱 tangkapan layar   🎬 video besar\n💬 media WhatsApp   👥 kontak ganda\n✉️ buletin dan email besar

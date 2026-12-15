@@ -53,11 +53,13 @@ object Night {
         wm.enqueueUniquePeriodicWork(WORK, ExistingPeriodicWorkPolicy.UPDATE, req)
     }
 
-    fun notify(ctx: Context, id: Int, title: String, text: String) {
+    fun notify(ctx: Context, id: Int, title: String, text: String, ouvrirCaches: Boolean = false) {
         if (ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) return
         val nm = ctx.getSystemService(NotificationManager::class.java)
         nm.createNotificationChannel(NotificationChannel(CHANNEL, Tr.t("Clean Smart"), NotificationManager.IMPORTANCE_DEFAULT))
-        val open = PendingIntent.getActivity(ctx, 0, Intent(ctx, MainActivity::class.java),
+        val intention = Intent(ctx, MainActivity::class.java)
+        if (ouvrirCaches) intention.putExtra(com.jmdargere.cleansmart.Widget.OUVRIR_CACHES, true)   // 2.3.14 : le rappel ouvre « Vider les caches »
+        val open = PendingIntent.getActivity(ctx, if (ouvrirCaches) 9 else 0, intention,
             PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         val n = NotificationCompat.Builder(ctx, CHANNEL)
             .setSmallIcon(R.drawable.ic_cx_front)
@@ -174,6 +176,25 @@ object Night {
                 if (free < LOW_SPACE && now - p.getLong("lastLowAlert", 0) > 3 * 24 * 3600 * 1000L) {
                     p.edit().putLong("lastLowAlert", now).apply()
                     notify(ctx, 2, Tr.t("📱 Téléphone presque plein"), Tr.t("Il ne reste que %1. Ouvre Clean Smart pour libérer de la place en un clic.", fmtBytes(free)))
+                }
+                // 2.3.14 : les caches des applis (Facebook, WhatsApp, Chrome…) pesent plus d'1 Go : une notification par mois au plus
+                runCatching {
+                    val jour = 24 * 3600 * 1000L
+                    val caches = Caches(ctx)
+                    if (caches.acces() && now - p.getLong("lastCacheCheck", 0) > 7 * jour && now - p.getLong("lastCacheAlert", 0) > 30 * jour) {
+                        p.edit().putLong("lastCacheCheck", now).apply()
+                        val total = caches.total()
+                        if (total >= Caches.SEUIL_RAPPEL) {
+                            p.edit().putLong("lastCacheAlert", now).apply()
+                            // les applis qui ont le plus regonflé depuis notre dernier vidage (s'il y en a)
+                            val gourmandes = caches.lister().filter { it.regonfle > 0 }.sortedByDescending { it.regonfle }.take(2)
+                                .joinToString(" ") { Tr.t("%1 : +%2 en %3.", it.nom, fmtBytes(it.regonfle), plural(it.jours.coerceAtLeast(1), Tr.t("jour"))) }
+                            notify(ctx, 9, Tr.t("🧊 Tes caches pèsent %1", fmtBytes(total)),
+                                (if (gourmandes.isNotEmpty()) "$gourmandes " else "") +
+                                Tr.t("Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli."),
+                                ouvrirCaches = true)
+                        }
+                    }
                 }
                 // 3. Rappel tous les 2 mois : une nouvelle copie Google / iCloud pour les nouvelles photos
                 for (src in SourceExport.entries) {

@@ -119,6 +119,23 @@ class Inutiles(private val ctx: Context) {
             }
         }
 
+        // 3 bis (2.3.14). messageries : notes vocales, audios et documents recus il y a plus de 6 mois (WhatsApp, Telegram).
+        // Les photos et videos des messageries restent dans « Medias WhatsApp » (corbeille Android). Ici : corbeille Clean Smart, 7 jours.
+        progress(Tr.t("Vieux fichiers de messagerie…"), 90)
+        val messagerie = ArrayList<File>()
+        val dossiersMessagerie = listOf(
+            "WhatsApp/Media", "Android/media/com.whatsapp/WhatsApp/Media", "Android/media/com.whatsapp.w4b/WhatsApp Business/Media",
+            "Android/media/org.telegram.messenger/Telegram", "Android/media/org.thunderdog.challegram/Telegram",
+        )
+        val genres = Regex("(voice notes|audio|documents|animated gifs)", RegexOption.IGNORE_CASE)
+        for (rel in dossiersMessagerie) {
+            File(racine, rel).listFiles()?.forEach { genre ->
+                if (!genre.isDirectory || !genres.containsMatchIn(genre.name)) return@forEach
+                genre.walkTopDown().filter { it.isFile && it.name != ".nomedia" && maintenant - it.lastModified() > 180 * JOUR }
+                    .forEach { messagerie += it }
+            }
+        }
+
         // 4. fichiers .apk : ceux deja installes d'abord dans le groupe « sur »
         val (apkInstalles, apkAutres) = apk.partition { f ->
             val pkg = runCatching { pm.getPackageArchiveInfo(f.path, 0)?.packageName }.getOrNull()
@@ -134,6 +151,7 @@ class Inutiles(private val ctx: Context) {
             groupe("vides", "📂", Tr.t("Dossiers vides"), Tr.t("Ils ne contiennent rien."), videsHaut, true),
             groupe("apk", "📦", Tr.t("Autres fichiers d'installation (.apk)"), Tr.t("Des applis téléchargées mais pas installées. À vérifier."), apkAutres, false),
             groupe("restes", "👻", Tr.t("Restes d'applis désinstallées"), Tr.t("Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifier."), restes, false),
+            groupe("messagerie", "💬", Tr.t("Vieux fichiers de messagerie (plus de 6 mois)"), Tr.t("Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier."), messagerie, false),
             groupe("vieux", "📥", Tr.t("Vieux téléchargements (plus de 6 mois)"), Tr.t("Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier."), vieux, false),
         )
     }

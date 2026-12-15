@@ -78,7 +78,7 @@ import com.jmdargere.cleansmart.data.fmtNum
 import com.jmdargere.cleansmart.data.plural
 
 /** Les ecrans de l'appli (navigation simple, sans bibliotheque). */
-private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS }
+private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS, CACHES }
 
 private fun mediaPerms(): Array<String> =
     if (Build.VERSION.SDK_INT >= 33) arrayOf(Manifest.permission.READ_MEDIA_IMAGES, Manifest.permission.READ_MEDIA_VIDEO)
@@ -124,10 +124,10 @@ fun CleanSmartApp(vm: AppViewModel) {
     var revueSure by rememberSaveable { mutableStateOf(false) }
     fun retour() {
         ecran = when {
-            (ecran == Ecran.TRI || ecran == Ecran.MAIL_TRI || ecran == Ecran.INUTILES || ecran == Ecran.MAILS) && depuisParcours -> Ecran.PARCOURS
+            (ecran == Ecran.TRI || ecran == Ecran.MAIL_TRI || ecran == Ecran.INUTILES || ecran == Ecran.MAILS || ecran == Ecran.CACHES) && depuisParcours -> Ecran.PARCOURS
             ecran == Ecran.TRI && depuisGuide -> Ecran.GUIDE
             ecran == Ecran.TRI || ecran == Ecran.CATEGORIE -> Ecran.PHOTOS
-            ecran == Ecran.APPLIS -> Ecran.INUTILES
+            ecran == Ecran.APPLIS || ecran == Ecran.CACHES -> Ecran.INUTILES
             ecran == Ecran.MAIL_TRI -> Ecran.MAIL_GUIDE
             ecran == Ecran.MAILS_SAUVER || ecran == Ecran.MAILS_CORBEILLE || ecran == Ecran.MAIL_GUIDE -> Ecran.MAILS
             else -> Ecran.ACCUEIL
@@ -157,6 +157,7 @@ fun CleanSmartApp(vm: AppViewModel) {
         ecran = Ecran.PARCOURS
     }
     LaunchedEffect(vm.ouvrirGuide) { if (vm.ouvrirGuide) { ouvrirParcours(); vm.ouvrirGuide = false } }
+    LaunchedEffect(vm.ouvrirCaches) { if (vm.ouvrirCaches) { depuisParcours = false; ecran = Ecran.CACHES; vm.ouvrirCaches = false } }
     fun parcoursAnalyser() {
         if (granted(ctx, mediaPerms()) && granted(ctx, contactPerms)) vm.parcoursAnalyser(true, true)
         else { parcoursApresPerm = true; permLauncher.launch(mediaPerms() + contactPerms) }
@@ -324,6 +325,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                         Ecran.INUTILES -> Tr.t("🧹 Fichiers inutiles")
                         Ecran.PHOTOS -> Tr.t("📸 Photos")
                         Ecran.APPLIS -> Tr.t("📱 Mes applis")
+                        Ecran.CACHES -> Tr.t("🧊 Vider les caches")
                     }, fontWeight = FontWeight.ExtraBold)
                 },
                 navigationIcon = {
@@ -374,6 +376,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                     },
                     connecterMail = { depuisParcours = true; ecran = Ecran.MAILS },
                     voirFichiers = { depuisParcours = true; ecran = Ecran.INUTILES },
+                    viderCaches = { depuisParcours = true; ecran = Ecran.CACHES },
                     trierPhotos = { vm.guideReview(); depuisParcours = true; ecran = Ecran.TRI },
                     trierMails = { vm.mailGuideReview(); depuisParcours = true; ecran = Ecran.MAIL_TRI },
                     choisirDossier = { folderLauncher.launch(null) },
@@ -419,8 +422,9 @@ fun CleanSmartApp(vm: AppViewModel) {
                 Ecran.MAILS_SAUVER -> MailsSauver(vm, chooseFolder = { folderLauncher.launch(null) })
                 Ecran.OPTIONS -> Options(vm, chooseFolder = { folderLauncher.launch(null) }, openManual = { ecran = Ecran.MANUEL })
                 Ecran.MANUEL -> Manual()
-                Ecran.INUTILES -> Inutiles(vm, ask = { confirm = it }, openApplis = { ecran = Ecran.APPLIS })
+                Ecran.INUTILES -> Inutiles(vm, ask = { confirm = it }, openApplis = { ecran = Ecran.APPLIS }, openCaches = { ecran = Ecran.CACHES })
                 Ecran.APPLIS -> Applis(vm)
+                Ecran.CACHES -> Caches(vm, fermer = { retour() })
                 Ecran.PHOTOS -> Photos(vm, ::analyser, ::souvenir,
                     openCat = { cat = it; ecran = Ecran.CATEGORIE },
                     openTri = { if (granted(ctx, mediaPerms())) ecran = Ecran.TRI else permLauncher.launch(mediaPerms() + contactPerms) },

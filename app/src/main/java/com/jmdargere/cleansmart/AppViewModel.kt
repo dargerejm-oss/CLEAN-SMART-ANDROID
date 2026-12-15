@@ -743,6 +743,77 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** Relit la liste sans sablier (au retour de la desinstallation). */
     fun rafraichirApplis() { viewModelScope.launch { applis = withContext(Dispatchers.IO) { applisMoteur.lister() } } }
 
+    // ------------------------------------------------------------------ vider les caches (2.3.14)
+
+    private val cachesMoteur = com.jmdargere.cleansmart.data.Caches(app)
+    /** Les applis dont le cache pese au moins 50 Mo (null = pas encore mesure). */
+    var caches by mutableStateOf<List<com.jmdargere.cleansmart.data.CacheAppli>?>(null); private set
+    /** 0 = le bilan, 1 = pas a pas (appli par appli), 2 = termine. */
+    var cachesPhase by mutableStateOf(0); private set
+    var cachesIndex by mutableStateOf(0); private set
+    var cachesLibere by mutableLongStateOf(0L); private set
+    var cachesFaites by mutableStateOf(0); private set
+    /** Resultat de la derniere appli (nom, octets liberes), montre pendant que la suivante s'ouvre. */
+    var cachesDernier by mutableStateOf<Pair<String, Long>?>(null); private set
+    /** Vrai quand la page de l'appli suivante doit s'ouvrir toute seule (apres la premiere). */
+    var cachesAuto by mutableStateOf(false); private set
+    /** Heure a laquelle on a ouvert la page Android de l'appli (0 = on n'attend pas de retour). */
+    var cachesLance = 0L
+    private var cachesEnCours = false
+    /** Place libre du telephone avant / apres le pas a pas (avant/apres montre a la fin). */
+    var cachesPlaceAvant by mutableLongStateOf(0L); private set
+    var cachesPlaceApres by mutableLongStateOf(0L); private set
+    private fun placeLibre(): Long = runCatching { android.os.StatFs(android.os.Environment.getDataDirectory().path).availableBytes }.getOrDefault(0L)
+    var ouvrirCaches by mutableStateOf(false)
+
+    fun cachesAcces() = cachesMoteur.acces()
+
+    /** Mesure les caches sans sablier (c'est rapide) ; pas pendant le pas a pas. */
+    fun cachesMesurer() {
+        if (cachesEnCours || cachesPhase == 1) return
+        cachesEnCours = true
+        viewModelScope.launch {
+            try { caches = withContext(Dispatchers.IO) { cachesMoteur.lister() } }
+            finally { cachesEnCours = false }
+        }
+    }
+
+    fun cachesCourante() = caches?.getOrNull(cachesIndex)
+
+    fun cachesDemarrer() {
+        if (caches.isNullOrEmpty()) return
+        cachesPhase = 1; cachesIndex = 0; cachesLibere = 0; cachesFaites = 0
+        cachesDernier = null; cachesAuto = false; cachesLance = 0
+        cachesPlaceAvant = placeLibre(); cachesPlaceApres = cachesPlaceAvant
+    }
+
+    private fun cachesSuite() {
+        cachesIndex++
+        if (cachesIndex >= (caches?.size ?: 0)) { cachesPhase = 2; cachesAuto = false } else cachesAuto = true
+    }
+
+    /** Retour de la page Android : on remesure le cache de l'appli pour dire combien de place est revenue. */
+    fun cachesRetour() {
+        val a = cachesCourante() ?: run { cachesPhase = 2; return }
+        cachesLance = 0
+        viewModelScope.launch {
+            val apres = withContext(Dispatchers.IO) { cachesMoteur.mesurer(a.pkg) }
+            val gagne = if (apres >= 0) (a.cache - apres).coerceAtLeast(0L) else 0L
+            if (gagne > 0) { cachesLibere += gagne; cachesFaites++; addFreed(gagne) }
+            if (apres >= 0) cachesMoteur.noter(a.pkg, apres)
+            cachesPlaceApres = placeLibre()
+            cachesDernier = a.nom to gagne
+            cachesSuite()
+        }
+    }
+
+    fun cachesPasser() { cachesLance = 0; cachesDernier = null; cachesSuite() }
+
+    fun cachesArreter() { cachesLance = 0; cachesAuto = false; cachesPhase = 2 }
+
+    /** Retour au bilan : on remesure (les caches ont change). */
+    fun cachesRecommencer() { cachesPhase = 0; cachesDernier = null; caches = null; cachesMesurer() }
+
     // ------------------------------------------------------------------ note de sante (2.0)
 
     /** Note de sante du telephone (0 a 100) et le conseil pour gagner le plus de points. */
@@ -1033,6 +1104,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** Etape 1 : je regarde tout (photos, fichiers inutiles, boite mail). Rien n'est touche. */
     fun parcoursAnalyser(photosOk: Boolean, contactsOk: Boolean) = run(Tr.t("Je regarde tout"), bandeau = false,
         apres = { parcoursEtape = 2 }) {
+        cachesMesurer()   // 2.3.14 : on mesure les caches en silence, pour le bonus du bilan
         // 1. les photos
         if (photosOk) {
             val p = pcEtape(0, Tr.t("📸 Photos"))

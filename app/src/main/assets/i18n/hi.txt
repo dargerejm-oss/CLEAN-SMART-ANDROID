@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) तुरंत जगह बनाने के लिए हमेशा के लिए हटाई जाएँगी।\n\nवापस नहीं आ सकतीं।
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 फेंकी गईं
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2, %3 में।
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: न्यूज़लेटर और विज्ञापन (%2 प्रेषक), सूचनाएँ, डुप्लिकेट ईमेल।
 %1 : pubs, newsletters, notifications, doublons.	%1: विज्ञापन, न्यूज़लेटर, सूचनाएँ, डुप्लिकेट।
+%1 : rien n'a changé (cache pas vidé)	%1: कुछ नहीं बदला (कैश साफ़ नहीं हुआ)
 %1 Go · prévois %2	%1 GB · %2 तैयार करें
 %1 analysées	%1 का विश्लेषण हुआ
 %1 attendent ta décision	%1 आपके फ़ैसले का इंतज़ार कर रही हैं
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 बिना जोखिम साफ़ करने को · %2 आपके फ़ैसले का इंतज़ार कर रही हैं
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 देखने के लिए: थोड़ी धुंधली, WhatsApp पर मिली, हाल के स्क्रीनशॉट।
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	%1 एक-एक करके देखें। बाईं ओर स्वाइप करें तो फेंकें, दाईं ओर तो रखें (पसंदीदा ⭐)।
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	%2 में से %1 वापस मिल सकता है (Facebook, WhatsApp, Chrome…)। मैं ऐप-ऐप तुम्हारा साथ दूँगा, 2 मिनट लगते हैं। कुछ नहीं खोता: यह अपने आप फिर बन जाता है।
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 छाँटने हैं: उनके सारे मेल रखें या फेंकें।
 %1, %2, %3 copiés · %4 et %5 écartés.	%1, %2, %3 कॉपी · %4 और %5 हटाए
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1%2 साल से पुराने ईमेल कूड़ेदान में जाएँगे (ज़रूरी ईमेल छोड़कर)।
@@ -93,6 +96,7 @@ Analyse du téléphone	फ़ोन का विश्लेषण
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	मेलबॉक्स «%1» का विश्लेषण करें: न्यूज़लेटर, बड़े ईमेल, पुराने ईमेल। ज़रूरी ईमेल हमेशा रखे जाते हैं।
 Analyser ma boîte mail	मेरे मेलबॉक्स का विश्लेषण करें
 Analyser mon téléphone	मेरे फ़ोन का विश्लेषण करें
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android किसी ऐप को दूसरे ऐप्स का कैश साफ़ करने नहीं देता। इसलिए मैं तुम्हें ऐप-ऐप ले चलता हूँ: हर पेज पर 2 टैप (स्टोरेज, फिर कैश साफ़ करें), फिर तुम लौटते हो और मैं अगले पर जाता हूँ।
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Android फ़ोटो के लिए पुष्टि माँगेगा: “अनुमति दें” चुनें।
 Annuler	रद्द करें
 Annuler le ménage d'aujourd'hui	आज की सफ़ाई रद्द करें
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	रद्द करें, कुछ न फेंके�
 Appeler	कॉल करें
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple अनुरोध की जाँच करके ईमेल भेजता है, आमतौर पर 3 से 7 दिन में। फिर privacy.apple.com पर फ़ाइलें डाउनलोड करें (फ़ोन से साइन इन करें)।
 Apple · Données et confidentialité	Apple · डेटा और गोपनीयता
+Appli %1 sur %2	ऐप %1 / %2
 Appliquer « toujours jeter » maintenant	अभी «हमेशा फेंकें» लागू करें
 Arrêt après le fichier en cours…	मौजूदा फ़ाइल के बाद रुकेगा…
 Arrêter	रोकें
@@ -143,6 +148,7 @@ C'est noté	समझ गया
 CONSEILLÉ	सुझाया गया
 CONTACT	संपर्क
 CONTACTS	संपर्क
+Cache : %1	कैश: %1
 Captures d'écran	स्क्रीनशॉट
 Carte SD, clé USB, Drive… choisis où tu veux	SD कार्ड, USB, Drive… आपकी मर्ज़ी।
 Carte SD, clé USB, Google Drive…	SD कार्ड, USB, Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	माँगी गई · %1 के ईमे
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Android 11 से कोई क्लीनर ऐप दूसरे ऐप्स का कैश या सिस्टम फ़ाइलें साफ़ नहीं कर सकता। यह Android खुद करता है: यह बटन उसकी «जगह खाली करें» स्क्रीन खोलता है।
 Depuis l'installation	इंस्टॉल होने के बाद से
 Dernier ménage il y a %1	आख़िरी सफ़ाई %1 पहले
+Dernière : %1 (%2)	आख़िरी: %1 (%2)
 Dernière nouvelle	आख़िरी अपडेट
 Dernière vérification	आखिरी जाँच
 Des applis téléchargées mais pas installées. À vérifier.	डाउनलोड किए गए पर इंस्टॉल न हुए ऐप्स, जाँचने योग्य।
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	शुरुआत �
 Espace à récupérer	बचने वाली जगह
 Et %1 dans le dossier Spam.	और स्पैम फ़ोल्डर में %1।
 Et tes mails	और आपके ईमेल
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook, WhatsApp, Chrome…: जगह खाली करने के लिए मैं ऐप-ऐप तुम्हारा साथ देता हूँ
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome… अस्थायी प्रतियाँ रखते हैं जो अपने आप फिर बन जाती हैं। Clean Smart > फ़ोन > कैश साफ़ करें खोलो: मैं ऐप-ऐप तुम्हारा साथ दूँगा।
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome… अस्थायी प्रतियाँ रखते हैं। उन्हें देखने और साफ़ करने के लिए एक बार “उपयोग डेटा तक पहुँच” की अनुमति दो।
 Factures et papiers	बिल और दस्तावेज़
 Faire le ménage sûr ?	सुरक्षित सफ़ाई करें?
 Fait ✔	हो गया ✔
@@ -315,7 +325,9 @@ Je mets à l'abri	मैं सुरक्षित रखता हूँ
 Je mets à l'abri les bonnes	मैं अच्छी फ़ोटो सुरक्षित करता हूँ
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	मैं सिर्फ़ जोखिम-रहित चीज़ें साफ़ करूँगा, बाकी सब रखूँगा और आपको सारांश दिखाऊँगा। आप सब कुछ पूर्ववत कर सकते हैं।
 Je regarde	देखना
+Je regarde le cache de tes applis…	मैं तुम्हारे ऐप्स का कैश देख रहा हूँ…
 Je regarde tout	मैं सब कुछ देखता हूँ
+Je t'emmène sur la page de %1 dans un instant…	मैं अभी तुम्हें %1 के पेज पर ले चलता हूँ…
 Je trie par expéditeur	मैं प्रेषक छाँटता हूँ
 Je vérifie le douteux	मैं संदिग्ध फ़ोटो जाँचता हूँ
 Jeter %1 ?	%1 फेंकें?
@@ -446,12 +458,14 @@ Newsletters et pubs	न्यूज़लेटर और विज्ञाप�
 Newsletters, pubs, notifications et mails en double.	न्यूज़लेटर, विज्ञापन, सूचनाएँ और डुप्लिकेट ईमेल
 Nombre de fichiers dans le mail	ईमेल में फ़ाइलों की संख्या
 Normale	सामान्य
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 महीने से पुराने वॉइस नोट, ऑडियो और दस्तावेज़ जो WhatsApp या Telegram से मिले थे। फ़ोटो और वीडियो “WhatsApp मीडिया” में हैं। जाँचने लायक।
 Nouveautés de la version %1	संस्करण %1 में नया क्या है
 Nouvelle version %1 disponible	नया संस्करण %1 उपलब्ध
 Oublier	खाता हटाएँ
 Oublier ce compte ?	यह खाता हटाएँ?
 Oui, c'est fini	हाँ, हो गया
 Oui, chaque dimanche	हाँ, हर रविवार
+Oui, vas-y	हाँ, शुरू करो
 Ouverte aujourd'hui	आज खोला
 Ouverte il y a %1	%1 पहले खोला
 Ouverture de %1…	%1 खुल रहा है…
@@ -462,6 +476,7 @@ Ouvrir	खोलें
 Ouvrir Google Photos	Google Photos खोलें
 Ouvrir Google Takeout	Google Takeout खोलें
 Ouvrir iCloud Photos	iCloud फ़ोटो खोलें
+Ouvrir la page de %1	%1 का पेज खोलें
 Ouvrir la page du mot de passe d'application	ऐप पासवर्ड पेज खोलें
 Ouvrir privacy.apple.com	privacy.apple.com खोलें
 Ouvrir « Libérer de l'espace » d'Android	Android की «जगह खाली करें» खोलें
@@ -472,8 +487,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	%1 सेकंड से को�
 Pas de photos pour cette période.	इस अवधि में कोई फ़ोटो नहीं
 Pas encore de ménage : touche ici pour commencer	अभी तक सफ़ाई नहीं: शुरू करने के लिए यहाँ टैप करें
 Pas encore regardé	अभी देखा नहीं गया
+Pas maintenant	अभी नहीं
 Pas ouverte depuis plus d'un an	एक साल से ज़्यादा से नहीं खोला
 Passer	छोड़ें
+Passer cette appli ›	इस ऐप को छोड़ें ›
 Passer cette étape ›	यह चरण छोड़ें ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	दिखाने के लिए फ़ोटो की छोटी कॉपियाँ, अपने आप फिर बनती हैं।
 Photos	फ़ोटो
@@ -486,6 +503,7 @@ Photos iCloud	iCloud फ़ोटो
 Photos similaires	मिलती-जुलती फ़ोटो
 Photos, téléphone et mails, étape par étape	फ़ोटो, फ़ोन और ईमेल, चरण दर चरण।
 Photos, téléphone, mails, sauvegarde, Google Photos…	फ़ोटो, फ़ोन, मेल, बैकअप, Google Photos…
+Place libre sur le téléphone : %1 → %2	फ़ोन में खाली जगह: %1 → %2
 Place prise : %1	इस्तेमाल जगह: %1
 Plus d'outils	और औज़ार
 Plus de 100 Mo chacune	हर फ़ाइल 100 MB से ज़्यादा
@@ -495,6 +513,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	पूरा संस्करण पाने के लिए मुझे लिखें:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	बेकार फ़ाइलें ढूँढने के लिए Clean Smart को फ़ोन का स्टोरेज देखना होगा: «सभी फ़ाइलों तक पहुँच» की अनुमति दें। कुछ भी कहीं नहीं भेजा जाता।
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	दूसरे खाते या दूसरी डिस्क के लिए। डिस्क पर पहले से कॉपी फ़ाइलों को नहीं छुआ जाता।
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	हर ऐप का कैश देखने के लिए Clean Smart को “उपयोग डेटा तक पहुँच” चाहिए। कुछ भी कहीं नहीं भेजा जाता।
 Protéger mes favoris	मेरी पसंदीदा फ़ोटो सुरक्षित करें
 Prudente	सावधान
 Prudente : moins de photos proposées. Stricte : davantage.	सावधान: कम फ़ोटो सुझाई जाती हैं। सख़्त: ज़्यादा।
@@ -534,10 +553,13 @@ Remettre les fichiers	फ़ाइलें वापस रखी जा रह
 Replier ▲	समेटें ▲
 Restes d'applis désinstallées	अनइंस्टॉल ऐप्स के अवशेष
 Restes d'applis désinstallées…	अनइंस्टॉल ऐप्स के अवशेष…
+Revenu : +%1 en %2	वापस आया: +%1, %2 में
 Revoir ce que j'ai gardé	जो रखा था उसे फिर देखें
+Revoir les caches ›	कैश फिर से देखें ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	कुछ सेकंड के अंतर में कई बार मिले: %1।
 Rien	कोई नहीं
 Rien n'a été supprimé.	कुछ नहीं हटाया गया
+Rien n'a été vidé	कुछ भी साफ़ नहीं हुआ
 Rien n'est perdu	कुछ नहीं खोता।
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	बिना सहमति के कुछ नहीं हटता: सब कुछ कूड़ेदान से होकर जाता है।
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	जगह बनाने को कुछ नहीं: बैकअप में अभी कोई पुरानी फ़ोटो नहीं। पहले «मेरी सभी फ़ोटो का बैकअप» चलाएँ।
@@ -599,7 +621,9 @@ Sur Google Takeout, en 1 minute	Google Takeout पर, 1 मिनट में
 Sur account.apple.com → Mots de passe pour applications → en créer un.	account.apple.com पर → ऐप-विशिष्ट पासवर्ड → एक बनाएँ।
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	iPhone पर: सेटिंग › आपका नाम › iCloud: «फ़ोटो» की जगह दिखती है। या icloud.com पर। यहाँ लिखें (GB में)।
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	iPhone या icloud.com/photos पर: फ़ोटो चुनें फिर «हटाएँ»। «हाल ही में हटाया गया» एल्बम उन्हें 30 दिन रखता है।
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	हर ऐप के पेज पर “स्टोरेज” दबाना है, फिर “कैश साफ़ करें”। तुम जब चाहो फिर से शुरू कर सकते हो।
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	खुलने वाले पेज पर: स्टोरेज › «कैश साफ़ करें»। यह Android तय करता है, Clean Smart आपकी जगह नहीं कर सकता।
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	जो पेज खुलेगा उस पर: “स्टोरेज” दबाएँ, फिर “कैश साफ़ करें”, फिर Clean Smart में लौट आएँ।
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	फ़ोन पर 2 से 3 GB खाली काफ़ी है: एक बार में एक फ़ाइल। अभी खाली: %1।
 Sur privacy.apple.com, en 2 minutes	privacy.apple.com पर, 2 मिनट में
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	privacy.apple.com पर फ़ाइलों के नाम «iCloud Photos Part 1 of 12» होते हैं: आखिरी संख्या (यहाँ 12) फ़ाइलों की संख्या है। Clean Smart इसे खुद भी पढ़ लेता है।
@@ -640,6 +664,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	फ़ाइल खो
 Touche un mail pour le garder.	रखने के लिए मेल पर टैप करें।
 Touche une image pour la cocher · appui long pour la voir en grand	चुनने के लिए फ़ोटो पर टैप करें · बड़ा देखने के लिए दबाकर रखें
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	किसी तस्वीर को चुनने के लिए दबाएँ, फिर "साफ़ करें"। देर तक दबाने पर वह बड़ी दिखती है। सब कुछ कचरे में जाता है और वापस लाया जा सकता है।
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	“स्टोरेज” दबाएँ, फिर “कैश साफ़ करें” दबाएँ, फिर Clean Smart में लौट आएँ।
 Toucher pour analyser	विश्लेषण के लिए टैप करें
 Toucher pour voir	देखने के लिए टैप करें
 Toujours garder	हमेशा रखें
@@ -690,6 +715,7 @@ Téléphone	फ़ोन
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	फ़ोन भरा: गैलरी का कूड़ेदान खाली करें, प्रोसेस हुई ZIP हटाएँ, निर्देशित सफ़ाई चलाएँ। कम से कम 300 MB खाली चाहिए।
 Téléphone, photos et mails : je te guide, un écran après l'autre	फ़ोन, फ़ोटो और मेल: मैं एक-एक स्क्रीन करके आपका मार्गदर्शन करूँगा
 Un bouton, et c'est trié	एक बटन, सब व्यवस्थित
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	कैश अस्थायी प्रतियाँ होती हैं जो ऐप तेज़ चलने के लिए रखते हैं (Facebook की तस्वीरें, WhatsApp का मीडिया, Chrome के पेज…)। वे अपने आप दोबारा बन जाती हैं: तुम्हारी कोई फ़ोटो, संदेश या पासवर्ड नहीं जाता। ऐप पहली बार खुलने पर बस थोड़ा धीमा होता है।
 Un souci ? Écris-moi	कोई समस्या? मुझे लिखें
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	हर प्रेषक का एक कार्ड: बाईं ओर स्वाइप से उसके सारे ईमेल फेंकें, दाईं ओर से रखें।
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	हर भेजने वाले का एक कार्ड: उसके सारे मेल फेंकने के लिए बाएँ, रखने के लिए दाएँ स्वाइप करें।
@@ -710,7 +736,10 @@ Vider la corbeille ?	कूड़ेदान खाली करें?
 Vider la corbeille Clean Smart	Clean Smart कूड़ेदान खाली करें
 Vider la corbeille Clean Smart ?	Clean Smart कूड़ेदान खाली करें?
 Vider la corbeille maintenant	अभी कूड़ेदान खाली करें
+Vider les caches	कैश साफ़ करें
 Vider maintenant	अभी खाली करें
+Vieux fichiers de messagerie (plus de 6 mois)	पुरानी मैसेजिंग फ़ाइलें (6 महीने से ज़्यादा)
+Vieux fichiers de messagerie…	पुरानी मैसेजिंग फ़ाइलें…
 Vieux mails vers la corbeille…	पुराने ईमेल कूड़ेदान में…
 Vieux téléchargements (plus de 6 mois)	पुराने डाउनलोड (6 महीने से ज़्यादा)
 Vitesse	गति
@@ -788,6 +817,7 @@ photos protégées	फ़ोटो सुरक्षित
 puis « Étape suivante » :	फिर «अगला चरण»:
 rafale	बर्स्ट सीरीज़
 rafales	बर्स्ट सीरीज़
+récupérés dans %1	%1 से वापस मिला
 sauvegarde tes photos sur une clé ou une carte SD	फ़ोटो का USB या SD कार्ड पर बैकअप
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	पहले से बैकअप में सुरक्षित (वही नाम, वही आकार)।\n\nये गैलरी के कूड़ेदान में जाएँगी (30 दिन तक वापस)। हाल की फ़ोटो फ़ोन पर रहती हैं।
 sur %1 contacts	%1 संपर्कों का
@@ -817,6 +847,7 @@ vieux mails	पुराने ईमेल
 Étape %1 sur %2	चरण %1 / %2
 à jeter	फेंकने को
 à l'instant	अभी-अभी
+à récupérer dans %1	%1 में से वापस मिल सकता है
 élément	आइटम
 éléments	आइटम
 … et %1 autres mails du même genre (cochés).	… और इसी तरह के %1 और ईमेल (पहले से चुने)
@@ -866,6 +897,7 @@ vieux mails	पुराने ईमेल
 ⚡ Fais tout pour moi	⚡ सब मेरे लिए कर दो
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ मेल का बैकअप तेज़ हुआ, और रेतघड़ी सच में चलती है।
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ कॉपी अधूरी है (खराब फ़ाइलें, फिर खोलनी हैं या अभी कॉपी नहीं हुईं)। पहले कॉपी पूरी करें: %1 पर कुछ न हटाएँ।
+✅ %1 : %2 récupérés	✅ %1: %2 वापस मिला
 ✅ %1 : terminé et vérifié.\n	✅ %1: पूरी और जाँची गई\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 डुप्लिकेट हटाए
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 ईमेल सहेजे · %2 PDF · संग्रह CleanSmart/Mails/index.html अपडेट
@@ -924,13 +956,16 @@ vieux mails	पुराने ईमेल
 🍏 Mes photos iCloud	🍏 मेरी iCloud फ़ोटो
 🍏 Pense à une nouvelle copie iCloud	🍏 iCloud की नई कॉपी का समय
 🍏 Quitter iCloud Photos	🍏 iCloud फ़ोटो छोड़ें
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 पूरी सफ़ाई के अंत में एक बोनस: “मेरे लिए सब करो” 100% स्वचालित ही रहता है।
 🎁 Version d'essai · %1	🎁 ट्रायल संस्करण · %1
 🎉 %1 libérés au total	🎉 कुल %1 जगह बनी
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 कोई भी कैश 50 MB से बड़ा नहीं है: साफ़ करने को कुछ नहीं।
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 कोई बेकार फ़ाइल नहीं: फ़ोन साफ़ है!
 🎉 Aucun mail à jeter ici.	🎉 यहाँ फेंकने को कोई ईमेल नहीं
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 कोई भूला ऐप नहीं: आप सब इस्तेमाल करते हैं!
 🎉 Plus rien ici.	🎉 यहाँ अब कुछ नहीं बचा
 🎉 Rien à nettoyer, tout est propre !	🎉 साफ़ करने को कुछ नहीं, सब साफ़ है!
+🎉 Terminé !	🎉 हो गया!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 हो गया: %1 कॉपी और जाँची गईं। डिस्क पर कुल: %2 और %3।
 🎉 Tous les fichiers sont faits	🎉 सारी फ़ाइलें पूरी
 🎬 Démonstration	🎬 डेमो
@@ -954,6 +989,7 @@ vieux mails	पुराने ईमेल
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 सुझाव: फिर न पाने के लिए सदस्यता छोड़ें («कौन आपको सबसे ज़्यादा लिखता है» सूची में बटन)।
 💡 Si ça bloque	💡 अगर अटक जाएँ
 💡 Si ça bloque : tous les conseils	💡 अगर अटक जाएँ: पूरी गाइड
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 पुरानी मैसेजिंग फ़ाइलें (WhatsApp, Telegram) अब “फ़ोन” में दिखती हैं।
 💬 Un souci ? Écris-moi	💬 कोई समस्या? मुझे लिखें
 💾 %1 sur « %2 »	💾 «%2» पर %1
 💾 Sauvegarde de la nuit	💾 रात का बैकअप
@@ -1005,6 +1041,7 @@ vieux mails	पुराने ईमेल
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 एक बार: «सभी फ़ाइलों तक पहुँच» दें ताकि Clean Smart Download फ़ोल्डर देख सके। यह सिर्फ़ %1 की फ़ाइलें पढ़ता है।
 🔔 Mail de %1	🔔 %1 का ईमेल
 🔔 Tu seras prévenu quand il t'écrit	🔔 जब वह आपको लिखेगा, आपको सूचना मिलेगी
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 कैश 1 GB से ज़्यादा हों तो महीने में एक याद दिलाना, और विजेट में “🧊 कैश” बटन।
 🕰️ Vieux mails	🕰️ पुराने ईमेल
 🕰️ Vieux mails (les importants sont gardés)	🕰️ पुराने ईमेल (ज़रूरी रखे जाते हैं)
 🗑️ Bientôt effacées pour de bon	🗑️ जल्द ही हमेशा के लिए हट जाएँगी
@@ -1040,6 +1077,13 @@ vieux mails	पुराने ईमेल
 🤖 Copie automatique de tes photos	🤖 अपनी फ़ोटो स्वचालित रूप से कॉपी करें
 🤖 Démarrer le mode automatique	🤖 स्वचालित मोड शुरू करें
 🤖 Tout automatique (le plus simple)	🤖 सब स्वचालित (सबसे आसान)
+🧊 Bonus : les caches de tes applis	🧊 बोनस: तुम्हारे ऐप्स के कैश
+🧊 Caches	🧊 कैश
+🧊 Les caches de tes applis	🧊 तुम्हारे ऐप्स के कैश
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 नया: “कैश साफ़ करें” (Facebook, WhatsApp, Chrome…)। जगह खाली करने के लिए मैं ऐप-ऐप तुम्हारा साथ देता हूँ।
+🧊 Tes caches pèsent %1	🧊 तुम्हारे कैश का आकार %1 है
+🧊 Vider les caches	🧊 कैश साफ़ करें
+🧊 Vider les caches pas à pas	🧊 कैश कदम-दर-कदम साफ़ करें
 🧊 Vider son cache	🧊 कैश साफ़ करें
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 डुप्लिकेट और 🎞️ %2 बर्स्ट हटाए।\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 डुप्लिकेट   🎞️ खराब बर्स्ट\n📱 स्क्रीनशॉट   🎬 भारी वीडियो\n💬 WhatsApp मीडिया   👥 डुप्लिकेट संपर्क\n✉️ न्यूज़लेटर और बड़े ईमेल

@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) θα διαγραφούν ΟΡΙΣΤΙΚΑ για να ελευθερωθεί αμέσως ο χώρος.\n\nΔεν θα μπορούν να επανέλθουν.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 για πέταμα
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2 σε %3.
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: ενημερωτικά δελτία και διαφημίσεις (%2 αποστολείς), ειδοποιήσεις, διπλά email.
 %1 : pubs, newsletters, notifications, doublons.	%1: διαφημίσεις, newsletter, ειδοποιήσεις, διπλότυπα.
+%1 : rien n'a changé (cache pas vidé)	%1: τίποτα δεν άλλαξε (η προσωρινή μνήμη δεν καθαρίστηκε)
 %1 Go · prévois %2	%1 GB · πρόβλεψε %2
 %1 analysées	%1 αναλύθηκαν
 %1 attendent ta décision	%1 περιμένουν την απόφασή σου
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 για ακίνδυνο καθάρισμα · %2 περιμένουν την απόφασή σου
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 για έλεγχο: λίγο θολές, από WhatsApp, πρόσφατα στιγμιότυπα.
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	%1 για να τις δεις μία μία. Σύρε αριστερά για πέταμα, δεξιά για να την κρατήσεις (γίνεται αγαπημένη ⭐).
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	Μπορείς να ανακτήσεις %1 από %2 (Facebook, WhatsApp, Chrome…). Σε οδηγώ εφαρμογή-εφαρμογή, παίρνει 2 λεπτά. Δεν χάνεται τίποτα: ξαναδημιουργείται μόνο του.
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 για τακτοποίηση: κρατάς ή πετάς όλα τα email τους.
 %1, %2, %3 copiés · %4 et %5 écartés.	%1, %2, %3 αντιγράφηκαν · %4 και %5 παραμερίστηκαν.
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1τα email πάνω από %2 ετών πάνε στον κάδο (εκτός από τα σημαντικά).
@@ -93,6 +96,7 @@ Analyse du téléphone	Ανάλυση του τηλεφώνου
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	Ανάλυσε το γραμματοκιβώτιο «%1»: ενημερωτικά, μεγάλα email, παλιά email. Τα σημαντικά κρατιούνται πάντα.
 Analyser ma boîte mail	Ανάλυση του γραμματοκιβωτίου μου
 Analyser mon téléphone	Ανάλυση του τηλεφώνου μου
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Το Android δεν επιτρέπει σε μια εφαρμογή να καθαρίσει την προσωρινή μνήμη των άλλων. Γι’ αυτό σε πηγαίνω εφαρμογή-εφαρμογή: σε κάθε σελίδα 2 πατήματα (Αποθηκευτικός χώρος, μετά Εκκαθάριση προσωρινής μνήμης), μετά επιστρέφεις και περνάω στην επόμενη.
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Το Android θα ζητήσει επιβεβαίωση για τις φωτογραφίες: απάντησε «Να επιτρέπεται».
 Annuler	Ακύρωση
 Annuler le ménage d'aujourd'hui	Αναίρεση του σημερινού καθαρισμού
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	Ακύρωση, να μην πεταχτεί τίποτα
 Appeler	Κλήση
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Η Apple ελέγχει το αίτημα και μετά στέλνει email, συνήθως σε 3 έως 7 ημέρες. Τα αρχεία κατεβαίνουν μετά από το privacy.apple.com (σύνδεση από το τηλέφωνο).
 Apple · Données et confidentialité	Apple · Δεδομένα και απόρρητο
+Appli %1 sur %2	Εφαρμογή %1 από %2
 Appliquer « toujours jeter » maintenant	Εφαρμογή «πάντα πέταμα» τώρα
 Arrêt après le fichier en cours…	Διακοπή μετά το τρέχον αρχείο…
 Arrêter	Διακοπή
@@ -143,6 +148,7 @@ C'est noté	Σημειώθηκε
 CONSEILLÉ	ΠΡΟΤΕΙΝΕΤΑΙ
 CONTACT	ΕΠΙΚΟΙΝΩΝΙΑ
 CONTACTS	ΕΠΑΦΕΣ
+Cache : %1	Προσωρινή μνήμη: %1
 Captures d'écran	Στιγμιότυπα οθόνης
 Carte SD, clé USB, Drive… choisis où tu veux	Κάρτα SD, στικάκι USB, Drive… διάλεξε όπου θέλεις
 Carte SD, clé USB, Google Drive…	Κάρτα SD, στικάκι USB, Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	Ζητήθηκε · περίμενε το ema
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Από το Android 11, καμία εφαρμογή καθαρισμού δεν επιτρέπεται να αδειάσει την προσωρινή μνήμη άλλων εφαρμογών ή αρχεία συστήματος. Το κάνει το ίδιο το Android: αυτό το κουμπί ανοίγει την οθόνη «Απελευθέρωση χώρου».
 Depuis l'installation	Από την εγκατάσταση
 Dernier ménage il y a %1	Τελευταίος καθαρισμός πριν από %1
+Dernière : %1 (%2)	Τελευταία: %1 (%2)
 Dernière nouvelle	Τελευταία ενημέρωση
 Dernière vérification	Τελευταίος έλεγχος
 Des applis téléchargées mais pas installées. À vérifier.	Εφαρμογές που κατέβηκαν αλλά δεν εγκαταστάθηκαν. Για έλεγχο.
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	Χώρος που ε
 Espace à récupérer	Χώρος για ανάκτηση
 Et %1 dans le dossier Spam.	Και %1 στον φάκελο Spam.
 Et tes mails	Και τα email σου
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook, WhatsApp, Chrome…: σε οδηγώ εφαρμογή-εφαρμογή για να ελευθερώσεις χώρο
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Το Facebook, το WhatsApp, το Chrome… κρατούν προσωρινά αντίγραφα που ξαναδημιουργούνται μόνα τους. Άνοιξε Clean Smart > Τηλέφωνο > Καθάρισμα προσωρινών μνημών: σε οδηγώ εφαρμογή-εφαρμογή.
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Το Facebook, το WhatsApp, το Chrome… κρατούν προσωρινά αντίγραφα. Δώσε μία φορά «Πρόσβαση σε δεδομένα χρήσης» για να τα δεις και να τα καθαρίσεις.
 Factures et papiers	Λογαριασμοί και έγγραφα
 Faire le ménage sûr ?	Να γίνει ο ασφαλής καθαρισμός;
 Fait ✔	Έγινε ✔
@@ -315,7 +325,9 @@ Je mets à l'abri	Κρατάω ασφαλές αντίγραφο
 Je mets à l'abri les bonnes	Βάζω τις καλές σε ασφαλές μέρος
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Καθαρίζω μόνο ό,τι είναι χωρίς ρίσκο, κρατάω όλα τα υπόλοιπα και σου δείχνω τον απολογισμό. Μπορείς να τα αναιρέσεις όλα.
 Je regarde	Κοιτάζω
+Je regarde le cache de tes applis…	Κοιτάω την προσωρινή μνήμη των εφαρμογών σου…
 Je regarde tout	Κοιτάζω τα πάντα
+Je t'emmène sur la page de %1 dans un instant…	Σε λίγο σε πηγαίνω στη σελίδα του %1…
 Je trie par expéditeur	Ταξινομώ ανά αποστολέα
 Je vérifie le douteux	Ελέγχω τα αμφίβολα
 Jeter %1 ?	Πέταμα %1;
@@ -446,12 +458,14 @@ Newsletters et pubs	Ενημερωτικά και διαφημίσεις
 Newsletters, pubs, notifications et mails en double.	Ενημερωτικά, διαφημίσεις, ειδοποιήσεις και διπλά email.
 Nombre de fichiers dans le mail	Αριθμός αρχείων στο email
 Normale	Κανονικά
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	Φωνητικές σημειώσεις, ήχοι και έγγραφα που λήφθηκαν μέσω WhatsApp ή Telegram πριν από πάνω από 6 μήνες. Οι φωτογραφίες και τα βίντεο είναι στα «Πολυμέσα WhatsApp». Προς έλεγχο.
 Nouveautés de la version %1	Τι νέο έχει η έκδοση %1
 Nouvelle version %1 disponible	Νέα έκδοση %1 διαθέσιμη
 Oublier	Ξέχασε
 Oublier ce compte ?	Να ξεχαστεί αυτός ο λογαριασμός;
 Oui, c'est fini	Ναι, τελείωσε
 Oui, chaque dimanche	Ναι, κάθε Κυριακή
+Oui, vas-y	Ναι, πάμε
 Ouverte aujourd'hui	Ανοίχτηκε σήμερα
 Ouverte il y a %1	Ανοίχτηκε πριν από %1
 Ouverture de %1…	Άνοιγμα του %1…
@@ -462,6 +476,7 @@ Ouvrir	Άνοιγμα
 Ouvrir Google Photos	Άνοιγμα του Google Photos
 Ouvrir Google Takeout	Άνοιγμα του Google Takeout
 Ouvrir iCloud Photos	Άνοιγμα Φωτογραφιών iCloud
+Ouvrir la page de %1	Άνοιγμα της σελίδας του %1
 Ouvrir la page du mot de passe d'application	Άνοιγμα της σελίδας κωδικού εφαρμογής
 Ouvrir privacy.apple.com	Άνοιγμα του privacy.apple.com
 Ouvrir « Libérer de l'espace » d'Android	Άνοιγμα της «Απελευθέρωσης χώρου» του Android
@@ -472,8 +487,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	Καμία νέα εδώ και %
 Pas de photos pour cette période.	Δεν υπάρχουν φωτογραφίες για αυτή την περίοδο.
 Pas encore de ménage : touche ici pour commencer	Δεν έγινε ακόμη καθαρισμός: πάτα εδώ για να ξεκινήσεις
 Pas encore regardé	Δεν ελέγχθηκε ακόμη
+Pas maintenant	Όχι τώρα
 Pas ouverte depuis plus d'un an	Δεν έχει ανοιχτεί πάνω από έναν χρόνο
 Passer	Παράλειψη
+Passer cette appli ›	Παράλειψη αυτής της εφαρμογής ›
 Passer cette étape ›	Παράλειψη βήματος ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	Μικρά αντίγραφα των φωτογραφιών για προβολή. Ξαναφτιάχνονται μόνα τους.
 Photos	Φωτογραφίες
@@ -486,6 +503,7 @@ Photos iCloud	Φωτογραφίες iCloud
 Photos similaires	Παρόμοιες φωτογραφίες
 Photos, téléphone et mails, étape par étape	Φωτογραφίες, τηλέφωνο και email, βήμα βήμα
 Photos, téléphone, mails, sauvegarde, Google Photos…	Φωτογραφίες, κινητό, email, αντίγραφα, Google Photos…
+Place libre sur le téléphone : %1 → %2	Ελεύθερος χώρος στο τηλέφωνο: %1 → %2
 Place prise : %1	Χώρος που πιάνει: %1
 Plus d'outils	Περισσότερα εργαλεία
 Plus de 100 Mo chacune	Πάνω από 100 MB το καθένα
@@ -495,6 +513,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	Για την πλήρη έκδοση, γράψε μου:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Για να βρει τα άχρηστα αρχεία, το Clean Smart πρέπει να βλέπει τον χώρο του τηλεφώνου: επίτρεψε την «Πρόσβαση σε όλα τα αρχεία». Τίποτα δεν στέλνεται πουθενά.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Για άλλον λογαριασμό ή άλλο δίσκο. Τα αρχεία που ήδη αντιγράφηκαν στον δίσκο δεν αγγίζονται.
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Για να δει την προσωρινή μνήμη κάθε εφαρμογής, το Clean Smart χρειάζεται «Πρόσβαση σε δεδομένα χρήσης». Τίποτα δεν στέλνεται πουθενά.
 Protéger mes favoris	Προστασία των αγαπημένων μου
 Prudente	Προσεκτική
 Prudente : moins de photos proposées. Stricte : davantage.	Προσεκτική: προτείνονται λιγότερες φωτογραφίες. Αυστηρή: περισσότερες.
@@ -534,10 +553,13 @@ Remettre les fichiers	Επαναφορά των αρχείων
 Replier ▲	Σύμπτυξη ▲
 Restes d'applis désinstallées	Υπολείμματα απεγκατεστημένων εφαρμογών
 Restes d'applis désinstallées…	Υπολείμματα απεγκατεστημένων εφαρμογών…
+Revenu : +%1 en %2	Επέστρεψε: +%1 σε %2
 Revoir ce que j'ai gardé	Ξαναδές ό,τι κράτησα
+Revoir les caches ›	Δες ξανά τις προσωρινές μνήμες ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	Ελήφθησαν πολλές φορές με διαφορά δευτερολέπτων: %1
 Rien	Τίποτα
 Rien n'a été supprimé.	Δεν διαγράφηκε τίποτα.
+Rien n'a été vidé	Δεν καθαρίστηκε τίποτα
 Rien n'est perdu	Δεν χάνεται τίποτα
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	Τίποτα δεν διαγράφεται χωρίς τη συγκατάθεσή σου: όλα περνούν από τον κάδο.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Τίποτα για ελευθέρωση: καμία παλιά φωτογραφία δεν είναι ακόμα στο αντίγραφο. Τρέξε πρώτα «Αντίγραφο όλων των φωτογραφιών μου».
@@ -599,7 +621,9 @@ Sur Google Takeout, en 1 minute	Στο Google Takeout, σε 1 λεπτό
 Sur account.apple.com → Mots de passe pour applications → en créer un.	Στο account.apple.com → Κωδικοί για εφαρμογές → φτιάξε έναν.
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	Στο iPhone: Ρυθμίσεις › το όνομά σου › iCloud: εμφανίζεται ο χώρος των «Φωτογραφιών». Ή δες στο icloud.com. Γράψ' τον εδώ (σε GB).
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	Στο iPhone ή στο icloud.com/photos: επίλεξε φωτογραφίες και μετά «Διαγραφή». Το άλμπουμ «Πρόσφατα διαγραμμένα» τις κρατά 30 ημέρες.
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	Στη σελίδα κάθε εφαρμογής πρέπει να πατήσεις «Αποθηκευτικός χώρος» και μετά «Εκκαθάριση προσωρινής μνήμης». Μπορείς να ξαναρχίσεις όποτε θέλεις.
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	Στη σελίδα που ανοίγει: Αποθηκευτικός χώρος › «Διαγραφή προσωρινής μνήμης». Το απαιτεί το Android, το Clean Smart δεν μπορεί να το κάνει για σένα.
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Στη σελίδα που ανοίγει: πάτα «Αποθηκευτικός χώρος», μετά «Εκκαθάριση προσωρινής μνήμης» και γύρνα στο Clean Smart.
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	Στο τηλέφωνο αρκούν 2 έως 3 GB ελεύθερα: ένα αρχείο τη φορά. Ελεύθερα τώρα: %1.
 Sur privacy.apple.com, en 2 minutes	Στο privacy.apple.com, σε 2 λεπτά
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	Στο privacy.apple.com, τα αρχεία λέγονται «iCloud Photos Part 1 of 12»: ο τελευταίος αριθμός (εδώ 12) είναι ο αριθμός των αρχείων. Το Clean Smart τον διαβάζει και μόνο του.
@@ -640,6 +664,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Πάτα ένα αρχ
 Touche un mail pour le garder.	Πάτα ένα email για να το κρατήσεις.
 Touche une image pour la cocher · appui long pour la voir en grand	Πάτα μια εικόνα για να την επιλέξεις · παρατεταμένο πάτημα για μεγάλη προβολή
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Πάτα μια φωτογραφία για να την επιλέξεις, μετά «Καθάρισμα». Παρατεταμένο πάτημα τη δείχνει μεγάλη. Όλα πάνε στον κάδο και μπορείς να τα επαναφέρεις.
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Πάτα «Αποθηκευτικός χώρος», μετά «Εκκαθάριση προσωρινής μνήμης» και γύρνα στο Clean Smart.
 Toucher pour analyser	Πάτα για ανάλυση
 Toucher pour voir	Πάτα για να δεις
 Toujours garder	Πάντα κράτημα
@@ -690,6 +715,7 @@ Téléphone	Τηλέφωνο
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	Γεμάτο τηλέφωνο: άδειασε τον κάδο της Συλλογής, διάγραψε τα ZIP που ήδη επεξεργάστηκαν, κάνε τον καθοδηγούμενο καθαρισμό. Χρειάζονται τουλάχιστον 300 MB ελεύθερα.
 Téléphone, photos et mails : je te guide, un écran après l'autre	Κινητό, φωτογραφίες και email: σε καθοδηγώ, μία οθόνη τη φορά
 Un bouton, et c'est trié	Ένα κουμπί, και ταξινομήθηκαν
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Η προσωρινή μνήμη είναι προσωρινά αντίγραφα που κρατούν οι εφαρμογές για να τρέχουν πιο γρήγορα (εικόνες του Facebook, πολυμέσα του WhatsApp, σελίδες του Chrome…). Ξαναδημιουργούνται μόνες τους: δεν χάνεις ούτε φωτογραφίες, ούτε μηνύματα, ούτε κωδικούς. Το πρώτο άνοιγμα μιας εφαρμογής είναι απλώς λίγο πιο αργό.
 Un souci ? Écris-moi	Κάποιο πρόβλημα; Γράψε μου
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Μία κάρτα ανά αποστολέα: σύρε αριστερά για να πετάξεις ΟΛΑ του τα email, δεξιά για να τον κρατήσεις.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Μία κάρτα ανά αποστολέα: σύρε αριστερά για να πετάξεις ΟΛΑ τα μηνύματά του, δεξιά για να τα κρατήσεις.
@@ -710,7 +736,10 @@ Vider la corbeille ?	Να αδειάσει ο κάδος;
 Vider la corbeille Clean Smart	Άδειασμα του κάδου του Clean Smart
 Vider la corbeille Clean Smart ?	Να αδειάσει ο κάδος του Clean Smart;
 Vider la corbeille maintenant	Άδειασμα του κάδου τώρα
+Vider les caches	Καθάρισμα προσωρινών μνημών
 Vider maintenant	Άδειασμα τώρα
+Vieux fichiers de messagerie (plus de 6 mois)	Παλιά αρχεία μηνυμάτων (πάνω από 6 μήνες)
+Vieux fichiers de messagerie…	Παλιά αρχεία μηνυμάτων…
 Vieux mails vers la corbeille…	Παλιά email στον κάδο…
 Vieux téléchargements (plus de 6 mois)	Παλιές λήψεις (πάνω από 6 μήνες)
 Vitesse	Ταχύτητα
@@ -788,6 +817,7 @@ photos protégées	προστατευμένες φωτογραφίες
 puis « Étape suivante » :	μετά «Επόμενο βήμα»:
 rafale	ριπή
 rafales	ριπές
+récupérés dans %1	ανακτήθηκαν από %1
 sauvegarde tes photos sur une clé ou une carte SD	κάνε αντίγραφο των φωτογραφιών σου σε στικάκι ή κάρτα SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	είναι ήδη ασφαλείς στο αντίγραφό σου (ίδιο όνομα, ίδιο μέγεθος).\n\nΠάνε στον κάδο της Συλλογής (επαναφορά για 30 ημέρες). Οι πιο πρόσφατες μένουν στο τηλέφωνο.
 sur %1 contacts	από %1 επαφές
@@ -817,6 +847,7 @@ vieux mails	παλιά email
 Étape %1 sur %2	Βήμα %1 από %2
 à jeter	για πέταμα
 à l'instant	μόλις τώρα
+à récupérer dans %1	προς ανάκτηση από %1
 élément	στοιχείο
 éléments	στοιχεία
 … et %1 autres mails du même genre (cochés).	… και %1 ακόμα email του ίδιου είδους (επιλεγμένα).
@@ -866,6 +897,7 @@ vieux mails	παλιά email
 ⚡ Fais tout pour moi	⚡ Κάν' τα όλα για μένα
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Τα email αντιγράφονται πιο γρήγορα και η κλεψύδρα κινείται πραγματικά.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Το αντίγραφο δεν είναι πλήρες (κατεστραμμένο αρχείο, για επανεκκίνηση ή όχι ακόμα αντιγραμμένο). Τελείωσε πρώτα το αντίγραφο: μη σβήσεις τίποτα στο %1.
+✅ %1 : %2 récupérés	✅ %1: ανακτήθηκαν %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: ολοκληρώθηκε και ελέγχθηκε.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 διπλότυπο(α) διαγράφηκαν
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 email αποθηκεύτηκαν · %2 PDF · αρχείο CleanSmart/Mails/index.html ενημερωμένο
@@ -924,13 +956,16 @@ vieux mails	παλιά email
 🍏 Mes photos iCloud	🍏 Οι φωτογραφίες μου από το iCloud
 🍏 Pense à une nouvelle copie iCloud	🍏 Σκέψου ένα νέο αντίγραφο iCloud
 🍏 Quitter iCloud Photos	🍏 Αποχώρηση από τις Φωτογραφίες iCloud
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 Ένα μπόνους στο τέλος του Πλήρους καθαρισμού: το «Κάνε τα όλα για μένα» παραμένει 100% αυτόματο.
 🎁 Version d'essai · %1	🎁 Δοκιμαστική έκδοση · %1
 🎉 %1 libérés au total	🎉 %1 ελευθερώθηκαν συνολικά
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 Καμία προσωρινή μνήμη δεν ξεπερνά τα 50 MB: δεν υπάρχει κάτι να καθαριστεί.
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 Κανένα άχρηστο αρχείο: το τηλέφωνο είναι καθαρό!
 🎉 Aucun mail à jeter ici.	🎉 Κανένα email για πέταμα εδώ.
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 Καμία ξεχασμένη εφαρμογή: τις χρησιμοποιείς όλες!
 🎉 Plus rien ici.	🎉 Δεν έμεινε τίποτα εδώ.
 🎉 Rien à nettoyer, tout est propre !	🎉 Τίποτα για καθάρισμα, όλα είναι καθαρά!
+🎉 Terminé !	🎉 Έτοιμο!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 Τέλος: %1 αντιγράφηκαν και ελέγχθηκαν. Συνολικά στον δίσκο: %2 και %3.
 🎉 Tous les fichiers sont faits	🎉 Όλα τα αρχεία έγιναν
 🎬 Démonstration	🎬 Επίδειξη
@@ -954,6 +989,7 @@ vieux mails	παλιά email
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Συμβουλή: κατάργησε την εγγραφή για να μην τα λαμβάνεις πια (κουμπί στη λίστα «Ποιος σου γράφει πιο συχνά»).
 💡 Si ça bloque	💡 Αν κολλήσει
 💡 Si ça bloque : tous les conseils	💡 Αν κολλήσει: όλες οι συμβουλές
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 Τα παλιά αρχεία μηνυμάτων (WhatsApp, Telegram) εμφανίζονται πλέον στο «Τηλέφωνο».
 💬 Un souci ? Écris-moi	💬 Κάποιο πρόβλημα; Γράψε μου
 💾 %1 sur « %2 »	💾 %1 στο «%2»
 💾 Sauvegarde de la nuit	💾 Νυχτερινό αντίγραφο
@@ -1005,6 +1041,7 @@ vieux mails	παλιά email
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 Μία φορά μόνο: επίτρεψε την «Πρόσβαση σε όλα τα αρχεία» για να βλέπει το Clean Smart τον φάκελο Download. Διαβάζει μόνο τα αρχεία του %1.
 🔔 Mail de %1	🔔 Email από %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Θα ειδοποιηθείς όταν σου γράψει
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Μια υπενθύμιση τον μήνα αν οι προσωρινές μνήμες ξεπερνούν το 1 GB και ένα κουμπί «🧊 Cache» στο widget.
 🕰️ Vieux mails	🕰️ Παλιά email
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Παλιά email (τα σημαντικά κρατιούνται)
 🗑️ Bientôt effacées pour de bon	🗑️ Σύντομα θα διαγραφούν οριστικά
@@ -1040,6 +1077,13 @@ vieux mails	παλιά email
 🤖 Copie automatique de tes photos	🤖 Αυτόματη αντιγραφή των φωτογραφιών σου
 🤖 Démarrer le mode automatique	🤖 Έναρξη αυτόματης λειτουργίας
 🤖 Tout automatique (le plus simple)	🤖 Όλα αυτόματα (το πιο απλό)
+🧊 Bonus : les caches de tes applis	🧊 Μπόνους: οι προσωρινές μνήμες των εφαρμογών σου
+🧊 Caches	🧊 Cache
+🧊 Les caches de tes applis	🧊 Οι προσωρινές μνήμες των εφαρμογών σου
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 Νέο: «Καθάρισμα προσωρινών μνημών» (Facebook, WhatsApp, Chrome…). Σε οδηγώ εφαρμογή-εφαρμογή για να ελευθερώσεις χώρο.
+🧊 Tes caches pèsent %1	🧊 Οι προσωρινές μνήμες σου ζυγίζουν %1
+🧊 Vider les caches	🧊 Καθάρισμα προσωρινών μνημών
+🧊 Vider les caches pas à pas	🧊 Καθάρισε τις προσωρινές μνήμες βήμα βήμα
 🧊 Vider son cache	🧊 Άδειασμα προσωρινής μνήμης
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 διπλότυπα και 🎞️ %2 φωτογραφίες ριπής παραμερίστηκαν\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 τα διπλότυπα   🎞️ οι αποτυχημένες φωτογραφίες σε ριπή\n📱 τα στιγμιότυπα οθόνης   🎬 τα μεγάλα βίντεο\n💬 τα πολυμέσα WhatsApp   👥 οι διπλές επαφές\n✉️ τα ενημερωτικά και τα μεγάλα email

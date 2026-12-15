@@ -2,6 +2,7 @@ package com.jmdargere.cleansmart.ui
 
 import com.jmdargere.cleansmart.Tr
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -22,7 +23,10 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -50,6 +54,7 @@ class ParcoursActions(
     val donnerAccesFichiers: () -> Unit,
     val connecterMail: () -> Unit,
     val voirFichiers: () -> Unit,
+    val viderCaches: () -> Unit,
     val trierPhotos: () -> Unit,
     val trierMails: () -> Unit,
     val choisirDossier: () -> Unit,
@@ -308,6 +313,24 @@ private fun Etape5(vm: AppViewModel, a: ParcoursActions) {
             Text(Tr.t("✉️ Boîte mail"), color = Gris, fontSize = 13.sp)
             Text(fmtNum(vm.pcMails), color = Violet, fontSize = 24.sp, fontWeight = FontWeight.Black)
             Text(Tr.t("mails à la corbeille"), color = Gris, fontSize = 12.sp)
+        }
+    }
+    // 2.3.14 : BONUS apres le menage (jamais pendant « Fais tout pour moi ») : les caches des applis, 2 touches par appli
+    LaunchedEffect(Unit) { if (vm.cachesAcces() && vm.caches == null) vm.cachesMesurer() }
+    var bonusCache by remember { mutableStateOf(true) }
+    val cachesListe = vm.caches
+    if (bonusCache && (!vm.cachesAcces() || !cachesListe.isNullOrEmpty())) {
+        Gap(10)
+        Column(Modifier.fillMaxWidth().background(Bleu.copy(alpha = 0.10f), RoundedCornerShape(16.dp)).border(2.dp, Bleu, RoundedCornerShape(16.dp)).padding(14.dp)) {
+            Text(Tr.t("🧊 Bonus : les caches de tes applis"), fontWeight = FontWeight.ExtraBold, color = Bleu, fontSize = 16.sp)
+            Text(
+                if (!vm.cachesAcces()) Tr.t("Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.")
+                else Tr.t("%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.",
+                    fmtBytes(cachesListe.orEmpty().sumOf { it.cache }), plural(cachesListe.orEmpty().size, Tr.t("appli"))),
+                color = Gris, fontSize = 14.sp, lineHeight = 19.sp)
+            Gap(6)
+            BigButton(Tr.t("Oui, vas-y"), color = Bleu, onClick = a.viderCaches)
+            PetitLien(Tr.t("Pas maintenant")) { bonusCache = false }
         }
     }
     Gap(10)

@@ -75,12 +75,10 @@ fun NouveautesDialog(onClose: () -> Unit) {
                     color = Bleu, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(12.dp))
                 listOf(
-                    Tr.t("⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon."),
-                    Tr.t("📊 Un petit tableau sous la barre montre que ça travaille bien."),
-                    Tr.t("👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans."),
-                    Tr.t("↩️ Une sauvegarde de mails coupée reprend là où elle s'était arrêtée."),
-                    Tr.t("🚨 Si un mail important n'a pas pu être sauvegardé, tu es prévenu, et tu peux réessayer."),
-                    Tr.t("❓ Un petit « ? » en haut de chaque écran explique à quoi il sert."),
+                    Tr.t("🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place."),
+                    Tr.t("🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique."),
+                    Tr.t("🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget."),
+                    Tr.t("💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone »."),
                 ).forEach {
                     Text(it, color = Texte, fontSize = 15.sp, lineHeight = 21.sp, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
                 }

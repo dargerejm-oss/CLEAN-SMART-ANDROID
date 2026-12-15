@@ -49,7 +49,7 @@ import com.jmdargere.cleansmart.data.fmtNum
  * Le cache des autres applis : Android l'interdit aux applis, on ouvre l'ecran d'Android prevu pour ca.
  */
 @Composable
-fun Inutiles(vm: AppViewModel, ask: (Confirm) -> Unit, openApplis: () -> Unit) {
+fun Inutiles(vm: AppViewModel, ask: (Confirm) -> Unit, openApplis: () -> Unit, openCaches: () -> Unit) {
     val ctx = LocalContext.current
     var voir by remember { mutableStateOf<com.jmdargere.cleansmart.data.GroupeInutile?>(null) }
     voir?.let { g -> FichiersInutilesDialog(vm, g) { voir = null } }
@@ -63,6 +63,11 @@ fun Inutiles(vm: AppViewModel, ask: (Confirm) -> Unit, openApplis: () -> Unit) {
     LaunchedEffect(acces) { if (acces && vm.junk == null) vm.junkChercher() }
 
     LazyColumn(contentPadding = PaddingValues(16.dp, 10.dp, 16.dp, 28.dp)) {
+        item {
+            BoxCard(onClick = openCaches) {
+                InfoRow("🧊", Tr.t("Vider les caches"), Tr.t("Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place"), onClick = openCaches)
+            }
+        }
         item {
             BoxCard(onClick = openApplis) {
                 InfoRow("📱", Tr.t("Mes applis"), Tr.t("Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste"), onClick = openApplis)

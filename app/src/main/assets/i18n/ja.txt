@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1（%2）はすぐに空き容量を作るため完全に削除されます。\n\n元に戻せません。
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  削除候補 %3
 %1 : %2 %	%1：%2 %
+%1 : +%2 en %3.	%1：+%2（%3 で）。
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1：メルマガと広告（送信者 %2）、通知、重複メール。
 %1 : pubs, newsletters, notifications, doublons.	%1：広告、メルマガ、通知、重複。
+%1 : rien n'a changé (cache pas vidé)	%1：変化なし（キャッシュは削除されていません）
 %1 Go · prévois %2	%1 GB · %2 を用意
 %1 analysées	%1 件を分析
 %1 attendent ta décision	%1があなたの判断待ち
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	安全にお掃除できる%1 · %2があなたの判断待ち
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	確認する%1：少しぼやけた写真、WhatsApp で受け取ったもの、最近のスクリーンショット。
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	%1 を 1 枚ずつ確認。左にスワイプで削除、右で残す（お気に入りになります ⭐）。
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	%2 から %1 を取り戻せます（Facebook、WhatsApp、Chrome など）。アプリごとにご案内します。2 分ほどです。何も失われません。自動で作り直されます。
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	仕分ける%1：その人のメールをすべて残すか捨てるか。
 %1, %2, %3 copiés · %4 et %5 écartés.	%1、%2、%3 をコピー · %4 と %5 を除外。
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1%2 年以上前のメールはごみ箱へ（重要なものを除く）。
@@ -93,6 +96,7 @@ Analyse du téléphone	スマホを分析中
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	メールボックス「%1」を分析：メルマガ、大きなメール、古いメール。重要なメールは必ず残ります。
 Analyser ma boîte mail	メールボックスを分析
 Analyser mon téléphone	スマホを分析
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android では、アプリが他のアプリのキャッシュを削除することはできません。そこで 1 つずつご案内します。各ページで 2 回タップ（ストレージ → キャッシュを削除）して戻ると、次のアプリに進みます。
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	写真について Android が確認を求めます。「許可」を選んでください。
 Annuler	キャンセル
 Annuler le ménage d'aujourd'hui	今日のお掃除を元に戻す
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	キャンセル、何も削除しない
 Appeler	電話する
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple がリクエストを確認し、通常 3〜7 日でメールを送ります。その後 privacy.apple.com からファイルをダウンロードします（スマホからサインイン）。
 Apple · Données et confidentialité	Apple · データとプライバシー
+Appli %1 sur %2	アプリ %1 / %2
 Appliquer « toujours jeter » maintenant	「常に削除」を今すぐ適用
 Arrêt après le fichier en cours…	現在のファイルの後で停止します…
 Arrêter	停止
@@ -143,6 +148,7 @@ C'est noté	了解
 CONSEILLÉ	おすすめ
 CONTACT	お問い合わせ
 CONTACTS	連絡先
+Cache : %1	キャッシュ：%1
 Captures d'écran	スクリーンショット
 Carte SD, clé USB, Drive… choisis où tu veux	SD カード、USB メモリ、Drive… 好きな場所を選べます
 Carte SD, clé USB, Google Drive…	SD カード、USB メモリ、Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	依頼済み · %1 からのメールを待�
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Android 11 以降、クリーニングアプリは他のアプリのキャッシュやシステムファイルを削除できません。Android 自体が行います：このボタンで「空き容量を増やす」画面を開きます。
 Depuis l'installation	インストール以降
 Dernier ménage il y a %1	最後のお掃除は%1前
+Dernière : %1 (%2)	直前：%1（%2）
 Dernière nouvelle	最後の更新
 Dernière vérification	最終確認
 Des applis téléchargées mais pas installées. À vérifier.	ダウンロードしたが未インストールのアプリ。要確認。
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	これまでに空�
 Espace à récupérer	取り戻せる容量
 Et %1 dans le dossier Spam.	さらに迷惑メールフォルダに %1。
 Et tes mails	そしてメール
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook、WhatsApp、Chrome など：アプリごとにご案内して空き容量を増やします
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook、WhatsApp、Chrome などは、自動で作り直される一時的なコピーを保存しています。Clean Smart ＞ スマホ ＞ キャッシュを削除 を開くと、アプリごとにご案内します。
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook、WhatsApp、Chrome などは一時的なコピーを保存しています。「使用状況へのアクセス」を一度許可すると、確認して削除できます。
 Factures et papiers	請求書と書類
 Faire le ménage sûr ?	安全な整理を実行しますか？
 Fait ✔	完了 ✔
@@ -316,7 +326,9 @@ Je mets à l'abri	安全に保管します
 Je mets à l'abri les bonnes	良い写真を守る
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	リスクのないものだけを片付け、それ以外はすべて残して結果をお見せします。すべて元に戻せます。
 Je regarde	確認
+Je regarde le cache de tes applis…	アプリのキャッシュを確認しています…
 Je regarde tout	すべてを確認します
+Je t'emmène sur la page de %1 dans un instant…	まもなく %1 のページに移動します…
 Je trie par expéditeur	送信者ごとに整理
 Je vérifie le douteux	迷うものを確認
 Jeter %1 ?	%1 を削除しますか？
@@ -447,12 +459,14 @@ Newsletters et pubs	メルマガと広告
 Newsletters, pubs, notifications et mails en double.	メルマガ、広告、通知、重複メール。
 Nombre de fichiers dans le mail	メール内のファイル数
 Normale	標準
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 か月以上前に WhatsApp や Telegram で受け取ったボイスメッセージ、音声、書類です。写真と動画は「WhatsApp のメディア」にあります。要確認。
 Nouveautés de la version %1	バージョン %1 の新機能
 Nouvelle version %1 disponible	新しいバージョン %1 があります
 Oublier	削除する
 Oublier ce compte ?	このアカウントを削除しますか？
 Oui, c'est fini	はい、完了です
 Oui, chaque dimanche	はい、毎週日曜日
+Oui, vas-y	はい、お願いします
 Ouverte aujourd'hui	今日開いた
 Ouverte il y a %1	%1 前に開いた
 Ouverture de %1…	%1 を開いています…
@@ -463,6 +477,7 @@ Ouvrir	開く
 Ouvrir Google Photos	Google フォトを開く
 Ouvrir Google Takeout	Google データ エクスポートを開く
 Ouvrir iCloud Photos	iCloud 写真を開く
+Ouvrir la page de %1	%1 のページを開く
 Ouvrir la page du mot de passe d'application	アプリ パスワードのページを開く
 Ouvrir privacy.apple.com	privacy.apple.com を開く
 Ouvrir « Libérer de l'espace » d'Android	Android の「空き容量を増やす」を開く
@@ -473,8 +488,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	%1 秒間進展がありません
 Pas de photos pour cette période.	この期間の写真はありません。
 Pas encore de ménage : touche ici pour commencer	まだお掃除していません：ここをタップして開始
 Pas encore regardé	まだ確認していません
+Pas maintenant	今はしない
 Pas ouverte depuis plus d'un an	1 年以上開いていない
 Passer	スキップ
+Passer cette appli ›	このアプリをスキップ ›
 Passer cette étape ›	このステップを飛ばす ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	表示用の写真の小さなコピー。自動で作り直されます。
 Photos	写真
@@ -487,6 +504,7 @@ Photos iCloud	iCloud 写真
 Photos similaires	似ている写真
 Photos, téléphone et mails, étape par étape	写真、スマホ、メールを順番に
 Photos, téléphone, mails, sauvegarde, Google Photos…	写真・スマホ・メール・バックアップ・Google フォト…
+Place libre sur le téléphone : %1 → %2	スマホの空き容量：%1 → %2
 Place prise : %1	使用容量：%1
 Plus d'outils	その他のツール
 Plus de 100 Mo chacune	1 本 100 MB 超
@@ -496,6 +514,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	完全版はこちらへご連絡ください：
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	不要ファイルを見つけるには、Clean Smart がスマホのストレージを見る必要があります：「すべてのファイルへのアクセス」を許可してください。どこにも何も送信されません。
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	別のアカウントまたは別のディスク用。ディスクにコピー済みのファイルには触れません。
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	各アプリのキャッシュを見るには、Clean Smart に「使用状況へのアクセス」が必要です。何もどこにも送信されません。
 Protéger mes favoris	お気に入りを保護
 Prudente	控えめ
 Prudente : moins de photos proposées. Stricte : davantage.	控えめ：提案する写真が少なめ。厳しめ：多め。
@@ -535,10 +554,13 @@ Remettre les fichiers	ファイルを元に戻しています
 Replier ▲	たたむ ▲
 Restes d'applis désinstallées	アンインストールしたアプリの残り
 Restes d'applis désinstallées…	アンインストールしたアプリの残り…
+Revenu : +%1 en %2	再び増加：+%1（%2 で）
 Revoir ce que j'ai gardé	残したものを見直す
+Revoir les caches ›	もう一度キャッシュを見る ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	数秒差で複数回受信：%1
 Rien	なし
 Rien n'a été supprimé.	何も削除していません。
+Rien n'a été vidé	何も削除されませんでした
 Rien n'est perdu	何も失われません
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	あなたの同意なしには何も削除しません：すべてごみ箱を経由します。
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	空けられるものはありません：古い写真はまだバックアップにありません。先に「すべての写真をバックアップ」を実行してください。
@@ -600,7 +622,9 @@ Sur Google Takeout, en 1 minute	Google データ エクスポートで 1 分
 Sur account.apple.com → Mots de passe pour applications → en créer un.	account.apple.com → App 用パスワード → 作成。
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	iPhone で：設定 › 自分の名前 › iCloud：「写真」の使用容量が表示されます。icloud.com でも確認できます。ここに入力してください（GB）。
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	iPhone または icloud.com/photos で：写真を選んで「削除」。「最近削除した項目」に 30 日間残ります。
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	各アプリのページで「ストレージ」→「キャッシュを削除」をタップする必要があります。いつでもやり直せます。
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	開いたページで：ストレージ › 「キャッシュを削除」。Android の決まりで、Clean Smart が代わりに行うことはできません。
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	開いたページで「ストレージ」→「キャッシュを削除」をタップして、Clean Smart に戻ってください。
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	スマホの空きは 2〜3 GB で十分：一度に 1 ファイル。現在の空き：%1。
 Sur privacy.apple.com, en 2 minutes	privacy.apple.com で 2 分
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	privacy.apple.com ではファイル名が「iCloud Photos Part 1 of 12」：最後の数字（ここでは 12）がファイル数です。Clean Smart も自動で読み取ります。
@@ -641,6 +665,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	ファイルをタッ�
 Touche un mail pour le garder.	残すメールをタップしてください。
 Touche une image pour la cocher · appui long pour la voir en grand	画像をタップしてチェック · 長押しで大きく表示
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	写真をタップして選び、「クリーン」をタップ。長押しで大きく表示。すべてゴミ箱に入り、元に戻せます。
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	「ストレージ」→「キャッシュを削除」をタップして、Clean Smart に戻ってください。
 Toucher pour analyser	タップして分析
 Toucher pour voir	タップして表示
 Toujours garder	常に残す
@@ -691,6 +716,7 @@ Téléphone	スマホ
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	スマホがいっぱい：ギャラリーのごみ箱を空にし、処理済みの ZIP を削除し、ガイド付き整理を行ってください。300 MB 以上の空きが必要です。
 Téléphone, photos et mails : je te guide, un écran après l'autre	スマホ・写真・メール：1画面ずつご案内します
 Un bouton, et c'est trié	ボタン 1 つで整理完了
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	キャッシュとは、アプリが動作を速くするために保存している一時的なコピーです（Facebook の画像、WhatsApp のメディア、Chrome のページなど）。自動的に作り直されるので、写真・メッセージ・パスワードが消えることはありません。アプリの最初の起動が少し遅くなるだけです。
 Un souci ? Écris-moi	困ったら？ご連絡ください
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	送信者ごとに 1 枚のカード：左にスワイプでその人のメールを全部削除、右で残す。
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	送信者ごとに1枚のカード：左にスワイプでそのメールをすべて捨て、右で残します。
@@ -711,7 +737,10 @@ Vider la corbeille ?	ごみ箱を空にしますか？
 Vider la corbeille Clean Smart	Clean Smart のごみ箱を空にする
 Vider la corbeille Clean Smart ?	Clean Smart のごみ箱を空にしますか？
 Vider la corbeille maintenant	今すぐごみ箱を空にする
+Vider les caches	キャッシュを削除
 Vider maintenant	今すぐ空にする
+Vieux fichiers de messagerie (plus de 6 mois)	古いメッセージアプリのファイル（6 か月以上前）
+Vieux fichiers de messagerie…	古いメッセージアプリのファイル…
 Vieux mails vers la corbeille…	古いメールをごみ箱へ…
 Vieux téléchargements (plus de 6 mois)	古いダウンロード（6 か月以上）
 Vitesse	速度
@@ -789,6 +818,7 @@ photos protégées	枚を保護
 puis « Étape suivante » :	次に「次のステップ」：
 rafale	件の連写
 rafales	件の連写
+récupérés dans %1	%1 から取り戻しました
 sauvegarde tes photos sur une clé ou une carte SD	写真を USB メモリか SD カードにバックアップする
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	はすでにバックアップ済みです（同じ名前、同じサイズ）。\n\nギャラリーのごみ箱に入ります（30 日間復元可）。最近のものはスマホに残ります。
 sur %1 contacts	（連絡先 %1 件中）
@@ -818,6 +848,7 @@ vieux mails	通の古いメール
 Étape %1 sur %2	ステップ %1 / %2
 à jeter	削除候補
 à l'instant	たった今
+à récupérer dans %1	%1 から取り戻せます
 élément	件
 éléments	件
 … et %1 autres mails du même genre (cochés).	…ほか同じ種類のメール %1 通（チェック済み）。
@@ -867,6 +898,7 @@ vieux mails	通の古いメール
 ⚡ Fais tout pour moi	⚡ 全部おまかせ
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ メールのバックアップが速くなり、砂時計も本当に動きます。
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ コピーが完全ではありません（破損、再実行が必要、または未コピー）。先にコピーを完了してください：%1 では何も消さないでください。
+✅ %1 : %2 récupérés	✅ %1：%2 を取り戻しました
 ✅ %1 : terminé et vérifié.\n	✅ %1：完了・確認済み。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 重複 %1 件を削除
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ メール %1 通を保存 · PDF %2 · CleanSmart/Mails/index.html アーカイブを更新
@@ -925,13 +957,16 @@ vieux mails	通の古いメール
 🍏 Mes photos iCloud	🍏 iCloud の写真
 🍏 Pense à une nouvelle copie iCloud	🍏 iCloud の新しいコピーを作りましょう
 🍏 Quitter iCloud Photos	🍏 iCloud 写真から移行
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 フルクリーンの最後におまけがあります。「おまかせ」は引き続き 100% 自動です。
 🎁 Version d'essai · %1	🎁 試用版 · %1
 🎉 %1 libérés au total	🎉 合計 %1 空きました
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 50 MB を超えるキャッシュはありません。削除するものはありません。
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 不要ファイルはありません：スマホはすっきり！
 🎉 Aucun mail à jeter ici.	🎉 ここに削除するメールはありません。
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 忘れられたアプリはありません：全部使っています！
 🎉 Plus rien ici.	🎉 ここにはもう何もありません。
 🎉 Rien à nettoyer, tout est propre !	🎉 整理するものはありません、すっきりです！
+🎉 Terminé !	🎉 完了！
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 完了：%1 をコピー・確認。ディスクの合計：%2 と %3。
 🎉 Tous les fichiers sont faits	🎉 すべてのファイルが完了
 🎬 Démonstration	🎬 デモ
@@ -955,6 +990,7 @@ vieux mails	通の古いメール
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 ヒント：配信停止すればもう届きません（「よくメールを送ってくる人」一覧のボタン）。
 💡 Si ça bloque	💡 うまくいかないとき
 💡 Si ça bloque : tous les conseils	💡 うまくいかないとき：すべてのヒント
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 古いメッセージアプリのファイル（WhatsApp、Telegram）が「スマホ」に表示されます。
 💬 Un souci ? Écris-moi	💬 困ったら？ご連絡ください
 💾 %1 sur « %2 »	💾 「%2」に %1
 💾 Sauvegarde de la nuit	💾 夜間バックアップ
@@ -1006,6 +1042,7 @@ vieux mails	通の古いメール
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 1 回だけ：Clean Smart が Download フォルダを見られるよう「すべてのファイルへのアクセス」を許可してください。読むのは %1 のファイルだけです。
 🔔 Mail de %1	🔔 %1 からのメール
 🔔 Tu seras prévenu quand il t'écrit	🔔 この送信者からメールが届いたらお知らせします
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 キャッシュが 1 GB を超えると月に 1 回お知らせし、ウィジェットに「🧊 キャッシュ」ボタンを追加。
 🕰️ Vieux mails	🕰️ 古いメール
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 古いメール（重要なものは残します）
 🗑️ Bientôt effacées pour de bon	🗑️ まもなく完全に削除されます
@@ -1041,6 +1078,13 @@ vieux mails	通の古いメール
 🤖 Copie automatique de tes photos	🤖 写真の自動コピー
 🤖 Démarrer le mode automatique	🤖 自動モードを開始
 🤖 Tout automatique (le plus simple)	🤖 全自動（いちばん簡単）
+🧊 Bonus : les caches de tes applis	🧊 おまけ：アプリのキャッシュ
+🧊 Caches	🧊 キャッシュ
+🧊 Les caches de tes applis	🧊 アプリのキャッシュ
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 新機能：「キャッシュを削除」（Facebook、WhatsApp、Chrome など）。アプリごとにご案内して空き容量を増やします。
+🧊 Tes caches pèsent %1	🧊 キャッシュが %1 になっています
+🧊 Vider les caches	🧊 キャッシュを削除
+🧊 Vider les caches pas à pas	🧊 キャッシュを順番に削除
 🧊 Vider son cache	🧊 キャッシュを削除
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 重複 %1 と 🎞️ 連写 %2 枚を除外\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 重複   🎞️ 失敗した連写\n📱 スクリーンショット   🎬 大きな動画\n💬 WhatsApp のメディア   👥 重複した連絡先\n✉️ メルマガと大きなメール

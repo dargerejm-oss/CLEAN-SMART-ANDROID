@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1 (%2) sẽ bị xóa VĨNH VIỄN để giải phóng dung lượng ngay.\n\nKhông thể khôi phục.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 cần bỏ
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2 trong %3.
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: bản tin và quảng cáo (%2 người gửi), thông báo, email trùng.
 %1 : pubs, newsletters, notifications, doublons.	%1: quảng cáo, bản tin, thông báo, thư trùng.
+%1 : rien n'a changé (cache pas vidé)	%1: không có gì thay đổi (chưa xóa bộ nhớ đệm)
 %1 Go · prévois %2	%1 GB · dự trù %2
 %1 analysées	Đã phân tích %1
 %1 attendent ta décision	%1 chờ bạn quyết định
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 có thể dọn không rủi ro · %2 chờ bạn quyết định
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 cần xem: hơi mờ, nhận qua WhatsApp, ảnh chụp màn hình gần đây.
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	%1 để xem từng tấm. Vuốt trái để bỏ, vuốt phải để giữ (thành ảnh yêu thích ⭐).
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	Có thể thu hồi %1 từ %2 (Facebook, WhatsApp, Chrome…). Tôi dẫn bạn đi từng ứng dụng, mất 2 phút. Không mất gì cả: bộ nhớ đệm tự tạo lại.
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 cần sắp xếp: giữ hoặc bỏ tất cả thư của họ.
 %1, %2, %3 copiés · %4 et %5 écartés.	Đã sao chép %1, %2, %3 · đã loại %4 và %5.
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1email cũ hơn %2 năm vào thùng rác (trừ email quan trọng).
@@ -93,6 +96,7 @@ Analyse du téléphone	Đang phân tích điện thoại
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	Phân tích hộp thư «%1»: bản tin, email lớn, email cũ. Email quan trọng luôn được giữ lại.
 Analyser ma boîte mail	Phân tích hộp thư của tôi
 Analyser mon téléphone	Phân tích điện thoại của tôi
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android không cho phép một ứng dụng xóa bộ nhớ đệm của ứng dụng khác. Vì vậy tôi dẫn bạn đi từng ứng dụng: ở mỗi trang chạm 2 lần (Bộ nhớ, rồi Xóa bộ nhớ đệm), rồi bạn quay lại và tôi chuyển sang ứng dụng tiếp theo.
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Android sẽ hỏi xác nhận cho ảnh: hãy chọn “Cho phép”.
 Annuler	Hủy
 Annuler le ménage d'aujourd'hui	Hoàn tác dọn dẹp hôm nay
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	Hủy, không bỏ gì cả
 Appeler	Gọi
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple kiểm tra yêu cầu rồi gửi email, thường trong 3 đến 7 ngày. Sau đó tệp được tải về trên privacy.apple.com (đăng nhập từ điện thoại).
 Apple · Données et confidentialité	Apple · Dữ liệu và quyền riêng tư
+Appli %1 sur %2	Ứng dụng %1 trên %2
 Appliquer « toujours jeter » maintenant	Áp dụng «luôn bỏ» ngay
 Arrêt après le fichier en cours…	Dừng sau tệp hiện tại…
 Arrêter	Dừng
@@ -143,6 +148,7 @@ C'est noté	Đã ghi nhận
 CONSEILLÉ	NÊN DÙNG
 CONTACT	LIÊN HỆ
 CONTACTS	DANH BẠ
+Cache : %1	Bộ nhớ đệm: %1
 Captures d'écran	Ảnh chụp màn hình
 Carte SD, clé USB, Drive… choisis où tu veux	Thẻ SD, USB, Drive… chọn nơi bạn muốn
 Carte SD, clé USB, Google Drive…	Thẻ SD, USB, Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	Đã yêu cầu · chờ email từ %1
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	Từ Android 11, không ứng dụng dọn dẹp nào được xóa bộ nhớ đệm của ứng dụng khác hay tệp hệ thống. Android tự làm việc đó: nút này mở màn hình «Giải phóng dung lượng».
 Depuis l'installation	Từ khi cài đặt
 Dernier ménage il y a %1	Lần dọn gần nhất %1 trước
+Dernière : %1 (%2)	Gần nhất: %1 (%2)
 Dernière nouvelle	Cập nhật gần nhất
 Dernière vérification	Kiểm tra lần cuối
 Des applis téléchargées mais pas installées. À vérifier.	Ứng dụng đã tải nhưng chưa cài. Cần kiểm tra.
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	Dung lượng đã g
 Espace à récupérer	Dung lượng có thể lấy lại
 Et %1 dans le dossier Spam.	Và %1 trong thư mục Thư rác.
 Et tes mails	Và email của bạn
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook, WhatsApp, Chrome…: tôi dẫn bạn đi từng ứng dụng để giải phóng dung lượng
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook, WhatsApp, Chrome… giữ các bản sao tạm thời tự tạo lại. Mở Clean Smart > Điện thoại > Xóa bộ nhớ đệm: tôi dẫn bạn đi từng ứng dụng.
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook, WhatsApp, Chrome… giữ các bản sao tạm thời. Cho phép “Quyền truy cập dữ liệu sử dụng” một lần để xem và xóa chúng.
 Factures et papiers	Hóa đơn và giấy tờ
 Faire le ménage sûr ?	Dọn dẹp an toàn?
 Fait ✔	Xong ✔
@@ -316,7 +326,9 @@ Je mets à l'abri	Tôi sao lưu
 Je mets à l'abri les bonnes	Tôi cất giữ ảnh đẹp
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Tôi chỉ dọn những gì không có rủi ro, giữ lại mọi thứ khác và cho bạn xem tổng kết. Bạn có thể hoàn tác tất cả.
 Je regarde	Xem
+Je regarde le cache de tes applis…	Đang xem bộ nhớ đệm các ứng dụng của bạn…
 Je regarde tout	Tôi xem tất cả
+Je t'emmène sur la page de %1 dans un instant…	Một lát nữa tôi sẽ đưa bạn đến trang của %1…
 Je trie par expéditeur	Tôi sắp xếp theo người gửi
 Je vérifie le douteux	Tôi kiểm tra ảnh đáng ngờ
 Jeter %1 ?	Bỏ %1?
@@ -447,12 +459,14 @@ Newsletters et pubs	Bản tin và quảng cáo
 Newsletters, pubs, notifications et mails en double.	Bản tin, quảng cáo, thông báo và email trùng.
 Nombre de fichiers dans le mail	Số tệp trong email
 Normale	Bình thường
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	Ghi chú thoại, âm thanh và tài liệu nhận qua WhatsApp hoặc Telegram cách đây hơn 6 tháng. Ảnh và video nằm trong “Phương tiện WhatsApp”. Cần kiểm tra.
 Nouveautés de la version %1	Có gì mới ở phiên bản %1
 Nouvelle version %1 disponible	Có phiên bản mới %1
 Oublier	Quên
 Oublier ce compte ?	Quên tài khoản này?
 Oui, c'est fini	Vâng, đã xong
 Oui, chaque dimanche	Có, mỗi Chủ nhật
+Oui, vas-y	Có, làm đi
 Ouverte aujourd'hui	Đã mở hôm nay
 Ouverte il y a %1	Đã mở %1 trước
 Ouverture de %1…	Đang mở %1…
@@ -463,6 +477,7 @@ Ouvrir	Mở
 Ouvrir Google Photos	Mở Google Ảnh
 Ouvrir Google Takeout	Mở Google Takeout
 Ouvrir iCloud Photos	Mở Ảnh iCloud
+Ouvrir la page de %1	Mở trang của %1
 Ouvrir la page du mot de passe d'application	Mở trang mật khẩu ứng dụng
 Ouvrir privacy.apple.com	Mở privacy.apple.com
 Ouvrir « Libérer de l'espace » d'Android	Mở «Giải phóng dung lượng» của Android
@@ -473,8 +488,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	Đã %1 giây chưa có tin: tôi
 Pas de photos pour cette période.	Không có ảnh trong khoảng thời gian này.
 Pas encore de ménage : touche ici pour commencer	Chưa dọn dẹp: chạm vào đây để bắt đầu
 Pas encore regardé	Chưa xem
+Pas maintenant	Để sau
 Pas ouverte depuis plus d'un an	Chưa mở hơn một năm
 Passer	Bỏ qua
+Passer cette appli ›	Bỏ qua ứng dụng này ›
 Passer cette étape ›	Bỏ qua bước này ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	Bản sao nhỏ của ảnh để hiển thị. Chúng tự tạo lại.
 Photos	Ảnh
@@ -487,6 +504,7 @@ Photos iCloud	Ảnh iCloud
 Photos similaires	Ảnh giống nhau
 Photos, téléphone et mails, étape par étape	Ảnh, điện thoại và email, từng bước một
 Photos, téléphone, mails, sauvegarde, Google Photos…	Ảnh, điện thoại, thư, sao lưu, Google Photos…
+Place libre sur le téléphone : %1 → %2	Dung lượng trống trên điện thoại: %1 → %2
 Place prise : %1	Dung lượng chiếm: %1
 Plus d'outils	Thêm công cụ
 Plus de 100 Mo chacune	Mỗi tệp trên 100 MB
@@ -496,6 +514,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	Để có bản đầy đủ, hãy viết cho tôi:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Để tìm tệp vô ích, Clean Smart cần xem bộ nhớ điện thoại: hãy cho phép «Truy cập tất cả tệp». Không gì được gửi đi đâu cả.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Cho tài khoản hoặc ổ đĩa khác. Các tệp đã sao chép trên ổ đĩa không bị đụng tới.
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Để xem bộ nhớ đệm của từng ứng dụng, Clean Smart cần “Quyền truy cập dữ liệu sử dụng”. Không có gì được gửi đi đâu cả.
 Protéger mes favoris	Bảo vệ ảnh yêu thích của tôi
 Prudente	Thận trọng
 Prudente : moins de photos proposées. Stricte : davantage.	Thận trọng: đề xuất ít ảnh hơn. Nghiêm ngặt: nhiều hơn.
@@ -535,10 +554,13 @@ Remettre les fichiers	Đang đưa tệp về chỗ cũ
 Replier ▲	Thu gọn ▲
 Restes d'applis désinstallées	Phần còn lại của ứng dụng đã gỡ
 Restes d'applis désinstallées…	Phần còn lại của ứng dụng đã gỡ…
+Revenu : +%1 en %2	Đã tăng lại: +%1 trong %2
 Revoir ce que j'ai gardé	Xem lại những gì đã giữ
+Revoir les caches ›	Xem lại bộ nhớ đệm ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	Nhận nhiều lần cách nhau vài giây: %1
 Rien	Không có
 Rien n'a été supprimé.	Không có gì bị xóa.
+Rien n'a été vidé	Chưa xóa gì cả
 Rien n'est perdu	Không mất gì cả
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	Không gì bị xóa khi chưa có sự đồng ý của bạn: mọi thứ đều qua thùng rác.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Không có gì để giải phóng: chưa có ảnh cũ nào trong bản sao lưu. Hãy chạy «Sao lưu tất cả ảnh của tôi» trước.
@@ -600,7 +622,9 @@ Sur Google Takeout, en 1 minute	Trên Google Takeout, trong 1 phút
 Sur account.apple.com → Mots de passe pour applications → en créer un.	Trên account.apple.com → Mật khẩu cho ứng dụng → tạo một mật khẩu.
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	Trên iPhone: Cài đặt › tên bạn › iCloud: hiển thị dung lượng «Ảnh» đang dùng. Hoặc xem trên icloud.com. Ghi vào đây (tính bằng GB).
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	Trên iPhone hoặc icloud.com/photos: chọn ảnh rồi «Xóa». Album «Đã xóa gần đây» giữ chúng 30 ngày.
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	Trên trang của mỗi ứng dụng, bạn cần chạm “Bộ nhớ”, rồi “Xóa bộ nhớ đệm”. Bạn có thể làm lại bất cứ lúc nào.
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	Trên trang vừa mở: Bộ nhớ › «Xóa bộ nhớ đệm». Android yêu cầu vậy, Clean Smart không thể làm thay bạn.
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Trên trang vừa mở: chạm “Bộ nhớ”, rồi “Xóa bộ nhớ đệm”, rồi quay lại Clean Smart.
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	Trên điện thoại, chỉ cần 2 đến 3 GB trống: mỗi lần một tệp. Đang trống: %1.
 Sur privacy.apple.com, en 2 minutes	Trên privacy.apple.com, trong 2 phút
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	Trên privacy.apple.com, tệp có tên «iCloud Photos Part 1 of 12»: số cuối (ở đây là 12) là số tệp. Clean Smart cũng tự đọc được.
@@ -641,6 +665,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Chạm vào tệp đ�
 Touche un mail pour le garder.	Chạm vào thư để giữ lại.
 Touche une image pour la cocher · appui long pour la voir en grand	Chạm vào ảnh để chọn · nhấn giữ để xem lớn
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Chạm vào ảnh để chọn, rồi chạm "Dọn". Nhấn giữ để xem ảnh lớn. Mọi thứ vào thùng rác và bạn có thể khôi phục tất cả.
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Chạm “Bộ nhớ”, rồi “Xóa bộ nhớ đệm”, rồi quay lại Clean Smart.
 Toucher pour analyser	Chạm để phân tích
 Toucher pour voir	Chạm để xem
 Toujours garder	Luôn giữ
@@ -691,6 +716,7 @@ Téléphone	Điện thoại
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	Điện thoại đầy: dọn thùng rác của Thư viện, xóa ZIP đã xử lý, làm dọn dẹp có hướng dẫn. Cần ít nhất 300 MB trống.
 Téléphone, photos et mails : je te guide, un écran après l'autre	Điện thoại, ảnh và thư: tôi hướng dẫn bạn từng màn hình
 Un bouton, et c'est trié	Một nút, thế là gọn
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Bộ nhớ đệm là các bản sao tạm thời mà ứng dụng giữ lại để chạy nhanh hơn (ảnh Facebook, tệp WhatsApp, trang Chrome…). Chúng tự tạo lại: bạn không mất ảnh, tin nhắn hay mật khẩu nào. Lần mở đầu tiên của ứng dụng chỉ chậm hơn một chút.
 Un souci ? Écris-moi	Gặp sự cố? Hãy viết cho tôi
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Một thẻ cho mỗi người gửi: vuốt trái để bỏ TẤT CẢ email của họ, vuốt phải để giữ.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Mỗi người gửi một thẻ: vuốt trái để bỏ TẤT CẢ thư của họ, vuốt phải để giữ.
@@ -711,7 +737,10 @@ Vider la corbeille ?	Dọn thùng rác?
 Vider la corbeille Clean Smart	Dọn thùng rác Clean Smart
 Vider la corbeille Clean Smart ?	Dọn thùng rác Clean Smart?
 Vider la corbeille maintenant	Dọn thùng rác ngay
+Vider les caches	Xóa bộ nhớ đệm
 Vider maintenant	Dọn ngay
+Vieux fichiers de messagerie (plus de 6 mois)	Tệp tin nhắn cũ (hơn 6 tháng)
+Vieux fichiers de messagerie…	Tệp tin nhắn cũ…
 Vieux mails vers la corbeille…	Email cũ vào thùng rác…
 Vieux téléchargements (plus de 6 mois)	Tải xuống cũ (trên 6 tháng)
 Vitesse	Tốc độ
@@ -789,6 +818,7 @@ photos protégées	ảnh được bảo vệ
 puis « Étape suivante » :	rồi «Bước tiếp theo»:
 rafale	chụp liên tiếp
 rafales	chụp liên tiếp
+récupérés dans %1	thu hồi từ %1
 sauvegarde tes photos sur une clé ou une carte SD	sao lưu ảnh vào USB hoặc thẻ SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	đã an toàn trong bản sao lưu (cùng tên, cùng kích thước).\n\nChúng vào thùng rác của Thư viện (khôi phục được trong 30 ngày). Những ảnh mới nhất ở lại trên điện thoại.
 sur %1 contacts	trên %1 danh bạ
@@ -818,6 +848,7 @@ vieux mails	email cũ
 Étape %1 sur %2	Bước %1 / %2
 à jeter	cần bỏ
 à l'instant	vừa xong
+à récupérer dans %1	có thể thu hồi từ %1
 élément	mục
 éléments	mục
 … et %1 autres mails du même genre (cochés).	… và %1 email cùng loại khác (đã chọn).
@@ -867,6 +898,7 @@ vieux mails	email cũ
 ⚡ Fais tout pour moi	⚡ Làm hết giúp tôi
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Sao lưu thư nhanh hơn và đồng hồ cát thật sự chuyển động.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Bản sao chưa đầy đủ (tệp hỏng, cần chạy lại hoặc chưa sao chép). Hãy hoàn tất bản sao trước: đừng xóa gì trên %1.
+✅ %1 : %2 récupérés	✅ %1: đã thu hồi %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: xong và đã kiểm tra.\n
 ✅ %1 doublon(s) supprimé(s)	✅ Đã xóa %1 ảnh trùng
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ Đã lưu %1 email · %2 PDF · tệp lưu trữ CleanSmart/Mails/index.html đã cập nhật
@@ -925,13 +957,16 @@ vieux mails	email cũ
 🍏 Mes photos iCloud	🍏 Ảnh iCloud của tôi
 🍏 Pense à une nouvelle copie iCloud	🍏 Đến lúc tạo bản sao iCloud mới
 🍏 Quitter iCloud Photos	🍏 Rời Ảnh iCloud
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 Một phần tặng thêm ở cuối Dọn dẹp toàn bộ: “Làm hết giúp tôi” vẫn tự động 100%.
 🎁 Version d'essai · %1	🎁 Bản dùng thử · %1
 🎉 %1 libérés au total	🎉 Tổng cộng đã giải phóng %1
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 Không có bộ nhớ đệm nào vượt quá 50 MB: không có gì để xóa.
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 Không có tệp vô ích: điện thoại sạch!
 🎉 Aucun mail à jeter ici.	🎉 Không có email nào cần bỏ ở đây.
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 Không có ứng dụng bị bỏ quên: bạn dùng tất cả!
 🎉 Plus rien ici.	🎉 Ở đây không còn gì.
 🎉 Rien à nettoyer, tout est propre !	🎉 Không có gì cần dọn, mọi thứ đều sạch!
+🎉 Terminé !	🎉 Xong rồi!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 Xong: đã sao chép và kiểm tra %1. Tổng cộng trên ổ đĩa: %2 và %3.
 🎉 Tous les fichiers sont faits	🎉 Tất cả tệp đã xong
 🎬 Démonstration	🎬 Minh họa
@@ -955,6 +990,7 @@ vieux mails	email cũ
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Mẹo: hủy đăng ký để không nhận nữa (nút trong danh sách «Ai gửi email cho bạn nhiều nhất»).
 💡 Si ça bloque	💡 Nếu bị kẹt
 💡 Si ça bloque : tous les conseils	💡 Nếu bị kẹt: mọi lời khuyên
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 Các tệp tin nhắn cũ (WhatsApp, Telegram) giờ hiện trong “Điện thoại”.
 💬 Un souci ? Écris-moi	💬 Gặp sự cố? Hãy viết cho tôi
 💾 %1 sur « %2 »	💾 %1 trên «%2»
 💾 Sauvegarde de la nuit	💾 Sao lưu ban đêm
@@ -1006,6 +1042,7 @@ vieux mails	email cũ
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 Chỉ một lần: cho phép «Truy cập tất cả tệp» để Clean Smart thấy thư mục Download. Ứng dụng chỉ đọc tệp của %1.
 🔔 Mail de %1	🔔 Email từ %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Bạn sẽ được báo khi người này gửi email
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Nhắc mỗi tháng một lần nếu bộ nhớ đệm vượt 1 GB, và nút “🧊 Bộ nhớ đệm” trên widget.
 🕰️ Vieux mails	🕰️ Email cũ
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Email cũ (giữ email quan trọng)
 🗑️ Bientôt effacées pour de bon	🗑️ Sắp bị xóa vĩnh viễn
@@ -1041,6 +1078,13 @@ vieux mails	email cũ
 🤖 Copie automatique de tes photos	🤖 Tự động sao chép ảnh của bạn
 🤖 Démarrer le mode automatique	🤖 Bắt đầu chế độ tự động
 🤖 Tout automatique (le plus simple)	🤖 Hoàn toàn tự động (dễ nhất)
+🧊 Bonus : les caches de tes applis	🧊 Tặng thêm: bộ nhớ đệm của ứng dụng
+🧊 Caches	🧊 Bộ nhớ đệm
+🧊 Les caches de tes applis	🧊 Bộ nhớ đệm của ứng dụng
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 Mới: “Xóa bộ nhớ đệm” (Facebook, WhatsApp, Chrome…). Tôi dẫn bạn đi từng ứng dụng để giải phóng dung lượng.
+🧊 Tes caches pèsent %1	🧊 Bộ nhớ đệm của bạn nặng %1
+🧊 Vider les caches	🧊 Xóa bộ nhớ đệm
+🧊 Vider les caches pas à pas	🧊 Xóa bộ nhớ đệm từng bước
 🧊 Vider son cache	🧊 Xóa bộ nhớ đệm
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 Đã loại %1 ảnh trùng và 🎞️ %2 ảnh liên tiếp\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 ảnh trùng   🎞️ ảnh chụp liên tiếp hỏng\n📱 ảnh chụp màn hình   🎬 video lớn\n💬 tệp WhatsApp   👥 danh bạ trùng\n✉️ bản tin và email lớn

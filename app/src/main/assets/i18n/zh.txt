@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	%1（%2）将被永久删除，以立即释放空间。\n\n无法恢复。
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  待删除 %3
 %1 : %2 %	%1：%2 %
+%1 : +%2 en %3.	%1：+%2（%3 内）。
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1：订阅邮件和广告（%2 个发件人）、通知、重复邮件。
 %1 : pubs, newsletters, notifications, doublons.	%1：广告、订阅邮件、通知、重复邮件。
+%1 : rien n'a changé (cache pas vidé)	%1：没有变化（缓存未清除）
 %1 Go · prévois %2	%1 GB · 预留 %2
 %1 analysées	已分析 %1
 %1 attendent ta décision	%1 等你决定
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 可无风险清理 · %2 等你决定
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 待查看：有点模糊、WhatsApp 收到的、最近的截图。
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	%1 逐张查看。向左滑删除，向右滑保留（设为收藏 ⭐）。
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	可从 %2 中收回 %1（Facebook、WhatsApp、Chrome 等）。我会一个应用一个应用地带你操作，只需 2 分钟。不会丢失任何东西：缓存会自动重新生成。
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 待整理：保留或扔掉他们的全部邮件。
 %1, %2, %3 copiés · %4 et %5 écartés.	已复制 %1、%2、%3 · 已排除 %4 和 %5。
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1超过 %2 年的邮件进入回收站（重要邮件除外）。
@@ -93,6 +96,7 @@ Analyse du téléphone	正在分析手机
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	分析你的邮箱「%1」：订阅邮件、大邮件、旧邮件。重要邮件始终保留。
 Analyser ma boîte mail	分析我的邮箱
 Analyser mon téléphone	分析我的手机
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	Android 不允许一个应用清除其他应用的缓存。所以我带你一个应用一个应用地处理：每个页面点 2 下（存储空间，然后清除缓存），回来后我再带你去下一个。
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	Android 会请你确认照片的删除：请选“允许”。
 Annuler	取消
 Annuler le ménage d'aujourd'hui	撤销今天的清理
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	取消，不删除任何内容
 Appeler	拨打电话
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple 会核实请求，通常在 3 到 7 天内发送邮件。之后在 privacy.apple.com 下载文件（在手机上登录）。
 Apple · Données et confidentialité	Apple · 数据与隐私
+Appli %1 sur %2	第 %1 个应用，共 %2 个
 Appliquer « toujours jeter » maintenant	立即执行「总是删除」
 Arrêt après le fichier en cours…	当前文件完成后停止…
 Arrêter	停止
@@ -143,6 +148,7 @@ C'est noté	记下了
 CONSEILLÉ	推荐
 CONTACT	联系方式
 CONTACTS	联系人
+Cache : %1	缓存：%1
 Captures d'écran	截图
 Carte SD, clé USB, Drive… choisis où tu veux	SD 卡、U 盘、Drive… 随你选择
 Carte SD, clé USB, Google Drive…	SD 卡、U 盘、Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	已申请 · 请等待 %1 的邮件
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	从 Android 11 开始，清理类应用不能清除其他应用的缓存或系统文件。由 Android 自己完成：此按钮会打开「释放空间」页面。
 Depuis l'installation	自安装以来
 Dernier ménage il y a %1	上次清理是 %1前
+Dernière : %1 (%2)	最后一个：%1（%2）
 Dernière nouvelle	最近更新
 Dernière vérification	最后检查
 Des applis téléchargées mais pas installées. À vérifier.	已下载但未安装的应用。待检查。
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	开始以来已释�
 Espace à récupérer	可回收的空间
 Et %1 dans le dossier Spam.	还有垃圾邮件夹里的 %1。
 Et tes mails	还有你的邮件
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	Facebook、WhatsApp、Chrome……：我带你逐个应用释放空间
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	Facebook、WhatsApp、Chrome 等会保存可自动重新生成的临时副本。打开 Clean Smart > 手机 > 清除缓存：我带你逐个应用处理。
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	Facebook、WhatsApp、Chrome 等会保存临时副本。请允许一次“使用情况访问权限”，即可查看并清除。
 Factures et papiers	账单和文件
 Faire le ménage sûr ?	执行安全清理？
 Fait ✔	完成 ✔
@@ -316,7 +326,9 @@ Je mets à l'abri	我做好备份
 Je mets à l'abri les bonnes	我保护好照片
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	我只清理没有风险的内容，其余全部保留，然后给你看总结。你可以全部撤销。
 Je regarde	查看
+Je regarde le cache de tes applis…	正在查看你的应用缓存…
 Je regarde tout	我先全部看一遍
+Je t'emmène sur la page de %1 dans un instant…	稍后带你前往 %1 的页面…
 Je trie par expéditeur	我按发件人整理
 Je vérifie le douteux	我检查有疑问的
 Jeter %1 ?	删除 %1？
@@ -447,12 +459,14 @@ Newsletters et pubs	订阅邮件和广告
 Newsletters, pubs, notifications et mails en double.	订阅邮件、广告、通知和重复邮件。
 Nombre de fichiers dans le mail	邮件中的文件数
 Normale	正常
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 个月前通过 WhatsApp 或 Telegram 收到的语音、音频和文档。照片和视频在“WhatsApp 媒体”中。需要确认。
 Nouveautés de la version %1	版本 %1 的新功能
 Nouvelle version %1 disponible	新版本 %1 可用
 Oublier	移除
 Oublier ce compte ?	移除此账号？
 Oui, c'est fini	是的，完成了
 Oui, chaque dimanche	好，每个星期天
+Oui, vas-y	好，开始吧
 Ouverte aujourd'hui	今天打开过
 Ouverte il y a %1	%1前打开过
 Ouverture de %1…	正在打开 %1…
@@ -463,6 +477,7 @@ Ouvrir	打开
 Ouvrir Google Photos	打开 Google 相册
 Ouvrir Google Takeout	打开 Google Takeout
 Ouvrir iCloud Photos	打开 iCloud 照片
+Ouvrir la page de %1	打开 %1 的页面
 Ouvrir la page du mot de passe d'application	打开应用专用密码页面
 Ouvrir privacy.apple.com	打开 privacy.apple.com
 Ouvrir « Libérer de l'espace » d'Android	打开 Android 的「释放空间」
@@ -473,8 +488,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	已有 %1 秒没有新进展：�
 Pas de photos pour cette période.	这个时段没有照片。
 Pas encore de ménage : touche ici pour commencer	还没清理过：点这里开始
 Pas encore regardé	还没查看
+Pas maintenant	暂不
 Pas ouverte depuis plus d'un an	超过一年未打开
 Passer	跳过
+Passer cette appli ›	跳过此应用 ›
 Passer cette étape ›	跳过这一步 ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	用于显示的照片小副本。会自动重新生成。
 Photos	照片
@@ -487,6 +504,7 @@ Photos iCloud	iCloud 照片
 Photos similaires	相似照片
 Photos, téléphone et mails, étape par étape	照片、手机和邮件，一步一步来
 Photos, téléphone, mails, sauvegarde, Google Photos…	照片、手机、邮件、备份、Google 相册…
+Place libre sur le téléphone : %1 → %2	手机可用空间：%1 → %2
 Place prise : %1	占用空间：%1
 Plus d'outils	更多工具
 Plus de 100 Mo chacune	每个超过 100 MB
@@ -496,6 +514,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	获取完整版，请联系我：
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	要找到无用文件，Clean Smart 需要查看手机存储：请允许「所有文件访问权限」。不会向任何地方发送任何内容。
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	用于其他账号或其他磁盘。已复制到磁盘的文件不会被触碰。
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	要查看每个应用的缓存，Clean Smart 需要“使用情况访问权限”。不会向任何地方发送任何内容。
 Protéger mes favoris	保护我的收藏
 Prudente	谨慎
 Prudente : moins de photos proposées. Stricte : davantage.	谨慎：建议的照片较少。严格：较多。
@@ -535,10 +554,13 @@ Remettre les fichiers	正在放回文件
 Replier ▲	收起 ▲
 Restes d'applis désinstallées	已卸载应用的残留
 Restes d'applis désinstallées…	已卸载应用的残留…
+Revenu : +%1 en %2	又增加：+%1（%2 内）
 Revoir ce que j'ai gardé	重新查看我保留的内容
+Revoir les caches ›	再看看缓存 ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	几秒内多次收到：%1
 Rien	无
 Rien n'a été supprimé.	未删除任何内容。
+Rien n'a été vidé	没有清除任何内容
 Rien n'est perdu	什么都不会丢失
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	未经你同意不会删除任何内容：一切都会经过回收站。
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	没有可释放的：备份中还没有旧照片。请先运行「备份我的所有照片」。
@@ -600,7 +622,9 @@ Sur Google Takeout, en 1 minute	在 Google Takeout，1 分钟
 Sur account.apple.com → Mots de passe pour applications → en créer un.	在 account.apple.com → App 专用密码 → 创建一个。
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	在 iPhone 上：设置 › 你的姓名 › iCloud：会显示「照片」占用的空间。或在 icloud.com 查看。填在这里（单位 GB）。
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	在 iPhone 或 icloud.com/photos 上：选择照片后「删除」。「最近删除」相簿会保留 30 天。
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	在每个应用的页面上，需要点击“存储空间”，再点击“清除缓存”。你可以随时重新开始。
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	在打开的页面中：存储 › 「清除缓存」。这是 Android 的要求，Clean Smart 无法替你完成。
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	在打开的页面上：点击“存储空间”，再点击“清除缓存”，然后回到 Clean Smart。
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	手机上有 2 到 3 GB 空闲空间就够了：一次一个文件。当前空闲：%1。
 Sur privacy.apple.com, en 2 minutes	在 privacy.apple.com，2 分钟
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	在 privacy.apple.com 上，文件名为「iCloud Photos Part 1 of 12」：最后的数字（这里是 12）就是文件数。Clean Smart 也会自动读取。
@@ -641,6 +665,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	点一个文件即可�
 Touche un mail pour le garder.	点一封邮件即可保留。
 Touche une image pour la cocher · appui long pour la voir en grand	点图片勾选 · 长按查看大图
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	点一张照片勾选，然后点“清理”。长按可放大查看。所有内容都进回收站，可以全部恢复。
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	点击“存储空间”，再点击“清除缓存”，然后回到 Clean Smart。
 Toucher pour analyser	点击分析
 Toucher pour voir	点击查看
 Toujours garder	总是保留
@@ -691,6 +716,7 @@ Téléphone	手机
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	手机已满：清空相册回收站，删除已处理的 ZIP，进行引导式清理。至少需要 300 MB 空闲空间。
 Téléphone, photos et mails : je te guide, un écran après l'autre	手机、照片和邮件：我一屏一屏地带你完成
 Un bouton, et c'est trié	一个按钮，整理完毕
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	缓存是应用为了运行得更快而保存的临时副本（Facebook 图片、WhatsApp 媒体、Chrome 网页……）。它们会自动重新生成：你不会丢失任何照片、消息或密码。应用第一次打开时只是稍慢一点。
 Un souci ? Écris-moi	有问题？给我写信
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	每个发件人一张卡片：向左滑删除其全部邮件，向右滑保留。
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	每个发件人一张卡片：向左滑扔掉他的所有邮件，向右滑保留。
@@ -711,7 +737,10 @@ Vider la corbeille ?	清空回收站？
 Vider la corbeille Clean Smart	清空 Clean Smart 回收站
 Vider la corbeille Clean Smart ?	清空 Clean Smart 回收站？
 Vider la corbeille maintenant	立即清空回收站
+Vider les caches	清除缓存
 Vider maintenant	立即清空
+Vieux fichiers de messagerie (plus de 6 mois)	旧的聊天文件（超过 6 个月）
+Vieux fichiers de messagerie…	旧的聊天文件…
 Vieux mails vers la corbeille…	旧邮件移至回收站…
 Vieux téléchargements (plus de 6 mois)	旧下载（超过 6 个月）
 Vitesse	速度
@@ -789,6 +818,7 @@ photos protégées	张受保护照片
 puis « Étape suivante » :	然后「下一步」：
 rafale	组连拍
 rafales	组连拍
+récupérés dans %1	从 %1 中收回
 sauvegarde tes photos sur une clé ou une carte SD	把照片备份到 U 盘或 SD 卡
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	已在你的备份中（同名、同大小）。\n\n它们进入相册回收站（30 天内可恢复）。最近的照片留在手机上。
 sur %1 contacts	（共 %1 个联系人）
@@ -818,6 +848,7 @@ vieux mails	封旧邮件
 Étape %1 sur %2	第 %1 步，共 %2 步
 à jeter	待删除
 à l'instant	刚刚
+à récupérer dans %1	可从 %1 中收回
 élément	项
 éléments	项
 … et %1 autres mails du même genre (cochés).	… 以及另外 %1 封同类邮件（已勾选）。
@@ -867,6 +898,7 @@ vieux mails	封旧邮件
 ⚡ Fais tout pour moi	⚡ 全部帮我做
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ 邮件备份更快，沙漏也真的会动了。
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ 副本不完整（文件损坏、需重新运行或尚未复制）。请先完成复制：不要在 %1 删除任何内容。
+✅ %1 : %2 récupérés	✅ %1：已收回 %2
 ✅ %1 : terminé et vérifié.\n	✅ %1：已完成并核对。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 已删除 %1 个重复
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 已保存 %1 封邮件 · %2 个 PDF · CleanSmart/Mails/index.html 存档已更新
@@ -925,13 +957,16 @@ vieux mails	封旧邮件
 🍏 Mes photos iCloud	🍏 我的 iCloud 照片
 🍏 Pense à une nouvelle copie iCloud	🍏 该做一份新的 iCloud 副本了
 🍏 Quitter iCloud Photos	🍏 离开 iCloud 照片
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 完整清理结束后有个额外福利：“全部替我做”仍然 100% 自动。
 🎁 Version d'essai · %1	🎁 试用版 · %1
 🎉 %1 libérés au total	🎉 总共释放 %1
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 没有超过 50 MB 的缓存：无需清除。
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 没有无用文件：手机很干净！
 🎉 Aucun mail à jeter ici.	🎉 这里没有要删除的邮件。
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 没有被遗忘的应用：你都在用！
 🎉 Plus rien ici.	🎉 这里什么都没有了。
 🎉 Rien à nettoyer, tout est propre !	🎉 无需清理，一切整洁！
+🎉 Terminé !	🎉 完成！
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 完成：已复制并核对 %1。磁盘上共计：%2 和 %3。
 🎉 Tous les fichiers sont faits	🎉 所有文件均已完成
 🎬 Démonstration	🎬 演示
@@ -955,6 +990,7 @@ vieux mails	封旧邮件
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 提示：退订后就不会再收到（「给你发邮件最多的人」列表中的按钮）。
 💡 Si ça bloque	💡 遇到问题时
 💡 Si ça bloque : tous les conseils	💡 遇到问题时：所有建议
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 旧的聊天文件（WhatsApp、Telegram）现在会显示在“手机”中。
 💬 Un souci ? Écris-moi	💬 有问题？给我写信
 💾 %1 sur « %2 »	💾 %1 在「%2」上
 💾 Sauvegarde de la nuit	💾 夜间备份
@@ -1006,6 +1042,7 @@ vieux mails	封旧邮件
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 只需一次：允许「所有文件访问权限」，让 Clean Smart 能看到 Download 文件夹。它只读取 %1 的文件。
 🔔 Mail de %1	🔔 来自 %1 的邮件
 🔔 Tu seras prévenu quand il t'écrit	🔔 对方来信时会提醒你
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 缓存超过 1 GB 时每月提醒一次，小部件上还有“🧊 缓存”按钮。
 🕰️ Vieux mails	🕰️ 旧邮件
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 旧邮件（保留重要邮件）
 🗑️ Bientôt effacées pour de bon	🗑️ 即将被永久删除
@@ -1041,6 +1078,13 @@ vieux mails	封旧邮件
 🤖 Copie automatique de tes photos	🤖 自动复制你的照片
 🤖 Démarrer le mode automatique	🤖 开始自动模式
 🤖 Tout automatique (le plus simple)	🤖 全自动（最简单）
+🧊 Bonus : les caches de tes applis	🧊 额外福利：你的应用缓存
+🧊 Caches	🧊 缓存
+🧊 Les caches de tes applis	🧊 你的应用缓存
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 新功能：“清除缓存”（Facebook、WhatsApp、Chrome 等）。我带你逐个应用释放空间。
+🧊 Tes caches pèsent %1	🧊 你的缓存占用 %1
+🧊 Vider les caches	🧊 清除缓存
+🧊 Vider les caches pas à pas	🧊 逐步清除缓存
 🧊 Vider son cache	🧊 清除缓存
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 已排除 %1 张重复和 🎞️ %2 张连拍照片\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 重复   🎞️ 失败的连拍\n📱 截图   🎬 大视频\n💬 WhatsApp 媒体   👥 重复联系人\n✉️ 订阅邮件和大邮件

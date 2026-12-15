@@ -45,6 +45,7 @@ class MainActivity : ComponentActivity() {
     /** Le bouton « Menage » du widget ouvre directement le Menage guide. */
     private fun lireWidget(i: Intent?) {
         if (i?.getBooleanExtra(Widget.OUVRIR_GUIDE, false) == true) vm.ouvrirGuide = true
+        if (i?.getBooleanExtra(Widget.OUVRIR_CACHES, false) == true) vm.ouvrirCaches = true
     }
 
     override fun onNewIntent(intent: Intent) {

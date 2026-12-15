@@ -18,8 +18,10 @@
 %1 (%2) seront supprimés DÉFINITIVEMENT pour libérer la place tout de suite.\n\nIls ne pourront plus être récupérés.	سيتم حذف %1 (%2) نهائيًا لتحرير المساحة فورًا.\n\nلا يمكن استرجاعها.
 %1 / %2  ·  %3 à jeter	%1 / %2  ·  %3 محذوفة
 %1 : %2 %	%1: %2 %
+%1 : +%2 en %3.	%1: +%2 خلال %3.
 %1 : newsletters et pubs (%2 expéditeurs), notifications, mails en double.	%1: نشرات إخبارية وإعلانات (%2 مرسلين)، إشعارات، رسائل مكررة.
 %1 : pubs, newsletters, notifications, doublons.	%1: إعلانات، نشرات، إشعارات، مكررات.
+%1 : rien n'a changé (cache pas vidé)	%1: لم يتغيّر شيء (لم تُمحَ الذاكرة المؤقتة)
 %1 Go · prévois %2	%1 GB · جهّز %2
 %1 analysées	تم تحليل %1
 %1 attendent ta décision	%1 بانتظار قرارك
@@ -63,6 +65,7 @@
 %1 à nettoyer sans risque · %2 attendent ta décision	%1 للتنظيف بلا مخاطر · %2 بانتظار قرارك
 %1 à regarder : un peu floues, reçues sur WhatsApp, captures récentes.	%1 للمراجعة: ضبابية قليلًا، مستلمة عبر WhatsApp، لقطات شاشة حديثة.
 %1 à regarder une par une. Glisse à gauche pour jeter, à droite pour garder (elle devient favori ⭐).	راجع %1 واحدة تلو الأخرى. اسحب يسارًا للحذف، ويمينًا للاحتفاظ (مفضلة ⭐).
+%1 à récupérer dans %2 (Facebook, WhatsApp, Chrome…). Je te guide appli par appli, ça prend 2 minutes. Rien n'est perdu : ça se recrée tout seul.	%1 يمكن استرجاعها من %2 (فيسبوك، واتساب، كروم…). سأرشدك تطبيقًا بعد تطبيق، تستغرق دقيقتين. لا يضيع شيء: تُعاد إنشاؤها تلقائيًا.
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 للفرز: تحتفظ بكل رسائلهم أو تحذفها.
 %1, %2, %3 copiés · %4 et %5 écartés.	تم نسخ %1، %2، %3 · استبعاد %4 و%5
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1ستذهب الرسائل الأقدم من %2 سنوات إلى السلة (ما عدا المهمة).
@@ -93,6 +96,7 @@ Analyse du téléphone	تحليل الهاتف
 Analyse ta boîte « %1 » : newsletters, gros mails, vieux mails. Les importants sont toujours gardés.	تحليل صندوق البريد «%1»: النشرات، الرسائل الكبيرة، الرسائل القديمة. يُحتفظ بالمهمة دائمًا.
 Analyser ma boîte mail	حلّل صندوق بريدي
 Analyser mon téléphone	حلّل هاتفي
+Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante.	لا يسمح أندرويد لتطبيق بمحو الذاكرة المؤقتة لتطبيقات أخرى. لذلك آخذك تطبيقًا بعد تطبيق: في كل صفحة لمستان (مساحة التخزين ثم محو ذاكرة التخزين المؤقت)، ثم تعود وأنتقل إلى التالي.
 Android va te demander une confirmation pour les photos : réponds « Autoriser ».	سيطلب منك Android تأكيدًا للصور: أجب «السماح».
 Annuler	إلغاء
 Annuler le ménage d'aujourd'hui	إلغاء تنظيف اليوم
@@ -101,6 +105,7 @@ Annuler, ne rien jeter	إلغاء، لا تحذف شيئًا
 Appeler	اتصال
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	تتحقق Apple من الطلب ثم ترسل رسالة، عادةً خلال 3 إلى 7 أيام. بعدها نزّل الملفات من privacy.apple.com (سجّل الدخول من الهاتف).
 Apple · Données et confidentialité	Apple · البيانات والخصوصية
+Appli %1 sur %2	التطبيق %1 من %2
 Appliquer « toujours jeter » maintenant	طبّق «احذف دائمًا» الآن
 Arrêt après le fichier en cours…	سيتوقف بعد الملف الحالي…
 Arrêter	إيقاف
@@ -143,6 +148,7 @@ C'est noté	فهمت
 CONSEILLÉ	مُقترح
 CONTACT	جهة اتصال
 CONTACTS	جهات الاتصال
+Cache : %1	الذاكرة المؤقتة: %1
 Captures d'écran	لقطات الشاشة
 Carte SD, clé USB, Drive… choisis où tu veux	بطاقة SD، ذاكرة USB، Drive… كما تشاء.
 Carte SD, clé USB, Google Drive…	بطاقة SD، ذاكرة USB، Google Drive…
@@ -218,6 +224,7 @@ Demandée · attends le mail de %1	تم الطلب · بانتظار رسالة 
 Depuis Android 11, aucune appli de nettoyage n'a le droit de vider le cache des autres applis ni les fichiers système. Android le fait lui-même : ce bouton ouvre son écran « Libérer de l'espace ».	منذ Android 11 لا يستطيع أي تطبيق تنظيف مسح ذاكرة التطبيقات الأخرى أو ملفات النظام. Android يفعل ذلك بنفسه: هذا الزر يفتح شاشته «تحرير المساحة».
 Depuis l'installation	منذ التثبيت
 Dernier ménage il y a %1	آخر تنظيف منذ %1
+Dernière : %1 (%2)	الأخير: %1 (%2)
 Dernière nouvelle	آخر تحديث
 Dernière vérification	آخر فحص
 Des applis téléchargées mais pas installées. À vérifier.	تطبيقات مُنزّلة لكن غير مثبتة، للمراجعة.
@@ -258,6 +265,9 @@ Espace libéré depuis le début : %1. Une petite analyse ?	المساحة ال�
 Espace à récupérer	المساحة التي ستُستعاد
 Et %1 dans le dossier Spam.	و%1 في مجلد البريد المزعج.
 Et tes mails	ورسائلك
+Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place	فيسبوك، واتساب، كروم…: أرشدك تطبيقًا بعد تطبيق لتحرير مساحة
+Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.	يحتفظ فيسبوك وواتساب وكروم… بنسخ مؤقتة تُعاد إنشاؤها تلقائيًا. افتح Clean Smart > الهاتف > محو الذاكرة المؤقتة: أرشدك تطبيقًا بعد تطبيق.
+Facebook, WhatsApp, Chrome… gardent des copies temporaires. Autorise une fois « Accès aux données d'utilisation » pour les voir et les vider.	يحتفظ فيسبوك وواتساب وكروم… بنسخ مؤقتة. اسمح مرة واحدة بـ«الوصول إلى بيانات الاستخدام» لرؤيتها ومحوها.
 Factures et papiers	الفواتير والمستندات
 Faire le ménage sûr ?	إجراء التنظيف الآمن؟
 Fait ✔	تم ✔
@@ -315,7 +325,9 @@ Je mets à l'abri	أحفظ نسخة آمنة
 Je mets à l'abri les bonnes	أضع الصور الجيدة في أمان
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	أنظّف فقط ما لا خطر فيه، وأحتفظ بكل الباقي، ثم أعرض عليك الملخص. يمكنك التراجع عن كل شيء.
 Je regarde	أفحص
+Je regarde le cache de tes applis…	أنظر في ذاكرة التخزين المؤقت لتطبيقاتك…
 Je regarde tout	أفحص كل شيء
+Je t'emmène sur la page de %1 dans un instant…	سآخذك بعد لحظة إلى صفحة %1…
 Je trie par expéditeur	أفرز المرسلين
 Je vérifie le douteux	أراجع الصور المشكوك فيها
 Jeter %1 ?	حذف %1؟
@@ -446,12 +458,14 @@ Newsletters et pubs	النشرات والإعلانات
 Newsletters, pubs, notifications et mails en double.	النشرات والإعلانات والإشعارات والرسائل المكررة
 Nombre de fichiers dans le mail	عدد الملفات في الرسالة
 Normale	عادي
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	ملاحظات صوتية وملفات صوتية ومستندات وصلتك عبر واتساب أو تيليغرام قبل أكثر من 6 أشهر. الصور والفيديوهات في «وسائط واتساب». للمراجعة.
 Nouveautés de la version %1	جديد الإصدار %1
 Nouvelle version %1 disponible	إصدار جديد %1 متاح
 Oublier	حذف الحساب
 Oublier ce compte ?	حذف هذا الحساب؟
 Oui, c'est fini	نعم، تم
 Oui, chaque dimanche	نعم، كل يوم أحد
+Oui, vas-y	نعم، هيا
 Ouverte aujourd'hui	فُتح اليوم
 Ouverte il y a %1	فُتح قبل %1
 Ouverture de %1…	فتح %1…
@@ -462,6 +476,7 @@ Ouvrir	فتح
 Ouvrir Google Photos	افتح Google Photos
 Ouvrir Google Takeout	افتح Google Takeout
 Ouvrir iCloud Photos	افتح صور iCloud
+Ouvrir la page de %1	فتح صفحة %1
 Ouvrir la page du mot de passe d'application	افتح صفحة كلمات مرور التطبيقات
 Ouvrir privacy.apple.com	افتح privacy.apple.com
 Ouvrir « Libérer de l'espace » d'Android	افتح «تحرير المساحة» في Android
@@ -472,8 +487,10 @@ Pas de nouvelle depuis %1 s : j'attends encore	لا جديد منذ %1 ث: ما 
 Pas de photos pour cette période.	لا توجد صور في هذه الفترة
 Pas encore de ménage : touche ici pour commencer	لم يتم التنظيف بعد: المس هنا للبدء
 Pas encore regardé	لم يُفحص بعد
+Pas maintenant	ليس الآن
 Pas ouverte depuis plus d'un an	لم يُفتح منذ أكثر من سنة
 Passer	تخطي
+Passer cette appli ›	تخطّي هذا التطبيق ›
 Passer cette étape ›	تخطَّ هذه الخطوة ›
 Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	نسخ صغيرة من الصور للعرض، يُعاد إنشاؤها تلقائيًا.
 Photos	الصور
@@ -486,6 +503,7 @@ Photos iCloud	صور iCloud
 Photos similaires	صور متشابهة
 Photos, téléphone et mails, étape par étape	الصور، الهاتف والرسائل، خطوة بخطوة.
 Photos, téléphone, mails, sauvegarde, Google Photos…	الصور، الهاتف، البريد، النسخ الاحتياطي، صور Google…
+Place libre sur le téléphone : %1 → %2	المساحة الحرة على الهاتف: %1 ← %2
 Place prise : %1	المساحة المستخدمة: %1
 Plus d'outils	أدوات إضافية
 Plus de 100 Mo chacune	كل ملف أكبر من 100 MB
@@ -495,6 +513,7 @@ Pour obtenir la version complète de Clean Smart, ou pour toute question, écris
 Pour obtenir la version complète, écris-moi :	للحصول على النسخة الكاملة، راسلني:
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	للعثور على الملفات غير المفيدة يجب أن يرى Clean Smart تخزين الهاتف: اسمح بـ «الوصول إلى جميع الملفات». لا يُرسل شيء إلى أي مكان.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	لحساب آخر أو قرص آخر. الملفات المنسوخة على القرص لا تُلمس.
+Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	لعرض ذاكرة التخزين المؤقت لكل تطبيق، يحتاج Clean Smart إلى «الوصول إلى بيانات الاستخدام». لا يُرسَل أي شيء إلى أي مكان.
 Protéger mes favoris	احمِ صوري المفضلة
 Prudente	حذر
 Prudente : moins de photos proposées. Stricte : davantage.	حذر: تُقترح صور أقل. صارم: أكثر.
@@ -534,10 +553,13 @@ Remettre les fichiers	إعادة الملفات إلى مكانها
 Replier ▲	طيّ ▲
 Restes d'applis désinstallées	بقايا تطبيقات محذوفة
 Restes d'applis désinstallées…	بقايا تطبيقات محذوفة…
+Revenu : +%1 en %2	عادت: +%1 خلال %2
 Revoir ce que j'ai gardé	مراجعة ما احتفظت به
+Revoir les caches ›	عرض الذاكرة المؤقتة مرة أخرى ›
 Reçus plusieurs fois à quelques secondes d'écart : %1	استُلمت عدة مرات بفارق ثوانٍ: %1.
 Rien	لا شيء
 Rien n'a été supprimé.	لم يُحذف شيء
+Rien n'a été vidé	لم يُمحَ شيء
 Rien n'est perdu	لا يضيع شيء.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	لا يُحذف شيء دون موافقتك: كل شيء يمر بالسلة.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	لا شيء لتحريره: لا توجد صور قديمة في النسخة الاحتياطية بعد. شغّل أولًا «نسخ كل صوري احتياطيًا».
@@ -599,7 +621,9 @@ Sur Google Takeout, en 1 minute	على Google Takeout، في دقيقة
 Sur account.apple.com → Mots de passe pour applications → en créer un.	على account.apple.com ← كلمات المرور الخاصة بالتطبيقات ← أنشئ واحدة.
 Sur l'iPhone : Réglages › ton nom › iCloud : la place utilisée par « Photos » s'affiche. Ou regarde sur icloud.com. Écris-la ici (en Go).	على iPhone: الإعدادات › اسمك › iCloud: تظهر المساحة التي تشغلها «الصور». أو على icloud.com. أدخل الرقم هنا (بالـ GB).
 Sur l'iPhone ou sur icloud.com/photos : sélectionne des photos puis « Supprimer ». L'album « Supprimés récemment » les garde 30 jours.	على iPhone أو icloud.com/photos: اختر الصور ثم «حذف». ألبوم «المحذوفة مؤخرًا» يحتفظ بها 30 يومًا.
+Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux.	في صفحة كل تطبيق عليك لمس «مساحة التخزين» ثم «محو ذاكرة التخزين المؤقت». يمكنك البدء من جديد متى شئت.
 Sur la page qui s'ouvre : Stockage › « Vider le cache ». Android le demande, Clean Smart ne peut pas le faire à ta place.	في الصفحة التي تُفتح: التخزين › «مسح ذاكرة التخزين المؤقت». Android يفرض ذلك، ولا يستطيع Clean Smart فعله نيابة عنك.
+Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	في الصفحة التي تُفتح: المس «مساحة التخزين» ثم «محو ذاكرة التخزين المؤقت» ثم ارجع إلى Clean Smart.
 Sur le téléphone, 2 à 3 Go libres suffisent : un seul fichier à la fois. Libre maintenant : %1.	على الهاتف تكفي 2 إلى 3 GB متاحة: ملف واحد في كل مرة. المتاح الآن: %1.
 Sur privacy.apple.com, en 2 minutes	على privacy.apple.com، في دقيقتين
 Sur privacy.apple.com, les fichiers s'appellent « iCloud Photos Part 1 of 12 » : le dernier nombre (ici 12) est le nombre de fichiers. Clean Smart le lit aussi tout seul.	على privacy.apple.com تحمل الملفات اسم «iCloud Photos Part 1 of 12»: الرقم الأخير (هنا 12) هو عدد الملفات. Clean Smart يقرؤه بنفسه أيضًا.
@@ -640,6 +664,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	المس ملفًا ل
 Touche un mail pour le garder.	المس رسالة للاحتفاظ بها.
 Touche une image pour la cocher · appui long pour la voir en grand	المس صورة للاختيار · اضغط مطولًا للتكبير
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	المس صورة لتحديدها ثم «تنظيف». الضغط المطول يعرضها كبيرة. كل شيء يذهب إلى سلة المحذوفات ويمكنك إعادته.
+Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	المس «مساحة التخزين» ثم «محو ذاكرة التخزين المؤقت» ثم ارجع إلى Clean Smart.
 Toucher pour analyser	المس للتحليل
 Toucher pour voir	المس للعرض
 Toujours garder	احتفظ دائمًا
@@ -690,6 +715,7 @@ Téléphone	الهاتف
 Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà traités, fais le Ménage guidé. Il faut au moins 300 Mo libres.	الهاتف ممتلئ: أفرغ سلة المعرض، احذف ملفات ZIP المعالجة، شغّل التنظيف الموجّه. يلزم 300 MB متاحة على الأقل.
 Téléphone, photos et mails : je te guide, un écran après l'autre	الهاتف والصور والبريد: أرشدك شاشة بعد شاشة
 Un bouton, et c'est trié	زر واحد، كل شيء مرتب
+Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	الذاكرة المؤقتة هي نسخ مؤقتة تحتفظ بها التطبيقات لتعمل أسرع (صور فيسبوك، وسائط واتساب، صفحات كروم…). تُعاد إنشاؤها تلقائيًا: لن تفقد أي صورة أو رسالة أو كلمة مرور. أول فتح للتطبيق يكون أبطأ قليلًا فقط.
 Un souci ? Écris-moi	مشكلة؟ راسلني
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	بطاقة لكل مرسل: اسحب يسارًا لحذف كل رسائله، ويمينًا للاحتفاظ بها.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	بطاقة لكل مرسل: اسحب لليسار للتخلص من كل رسائله، ولليمين للاحتفاظ بها.
@@ -710,7 +736,10 @@ Vider la corbeille ?	إفراغ السلة؟
 Vider la corbeille Clean Smart	إفراغ سلة Clean Smart
 Vider la corbeille Clean Smart ?	إفراغ سلة Clean Smart؟
 Vider la corbeille maintenant	أفرغ السلة الآن
+Vider les caches	محو الذاكرة المؤقتة
 Vider maintenant	أفرغ الآن
+Vieux fichiers de messagerie (plus de 6 mois)	ملفات المراسلة القديمة (أكثر من 6 أشهر)
+Vieux fichiers de messagerie…	ملفات المراسلة القديمة…
 Vieux mails vers la corbeille…	الرسائل القديمة إلى السلة…
 Vieux téléchargements (plus de 6 mois)	تنزيلات قديمة (أكثر من 6 أشهر)
 Vitesse	السرعة
@@ -788,6 +817,7 @@ photos protégées	صور محمية
 puis « Étape suivante » :	ثم «الخطوة التالية»:
 rafale	سلسلة متتابعة
 rafales	سلاسل متتابعة
+récupérés dans %1	تم استرجاعها من %1
 sauvegarde tes photos sur une clé ou une carte SD	نسخ الصور احتياطيًا إلى ذاكرة USB أو بطاقة SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	موجودة بأمان في النسخة الاحتياطية (نفس الاسم، نفس الحجم).\n\nستذهب إلى سلة المعرض (يمكن استرجاعها 30 يومًا). الصور الحديثة تبقى على الهاتف.
 sur %1 contacts	من %1 جهات اتصال
@@ -817,6 +847,7 @@ vieux mails	رسائل قديمة
 Étape %1 sur %2	الخطوة %1 من %2
 à jeter	للحذف
 à l'instant	الآن
+à récupérer dans %1	يمكن استرجاعها من %1
 élément	عنصر
 éléments	عناصر
 … et %1 autres mails du même genre (cochés).	… و%1 رسائل أخرى من النوع نفسه (محددة بالفعل)
@@ -866,6 +897,7 @@ vieux mails	رسائل قديمة
 ⚡ Fais tout pour moi	⚡ افعل كل شيء نيابةً عني
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ يتم حفظ الرسائل أسرع، والساعة الرملية تتحرك فعلًا.
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ النسخة غير مكتملة (ملفات تالفة، أو يجب إعادة فتحها، أو لم تُنسخ بعد). أكمل النسخ أولًا: لا تحذف شيئًا من %1.
+✅ %1 : %2 récupérés	✅ %1: تم استرجاع %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: مكتمل وتم التحقق منه\n
 ✅ %1 doublon(s) supprimé(s)	✅ تم حذف %1 مكررات
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ حُفظت %1 رسائل · %2 PDF · تم تحديث الأرشيف CleanSmart/Mails/index.html
@@ -924,13 +956,16 @@ vieux mails	رسائل قديمة
 🍏 Mes photos iCloud	🍏 صوري في iCloud
 🍏 Pense à une nouvelle copie iCloud	🍏 حان وقت نسخة iCloud جديدة
 🍏 Quitter iCloud Photos	🍏 مغادرة صور iCloud
+🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique.	🎁 إضافة في نهاية التنظيف الكامل: «افعل كل شيء من أجلي» يبقى تلقائيًا 100%.
 🎁 Version d'essai · %1	🎁 نسخة تجريبية · %1
 🎉 %1 libérés au total	🎉 المجموع المحرر %1
+🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider.	🎉 لا توجد ذاكرة مؤقتة تتجاوز 50 ميغابايت: لا شيء لمحوه.
 🎉 Aucun fichier inutile : le téléphone est propre !	🎉 لا ملفات غير مفيدة: الهاتف نظيف!
 🎉 Aucun mail à jeter ici.	🎉 لا رسائل للحذف هنا
 🎉 Aucune appli oubliée : tu les utilises toutes !	🎉 لا تطبيقات منسية: أنت تستخدمها كلها!
 🎉 Plus rien ici.	🎉 لم يبق شيء هنا
 🎉 Rien à nettoyer, tout est propre !	🎉 لا شيء للتنظيف، كل شيء نظيف!
+🎉 Terminé !	🎉 تم!
 🎉 Terminé : %1 copiés et vérifiés. Au total sur le disque : %2 et %3.	🎉 انتهى: نُسخت %1 وتم التحقق منها. المجموع على القرص: %2 و%3.
 🎉 Tous les fichiers sont faits	🎉 اكتملت كل الملفات
 🎬 Démonstration	🎬 عرض
@@ -954,6 +989,7 @@ vieux mails	رسائل قديمة
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 نصيحة: ألغِ الاشتراك كي لا تستلمها بعد الآن (زر في قائمة «من يراسلك أكثر»).
 💡 Si ça bloque	💡 إذا تعطل شيء
 💡 Si ça bloque : tous les conseils	💡 إذا تعطل شيء: الدليل الكامل
+💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 ملفات المراسلة القديمة (واتساب، تيليغرام) تظهر الآن في «الهاتف».
 💬 Un souci ? Écris-moi	💬 مشكلة؟ راسلني
 💾 %1 sur « %2 »	💾 %1 على «%2»
 💾 Sauvegarde de la nuit	💾 النسخ الاحتياطي الليلي
@@ -1005,6 +1041,7 @@ vieux mails	رسائل قديمة
 🔓 Une seule fois : autorise « Accès à tous les fichiers » pour que Clean Smart voie le dossier Download. Il ne lit que les fichiers de %1.	🔓 مرة واحدة: اسمح بـ «الوصول إلى جميع الملفات» ليرى Clean Smart مجلد Download. يقرأ فقط ملفات %1.
 🔔 Mail de %1	🔔 رسالة من %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 ستُنبَّه عندما يراسلك
+🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 تذكير شهري إذا تجاوزت الذاكرة المؤقتة 1 غيغابايت، وزر «🧊 الذاكرة المؤقتة» في الودجت.
 🕰️ Vieux mails	🕰️ رسائل قديمة
 🕰️ Vieux mails (les importants sont gardés)	🕰️ رسائل قديمة (المهمة محفوظة)
 🗑️ Bientôt effacées pour de bon	🗑️ ستُحذف نهائيًا قريبًا
@@ -1040,6 +1077,13 @@ vieux mails	رسائل قديمة
 🤖 Copie automatique de tes photos	🤖 انسخ صورك تلقائيًا
 🤖 Démarrer le mode automatique	🤖 ابدأ الوضع التلقائي
 🤖 Tout automatique (le plus simple)	🤖 كل شيء تلقائي (الأبسط)
+🧊 Bonus : les caches de tes applis	🧊 إضافة: الذاكرة المؤقتة لتطبيقاتك
+🧊 Caches	🧊 الذاكرة المؤقتة
+🧊 Les caches de tes applis	🧊 الذاكرة المؤقتة لتطبيقاتك
+🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 جديد: «محو الذاكرة المؤقتة» (فيسبوك، واتساب، كروم…). أرشدك تطبيقًا بعد تطبيق لتحرير مساحة.
+🧊 Tes caches pèsent %1	🧊 تبلغ الذاكرة المؤقتة لديك %1
+🧊 Vider les caches	🧊 محو الذاكرة المؤقتة
+🧊 Vider les caches pas à pas	🧊 محو الذاكرة المؤقتة خطوة بخطوة
 🧊 Vider son cache	🧊 مسح الذاكرة المؤقتة
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 استُبعدت %1 مكررات و🎞️ %2 متتابعات.\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 مكررات   🎞️ متتابعات فاشلة\n📱 لقطات شاشة   🎬 فيديوهات ثقيلة\n💬 وسائط WhatsApp   👥 جهات اتصال مكررة\n✉️ نشرات ورسائل كبيرة

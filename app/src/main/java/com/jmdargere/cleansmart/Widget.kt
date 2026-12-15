@@ -23,6 +23,7 @@ class Widget : AppWidgetProvider() {
 
     companion object {
         const val OUVRIR_GUIDE = "ouvrir_guide"
+        const val OUVRIR_CACHES = "ouvrir_caches"
 
         fun vue(ctx: Context): RemoteViews {
             Tr.init(ctx); Tr.choix = Tr.CODES.getOrNull(com.jmdargere.cleansmart.data.Settings.load(ctx).langue - 1)
@@ -40,6 +41,11 @@ class Widget : AppWidgetProvider() {
             val pi = PendingIntent.getActivity(ctx, 1, i, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
             v.setOnClickPendingIntent(R.id.w_racine, pi)
             v.setOnClickPendingIntent(R.id.w_bouton, pi)
+            // 2.3.14 : un 2e bouton ouvre directement « Vider les caches »
+            v.setTextViewText(R.id.w_caches, Tr.t("🧊 Caches"))
+            val ic = Intent(ctx, MainActivity::class.java).putExtra(OUVRIR_CACHES, true)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP)
+            v.setOnClickPendingIntent(R.id.w_caches, PendingIntent.getActivity(ctx, 2, ic, PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT))
             return v
         }
 

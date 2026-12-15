@@ -12,6 +12,17 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.14 : « 🧊 Vider les caches » (Facebook, WhatsApp, Chrome…). Android interdit de vider le cache des autres applis : `data/Caches.kt` MESURE
+  (`StorageStatsManager`, avec « Accès aux données d'utilisation », applis lançables y compris celles livrées avec le téléphone, cache ≥ 50 Mo),
+  `ui/Caches.kt` (écran `Ecran.CACHES`) emmène appli par appli sur sa page Android (Stockage › Vider le cache), remesure au retour (`vm.cachesRetour`,
+  ON_RESUME ≥ 1,2 s après l'ouverture), ouvre la suivante toute seule après 2,5 s, bilan « Place libre : A → B ».
+  Entrées : écran Téléphone (`Inutiles`, `openCaches`), BONUS bleu dans le Bilan du Ménage complet (jamais dans « Fais tout pour moi », jamais dans l'étape 2 :
+  elle demande 2 touches par appli), bouton « 🧊 Caches » du widget (`Widget.OUVRIR_CACHES`) et notification du rappel (`Night.notify(..., ouvrirCaches)`).
+  Rappel du mois (`Night`, notif 9) si le total des caches dépasse 1 Go ; `Caches.noter` garde la taille juste après un vidage, d'où « Revenu : +X en N jours »
+  (`CacheAppli.regonfle`). Nouveau groupe « 💬 Vieux fichiers de messagerie » dans `data/Inutiles.kt` (notes vocales, audios, documents WhatsApp/Telegram > 6 mois,
+  corbeille Clean Smart 7 jours ; les photos/vidéos restent dans « Médias WhatsApp »). 44 textes (`store/i18n/textes_2_3_14.py`), mode d'emploi refait dans les 16 langues
+  (4 textes de plus : `store/manuel`). Pas d'emoji au milieu d'une étape du manuel. Non compilé en local : vérifier le build GitHub, puis sur un téléphone.
+  Pour Google Play : MANAGE_EXTERNAL_STORAGE, REQUEST_INSTALL_PACKAGES et PACKAGE_USAGE_STATS demandent une justification ; la mise à jour par l'appli n'est pas permise sur Play.
 - 2.3.13 : (1) journal de bord `data/JournalMail.kt` (`files/journal_clean_smart.txt` : temps par mail et soucis, JAMAIS d'objet ni de contenu) ;
   (2) « Envoyer le rapport à l'auteur » (Options › Réglages avancés, `Contact.rapport`) : mail déjà rempli avec version, téléphone, place et les 60 dernières lignes du journal ;
   (3) sauvegarde des mails « reprise » (`ReprisMails` : uid déjà copiés mémorisés par compte + dossier, oubliés après 7 jours ou quand tout est fini, index.html mis à jour tous les 50 mails) ;
