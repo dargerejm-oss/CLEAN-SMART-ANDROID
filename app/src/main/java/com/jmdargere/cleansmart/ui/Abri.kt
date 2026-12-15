@@ -8,6 +8,9 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.ui.graphics.Color
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -50,6 +53,7 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
     val ctx = LocalContext.current
     var filtre by remember { mutableStateOf("") }
     var mesProteges by remember { mutableStateOf(false) }
+    var voir by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(Unit) { if (!vm.abriPret && vm.busy == null) vm.abriPreparer() else vm.abriRafraichir() }
     val v = vm.protegesVersion   // lu pour redessiner quand un 🛡️ change
     val dossiersProteges = remember(v) { Proteges.dossiers(ctx) }
@@ -94,7 +98,7 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
             // 3. photos
             item { SectionTitle(Tr.t("📸 PHOTOS : QUELS DOSSIERS")) }
             item {
-                Text(Tr.t("Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés."),
+                Text(Tr.t("Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés."),
                     color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(4.dp, 0.dp, 4.dp, 6.dp))
             }
             if (!vm.abriPret) item { Text(Tr.t("Je prépare la liste…"), color = Gris, modifier = Modifier.padding(8.dp)) }
@@ -102,7 +106,7 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
                 val on = nom in vm.abriDossiersSel
                 val prot = nom in dossiersProteges
                 LigneAbri(on, { vm.abriDossiersSel = if (on) vm.abriDossiersSel - nom else vm.abriDossiersSel + nom },
-                    nom, Tr.t("%1 photos et vidéos", fmtNum(n)), prot) { vm.abriProtegerDossier(nom) }
+                    nom, Tr.t("%1 photos et vidéos", fmtNum(n)), prot, voir = if (vm.abriParDossier[nom] != null) ({ voir = nom }) else null) { vm.abriProtegerDossier(nom) }
             }
             // 4. mails
             item { SectionTitle(Tr.t("✉️ MAILS : QUELS EXPÉDITEURS")) }
@@ -149,6 +153,7 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
         }
     }
     if (mesProteges) MesProteges(vm) { mesProteges = false }
+    voir?.let { PhotosDossier(vm, it) { voir = null } }
 }
 
 @Composable
@@ -160,7 +165,7 @@ private fun Option(texte: String, on: Boolean, change: (Boolean) -> Unit) {
 }
 
 @Composable
-private fun LigneAbri(coche: Boolean, bascule: () -> Unit, titre: String, sous: String, protege: Boolean, bouclier: () -> Unit) {
+private fun LigneAbri(coche: Boolean, bascule: () -> Unit, titre: String, sous: String, protege: Boolean, voir: (() -> Unit)? = null, bouclier: () -> Unit) {
     Row(Modifier.fillMaxWidth().padding(vertical = 3.dp).background(Carte, RoundedCornerShape(14.dp)).clickable(onClick = bascule).padding(horizontal = 6.dp, vertical = 4.dp),
         verticalAlignment = Alignment.CenterVertically) {
         Checkbox(coche, { bascule() }, colors = CheckboxDefaults.colors(checkedColor = Violet))
@@ -168,6 +173,7 @@ private fun LigneAbri(coche: Boolean, bascule: () -> Unit, titre: String, sous: 
             Text(titre, fontWeight = FontWeight.Bold, fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis, color = Texte)
             Text(sous, color = Gris, fontSize = 12.sp, maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
+        if (voir != null) TextButton(onClick = voir) { Text("👁️", fontSize = 22.sp) }
         TextButton(onClick = bouclier) {
             Text(if (protege) "🛡️" else "🛡", fontSize = 22.sp, color = if (protege) Vert else Gris.copy(alpha = 0.5f))
         }
@@ -216,5 +222,50 @@ private fun LigneRetirer(texte: String, retirer: () -> Unit) {
     Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
         Text(texte, Modifier.weight(1f), fontSize = 14.sp, maxLines = 1, overflow = TextOverflow.Ellipsis, color = Texte)
         TextButton(onClick = retirer) { Text(Tr.t("Retirer"), color = Rouge, fontWeight = FontWeight.Bold) }
+    }
+}
+
+/** 👁️ Les photos d'un dossier : touche une photo pour la protéger (🛡️) ou la retirer ; appui long = en grand. */
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
+@Composable
+private fun PhotosDossier(vm: AppViewModel, dossier: String, fermer: () -> Unit) {
+    val ctx = LocalContext.current
+    val v = vm.protegesVersion
+    val protegees = remember(v) { Proteges.photosCles(ctx) }
+    val dossierProtege = remember(v) { dossier in Proteges.dossiers(ctx) }
+    val liste = vm.abriParDossier[dossier].orEmpty()
+    var grand by remember { mutableStateOf<com.jmdargere.cleansmart.data.MediaItem?>(null) }
+    androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
+        Column(Modifier.fillMaxSize().background(Carte).padding(12.dp)) {
+            Text("📁 $dossier", fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = Bleu)
+            Text(Tr.t("Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.") +
+                (if (dossierProtege) "  " + Tr.t("Le dossier entier est déjà protégé.") else ""),
+                color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(vertical = 6.dp))
+            androidx.compose.foundation.lazy.grid.LazyVerticalGrid(
+                androidx.compose.foundation.lazy.grid.GridCells.Fixed(3), Modifier.weight(1f),
+                horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                items(liste.take(600), key = { it.key }) { m ->
+                    val prot = m.favorite || dossierProtege || m.key in protegees
+                    Box(Modifier.fillMaxWidth().aspectRatio(1f).background(Gris.copy(alpha = 0.15f))
+                        .combinedClickable(onClick = { if (!dossierProtege && !m.favorite) vm.abriProtegerPhoto(m) }, onLongClick = { grand = m })) {
+                        Vignette(m, 256, Modifier.fillMaxSize())
+                        if (prot) Box(Modifier.align(Alignment.TopEnd).padding(4.dp).background(Vert, RoundedCornerShape(50)).padding(5.dp, 1.dp)) {
+                            Text("🛡️", fontSize = 16.sp)
+                        }
+                    }
+                }
+            }
+            Gap(8)
+            BigButton(Tr.t("Fermer"), color = Vert, onClick = fermer)
+        }
+    }
+    grand?.let { m ->
+        androidx.compose.ui.window.Dialog(onDismissRequest = { grand = null },
+            properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
+            Box(Modifier.fillMaxSize().background(Color.Black).clickable { grand = null }) {
+                Vignette(m, 1024, Modifier.fillMaxSize(), androidx.compose.ui.layout.ContentScale.Fit)
+            }
+        }
     }
 }

@@ -196,6 +196,7 @@ Clean Smart trouve en un clic :	Clean Smart findet mit einem Tipp:
 Clé USB (démonstration)	USB-Stick (Demo)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB-Stick oder Festplatte, mit einem USB-C-Adapter
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Hake die Mails an, die du behalten willst: Sie werden mit Anhängen in deinen Sicherungsordner kopiert. Bricht es ab, macht der nächste Lauf dort weiter.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	Ankreuzen zum Sichern. Das Schild 🛡️ schützt den Ordner für immer: Clean Smart löscht ihn nie. Um ein einzelnes Foto zu schützen, tippe auf 👁️ und wähle es aus. Duplikate und misslungene Fotos werden nicht kopiert.
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	Ankreuzen zum Sichern. Das Schild 🛡️ schützt den Ordner für immer: Clean Smart löscht ihn nie. Ein einzelnes Foto schützt du mit ⭐ (Favorit) in der Galerie. Duplikate und misslungene Fotos werden nicht kopiert.
 Colis et livraisons	Pakete und Lieferungen
 Combien de place faut-il ?	Wie viel Platz wird gebraucht?
@@ -378,6 +379,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	Der Datenträger ist nicht erreichbar.\n\n• Prüfe, ob er richtig angeschlossen ist (USB-C-Adapter).\n• Wähle im Schritt „Der Datenträger“ den Ordner erneut.
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	Der Sicherungsordner ist nicht erreichbar. Öffne Clean Smart > Optionen, um ihn zu wählen.
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	Der Sicherungsordner ist nicht mehr erreichbar. Wähle ihn erneut.
+Le dossier entier est déjà protégé.	Der ganze Ordner ist schon geschützt.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	Der Ordner „%1“ ist auf dem Datenträger nicht zu finden. Prüfe, ob der Datenträger angeschlossen ist (Schritt 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Die aktuelle Datei wird zuerst fertig. Bereits kopierte Dateien sind sicher; die anderen beim nächsten Mal, ohne Duplikate.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Der Link in der Google-Mail läuft nach etwa einer Woche ab: Fordere dann einen neuen Export an (nichts geht verloren, wir machen ohne Duplikate weiter).
@@ -692,6 +694,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Tippe auf eine Datei, 
 Touche un mail pour le garder.	Tippe auf eine Mail, um sie zu behalten.
 Touche une image pour la cocher · appui long pour la voir en grand	Tippe auf ein Bild zum Ankreuzen · lange drücken für die große Ansicht
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Tippe auf ein Foto, um es anzuhaken, dann auf „Bereinigen“. Langes Drücken zeigt es groß. Alles kommt in den Papierkorb, du kannst alles zurückholen.
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Tippe auf ein Foto, um es zu schützen (🛡️) oder den Schutz zu entfernen. Lang drücken: vergrößern.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Tippe auf „Speicher“, dann auf „Cache leeren“ und komm zu Clean Smart zurück.
 Toucher pour analyser	Tippen zum Analysieren
 Toucher pour voir	Tippen zum Ansehen

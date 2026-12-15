@@ -1180,5 +1180,8 @@ object TrEn {
         put("🛟 Mettre à l'abri ce qui compte", "🛟 Put what matters safe")
         put("Choisis tes photos et tes mails à protéger, même des autres applis.", "Choose the photos and mails to protect, even from other apps.")
         put("🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.", "🛟 New: “Put it safe”. You choose the photos and mails to protect, even from other apps, with a 🛡️ shield so they are never deleted.")
+        put("Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.", "Tap a photo to protect it (🛡️) or remove protection. Long press: enlarge.")
+        put("Le dossier entier est déjà protégé.", "The whole folder is already protected.")
+        put("Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.", "Tick to put safe. The shield 🛡️ protects the folder forever: Clean Smart never deletes it. To protect a single photo, tap 👁️ and pick it. Duplicates and failed photos are not copied.")
     } }
 }

@@ -1469,6 +1469,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun abriProtegerDossier(nom: String) { com.jmdargere.cleansmart.data.Proteges.dossierBasculer(ctx, nom); abriRafraichir() }
+    fun abriProtegerPhoto(m: MediaItem) { com.jmdargere.cleansmart.data.Proteges.photoBasculer(ctx, m.key, m.name); abriRafraichir() }
+    /** Photos de chaque dossier, pour les voir et en protéger une par une. */
+    var abriParDossier: Map<String, List<MediaItem>> = emptyMap(); private set
     fun abriProtegerExp(email: String) { com.jmdargere.cleansmart.data.Proteges.mailBasculer(ctx, email); abriRafraichir() }
 
     /** Prépare les listes : dossiers de photos, expéditeurs (tes contacts, les importants et les protégés sont cochés d'office). */
@@ -1479,7 +1482,9 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             abriPret = true; abriRafraichir(); return@run
         }
         val dossiers = withContext(Dispatchers.IO) {
-            scanner.allMedia().groupBy { it.bucket.ifBlank { "—" } }.map { it.key to it.value.size }.sortedByDescending { it.second }
+            val g = scanner.allMedia().groupBy { it.bucket.ifBlank { "—" } }
+            abriParDossier = g.mapValues { e -> e.value.sortedByDescending { it.date } }
+            g.map { it.key to it.value.size }.sortedByDescending { it.second }
         }
         abriDossiers = dossiers
         abriDossiersSel = dossiers.map { it.first }.toSet()

@@ -101,7 +101,7 @@ fun TriMosaique(vm: AppViewModel, list: List<MediaItem>, onTrash: () -> Unit, mo
 }
 
 @Composable
-private fun Vignette(m: MediaItem, taille: Int, modifier: Modifier, echelle: ContentScale = ContentScale.Crop) {
+internal fun Vignette(m: MediaItem, taille: Int, modifier: Modifier, echelle: ContentScale = ContentScale.Crop) {
     val ctx = LocalContext.current
     val bmp by produceState<ImageBitmap?>(null, m.key, taille) {
         value = withContext(Dispatchers.IO) {

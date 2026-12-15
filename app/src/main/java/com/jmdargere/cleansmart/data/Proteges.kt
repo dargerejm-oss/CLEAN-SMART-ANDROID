@@ -17,7 +17,18 @@ object Proteges {
     fun dossiers(ctx: Context): Set<String> = p(ctx).getStringSet("dossiers", emptySet())?.toSet() ?: emptySet()
 
     /** Une photo protégée n'est jamais mise à la corbeille par Clean Smart. */
-    fun photo(ctx: Context, it: MediaItem): Boolean = it.favorite || it.bucket in dossiers(ctx)
+    fun photo(ctx: Context, it: MediaItem): Boolean = it.favorite || it.bucket in dossiers(ctx) || it.key in photosCles(ctx)
+
+    /** Photos protégées une par une (depuis « Mettre à l'abri › Voir »), sans passer par la confirmation d'Android. */
+    fun photosCles(ctx: Context): Set<String> = p(ctx).getStringSet("photos", emptySet())?.toSet() ?: emptySet()
+
+    fun photoBasculer(ctx: Context, cle: String, nom: String): Boolean {
+        val a = photosCles(ctx)
+        val ajout = cle !in a
+        p(ctx).edit().putStringSet("photos", if (ajout) a + cle else a - cle).apply()
+        note(ctx, (if (ajout) "🛡️ " else "↩️ ") + nom)
+        return ajout
+    }
 
     fun dossierBasculer(ctx: Context, nom: String): Boolean {
         val a = dossiers(ctx)
@@ -47,7 +58,7 @@ object Proteges {
     }
 
     // --- rappel : combien d'éléments protégés depuis la dernière mise à l'abri
-    fun total(ctx: Context): Int = dossiers(ctx).size + mails(ctx).size
+    fun total(ctx: Context): Int = dossiers(ctx).size + mails(ctx).size + photosCles(ctx).size
     fun marquerAbri(ctx: Context) { p(ctx).edit().putInt("abriNb", total(ctx)).putLong("abriQuand", System.currentTimeMillis()).apply() }
     fun nouveauxDepuisAbri(ctx: Context): Int = (total(ctx) - p(ctx).getInt("abriNb", 0)).coerceAtLeast(0)
 }
