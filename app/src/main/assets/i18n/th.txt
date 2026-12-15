@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 ที่ Clean Smart ย้ายไปถังขยะจะถูกลบในอีก %2 แตะที่นี่เพื่อย้ายกลับถ้าต้องการเก็บไว้
 %1 newsletters · %2 gros mails	%1 จดหมายข่าว · %2 อีเมลขนาดใหญ่
 %1 newsletters, %2 gros mails (%3).	%1 จดหมายข่าว, %2 อีเมลขนาดใหญ่ (%3)
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	รูป %1 รูปและอีเมล %2 ฉบับที่คัดลอกเรียบร้อยจะออกจากโทรศัพท์ กู้คืนได้ราว 30 วันในถังขยะ
 %1 photos et vidéos	รูปและวิดีโอ %1 รายการ
 %1 photos trouvées	พบรูป %1 รูป
 %1 photos · %2 vidéos analysées	วิเคราะห์รูป %1 · วิดีโอ %2
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · ข้อมูลและความเป็นส่วนตัว
 Appli %1 sur %2	แอปที่ %1 จาก %2
 Appliquer « toujours jeter » maintenant	ใช้ «ทิ้งเสมอ» ตอนนี้
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	หลังคัดลอก ให้เอาสิ่งที่คัดลอกเรียบร้อยออกจากโทรศัพท์ (ไม่แตะรายการ 🛡️ ผู้ติดต่อ และอีเมลสำคัญ)
 Arrêt après le fichier en cours…	จะหยุดหลังไฟล์ปัจจุบัน…
 Arrêter	หยุด
 Arrêter le mode automatique ?	หยุดโหมดอัตโนมัติไหม?
@@ -118,6 +120,7 @@ Aucun contact en double	ไม่มีรายชื่อติดต่อ�
 Aucun dossier choisi	ยังไม่ได้เลือกโฟลเดอร์
 Aucun dossier de sauvegarde	ไม่มีโฟลเดอร์สำรองข้อมูล
 Aucun fichier inutile.	ไม่มีไฟล์ไม่จำเป็น
+Aucun mail trouvé.	ไม่พบอีเมล
 Aucune boîte mail connectée.	ยังไม่ได้เชื่อมต่อกล่องจดหมาย
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	ไม่พบแฟลชไดรฟ์หรือดิสก์ เสียบเข้า (อะแดปเตอร์ USB-C) แล้วเปิดขั้นตอนนี้อีกครั้ง
 Aucune vidéo n'a pu être réduite davantage.	ไม่มีวิดีโอที่ย่อเล็กลงได้อีก
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	เดือนนี้
 Ce que je nettoie tout seul	สิ่งที่ฉันล้างเองได้
 Ces 6 mois : %1	6 เดือนนี้: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	อีเมลเหล่านี้จะไปอยู่ในถังขยะของบัญชี กู้คืนได้ราว 30 วัน
+Cet expéditeur est déjà protégé en entier.	ผู้ส่งรายนี้ได้รับการปกป้องทั้งหมดแล้ว
 Cette année	ปีนี้
 Changer	เปลี่ยน
 Changer de compte	เปลี่ยนบัญชี
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart หาเจอในแตะเด
 Clé USB (démonstration)	แฟลชไดรฟ์ USB (สาธิต)
 Clé USB ou disque dur, avec un adaptateur USB-C	แฟลชไดรฟ์ USB หรือฮาร์ดดิสก์ พร้อมอะแดปเตอร์ USB-C
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	ติ๊กอีเมลที่ต้องการเก็บ ระบบจะคัดลอกพร้อมไฟล์แนบไปยังโฟลเดอร์สำรอง ถ้าหยุดกลางคัน ครั้งต่อไปจะทำต่อจากเดิม
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	ติ๊กเพื่อเก็บให้ปลอดภัย โล่ 🛡️ ปกป้องโฟลเดอร์ตลอดไป: Clean Smart จะไม่ลบ หากจะปกป้องรูปเดียว ให้แตะ 👁️ แล้วเลือกรูป รูปซ้ำและรูปเสียจะไม่ถูกคัดลอก
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	ติ๊กเพื่อเก็บให้ปลอดภัย โล่ 🛡️ ปกป้องโฟลเดอร์ตลอดไป: Clean Smart จะไม่ลบ รูปเดี่ยวๆ ปกป้องด้วย ⭐ (รายการโปรด) ในแกลเลอรี รูปซ้ำและรูปเสียจะไม่ถูกคัดลอก
 Colis et livraisons	พัสดุและการจัดส่ง
 Combien de place faut-il ?	ต้องใช้พื้นที่เท่าไร?
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	ทุกรูปเป็นรายการโปรดอยู่แล้ว 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	ในโหมดสาธิตจะไม่มีการประมวลผลไฟล์ ออกจากโหมดสาธิต (ตัวเลือก) เพื่อทำจริง
 En pleine forme	สภาพดีเยี่ยม
+Enlever du téléphone ?	เอาออกจากโทรศัพท์?
 Envoyer %1	ส่ง %1
 Envoyer le PDF souvenir	ส่ง PDF ความทรงจำ
 Envoyer le lien par e-mail · Exporter une fois	ส่งลิงก์ดาวน์โหลดทางอีเมล · ส่งออกครั้งเดียว
@@ -335,6 +342,7 @@ J'ai traité tous les fichiers	ฉันจัดการไฟล์ครบ�
 Jamais jetés, rangés dans « Protégés »	ไม่ทิ้งเด็ดขาด จัดไว้ใน «ได้รับการปกป้อง»
 Je libère la boîte	ฉันล้างกล่องจดหมาย
 Je libère la place	ฉันเพิ่มพื้นที่ว่าง
+Je lis les mails…	กำลังอ่านอีเมล…
 Je mets l'important à l'abri	ฉันเก็บของสำคัญให้ปลอดภัย
 Je mets à l'abri	ฉันสำรองไว้
 Je mets à l'abri les bonnes	ฉันเก็บรูปดีให้ปลอดภัย
@@ -377,6 +385,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	เข้าถึงดิสก์ไม่ได้\n\n• ตรวจว่าเสียบแน่นดี (อะแดปเตอร์ USB-C)\n• ในขั้นตอน «ดิสก์» เลือกโฟลเดอร์ใหม่
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	เข้าถึงโฟลเดอร์สำรองข้อมูลไม่ได้ เปิด Clean Smart > ตัวเลือก เพื่อเลือก
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	เข้าถึงโฟลเดอร์สำรองข้อมูลไม่ได้แล้ว เลือกใหม่อีกครั้ง
+Le dossier entier est déjà protégé.	โฟลเดอร์ทั้งหมดได้รับการปกป้องแล้ว
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	ไม่พบโฟลเดอร์ «%1» บนดิสก์ ตรวจว่าเสียบดิสก์แล้ว (ขั้นตอนที่ 2)
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	จะทำไฟล์ปัจจุบันให้เสร็จก่อน ไฟล์ที่คัดลอกแล้วปลอดภัย ที่เหลือครั้งหน้าโดยไม่ซ้ำ
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	ลิงก์ในอีเมลของ Google หมดอายุหลังประมาณหนึ่งสัปดาห์: หากหมดอายุ ให้ขอส่งออกใหม่ (ไม่มีอะไรหาย ทำต่อโดยไม่ซ้ำ)
@@ -445,6 +454,7 @@ Mes règles	กฎของฉัน
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	ทิ้งรูปที่เก่ากว่า %1 เดือนซึ่งสำรองแล้วลงถังขยะ
 Mettre à l'abri	เก็บให้ปลอดภัย
 Mettre à l'abri l'important	กำลังเก็บของสำคัญให้ปลอดภัย
+Mettre à la corbeille ?	ย้ายไปถังขยะ?
 Miniatures	ภาพย่อ
 Mise à jour	กำลังอัปเดต
 Mise à l'abri	การเก็บให้ปลอดภัย
@@ -485,6 +495,7 @@ Oublier	ลบบัญชี
 Oublier ce compte ?	ลบบัญชีนี้ไหม?
 Oui, c'est fini	ใช่ เสร็จแล้ว
 Oui, chaque dimanche	ใช่ ทุกวันอาทิตย์
+Oui, enlever	ใช่ เอาออก
 Oui, vas-y	ได้ เริ่มเลย
 Ouverte aujourd'hui	เปิดวันนี้
 Ouverte il y a %1	เปิดเมื่อ %1 ที่แล้ว
@@ -681,6 +692,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	แตะที่นี่เพื่อดาวน์โหลด แล้วเปิดไฟล์เพื่อติดตั้ง
 Touche ici pour la version complète ou une question	แตะที่นี่เพื่อเวอร์ชันเต็มหรือถามคำถาม
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	แตะปุ่มสีเขียวใหญ่ Clean Smart จะนำทางทีละหน้าจอ ไม่มีอะไรถูกลบถาวรก่อน 30 วัน
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	แตะอีเมลที่จะลบ อีเมลจะไปอยู่ในถังขยะของบัญชี (30 วัน) อีเมลที่ปกป้องไว้ลบไม่ได้
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	แตะรูปที่จะลบ รูปจะไปอยู่ในถังขยะของ Android (30 วัน) รูปที่ปกป้องไว้ลบไม่ได้: เอาการปกป้องออกก่อน
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	แตะรูปที่จะทิ้ง รูปอื่นทั้งหมดจะถูกเก็บไว้ กดค้าง: ดูภาพขนาดใหญ่
 Touche pour fermer	แตะเพื่อปิด
 Touche pour vérifier à nouveau	แตะเพื่อตรวจอีกครั้ง
@@ -689,8 +702,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	แตะผู้ส่งใน «ใครส่งอีเมลถึงคุณมากที่สุด» เพื่อเลือก
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	แตะไฟล์เพื่อเปิด เอาเครื่องหมายออกจากไฟล์ที่จะเก็บไว้
 Touche un mail pour le garder.	แตะอีเมลเพื่อเก็บไว้
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	แตะอีเมลเพื่อปกป้อง (🛡️) หรือเอาออก
 Touche une image pour la cocher · appui long pour la voir en grand	แตะรูปเพื่อเลือก · กดค้างเพื่อดูขนาดใหญ่
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	แตะรูปเพื่อเลือก แล้วแตะ "ล้าง" กดค้างเพื่อดูรูปใหญ่ ทุกอย่างไปที่ถังขยะ และกู้คืนได้ทั้งหมด
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	แตะรูปเพื่อปกป้อง (🛡️) หรือเอาออก กดค้าง: ขยาย
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	แตะ “พื้นที่เก็บข้อมูล” แล้วแตะ “ล้างแคช” จากนั้นกลับมาที่ Clean Smart
 Toucher pour analyser	แตะเพื่อวิเคราะห์
 Toucher pour voir	แตะเพื่อดู
@@ -932,6 +947,7 @@ vieux mails	อีเมลเก่า
 ✅ %1 : %2 récupérés	✅ %1: ได้คืน %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: เสร็จและตรวจแล้ว\n
 ✅ %1 doublon(s) supprimé(s)	✅ ลบรูปซ้ำ %1 แล้ว
+✅ %1 mail(s) mis à la corbeille	✅ ย้ายอีเมล %1 ฉบับไปถังขยะแล้ว
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ บันทึกอีเมล %1 ฉบับ · PDF %2 · อัปเดตไฟล์เก็บ CleanSmart/Mails/index.html แล้ว
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ อีเมลสำคัญ %1 ฉบับปลอดภัย · รวม PDF %2 ไฟล์ · อัปเดตไฟล์เก็บ index.html แล้ว
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ เก็บอีเมล %1 ฉบับแล้ว · รวม PDF %2 ไฟล์ · คลัง index.html อัปเดตแล้ว
@@ -1089,8 +1105,11 @@ vieux mails	อีเมลเก่า
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ ล้างถังขยะแล้ว: ได้คืน %1 ถาวร
 🗑️ Dans la corbeille	🗑️ ในถังขยะ
 🗑️ Désinstaller	🗑️ ถอนการติดตั้ง
+🗑️ Effacer	🗑️ ลบ
+🗑️ Effacer %1 photo(s)	🗑️ ลบ %1 รูป
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ ลบไฟล์ออกจากโทรศัพท์แล้ว: มีที่ว่างสำหรับไฟล์ถัดไป
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ ผู้ส่ง «ทิ้งเสมอ» ของฉัน
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ ย้ายอีเมล %1 ฉบับไปถังขยะ
 🗑️ Mettre %1 à la corbeille	🗑️ ทิ้ง %1 ลงถังขยะ
 🗑️ Ouvrir %1 pour effacer	🗑️ เปิด %1 เพื่อลบ
 🗑️ Photos bientôt effacées pour de bon	🗑️ รูปภาพใกล้ถูกลบถาวร
@@ -1107,6 +1126,7 @@ vieux mails	อีเมลเก่า
 🚫 Se désabonner	🚫 ยกเลิกการติดตาม
 🛟 Mettre à l'abri	🛟 เก็บให้ปลอดภัย
 🛟 Mettre à l'abri ce qui compte	🛟 เก็บสิ่งสำคัญให้ปลอดภัย
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 ใหม่: “เก็บให้ปลอดภัย” คุณเลือกรูปและอีเมลที่จะปกป้อง แม้จากแอปอื่น ด้วยโล่ 🛡️ เพื่อไม่ให้ถูกลบ
 🛟 Rien n'est perdu	🛟 ไม่มีอะไรหาย
 🛟 À l'abri : protégé même des autres applis	🛟 ปลอดภัย: ปกป้องแม้จากแอปอื่น
 🛡️ %1 (mises en favori)	🛡️ %1 (ตั้งเป็นรายการโปรดแล้ว)
@@ -1117,6 +1137,7 @@ vieux mails	อีเมลเก่า
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ อีเมลจากธนาคาร หน่วยงานราชการ หรือสุขภาพ ไม่ไปที่ถังขยะเด็ดขาด
 🛡️ Mes protégés	🛡️ รายการที่ปกป้อง
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ จะไม่ล้าง %1 ก่อนตรวจสำเนา: เลือกช่องแรกก่อน
+🛡️ Protéger	🛡️ ปกป้อง
 🛡️ Protéger (%1)	🛡️ ปกป้อง (%1)
 🛡️ Ranger mes mails importants	🛡️ จัดเก็บอีเมลสำคัญของฉัน
 🛡️ Ses mails ne seront jamais jetés	🛡️ อีเมลของเขาจะไม่ถูกทิ้งเด็ดขาด

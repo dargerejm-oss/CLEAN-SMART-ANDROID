@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 enviadas a la papelera por Clean Smart se borrarán dentro de %2. Toca aquí para devolverlas si quieres conservarlas.
 %1 newsletters · %2 gros mails	%1 boletines · %2 correos grandes
 %1 newsletters, %2 gros mails (%3).	%1 boletines, %2 correos grandes (%3).
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	%1 foto(s) y %2 correo(s) bien copiados saldrán del teléfono. Se pueden recuperar unos 30 días en las papeleras.
 %1 photos et vidéos	%1 fotos y vídeos
 %1 photos trouvées	%1 fotos encontradas
 %1 photos · %2 vidéos analysées	%1 fotos · %2 vídeos analizados
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · Datos y privacidad
 Appli %1 sur %2	Aplicación %1 de %2
 Appliquer « toujours jeter » maintenant	Aplicar «tirar siempre» ahora
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Tras copiar, quitar del teléfono lo que está bien copiado (nunca los 🛡️, tus contactos ni los correos importantes)
 Arrêt après le fichier en cours…	Parada tras el archivo en curso…
 Arrêter	Detener
 Arrêter le mode automatique ?	¿Detener el modo automático?
@@ -118,6 +120,7 @@ Aucun contact en double	Ningún contacto duplicado
 Aucun dossier choisi	Ninguna carpeta elegida
 Aucun dossier de sauvegarde	Ninguna carpeta de copia
 Aucun fichier inutile.	Ningún archivo inútil.
+Aucun mail trouvé.	No se encontró ningún correo.
 Aucune boîte mail connectée.	Ningún buzón conectado.
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	No se detecta ninguna memoria ni disco. Conéctalo (adaptador USB-C) y vuelve a abrir este paso.
 Aucune vidéo n'a pu être réduite davantage.	Ningún vídeo se pudo reducir más.
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Este mes
 Ce que je nettoie tout seul	Lo que limpio solo
 Ces 6 mois : %1	Estos 6 meses: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Estos correos irán a la papelera de tu cuenta, recuperables unos 30 días.
+Cet expéditeur est déjà protégé en entier.	Este remitente ya está protegido por completo.
 Cette année	Este año
 Changer	Cambiar
 Changer de compte	Cambiar de cuenta
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart encuentra en un toque:
 Clé USB (démonstration)	Memoria USB (demostración)
 Clé USB ou disque dur, avec un adaptateur USB-C	Memoria USB o disco duro, con un adaptador USB-C
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Marca los correos que quieres guardar: se copian con sus adjuntos a tu carpeta de copia. Si se interrumpe, la próxima vez continúa donde se quedó.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	Marca para poner a salvo. El escudo 🛡️ protege la carpeta para siempre: Clean Smart nunca la borra. Para proteger una sola foto, toca 👁️ y elígela. Los duplicados y las fotos fallidas no se copian.
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	Marca para poner a salvo. El escudo 🛡️ protege la carpeta para siempre: Clean Smart nunca la borra. Una foto suelta se protege con ⭐ (favorito) en la galería. Los duplicados y las fotos fallidas no se copian.
 Colis et livraisons	Paquetes y entregas
 Combien de place faut-il ?	¿Cuánto espacio hace falta?
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	Ya son todas favoritas 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	En modo demostración no se trata ningún archivo. Sal de la demostración (Opciones) para hacerlo de verdad.
 En pleine forme	En plena forma
+Enlever du téléphone ?	¿Quitar del teléfono?
 Envoyer %1	Enviar %1
 Envoyer le PDF souvenir	Enviar el PDF recuerdo
 Envoyer le lien par e-mail · Exporter une fois	Enviar enlace de descarga por correo · Exportar una vez
@@ -336,6 +343,7 @@ J'ai traité tous les fichiers	Traté todos los archivos
 Jamais jetés, rangés dans « Protégés »	Nunca tirados, guardados en «Protegidos»
 Je libère la boîte	Libero el buzón
 Je libère la place	Libero espacio
+Je lis les mails…	Leo los correos…
 Je mets l'important à l'abri	Pongo a salvo lo importante
 Je mets à l'abri	Pongo a salvo
 Je mets à l'abri les bonnes	Pongo a salvo las buenas
@@ -378,6 +386,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	El disco no es accesible.\n\n• Comprueba que esté bien conectado (adaptador USB-C).\n• En el paso «El disco», elige la carpeta de nuevo.
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	La carpeta de copia no es accesible. Abre Clean Smart > Opciones para elegirla.
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	La carpeta de copia ya no es accesible. Elígela de nuevo.
+Le dossier entier est déjà protégé.	Toda la carpeta ya está protegida.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	La carpeta «%1» no se encuentra en el disco. Comprueba que el disco esté conectado (paso 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Primero se termina el archivo en curso. Los archivos ya copiados están a salvo; los demás lo estarán la próxima vez, sin duplicados.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	El enlace del correo de Google caduca en una semana aproximadamente: si es el caso, vuelve a pedir la exportación (no se pierde nada, seguimos sin duplicados).
@@ -446,6 +455,7 @@ Mes règles	Mis reglas
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	Manda a la papelera las fotos de más de %1 meses ya guardadas
 Mettre à l'abri	Poner a salvo
 Mettre à l'abri l'important	Poniendo a salvo lo importante
+Mettre à la corbeille ?	¿Mover a la papelera?
 Miniatures	Miniaturas
 Mise à jour	Actualización
 Mise à l'abri	Puesta a salvo
@@ -486,6 +496,7 @@ Oublier	Olvidar
 Oublier ce compte ?	¿Olvidar esta cuenta?
 Oui, c'est fini	Sí, terminado
 Oui, chaque dimanche	Sí, cada domingo
+Oui, enlever	Sí, quitar
 Oui, vas-y	Sí, adelante
 Ouverte aujourd'hui	Abierta hoy
 Ouverte il y a %1	Abierta hace %1
@@ -682,6 +693,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Toca aquí para descargarla y luego abre el archivo para instalarla
 Touche ici pour la version complète ou une question	Toca aquí para la versión completa o una pregunta
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Toca el botón verde grande: Clean Smart te guía, una pantalla tras otra. Nada se borra definitivamente antes de 30 días.
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	Toca los correos que quieres borrar. Irán a la papelera de tu cuenta (30 días). Un correo protegido no se puede borrar.
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Toca las fotos que quieres borrar. Irán a la papelera de Android (30 días). Una foto protegida no se puede borrar: quítale antes la protección.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Toca las fotos que quieras tirar. Todas las demás se conservan. Pulsación larga: verla en grande.
 Touche pour fermer	Toca para cerrar
 Touche pour vérifier à nouveau	Toca para revisar de nuevo
@@ -690,8 +703,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Toca un remitente en «Quién te escribe más» para elegir
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Toca un archivo para abrirlo. Desmarca los que quieras conservar.
 Touche un mail pour le garder.	Toca un correo para conservarlo.
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	Toca un correo para protegerlo (🛡️) o quitarle la protección.
 Touche une image pour la cocher · appui long pour la voir en grand	Toca una imagen para marcarla · pulsación larga para verla en grande
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Toca una foto para marcarla y luego "Limpiar". Una pulsación larga la muestra grande. Todo va a la papelera y puedes recuperarlo.
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Toca una foto para protegerla (🛡️) o quitarle la protección. Pulsación larga: ampliar.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Toca «Almacenamiento», luego «Borrar caché» y vuelve a Clean Smart.
 Toucher pour analyser	Tocar para analizar
 Toucher pour voir	Tocar para ver
@@ -933,6 +948,7 @@ vieux mails	correos antiguos
 ✅ %1 : %2 récupérés	✅ %1: %2 recuperados
 ✅ %1 : terminé et vérifié.\n	✅ %1: terminado y verificado.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplicado(s) borrado(s)
+✅ %1 mail(s) mis à la corbeille	✅ %1 correo(s) movidos a la papelera
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 correo(s) guardado(s) · %2 PDF · archivo CleanSmart/Mails/index.html al día
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 correos importantes a salvo · %2 PDF reunidos · archivo index.html al día
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 correos a salvo · %2 PDF reunidos · archivo index.html al día
@@ -1090,8 +1106,11 @@ vieux mails	correos antiguos
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Papelera vaciada: %1 recuperados para siempre
 🗑️ Dans la corbeille	🗑️ En la papelera
 🗑️ Désinstaller	🗑️ Desinstalar
+🗑️ Effacer	🗑️ Borrar
+🗑️ Effacer %1 photo(s)	🗑️ Borrar %1 foto(s)
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Archivo borrado del teléfono: sitio libre para el siguiente
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Mis remitentes «tirar siempre»
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ Mover %1 correo(s) a la papelera
 🗑️ Mettre %1 à la corbeille	🗑️ Mandar %1 a la papelera
 🗑️ Ouvrir %1 pour effacer	🗑️ Abrir %1 para borrar
 🗑️ Photos bientôt effacées pour de bon	🗑️ Fotos que pronto se borrarán para siempre
@@ -1108,6 +1127,7 @@ vieux mails	correos antiguos
 🚫 Se désabonner	🚫 Darse de baja
 🛟 Mettre à l'abri	🛟 Poner a salvo
 🛟 Mettre à l'abri ce qui compte	🛟 Poner a salvo lo que importa
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 Nuevo: «Poner a salvo». Eliges las fotos y correos que proteger, incluso de otras apps, con un escudo 🛡️ para no borrarlos nunca.
 🛟 Rien n'est perdu	🛟 No se pierde nada
 🛟 À l'abri : protégé même des autres applis	🛟 A salvo: protegido incluso de otras apps
 🛡️ %1 (mises en favori)	🛡️ %1 (marcadas como favoritas)
@@ -1118,6 +1138,7 @@ vieux mails	correos antiguos
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Los correos de tu banco, de la administración o de salud nunca van a la papelera.
 🛡️ Mes protégés	🛡️ Mis protegidos
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ Nunca se libera %1 antes de comprobar la copia: marca primero la primera casilla.
+🛡️ Protéger	🛡️ Proteger
 🛡️ Protéger (%1)	🛡️ Proteger (%1)
 🛡️ Ranger mes mails importants	🛡️ Guardar mis correos importantes
 🛡️ Ses mails ne seront jamais jetés	🛡️ Sus correos nunca se tirarán

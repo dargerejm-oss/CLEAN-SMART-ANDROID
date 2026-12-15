@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 do Clean Smart bỏ vào thùng rác sẽ bị xóa sau %2. Chạm vào đây để đưa lại nếu muốn giữ.
 %1 newsletters · %2 gros mails	%1 bản tin · %2 email lớn
 %1 newsletters, %2 gros mails (%3).	%1 bản tin, %2 email lớn (%3).
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	%1 ảnh và %2 thư đã sao chép an toàn sẽ rời khỏi điện thoại. Có thể khôi phục khoảng 30 ngày trong thùng rác.
 %1 photos et vidéos	%1 ảnh và video
 %1 photos trouvées	Tìm thấy %1 ảnh
 %1 photos · %2 vidéos analysées	Đã phân tích %1 ảnh · %2 video
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · Dữ liệu và quyền riêng tư
 Appli %1 sur %2	Ứng dụng %1 trên %2
 Appliquer « toujours jeter » maintenant	Áp dụng «luôn bỏ» ngay
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Sau khi sao chép, gỡ khỏi điện thoại những gì đã sao chép an toàn (không bao giờ mục 🛡️, danh bạ hay thư quan trọng)
 Arrêt après le fichier en cours…	Dừng sau tệp hiện tại…
 Arrêter	Dừng
 Arrêter le mode automatique ?	Dừng chế độ tự động?
@@ -118,6 +120,7 @@ Aucun contact en double	Không có danh bạ trùng
 Aucun dossier choisi	Chưa chọn thư mục
 Aucun dossier de sauvegarde	Chưa có thư mục sao lưu
 Aucun fichier inutile.	Không có tệp vô ích.
+Aucun mail trouvé.	Không tìm thấy thư nào.
 Aucune boîte mail connectée.	Chưa kết nối hộp thư.
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	Không phát hiện USB hay ổ đĩa. Hãy cắm vào (bộ chuyển USB-C), rồi mở lại bước này.
 Aucune vidéo n'a pu être réduite davantage.	Không video nào có thể thu nhỏ thêm.
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Tháng này
 Ce que je nettoie tout seul	Những gì tôi tự dọn
 Ces 6 mois : %1	6 tháng này: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Các thư này vào thùng rác của tài khoản, có thể khôi phục khoảng 30 ngày.
+Cet expéditeur est déjà protégé en entier.	Người gửi này đã được bảo vệ toàn bộ.
 Cette année	Năm nay
 Changer	Đổi
 Changer de compte	Đổi tài khoản
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart tìm ra chỉ với một chạm:
 Clé USB (démonstration)	USB (bản minh họa)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB hoặc ổ cứng, với bộ chuyển USB-C
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Đánh dấu các thư cần giữ: chúng được sao chép cùng tệp đính kèm vào thư mục sao lưu. Nếu bị gián đoạn, lần sau sẽ tiếp tục từ chỗ dừng.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	Đánh dấu để bảo vệ. Khiên 🛡️ bảo vệ thư mục mãi mãi: Clean Smart không bao giờ xóa. Để bảo vệ một ảnh lẻ, chạm 👁️ rồi chọn ảnh. Ảnh trùng và ảnh hỏng không được sao chép.
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	Đánh dấu để bảo vệ. Khiên 🛡️ bảo vệ thư mục mãi mãi: Clean Smart không bao giờ xóa. Một ảnh lẻ được bảo vệ bằng ⭐ (yêu thích) trong thư viện. Ảnh trùng và ảnh hỏng không được sao chép.
 Colis et livraisons	Bưu kiện và giao hàng
 Combien de place faut-il ?	Cần bao nhiêu dung lượng?
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	Tất cả đã là ảnh yêu thích 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	Ở chế độ minh họa, không tệp nào được xử lý. Hãy thoát minh họa (Tùy chọn) để làm thật.
 En pleine forme	Rất khỏe
+Enlever du téléphone ?	Gỡ khỏi điện thoại?
 Envoyer %1	Gửi %1
 Envoyer le PDF souvenir	Gửi tệp PDF kỷ niệm
 Envoyer le lien par e-mail · Exporter une fois	Gửi liên kết tải xuống qua email · Xuất một lần
@@ -336,6 +343,7 @@ J'ai traité tous les fichiers	Tôi đã xử lý tất cả các tệp
 Jamais jetés, rangés dans « Protégés »	Không bao giờ bỏ, xếp vào «Được bảo vệ»
 Je libère la boîte	Tôi dọn hộp thư
 Je libère la place	Tôi giải phóng dung lượng
+Je lis les mails…	Đang đọc thư…
 Je mets l'important à l'abri	Tôi cất giữ những gì quan trọng
 Je mets à l'abri	Tôi sao lưu
 Je mets à l'abri les bonnes	Tôi cất giữ ảnh đẹp
@@ -378,6 +386,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	Không truy cập được ổ đĩa.\n\n• Kiểm tra đã cắm chắc (bộ chuyển USB-C).\n• Ở bước «Ổ đĩa», chọn lại thư mục.
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	Không truy cập được thư mục sao lưu. Mở Clean Smart > Tùy chọn để chọn.
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	Thư mục sao lưu không còn truy cập được. Hãy chọn lại.
+Le dossier entier est déjà protégé.	Cả thư mục đã được bảo vệ.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	Không tìm thấy thư mục «%1» trên ổ đĩa. Kiểm tra ổ đĩa đã được cắm (bước 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Tệp hiện tại được hoàn tất trước. Các tệp đã sao chép đều an toàn; các tệp còn lại lần sau, không trùng lặp.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Liên kết trong email của Google hết hạn sau khoảng một tuần: nếu vậy, hãy yêu cầu xuất lại (không mất gì, ta tiếp tục không trùng lặp).
@@ -446,6 +455,7 @@ Mes règles	Quy tắc của tôi
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	Bỏ vào thùng rác ảnh cũ hơn %1 tháng đã sao lưu
 Mettre à l'abri	Cất giữ
 Mettre à l'abri l'important	Đang cất giữ những gì quan trọng
+Mettre à la corbeille ?	Chuyển vào thùng rác?
 Miniatures	Ảnh thu nhỏ
 Mise à jour	Đang cập nhật
 Mise à l'abri	Đưa vào nơi an toàn
@@ -486,6 +496,7 @@ Oublier	Quên
 Oublier ce compte ?	Quên tài khoản này?
 Oui, c'est fini	Vâng, đã xong
 Oui, chaque dimanche	Có, mỗi Chủ nhật
+Oui, enlever	Vâng, gỡ
 Oui, vas-y	Có, làm đi
 Ouverte aujourd'hui	Đã mở hôm nay
 Ouverte il y a %1	Đã mở %1 trước
@@ -682,6 +693,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Chạm vào đây để tải xuống, rồi mở tệp để cài đặt
 Touche ici pour la version complète ou une question	Chạm vào đây để có bản đầy đủ hoặc đặt câu hỏi
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Chạm vào nút xanh lớn: Clean Smart dẫn bạn từng màn hình một. Không có gì bị xóa vĩnh viễn trước 30 ngày.
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	Chạm vào các thư cần xóa. Chúng vào thùng rác của tài khoản (30 ngày). Thư đã bảo vệ không thể xóa.
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Chạm vào các ảnh cần xóa. Chúng vào thùng rác Android (30 ngày). Ảnh đã bảo vệ không thể xóa: hãy bỏ bảo vệ trước.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Chạm vào ảnh muốn xóa. Tất cả ảnh khác được giữ lại. Nhấn giữ: xem ảnh lớn.
 Touche pour fermer	Chạm để đóng
 Touche pour vérifier à nouveau	Chạm để kiểm tra lại
@@ -690,8 +703,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Chạm vào người gửi trong «Ai gửi email cho bạn nhiều nhất» để chọn
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Chạm vào tệp để mở. Bỏ chọn những tệp muốn giữ.
 Touche un mail pour le garder.	Chạm vào thư để giữ lại.
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	Chạm vào thư để bảo vệ (🛡️) hoặc bỏ bảo vệ.
 Touche une image pour la cocher · appui long pour la voir en grand	Chạm vào ảnh để chọn · nhấn giữ để xem lớn
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Chạm vào ảnh để chọn, rồi chạm "Dọn". Nhấn giữ để xem ảnh lớn. Mọi thứ vào thùng rác và bạn có thể khôi phục tất cả.
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Chạm vào ảnh để bảo vệ (🛡️) hoặc bỏ bảo vệ. Nhấn giữ: phóng to.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Chạm “Bộ nhớ”, rồi “Xóa bộ nhớ đệm”, rồi quay lại Clean Smart.
 Toucher pour analyser	Chạm để phân tích
 Toucher pour voir	Chạm để xem
@@ -933,6 +948,7 @@ vieux mails	email cũ
 ✅ %1 : %2 récupérés	✅ %1: đã thu hồi %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: xong và đã kiểm tra.\n
 ✅ %1 doublon(s) supprimé(s)	✅ Đã xóa %1 ảnh trùng
+✅ %1 mail(s) mis à la corbeille	✅ Đã chuyển %1 thư vào thùng rác
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ Đã lưu %1 email · %2 PDF · tệp lưu trữ CleanSmart/Mails/index.html đã cập nhật
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 email quan trọng đã an toàn · gom %2 PDF · tệp lưu trữ index.html đã cập nhật
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ Đã bảo vệ %1 thư · gom %2 PDF · kho index.html đã cập nhật
@@ -1090,8 +1106,11 @@ vieux mails	email cũ
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Đã dọn thùng rác: lấy lại vĩnh viễn %1
 🗑️ Dans la corbeille	🗑️ Trong thùng rác
 🗑️ Désinstaller	🗑️ Gỡ cài đặt
+🗑️ Effacer	🗑️ Xóa
+🗑️ Effacer %1 photo(s)	🗑️ Xóa %1 ảnh
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Đã xóa tệp khỏi điện thoại: có chỗ cho tệp tiếp theo
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Người gửi «luôn bỏ» của tôi
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ Chuyển %1 thư vào thùng rác
 🗑️ Mettre %1 à la corbeille	🗑️ Bỏ %1 vào thùng rác
 🗑️ Ouvrir %1 pour effacer	🗑️ Mở %1 để xóa
 🗑️ Photos bientôt effacées pour de bon	🗑️ Ảnh sắp bị xóa vĩnh viễn
@@ -1108,6 +1127,7 @@ vieux mails	email cũ
 🚫 Se désabonner	🚫 Hủy đăng ký
 🛟 Mettre à l'abri	🛟 Đưa vào nơi an toàn
 🛟 Mettre à l'abri ce qui compte	🛟 Đưa điều quan trọng vào nơi an toàn
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 Mới: “Đưa vào nơi an toàn”. Bạn chọn ảnh và thư cần bảo vệ, kể cả khỏi ứng dụng khác, với khiên 🛡️ để không bao giờ bị xóa.
 🛟 Rien n'est perdu	🛟 Không mất gì cả
 🛟 À l'abri : protégé même des autres applis	🛟 An toàn: được bảo vệ cả khỏi ứng dụng khác
 🛡️ %1 (mises en favori)	🛡️ %1 (đã đặt làm yêu thích)
@@ -1118,6 +1138,7 @@ vieux mails	email cũ
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Email từ ngân hàng, cơ quan nhà nước hay y tế không bao giờ vào thùng rác.
 🛡️ Mes protégés	🛡️ Mục đã bảo vệ
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ Không bao giờ giải phóng %1 trước khi kiểm tra bản sao: hãy chọn ô đầu tiên trước.
+🛡️ Protéger	🛡️ Bảo vệ
 🛡️ Protéger (%1)	🛡️ Bảo vệ (%1)
 🛡️ Ranger mes mails importants	🛡️ Xếp gọn email quan trọng của tôi
 🛡️ Ses mails ne seront jamais jetés	🛡️ Email của người này sẽ không bao giờ bị bỏ

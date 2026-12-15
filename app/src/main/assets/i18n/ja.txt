@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart がゴミ箱に入れた %1 はあと %2 で削除されます。残したい場合はここをタップして戻してください。
 %1 newsletters · %2 gros mails	メルマガ %1 · 大きなメール %2
 %1 newsletters, %2 gros mails (%3).	メルマガ %1、大きなメール %2（%3）。
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	きちんとコピーできた写真 %1 枚とメール %2 通がスマホから外れます。ゴミ箱で約30日間は元に戻せます。
 %1 photos et vidéos	写真と動画 %1 件
 %1 photos trouvées	写真が %1 枚見つかりました
 %1 photos · %2 vidéos analysées	写真 %1 枚 · 動画 %2 本を分析
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · データとプライバシー
 Appli %1 sur %2	アプリ %1 / %2
 Appliquer « toujours jeter » maintenant	「常に削除」を今すぐ適用
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	コピー後、きちんとコピーできたものをスマホから外す（🛡️、連絡先、重要なメールは対象外）
 Arrêt après le fichier en cours…	現在のファイルの後で停止します…
 Arrêter	停止
 Arrêter le mode automatique ?	自動モードを停止しますか？
@@ -118,6 +120,7 @@ Aucun contact en double	重複した連絡先はありません
 Aucun dossier choisi	フォルダが選ばれていません
 Aucun dossier de sauvegarde	バックアップフォルダがありません
 Aucun fichier inutile.	不要なファイルはありません。
+Aucun mail trouvé.	メールが見つかりません。
 Aucune boîte mail connectée.	メールボックスが接続されていません。
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	USB メモリもディスクも見つかりません。接続して（USB-C アダプタ）、この手順をもう一度開いてください。
 Aucune vidéo n'a pu être réduite davantage.	これ以上小さくできる動画はありませんでした。
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	今月
 Ce que je nettoie tout seul	自動でお掃除するもの
 Ces 6 mois : %1	この 6 か月：%1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	これらのメールはアカウントのゴミ箱に入り、約30日間は元に戻せます。
+Cet expéditeur est déjà protégé en entier.	この送信者はすべて保護済みです。
 Cette année	今年
 Changer	変更
 Changer de compte	アカウントを変更
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart がワンタップで見つけます
 Clé USB (démonstration)	USB メモリ（デモ）
 Clé USB ou disque dur, avec un adaptateur USB-C	USB メモリまたは外付けディスク、USB-C アダプタで
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	残したいメールにチェック：添付ファイルごとバックアップフォルダにコピーされます。中断しても、次回は続きから再開します。
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	チェックで保存します。盾 🛡️ はフォルダをずっと守ります（Clean Smart は決して削除しません）。写真1枚だけ守るには 👁️ をタップして選びます。重複や失敗写真はコピーされません。
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	チェックで保存します。盾 🛡️ はフォルダをずっと守ります（Clean Smart は決して削除しません）。写真1枚はギャラリーで ⭐（お気に入り）にすると守られます。重複や失敗写真はコピーされません。
 Colis et livraisons	荷物と配達
 Combien de place faut-il ?	どれくらいの容量が必要？
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	すべてお気に入り済みです 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	デモモードではファイルは処理されません。実際に行うにはデモを終了してください（オプション）。
 En pleine forme	絶好調
+Enlever du téléphone ?	スマホから外しますか？
 Envoyer %1	%1 を送る
 Envoyer le PDF souvenir	思い出 PDF を送る
 Envoyer le lien par e-mail · Exporter une fois	ダウンロード リンクをメールで送信 · 1 回エクスポート
@@ -336,6 +343,7 @@ J'ai traité tous les fichiers	すべてのファイルを処理した
 Jamais jetés, rangés dans « Protégés »	決して削除せず、「保護」に整理
 Je libère la boîte	受信箱をすっきり
 Je libère la place	空き容量を作る
+Je lis les mails…	メールを読み込み中…
 Je mets l'important à l'abri	大事なものを守る
 Je mets à l'abri	安全に保管します
 Je mets à l'abri les bonnes	良い写真を守る
@@ -378,6 +386,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	ディスクにアクセスできません。\n\n• しっかりつながっているか確認（USB-C アダプタ）。\n• 手順「ディスク」でフォルダを選び直してください。
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	バックアップフォルダにアクセスできません。Clean Smart > オプションで選んでください。
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	バックアップフォルダにアクセスできなくなりました。選び直してください。
+Le dossier entier est déjà protégé.	フォルダ全体がすでに保護されています。
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	ディスクに「%1」フォルダが見つかりません。ディスクがつながっているか確認してください（手順 2）。
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	まず現在のファイルを完了します。コピー済みのファイルは安全です。残りは次回、重複なしで。
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google のメールのリンクは約 1 週間で期限が切れます：その場合はもう一度エクスポートを依頼してください（何も失われず、重複なしで続けます）。
@@ -446,6 +455,7 @@ Mes règles	マイルール
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	バックアップ済みの %1 か月以上前の写真をごみ箱へ
 Mettre à l'abri	守る
 Mettre à l'abri l'important	大事なものを守っています
+Mettre à la corbeille ?	ゴミ箱に入れますか？
 Miniatures	サムネイル
 Mise à jour	更新中
 Mise à l'abri	安全な場所へ
@@ -486,6 +496,7 @@ Oublier	削除する
 Oublier ce compte ?	このアカウントを削除しますか？
 Oui, c'est fini	はい、完了です
 Oui, chaque dimanche	はい、毎週日曜日
+Oui, enlever	はい、外す
 Oui, vas-y	はい、お願いします
 Ouverte aujourd'hui	今日開いた
 Ouverte il y a %1	%1 前に開いた
@@ -682,6 +693,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	ここをタップしてダウンロードし、ファイルを開いてインストール
 Touche ici pour la version complète ou une question	完全版やご質問はここをタップ
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	大きな緑のボタンをタップ：Clean Smart が画面ごとに案内します。30日前に完全に消えることはありません。
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	削除するメールをタップします。アカウントのゴミ箱（30日間）に入ります。保護したメールは削除できません。
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	削除する写真をタップします。Android のゴミ箱（30日間）に入ります。保護した写真は削除できません。先に保護を外してください。
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	削除する写真をタップ。ほかはすべて残します。長押し：大きく表示。
 Touche pour fermer	タップで閉じる
 Touche pour vérifier à nouveau	タップしてもう一度確認
@@ -690,8 +703,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	「よくメールを送ってくる人」で送信者をタップして選ぶ
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	ファイルをタップすると開きます。残したいものはチェックを外してください。
 Touche un mail pour le garder.	残すメールをタップしてください。
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	メールをタップして保護（🛡️）または解除します。
 Touche une image pour la cocher · appui long pour la voir en grand	画像をタップしてチェック · 長押しで大きく表示
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	写真をタップして選び、「クリーン」をタップ。長押しで大きく表示。すべてゴミ箱に入り、元に戻せます。
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	写真をタップして保護（🛡️）または解除します。長押しで拡大。
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	「ストレージ」→「キャッシュを削除」をタップして、Clean Smart に戻ってください。
 Toucher pour analyser	タップして分析
 Toucher pour voir	タップして表示
@@ -933,6 +948,7 @@ vieux mails	通の古いメール
 ✅ %1 : %2 récupérés	✅ %1：%2 を取り戻しました
 ✅ %1 : terminé et vérifié.\n	✅ %1：完了・確認済み。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 重複 %1 件を削除
+✅ %1 mail(s) mis à la corbeille	✅ メール %1 通をゴミ箱に入れました
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ メール %1 通を保存 · PDF %2 · CleanSmart/Mails/index.html アーカイブを更新
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ 重要なメール %1 通を保護 · PDF %2 件をまとめ · index.html アーカイブを更新
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ メール %1 通を保存 · PDF %2 件を集約 · index.html アーカイブを更新
@@ -1090,8 +1106,11 @@ vieux mails	通の古いメール
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ ごみ箱を空にしました：%1 を完全に回収
 🗑️ Dans la corbeille	🗑️ ゴミ箱の中
 🗑️ Désinstaller	🗑️ アンインストール
+🗑️ Effacer	🗑️ 削除
+🗑️ Effacer %1 photo(s)	🗑️ 写真 %1 枚を削除
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ スマホからファイルを削除：次のための空きができました
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ 「常に削除」の送信者
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ メール %1 通をゴミ箱へ
 🗑️ Mettre %1 à la corbeille	🗑️ %1 をごみ箱へ
 🗑️ Ouvrir %1 pour effacer	🗑️ %1 を開いて削除
 🗑️ Photos bientôt effacées pour de bon	🗑️ 写真がまもなく完全に削除されます
@@ -1108,6 +1127,7 @@ vieux mails	通の古いメール
 🚫 Se désabonner	🚫 配信停止
 🛟 Mettre à l'abri	🛟 安全な場所へ
 🛟 Mettre à l'abri ce qui compte	🛟 大切なものを安全な場所へ
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 新機能：「安全な場所へ」。守りたい写真とメールを選び、他のアプリからも守れます。🛡️ の盾で決して消えません。
 🛟 Rien n'est perdu	🛟 何もなくなりません
 🛟 À l'abri : protégé même des autres applis	🛟 安全な場所：他のアプリからも守られる
 🛡️ %1 (mises en favori)	🛡️ %1（お気に入りに追加）
@@ -1118,6 +1138,7 @@ vieux mails	通の古いメール
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ 銀行、役所、医療のメールは決してごみ箱に入りません。
 🛡️ Mes protégés	🛡️ 保護したもの
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ コピーを確認する前に %1 を空けることはありません：まず最初の項目にチェック。
+🛡️ Protéger	🛡️ 保護
 🛡️ Protéger (%1)	🛡️ 保護（%1）
 🛡️ Ranger mes mails importants	🛡️ 重要なメールを整理
 🛡️ Ses mails ne seront jamais jetés	🛡️ この送信者のメールは決して削除しません

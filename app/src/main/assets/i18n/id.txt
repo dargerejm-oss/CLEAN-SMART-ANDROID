@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1 yang dibuang Clean Smart ke sampah akan dihapus dalam %2. Sentuh di sini untuk mengembalikannya jika ingin disimpan.
 %1 newsletters · %2 gros mails	%1 buletin · %2 email besar
 %1 newsletters, %2 gros mails (%3).	%1 buletin, %2 email besar (%3).
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	%1 foto dan %2 email yang sudah aman disalin akan keluar dari ponsel. Bisa dipulihkan sekitar 30 hari di tempat sampah.
 %1 photos et vidéos	%1 foto dan video
 %1 photos trouvées	%1 foto ditemukan
 %1 photos · %2 vidéos analysées	%1 foto · %2 video dianalisis
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · Data dan Privasi
 Appli %1 sur %2	Aplikasi %1 dari %2
 Appliquer « toujours jeter » maintenant	Terapkan «selalu buang» sekarang
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Setelah disalin, hapus dari ponsel yang sudah aman disalin (tidak pernah item 🛡️, kontakmu, atau email penting)
 Arrêt après le fichier en cours…	Berhenti setelah file saat ini…
 Arrêter	Hentikan
 Arrêter le mode automatique ?	Hentikan mode otomatis?
@@ -118,6 +120,7 @@ Aucun contact en double	Tidak ada kontak ganda
 Aucun dossier choisi	Belum ada folder dipilih
 Aucun dossier de sauvegarde	Tidak ada folder cadangan
 Aucun fichier inutile.	Tidak ada file tak berguna.
+Aucun mail trouvé.	Tidak ada email ditemukan.
 Aucune boîte mail connectée.	Tidak ada kotak surat terhubung.
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	Tidak ada flashdisk atau disk terdeteksi. Pasang (adaptor USB-C), lalu buka lagi langkah ini.
 Aucune vidéo n'a pu être réduite davantage.	Tidak ada video yang bisa diperkecil lagi.
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Bulan ini
 Ce que je nettoie tout seul	Yang saya bersihkan sendiri
 Ces 6 mois : %1	6 bulan ini: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Email ini masuk ke tempat sampah akunmu, bisa dipulihkan sekitar 30 hari.
+Cet expéditeur est déjà protégé en entier.	Pengirim ini sudah dilindungi sepenuhnya.
 Cette année	Tahun ini
 Changer	Ubah
 Changer de compte	Ganti akun
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart menemukan dengan satu ketukan:
 Clé USB (démonstration)	Flashdisk USB (demo)
 Clé USB ou disque dur, avec un adaptateur USB-C	Flashdisk USB atau hard disk, dengan adaptor USB-C
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Centang email yang ingin disimpan: disalin beserta lampirannya ke folder cadangan. Jika terhenti, proses berikutnya lanjut dari tempat berhenti.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	Centang untuk mengamankan. Perisai 🛡️ melindungi folder selamanya: Clean Smart tidak pernah menghapusnya. Untuk melindungi satu foto, ketuk 👁️ lalu pilih fotonya. Duplikat dan foto gagal tidak disalin.
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	Centang untuk mengamankan. Perisai 🛡️ melindungi folder selamanya: Clean Smart tidak pernah menghapusnya. Satu foto dilindungi dengan ⭐ (favorit) di galeri. Duplikat dan foto gagal tidak disalin.
 Colis et livraisons	Paket dan pengiriman
 Combien de place faut-il ?	Berapa ruang yang dibutuhkan?
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	Semua sudah jadi favorit 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	Dalam mode demo, tidak ada file yang diproses. Keluar dari demo (Opsi) untuk melakukannya sungguhan.
 En pleine forme	Dalam kondisi prima
+Enlever du téléphone ?	Hapus dari ponsel?
 Envoyer %1	Kirim %1
 Envoyer le PDF souvenir	Kirim PDF kenangan
 Envoyer le lien par e-mail · Exporter une fois	Kirim link unduhan lewat email · Ekspor sekali
@@ -336,6 +343,7 @@ J'ai traité tous les fichiers	Saya sudah memproses semua file
 Jamais jetés, rangés dans « Protégés »	Tidak pernah dibuang, disimpan di «Dilindungi»
 Je libère la boîte	Saya mengosongkan kotak surat
 Je libère la place	Saya mengosongkan ruang
+Je lis les mails…	Membaca email…
 Je mets l'important à l'abri	Saya mengamankan yang penting
 Je mets à l'abri	Saya amankan
 Je mets à l'abri les bonnes	Saya mengamankan yang bagus
@@ -378,6 +386,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	Disk tidak bisa diakses.\n\n• Pastikan terpasang dengan benar (adaptor USB-C).\n• Di langkah «Disk», pilih folder lagi.
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	Folder cadangan tidak bisa diakses. Buka Clean Smart > Opsi untuk memilihnya.
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	Folder cadangan tidak bisa diakses lagi. Pilih lagi.
+Le dossier entier est déjà protégé.	Seluruh folder sudah dilindungi.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	Folder «%1» tidak ditemukan di disk. Pastikan disk terpasang (langkah 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	File saat ini diselesaikan dulu. File yang sudah tersalin aman; sisanya lain kali, tanpa duplikat.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Link di email Google kedaluwarsa setelah sekitar seminggu: jika begitu, minta ekspor baru (tidak ada yang hilang, kami lanjut tanpa duplikat).
@@ -446,6 +455,7 @@ Mes règles	Aturan saya
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	Membuang ke tempat sampah foto lebih dari %1 bulan yang sudah dicadangkan
 Mettre à l'abri	Amankan
 Mettre à l'abri l'important	Mengamankan yang penting
+Mettre à la corbeille ?	Pindahkan ke tempat sampah?
 Miniatures	Gambar mini
 Mise à jour	Pembaruan
 Mise à l'abri	Mengamankan
@@ -486,6 +496,7 @@ Oublier	Lupakan
 Oublier ce compte ?	Lupakan akun ini?
 Oui, c'est fini	Ya, sudah selesai
 Oui, chaque dimanche	Ya, setiap Minggu
+Oui, enlever	Ya, hapus
 Oui, vas-y	Ya, silakan
 Ouverte aujourd'hui	Dibuka hari ini
 Ouverte il y a %1	Dibuka %1 lalu
@@ -682,6 +693,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Ketuk di sini untuk mengunduh, lalu buka file untuk menginstal
 Touche ici pour la version complète ou une question	Ketuk di sini untuk versi lengkap atau pertanyaan
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Ketuk tombol hijau besar: Clean Smart memandumu, satu layar demi satu layar. Tidak ada yang dihapus permanen sebelum 30 hari.
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	Ketuk email yang akan dihapus. Email masuk ke tempat sampah akunmu (30 hari). Email yang dilindungi tidak bisa dihapus.
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Ketuk foto yang akan dihapus. Foto masuk ke tempat sampah Android (30 hari). Foto yang dilindungi tidak bisa dihapus: lepas dulu perlindungannya.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Sentuh foto yang mau dibuang. Semua yang lain disimpan. Tekan lama: lihat ukuran penuh.
 Touche pour fermer	Sentuh untuk menutup
 Touche pour vérifier à nouveau	Sentuh untuk memeriksa lagi
@@ -690,8 +703,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Ketuk pengirim di «Siapa yang paling sering mengirim email» untuk memilih
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Sentuh file untuk membukanya. Hapus centang pada yang ingin disimpan.
 Touche un mail pour le garder.	Sentuh email untuk menyimpannya.
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	Ketuk email untuk melindunginya (🛡️) atau melepas perlindungan.
 Touche une image pour la cocher · appui long pour la voir en grand	Ketuk gambar untuk mencentang · tekan lama untuk melihat besar
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Ketuk foto untuk mencentangnya, lalu "Bersihkan". Tekan lama untuk melihatnya besar. Semua masuk ke tempat sampah dan bisa dikembalikan.
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Ketuk foto untuk melindunginya (🛡️) atau melepas perlindungan. Tekan lama: perbesar.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Ketuk “Penyimpanan”, lalu “Hapus cache”, lalu kembali ke Clean Smart.
 Toucher pour analyser	Ketuk untuk menganalisis
 Toucher pour voir	Ketuk untuk melihat
@@ -933,6 +948,7 @@ vieux mails	email lama
 ✅ %1 : %2 récupérés	✅ %1: %2 dipulihkan
 ✅ %1 : terminé et vérifié.\n	✅ %1: selesai dan diperiksa.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplikat dihapus
+✅ %1 mail(s) mis à la corbeille	✅ %1 email dipindahkan ke tempat sampah
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 email disimpan · %2 PDF · arsip CleanSmart/Mails/index.html diperbarui
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 email penting aman · %2 PDF dikumpulkan · arsip index.html diperbarui
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 email diamankan · %2 PDF dikumpulkan · arsip index.html diperbarui
@@ -1090,8 +1106,11 @@ vieux mails	email lama
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Tempat sampah dikosongkan: %1 didapat kembali untuk selamanya
 🗑️ Dans la corbeille	🗑️ Di tempat sampah
 🗑️ Désinstaller	🗑️ Copot
+🗑️ Effacer	🗑️ Hapus
+🗑️ Effacer %1 photo(s)	🗑️ Hapus %1 foto
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ File dihapus dari ponsel: ada ruang untuk yang berikutnya
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Pengirim «selalu buang» saya
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ Pindahkan %1 email ke tempat sampah
 🗑️ Mettre %1 à la corbeille	🗑️ Buang %1 ke tempat sampah
 🗑️ Ouvrir %1 pour effacer	🗑️ Buka %1 untuk menghapus
 🗑️ Photos bientôt effacées pour de bon	🗑️ Foto segera terhapus permanen
@@ -1108,6 +1127,7 @@ vieux mails	email lama
 🚫 Se désabonner	🚫 Berhenti berlangganan
 🛟 Mettre à l'abri	🛟 Amankan
 🛟 Mettre à l'abri ce qui compte	🛟 Amankan yang penting
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 Baru: “Amankan”. Kamu memilih foto dan email yang dilindungi, bahkan dari aplikasi lain, dengan perisai 🛡️ agar tidak pernah terhapus.
 🛟 Rien n'est perdu	🛟 Tidak ada yang hilang
 🛟 À l'abri : protégé même des autres applis	🛟 Aman: terlindungi bahkan dari aplikasi lain
 🛡️ %1 (mises en favori)	🛡️ %1 (dijadikan favorit)
@@ -1118,6 +1138,7 @@ vieux mails	email lama
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Email dari bank, pemerintahan, atau kesehatan tidak pernah masuk ke tempat sampah.
 🛡️ Mes protégés	🛡️ Yang kulindungi
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ %1 tidak pernah dikosongkan sebelum salinan diperiksa: centang dulu kotak pertama.
+🛡️ Protéger	🛡️ Lindungi
 🛡️ Protéger (%1)	🛡️ Lindungi (%1)
 🛡️ Ranger mes mails importants	🛡️ Rapikan email penting saya
 🛡️ Ses mails ne seront jamais jetés	🛡️ Emailnya tidak akan pernah dibuang

@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	%1, die Clean Smart in den Papierkorb gelegt hat, werden in %2 gelöscht. Tippe hier, um sie zurückzuholen, wenn du sie behalten willst.
 %1 newsletters · %2 gros mails	%1 Newsletter · %2 große Mails
 %1 newsletters, %2 gros mails (%3).	%1 Newsletter, %2 große Mails (%3).
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	%1 Foto(s) und %2 Mail(s), die sicher kopiert sind, verlassen das Telefon. Sie sind etwa 30 Tage in den Papierkörben wiederherstellbar.
 %1 photos et vidéos	%1 Fotos und Videos
 %1 photos trouvées	%1 Fotos gefunden
 %1 photos · %2 vidéos analysées	%1 Fotos · %2 Videos analysiert
@@ -71,7 +72,7 @@
 %1 à trier : tu gardes ou tu jettes tous leurs mails.	%1 zu sortieren: Du behältst oder wirfst alle ihre Mails weg.
 %1, %2, %3 copiés · %4 et %5 écartés.	%1, %2, %3 kopiert · %4 und %5 aussortiert.
 %1les mails de plus de %2 ans vont à la corbeille (sauf les importants).	%1Mails älter als %2 Jahre kommen in den Papierkorb (außer wichtige).
-(sans objet)	(kein Betreff)
+(sans objet)	(ohne Betreff)
 . %1 en double ou en rafale à trier : touche ici.	. %1 Duplikate oder Serienbilder zu sortieren: hier tippen.
 1 bouton	1 Taste
 1 mois	1 Monat
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · Daten und Datenschutz
 Appli %1 sur %2	App %1 von %2
 Appliquer « toujours jeter » maintenant	„Immer wegwerfen“ jetzt anwenden
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Nach dem Kopieren vom Telefon entfernen, was sicher kopiert ist (nie 🛡️, deine Kontakte oder wichtige Mails)
 Arrêt après le fichier en cours…	Stopp nach der aktuellen Datei…
 Arrêter	Stoppen
 Arrêter le mode automatique ?	Automatikmodus stoppen?
@@ -118,6 +120,7 @@ Aucun contact en double	Keine doppelten Kontakte
 Aucun dossier choisi	Kein Ordner gewählt
 Aucun dossier de sauvegarde	Kein Sicherungsordner
 Aucun fichier inutile.	Keine unnötigen Dateien.
+Aucun mail trouvé.	Keine Mail gefunden.
 Aucune boîte mail connectée.	Kein Postfach verbunden.
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	Kein USB-Stick und kein Datenträger erkannt. Schließe ihn an (USB-C-Adapter) und öffne diesen Schritt erneut.
 Aucune vidéo n'a pu être réduite davantage.	Kein Video konnte weiter verkleinert werden.
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Diesen Monat
 Ce que je nettoie tout seul	Was ich allein reinige
 Ces 6 mois : %1	Diese 6 Monate: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Diese Mails landen im Papierkorb deines Kontos, etwa 30 Tage wiederherstellbar.
+Cet expéditeur est déjà protégé en entier.	Dieser Absender ist schon vollständig geschützt.
 Cette année	Dieses Jahr
 Changer	Ändern
 Changer de compte	Konto wechseln
@@ -270,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	Sie sind schon alle Favoriten 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	Im Demomodus wird keine Datei verarbeitet. Beende den Demomodus (Optionen), um es wirklich zu tun.
 En pleine forme	Topfit
+Enlever du téléphone ?	Vom Telefon entfernen?
 Envoyer %1	%1 senden
 Envoyer le PDF souvenir	Das Erinnerungs-PDF senden
 Envoyer le lien par e-mail · Exporter une fois	Downloadlink per E-Mail senden · Einmal exportieren
@@ -337,6 +343,7 @@ J'ai traité tous les fichiers	Ich habe alle Dateien verarbeitet
 Jamais jetés, rangés dans « Protégés »	Nie weggeworfen, abgelegt unter „Geschützt“
 Je libère la boîte	Ich leere das Postfach
 Je libère la place	Ich gebe Platz frei
+Je lis les mails…	Ich lese die Mails…
 Je mets l'important à l'abri	Ich bringe das Wichtige in Sicherheit
 Je mets à l'abri	Ich sichere
 Je mets à l'abri les bonnes	Ich bringe die guten in Sicherheit
@@ -448,6 +455,7 @@ Mes règles	Meine Regeln
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	Legt bereits gesicherte Fotos älter als %1 Monate in den Papierkorb
 Mettre à l'abri	In Sicherheit bringen
 Mettre à l'abri l'important	Das Wichtige wird in Sicherheit gebracht
+Mettre à la corbeille ?	In den Papierkorb?
 Miniatures	Vorschaubilder
 Mise à jour	Aktualisierung
 Mise à l'abri	In Sicherheit bringen
@@ -488,6 +496,7 @@ Oublier	Vergessen
 Oublier ce compte ?	Dieses Konto vergessen?
 Oui, c'est fini	Ja, fertig
 Oui, chaque dimanche	Ja, jeden Sonntag
+Oui, enlever	Ja, entfernen
 Oui, vas-y	Ja, los
 Ouverte aujourd'hui	Heute geöffnet
 Ouverte il y a %1	Vor %1 geöffnet
@@ -684,6 +693,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	Hier tippen zum Herunterladen, dann die Datei öffnen, um sie zu installieren
 Touche ici pour la version complète ou une question	Hier tippen für die Vollversion oder eine Frage
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Tippe auf den großen grünen Knopf: Clean Smart führt dich, ein Bildschirm nach dem anderen. Vor 30 Tagen wird nichts endgültig gelöscht.
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	Tippe auf die Mails, die gelöscht werden sollen. Sie landen im Papierkorb deines Kontos (30 Tage). Eine geschützte Mail kann nicht gelöscht werden.
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Tippe auf die Fotos, die gelöscht werden sollen. Sie landen im Papierkorb von Android (30 Tage). Ein geschütztes Foto kann nicht gelöscht werden: Entferne zuerst den Schutz.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Tippe die Fotos an, die weg sollen. Alle anderen bleiben. Lange drücken: groß ansehen.
 Touche pour fermer	Zum Schließen tippen
 Touche pour vérifier à nouveau	Tippen, um erneut zu prüfen
@@ -692,6 +703,7 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Tippe auf einen Absender in „Wer dir am meisten schreibt“, um zu wählen
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Tippe auf eine Datei, um sie zu öffnen. Entferne den Haken bei denen, die du behältst.
 Touche un mail pour le garder.	Tippe auf eine Mail, um sie zu behalten.
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	Tippe auf eine Mail, um sie zu schützen (🛡️) oder den Schutz zu entfernen.
 Touche une image pour la cocher · appui long pour la voir en grand	Tippe auf ein Bild zum Ankreuzen · lange drücken für die große Ansicht
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Tippe auf ein Foto, um es anzuhaken, dann auf „Bereinigen“. Langes Drücken zeigt es groß. Alles kommt in den Papierkorb, du kannst alles zurückholen.
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Tippe auf ein Foto, um es zu schützen (🛡️) oder den Schutz zu entfernen. Lang drücken: vergrößern.
@@ -936,6 +948,7 @@ vieux mails	alte Mails
 ✅ %1 : %2 récupérés	✅ %1: %2 zurückgewonnen
 ✅ %1 : terminé et vérifié.\n	✅ %1: fertig und geprüft.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 Duplikat(e) gelöscht
+✅ %1 mail(s) mis à la corbeille	✅ %1 Mail(s) in den Papierkorb verschoben
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 Mail(s) gesichert · %2 PDF · Archiv CleanSmart/Mails/index.html aktuell
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 wichtige Mails sicher · %2 PDFs gesammelt · Archiv index.html aktuell
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 Mails gesichert · %2 PDFs gesammelt · index.html-Archiv aktuell
@@ -1093,8 +1106,11 @@ vieux mails	alte Mails
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Papierkorb geleert: %1 endgültig zurückgewonnen
 🗑️ Dans la corbeille	🗑️ Im Papierkorb
 🗑️ Désinstaller	🗑️ Deinstallieren
+🗑️ Effacer	🗑️ Löschen
+🗑️ Effacer %1 photo(s)	🗑️ %1 Foto(s) löschen
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Datei vom Handy gelöscht: Platz für die nächste
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ Meine „immer wegwerfen“-Absender
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ %1 Mail(s) in den Papierkorb
 🗑️ Mettre %1 à la corbeille	🗑️ %1 in den Papierkorb
 🗑️ Ouvrir %1 pour effacer	🗑️ %1 zum Löschen öffnen
 🗑️ Photos bientôt effacées pour de bon	🗑️ Fotos bald endgültig gelöscht
@@ -1122,6 +1138,7 @@ vieux mails	alte Mails
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Mails von deiner Bank, von Behörden oder zur Gesundheit kommen nie in den Papierkorb.
 🛡️ Mes protégés	🛡️ Meine geschützten Elemente
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ %1 wird nie freigeräumt, bevor die Kopie geprüft ist: Kreuze zuerst das erste Feld an.
+🛡️ Protéger	🛡️ Schützen
 🛡️ Protéger (%1)	🛡️ Schützen (%1)
 🛡️ Ranger mes mails importants	🛡️ Meine wichtigen Mails ablegen
 🛡️ Ses mails ne seront jamais jetés	🛡️ Seine Mails werden nie weggeworfen

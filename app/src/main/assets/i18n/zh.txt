@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart 放入回收站的 %1 将在 %2 后被删除。想保留的话，点这里放回。
 %1 newsletters · %2 gros mails	%1 封订阅邮件 · %2 封大邮件
 %1 newsletters, %2 gros mails (%3).	%1 封订阅邮件，%2 封大邮件（%3）。
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	已安全复制的 %1 张照片和 %2 封邮件将从手机移除。在回收站中约 30 天内可恢复。
 %1 photos et vidéos	%1 张照片和视频
 %1 photos trouvées	找到 %1 张照片
 %1 photos · %2 vidéos analysées	已分析 %1 张照片 · %2 个视频
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · 数据与隐私
 Appli %1 sur %2	第 %1 个应用，共 %2 个
 Appliquer « toujours jeter » maintenant	立即执行「总是删除」
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	复制后，从手机中移除已安全复制的内容（绝不包括 🛡️ 项目、你的联系人和重要邮件）
 Arrêt après le fichier en cours…	当前文件完成后停止…
 Arrêter	停止
 Arrêter le mode automatique ?	停止自动模式？
@@ -118,6 +120,7 @@ Aucun contact en double	没有重复联系人
 Aucun dossier choisi	未选择文件夹
 Aucun dossier de sauvegarde	没有备份文件夹
 Aucun fichier inutile.	没有无用文件。
+Aucun mail trouvé.	没有找到邮件。
 Aucune boîte mail connectée.	未连接邮箱。
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	未检测到 U 盘或磁盘。请插上（USB-C 转接头），然后重新打开此步骤。
 Aucune vidéo n'a pu être réduite davantage.	没有可以再压缩的视频。
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	本月
 Ce que je nettoie tout seul	我自动清理的内容
 Ces 6 mois : %1	这 6 个月：%1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	这些邮件将进入账户回收站，约 30 天内可恢复。
+Cet expéditeur est déjà protégé en entier.	该发件人已被完整保护。
 Cette année	今年
 Changer	更改
 Changer de compte	更换账号
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart 一键找出：
 Clé USB (démonstration)	U 盘（演示）
 Clé USB ou disque dur, avec un adaptateur USB-C	U 盘或硬盘，配合 USB-C 转接头
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	勾选要保留的邮件：它们会连同附件复制到你的备份文件夹。如果中断，下次会从中断处继续。
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	勾选即存放。盾牌 🛡️ 会永久保护该文件夹：Clean Smart 绝不删除。若只想保护单张照片，请点 👁️ 并选择它。重复和失败的照片不会被复制。
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	勾选即存放。盾牌 🛡️ 会永久保护该文件夹：Clean Smart 绝不删除。单张照片请在相册里用 ⭐（收藏）保护。重复和失败的照片不会被复制。
 Colis et livraisons	包裹和快递
 Combien de place faut-il ?	需要多少空间？
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	它们都已是收藏 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	演示模式下不会处理任何文件。退出演示（选项）后才能真正执行。
 En pleine forme	状态极佳
+Enlever du téléphone ?	从手机中移除？
 Envoyer %1	发送 %1
 Envoyer le PDF souvenir	发送纪念 PDF
 Envoyer le lien par e-mail · Exporter une fois	通过电子邮件发送下载链接 · 导出一次
@@ -336,6 +343,7 @@ J'ai traité tous les fichiers	我已处理所有文件
 Jamais jetés, rangés dans « Protégés »	永不删除，归入「受保护」
 Je libère la boîte	我清空邮箱
 Je libère la place	我释放空间
+Je lis les mails…	正在读取邮件…
 Je mets l'important à l'abri	我保护重要内容
 Je mets à l'abri	我做好备份
 Je mets à l'abri les bonnes	我保护好照片
@@ -378,6 +386,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	无法访问磁盘。\n\n• 检查是否插好（USB-C 转接头）。\n• 在「磁盘」步骤中重新选择文件夹。
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	无法访问备份文件夹。打开 Clean Smart > 选项进行选择。
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	备份文件夹已无法访问。请重新选择。
+Le dossier entier est déjà protégé.	整个文件夹已受保护。
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	磁盘上找不到「%1」文件夹。检查磁盘是否已插好（第 2 步）。
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	先完成当前文件。已复制的文件都安全；其余的下次复制，不会重复。
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google 邮件中的链接约一周后失效：如果失效，请重新申请导出（什么都不会丢失，会继续且不重复）。
@@ -446,6 +455,7 @@ Mes règles	我的规则
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	把已备份的超过 %1 个月的照片放入回收站
 Mettre à l'abri	妥善保存
 Mettre à l'abri l'important	正在保存重要内容
+Mettre à la corbeille ?	移入回收站？
 Miniatures	缩略图
 Mise à jour	正在更新
 Mise à l'abri	转入安全存放
@@ -486,6 +496,7 @@ Oublier	移除
 Oublier ce compte ?	移除此账号？
 Oui, c'est fini	是的，完成了
 Oui, chaque dimanche	好，每个星期天
+Oui, enlever	是，移除
 Oui, vas-y	好，开始吧
 Ouverte aujourd'hui	今天打开过
 Ouverte il y a %1	%1前打开过
@@ -682,6 +693,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	点这里下载，然后打开文件进行安装
 Touche ici pour la version complète ou une question	点这里获取完整版或提问
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	点击绿色大按钮：Clean Smart 会一屏一屏地引导你。30 天内不会永久删除任何内容。
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	点按要删除的邮件。它们会进入账户回收站（30 天）。受保护的邮件无法删除。
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	点按要删除的照片。它们会进入 Android 回收站（30 天）。受保护的照片无法删除：请先取消保护。
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	点选要删除的照片，其余全部保留。长按：查看大图。
 Touche pour fermer	点按关闭
 Touche pour vérifier à nouveau	点击重新检查
@@ -690,8 +703,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	在「给你发邮件最多的人」中点一个发件人进行选择
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	点一个文件即可打开。取消勾选要保留的文件。
 Touche un mail pour le garder.	点一封邮件即可保留。
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	点按邮件以保护（🛡️）或取消保护。
 Touche une image pour la cocher · appui long pour la voir en grand	点图片勾选 · 长按查看大图
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	点一张照片勾选，然后点“清理”。长按可放大查看。所有内容都进回收站，可以全部恢复。
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	点按照片以保护（🛡️）或取消保护。长按：放大。
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	点击“存储空间”，再点击“清除缓存”，然后回到 Clean Smart。
 Toucher pour analyser	点击分析
 Toucher pour voir	点击查看
@@ -933,6 +948,7 @@ vieux mails	封旧邮件
 ✅ %1 : %2 récupérés	✅ %1：已收回 %2
 ✅ %1 : terminé et vérifié.\n	✅ %1：已完成并核对。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 已删除 %1 个重复
+✅ %1 mail(s) mis à la corbeille	✅ 已将 %1 封邮件移入回收站
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 已保存 %1 封邮件 · %2 个 PDF · CleanSmart/Mails/index.html 存档已更新
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 封重要邮件已安全 · 已汇总 %2 个 PDF · index.html 存档已更新
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 封邮件已安全存放 · 汇总 %2 个 PDF · index.html 存档已更新
@@ -1090,8 +1106,11 @@ vieux mails	封旧邮件
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ 回收站已清空：彻底回收 %1
 🗑️ Dans la corbeille	🗑️ 回收站里
 🗑️ Désinstaller	🗑️ 卸载
+🗑️ Effacer	🗑️ 删除
+🗑️ Effacer %1 photo(s)	🗑️ 删除 %1 张照片
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ 已从手机删除文件：为下一个腾出空间
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ 我的「总是删除」发件人
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ 将 %1 封邮件移入回收站
 🗑️ Mettre %1 à la corbeille	🗑️ 把 %1 放入回收站
 🗑️ Ouvrir %1 pour effacer	🗑️ 打开 %1 进行删除
 🗑️ Photos bientôt effacées pour de bon	🗑️ 照片即将被永久删除
@@ -1108,6 +1127,7 @@ vieux mails	封旧邮件
 🚫 Se désabonner	🚫 退订
 🛟 Mettre à l'abri	🛟 安全存放
 🛟 Mettre à l'abri ce qui compte	🛟 把重要的内容安全存放
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 新功能：“安全存放”。你可以选择要保护的照片和邮件，连其他应用也动不了，并用 🛡️ 盾牌永不删除。
 🛟 Rien n'est perdu	🛟 什么都没丢
 🛟 À l'abri : protégé même des autres applis	🛟 安全存放：连其他应用也动不了
 🛡️ %1 (mises en favori)	🛡️ %1（已设为收藏）
@@ -1118,6 +1138,7 @@ vieux mails	封旧邮件
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ 银行、政府或医疗的邮件永远不会进入回收站。
 🛡️ Mes protégés	🛡️ 我保护的内容
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ 核对副本之前绝不清空 %1：请先勾选第一项。
+🛡️ Protéger	🛡️ 保护
 🛡️ Protéger (%1)	🛡️ 保护（%1）
 🛡️ Ranger mes mails importants	🛡️ 归档我的重要邮件
 🛡️ Ses mails ne seront jamais jetés	🛡️ 此人的邮件永不删除

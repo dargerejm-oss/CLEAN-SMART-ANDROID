@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart'ın çöpe attığı %1 %2 içinde silinecek. Saklamak istersen geri almak için buraya dokun.
 %1 newsletters · %2 gros mails	%1 bülten · %2 büyük e-posta
 %1 newsletters, %2 gros mails (%3).	%1 bülten, %2 büyük e-posta (%3).
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	Güvenle kopyalanan %1 fotoğraf ve %2 e-posta telefondan çıkacak. Çöp kutularında yaklaşık 30 gün geri alınabilir.
 %1 photos et vidéos	%1 fotoğraf ve video
 %1 photos trouvées	%1 fotoğraf bulundu
 %1 photos · %2 vidéos analysées	%1 fotoğraf · %2 video incelendi
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · Veriler ve Gizlilik
 Appli %1 sur %2	Uygulama %1 / %2
 Appliquer « toujours jeter » maintenant	«Her zaman at»ı şimdi uygula
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Kopyalamadan sonra güvenle kopyalananları telefondan kaldır (🛡️ öğeler, kişilerin ve önemli e-postalar asla)
 Arrêt après le fichier en cours…	Geçerli dosyadan sonra durduruluyor…
 Arrêter	Durdur
 Arrêter le mode automatique ?	Otomatik mod durdurulsun mu?
@@ -118,6 +120,7 @@ Aucun contact en double	Kopya kişi yok
 Aucun dossier choisi	Klasör seçilmedi
 Aucun dossier de sauvegarde	Yedekleme klasörü yok
 Aucun fichier inutile.	Gereksiz dosya yok.
+Aucun mail trouvé.	E-posta bulunamadı.
 Aucune boîte mail connectée.	Bağlı posta kutusu yok.
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	USB bellek veya disk algılanmadı. Tak (USB-C adaptör), sonra bu adımı yeniden aç.
 Aucune vidéo n'a pu être réduite davantage.	Hiçbir video daha fazla küçültülemedi.
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Bu ay
 Ce que je nettoie tout seul	Kendi başıma temizlediklerim
 Ces 6 mois : %1	Bu 6 ay: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Bu e-postalar hesabının çöp kutusuna gider, yaklaşık 30 gün geri alınabilir.
+Cet expéditeur est déjà protégé en entier.	Bu gönderen zaten tamamen korunuyor.
 Cette année	Bu yıl
 Changer	Değiştir
 Changer de compte	Hesap değiştir
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart tek dokunuşla bulur:
 Clé USB (démonstration)	USB bellek (tanıtım)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB bellek veya harici disk, USB-C adaptörle
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	Saklanacak postaları işaretle: ekleriyle birlikte yedek klasörüne kopyalanır. Yarıda kalırsa bir sonraki sefer kaldığı yerden devam eder.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	Güvene almak için işaretle. Kalkan 🛡️ klasörü sonsuza dek korur: Clean Smart onu asla silmez. Tek bir fotoğrafı korumak için 👁️'e dokun ve onu seç. Kopyalar ve başarısız fotoğraflar kopyalanmaz.
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	Güvene almak için işaretle. Kalkan 🛡️ klasörü sonsuza dek korur: Clean Smart onu asla silmez. Tek bir fotoğraf galeride ⭐ (favori) ile korunur. Kopyalar ve başarısız fotoğraflar kopyalanmaz.
 Colis et livraisons	Kargolar ve teslimatlar
 Combien de place faut-il ?	Ne kadar yer gerekiyor?
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	Hepsi zaten favori 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	Tanıtım modunda hiçbir dosya işlenmez. Gerçekten yapmak için tanıtımdan çık (Seçenekler).
 En pleine forme	Formunda
+Enlever du téléphone ?	Telefondan kaldırılsın mı?
 Envoyer %1	%1 gönder
 Envoyer le PDF souvenir	Anı PDF'ini gönder
 Envoyer le lien par e-mail · Exporter une fois	İndirme bağlantısını e-postayla gönder · Bir kez dışa aktar
@@ -336,6 +343,7 @@ J'ai traité tous les fichiers	Tüm dosyaları işledim
 Jamais jetés, rangés dans « Protégés »	Asla atılmaz, «Korunanlar»a konur
 Je libère la boîte	Kutuyu boşaltıyorum
 Je libère la place	Yer açıyorum
+Je lis les mails…	E-postalar okunuyor…
 Je mets l'important à l'abri	Önemlileri güvene alıyorum
 Je mets à l'abri	Güvene alıyorum
 Je mets à l'abri les bonnes	İyileri güvene alıyorum
@@ -378,6 +386,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	Diske erişilemiyor.\n\n• Düzgün takılı olduğunu kontrol et (USB-C adaptör).\n• «Disk» adımında klasörü yeniden seç.
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	Yedekleme klasörüne erişilemiyor. Seçmek için Clean Smart > Seçenekler'i aç.
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	Yedekleme klasörüne artık erişilemiyor. Yeniden seç.
+Le dossier entier est déjà protégé.	Klasörün tamamı zaten korunuyor.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	«%1» klasörü diskte bulunamadı. Diskin takılı olduğunu kontrol et (2. adım).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Önce geçerli dosya biter. Kopyalanmış dosyalar güvende; diğerleri bir dahaki sefere, kopyasız.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google e-postasındaki bağlantı yaklaşık bir hafta sonra sona erer: öyleyse yeni bir dışa aktarma iste (hiçbir şey kaybolmaz, kopyasız devam ederiz).
@@ -446,6 +455,7 @@ Mes règles	Kurallarım
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	Yedeklenmiş %1 aydan eski fotoğrafları çöp kutusuna atar
 Mettre à l'abri	Güvene al
 Mettre à l'abri l'important	Önemliler güvene alınıyor
+Mettre à la corbeille ?	Çöp kutusuna taşınsın mı?
 Miniatures	Küçük resimler
 Mise à jour	Güncelleme
 Mise à l'abri	Güvene alma
@@ -486,6 +496,7 @@ Oublier	Unut
 Oublier ce compte ?	Bu hesap unutulsun mu?
 Oui, c'est fini	Evet, bitti
 Oui, chaque dimanche	Evet, her pazar
+Oui, enlever	Evet, kaldır
 Oui, vas-y	Evet, başla
 Ouverte aujourd'hui	Bugün açıldı
 Ouverte il y a %1	%1 önce açıldı
@@ -682,6 +693,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	İndirmek için buraya dokun, sonra kurmak için dosyayı aç
 Touche ici pour la version complète ou une question	Tam sürüm veya bir soru için buraya dokun
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	Büyük yeşil düğmeye dokun: Clean Smart seni ekran ekran yönlendirir. 30 gün dolmadan hiçbir şey kalıcı olarak silinmez.
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	Silinecek e-postalara dokun. Hesabının çöp kutusuna gider (30 gün). Korunan e-posta silinemez.
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Silinecek fotoğraflara dokun. Android çöp kutusuna gider (30 gün). Korunan fotoğraf silinemez: önce korumayı kaldır.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Atılacak fotoğraflara dokun. Diğerlerinin hepsi saklanır. Uzun bas: büyük gör.
 Touche pour fermer	Kapatmak için dokun
 Touche pour vérifier à nouveau	Tekrar kontrol için dokun
@@ -690,8 +703,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	Seçmek için «Sana en çok kim yazıyor» bölümünde bir gönderene dokun
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Açmak için bir dosyaya dokun. Saklamak istediklerinin işaretini kaldır.
 Touche un mail pour le garder.	Saklamak için bir e-postaya dokun.
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	Korumak (🛡️) veya korumayı kaldırmak için bir e-postaya dokun.
 Touche une image pour la cocher · appui long pour la voir en grand	İşaretlemek için bir resme dokun · büyük görmek için uzun bas
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Bir fotoğrafa dokunup işaretle, sonra "Temizle". Uzun basınca büyük görünür. Her şey çöpe gider ve geri alabilirsin.
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Korumak (🛡️) veya korumayı kaldırmak için bir fotoğrafa dokun. Uzun bas: büyüt.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	“Depolama”ya, sonra “Önbelleği temizle”ye dokun, sonra Clean Smart’a dön.
 Toucher pour analyser	İncelemek için dokun
 Toucher pour voir	Görmek için dokun
@@ -933,6 +948,7 @@ vieux mails	eski e-posta
 ✅ %1 : %2 récupérés	✅ %1: %2 geri kazanıldı
 ✅ %1 : terminé et vérifié.\n	✅ %1: bitti ve doğrulandı.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 kopya silindi
+✅ %1 mail(s) mis à la corbeille	✅ %1 e-posta çöp kutusuna taşındı
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 e-posta kaydedildi · %2 PDF · CleanSmart/Mails/index.html arşivi güncel
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 önemli e-posta güvende · %2 PDF toplandı · index.html arşivi güncel
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 e-posta güvende · %2 PDF toplandı · index.html arşivi güncel
@@ -1090,8 +1106,11 @@ vieux mails	eski e-posta
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ Çöp kutusu boşaltıldı: %1 kalıcı olarak kazanıldı
 🗑️ Dans la corbeille	🗑️ Çöp kutusunda
 🗑️ Désinstaller	🗑️ Kaldır
+🗑️ Effacer	🗑️ Sil
+🗑️ Effacer %1 photo(s)	🗑️ %1 fotoğrafı sil
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ Dosya telefondan silindi: sonraki için yer açıldı
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ «Her zaman at» gönderenlerim
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ %1 e-postayı çöp kutusuna taşı
 🗑️ Mettre %1 à la corbeille	🗑️ %1 çöp kutusuna at
 🗑️ Ouvrir %1 pour effacer	🗑️ Silmek için %1 aç
 🗑️ Photos bientôt effacées pour de bon	🗑️ Fotoğraflar yakında kalıcı olarak silinecek
@@ -1108,6 +1127,7 @@ vieux mails	eski e-posta
 🚫 Se désabonner	🚫 Abonelikten çık
 🛟 Mettre à l'abri	🛟 Güvene al
 🛟 Mettre à l'abri ce qui compte	🛟 Önemli olanı güvene al
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 Yeni: “Güvene al”. Korunacak fotoğraf ve e-postaları seçersin, diğer uygulamalardan bile, 🛡️ kalkanıyla asla silinmezler.
 🛟 Rien n'est perdu	🛟 Hiçbir şey kaybolmadı
 🛟 À l'abri : protégé même des autres applis	🛟 Güvende: diğer uygulamalardan bile korunur
 🛡️ %1 (mises en favori)	🛡️ %1 (favori yapıldı)
@@ -1118,6 +1138,7 @@ vieux mails	eski e-posta
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Bankandan, resmi kurumlardan veya sağlıktan gelen e-postalar asla çöp kutusuna gitmez.
 🛡️ Mes protégés	🛡️ Korunanlarım
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ Kopya kontrol edilmeden %1 asla boşaltılmaz: önce ilk kutuyu işaretle.
+🛡️ Protéger	🛡️ Koru
 🛡️ Protéger (%1)	🛡️ Koru (%1)
 🛡️ Ranger mes mails importants	🛡️ Önemli e-postalarımı yerleştir
 🛡️ Ses mails ne seront jamais jetés	🛡️ E-postaları asla atılmayacak

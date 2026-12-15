@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart द्वारा रद्दी में डाली गई %1 %2 में हट जाएँगी। रखना चाहें तो वापस लाने के लिए यहाँ छुएँ।
 %1 newsletters · %2 gros mails	%1 न्यूज़लेटर · %2 बड़े ईमेल
 %1 newsletters, %2 gros mails (%3).	%1 न्यूज़लेटर, %2 बड़े ईमेल (%3)
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	%1 फ़ोटो और %2 मेल जो ठीक से कॉपी हुए हैं फ़ोन से हट जाएँगे। कचरे में लगभग 30 दिन तक वापस मिल सकते हैं।
 %1 photos et vidéos	%1 फ़ोटो और वीडियो
 %1 photos trouvées	%1 फ़ोटो मिलीं
 %1 photos · %2 vidéos analysées	%1 फ़ोटो · %2 वीडियो का विश्लेषण
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · डेटा और गोपनीयता
 Appli %1 sur %2	ऐप %1 / %2
 Appliquer « toujours jeter » maintenant	अभी «हमेशा फेंकें» लागू करें
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	कॉपी के बाद, जो ठीक से कॉपी हो गया उसे फ़ोन से हटाएँ (🛡️ वाले, आपके संपर्क और ज़रूरी मेल कभी नहीं)
 Arrêt après le fichier en cours…	मौजूदा फ़ाइल के बाद रुकेगा…
 Arrêter	रोकें
 Arrêter le mode automatique ?	स्वचालित मोड रोकें?
@@ -118,6 +120,7 @@ Aucun contact en double	कोई डुप्लिकेट संपर्क
 Aucun dossier choisi	कोई फ़ोल्डर नहीं चुना
 Aucun dossier de sauvegarde	कोई बैकअप फ़ोल्डर नहीं
 Aucun fichier inutile.	कोई बेकार फ़ाइल नहीं
+Aucun mail trouvé.	कोई मेल नहीं मिला।
 Aucune boîte mail connectée.	कोई मेलबॉक्स जुड़ा नहीं
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	कोई USB या डिस्क नहीं मिली। उसे लगाएँ (USB-C एडेप्टर) और यह चरण फिर खोलें।
 Aucune vidéo n'a pu être réduite davantage.	कोई वीडियो और छोटा नहीं हो सकता
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	यह महीना
 Ce que je nettoie tout seul	जो मैं ख़ुद साफ़ करता हूँ
 Ces 6 mois : %1	ये 6 महीने: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	ये मेल आपके खाते के कचरे में जाएँगे, लगभग 30 दिन तक वापस मिल सकते हैं।
+Cet expéditeur est déjà protégé en entier.	यह भेजने वाला पूरी तरह सुरक्षित है।
 Cette année	यह साल
 Changer	बदलें
 Changer de compte	खाता बदलें
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart एक टैप में ढूँ
 Clé USB (démonstration)	USB ड्राइव (डेमो)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB-C एडेप्टर के साथ USB या हार्ड डिस्क
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	जो मेल रखने हैं उन्हें चुनें: वे अटैचमेंट सहित आपके बैकअप फ़ोल्डर में कॉपी होते हैं। रुक जाए तो अगली बार वहीं से शुरू होता है।
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	सुरक्षित रखने के लिए टिक करें। ढाल 🛡️ फ़ोल्डर को हमेशा के लिए बचाती है: Clean Smart उसे कभी नहीं हटाता। सिर्फ़ एक फ़ोटो बचाने के लिए 👁️ दबाएँ और उसे चुनें। डुप्लिकेट और ख़राब फ़ोटो कॉपी नहीं होतीं।
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	सुरक्षित रखने के लिए टिक करें। ढाल 🛡️ फ़ोल्डर को हमेशा के लिए बचाती है: Clean Smart उसे कभी नहीं हटाता। अकेली फ़ोटो को गैलरी में ⭐ (पसंदीदा) से बचाएँ। डुप्लिकेट और ख़राब फ़ोटो कॉपी नहीं होतीं।
 Colis et livraisons	पार्सल और डिलीवरी
 Combien de place faut-il ?	कितनी जगह चाहिए?
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	सभी फ़ोटो पहले से पसंदीदा हैं 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	डेमो मोड में कोई फ़ाइल प्रोसेस नहीं होती। असली काम के लिए डेमो मोड से बाहर निकलें (विकल्प)।
 En pleine forme	बहुत अच्छी हालत
+Enlever du téléphone ?	फ़ोन से हटाएँ?
 Envoyer %1	%1 भेजें
 Envoyer le PDF souvenir	यादों की PDF भेजें
 Envoyer le lien par e-mail · Exporter une fois	ईमेल से डाउनलोड लिंक भेजता है · एक बार का एक्सपोर्ट
@@ -335,6 +342,7 @@ J'ai traité tous les fichiers	मैंने सारी फ़ाइले�
 Jamais jetés, rangés dans « Protégés »	कभी नहीं फेंके जाते, «सुरक्षित» में रखे जाते हैं।
 Je libère la boîte	मैं मेलबॉक्स साफ़ करता हूँ
 Je libère la place	मैं जगह बनाता हूँ
+Je lis les mails…	मेल पढ़ रहा हूँ…
 Je mets l'important à l'abri	मैं ज़रूरी चीज़ें सुरक्षित करता हूँ
 Je mets à l'abri	मैं सुरक्षित रखता हूँ
 Je mets à l'abri les bonnes	मैं अच्छी फ़ोटो सुरक्षित करता हूँ
@@ -377,6 +385,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	डिस्क तक पहुँच नहीं।\n\n• जाँचें कि ठीक से लगी है (USB-C एडेप्टर)।\n• «डिस्क» चरण में फ़ोल्डर फिर से चुनें।
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	बैकअप फ़ोल्डर तक पहुँच नहीं। उसे चुनने के लिए Clean Smart > विकल्प खोलें।
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	बैकअप फ़ोल्डर अब उपलब्ध नहीं है। उसे फिर से चुनें।
+Le dossier entier est déjà protégé.	पूरा फ़ोल्डर पहले से सुरक्षित है।
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	डिस्क पर फ़ोल्डर «%1» नहीं मिला। जाँचें कि डिस्क लगी है (चरण 2)।
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	पहले मौजूदा फ़ाइल पूरी होगी। कॉपी हुई फ़ाइलें सुरक्षित हैं, बाकी अगली बार बिना दोहराव के।
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google के ईमेल के लिंक लगभग एक हफ़्ते बाद समाप्त हो जाते हैं: ऐसा हो तो नया एक्सपोर्ट माँगें (कुछ नहीं खोता, बिना दोहराव के जारी)।
@@ -445,6 +454,7 @@ Mes règles	मेरे नियम
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	बैकअप हो चुकी %1 महीने से पुरानी फ़ोटो कूड़ेदान में डालें
 Mettre à l'abri	सुरक्षित करें
 Mettre à l'abri l'important	ज़रूरी चीज़ें सुरक्षित हो रही हैं
+Mettre à la corbeille ?	कचरे में डालें?
 Miniatures	थंबनेल
 Mise à jour	अपडेट
 Mise à l'abri	सुरक्षित करना
@@ -485,6 +495,7 @@ Oublier	खाता हटाएँ
 Oublier ce compte ?	यह खाता हटाएँ?
 Oui, c'est fini	हाँ, हो गया
 Oui, chaque dimanche	हाँ, हर रविवार
+Oui, enlever	हाँ, हटाएँ
 Oui, vas-y	हाँ, शुरू करो
 Ouverte aujourd'hui	आज खोला
 Ouverte il y a %1	%1 पहले खोला
@@ -681,6 +692,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	डाउनलोड के लिए यहाँ टैप करें, फिर इंस्टॉल के लिए फ़ाइल खोलें
 Touche ici pour la version complète ou une question	पूरा संस्करण या सवाल पूछने के लिए यहाँ टैप करें
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	बड़े हरे बटन को दबाएँ: Clean Smart एक-एक स्क्रीन पर आपको रास्ता दिखाता है। 30 दिन से पहले कुछ भी हमेशा के लिए नहीं मिटता।
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	हटाने वाले मेल पर टैप करें। वे आपके खाते के कचरे में जाएँगे (30 दिन)। सुरक्षित मेल नहीं हटाया जा सकता।
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	हटाने वाली फ़ोटो पर टैप करें। वे Android के कचरे में जाएँगी (30 दिन)। सुरक्षित फ़ोटो नहीं हटाई जा सकती: पहले उसकी सुरक्षा हटाएँ।
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	जिन फ़ोटो को हटाना है उन्हें छुएँ। बाकी सब रखी जाएँगी। देर तक दबाएँ: बड़ा देखें।
 Touche pour fermer	बंद करने के लिए छुएँ
 Touche pour vérifier à nouveau	फिर से जाँचने के लिए टैप करें
@@ -689,8 +702,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	चुनने के लिए «कौन आपको सबसे ज़्यादा लिखता है» में किसी प्रेषक पर टैप करें।
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	फ़ाइल खोलने के लिए टैप करें। जिन्हें रखना है उनका निशान हटाएँ।
 Touche un mail pour le garder.	रखने के लिए मेल पर टैप करें।
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	मेल को सुरक्षित (🛡️) करने या हटाने के लिए उस पर टैप करें।
 Touche une image pour la cocher · appui long pour la voir en grand	चुनने के लिए फ़ोटो पर टैप करें · बड़ा देखने के लिए दबाकर रखें
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	किसी तस्वीर को चुनने के लिए दबाएँ, फिर "साफ़ करें"। देर तक दबाने पर वह बड़ी दिखती है। सब कुछ कचरे में जाता है और वापस लाया जा सकता है।
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	फ़ोटो को सुरक्षित (🛡️) करने या हटाने के लिए उस पर टैप करें। देर तक दबाएँ: बड़ा करें।
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	“स्टोरेज” दबाएँ, फिर “कैश साफ़ करें” दबाएँ, फिर Clean Smart में लौट आएँ।
 Toucher pour analyser	विश्लेषण के लिए टैप करें
 Toucher pour voir	देखने के लिए टैप करें
@@ -932,6 +947,7 @@ vieux mails	पुराने ईमेल
 ✅ %1 : %2 récupérés	✅ %1: %2 वापस मिला
 ✅ %1 : terminé et vérifié.\n	✅ %1: पूरी और जाँची गई\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 डुप्लिकेट हटाए
+✅ %1 mail(s) mis à la corbeille	✅ %1 मेल कचरे में डाले गए
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 ईमेल सहेजे · %2 PDF · संग्रह CleanSmart/Mails/index.html अपडेट
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 ज़रूरी ईमेल सुरक्षित · %2 PDF इकट्ठा · संग्रह index.html अपडेट
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 मेल सुरक्षित · %2 PDF इकट्ठे · index.html संग्रह अपडेट
@@ -1089,8 +1105,11 @@ vieux mails	पुराने ईमेल
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ कूड़ेदान खाली: %1 हमेशा के लिए बचे
 🗑️ Dans la corbeille	🗑️ कचरे में
 🗑️ Désinstaller	🗑️ अनइंस्टॉल करें
+🗑️ Effacer	🗑️ हटाएँ
+🗑️ Effacer %1 photo(s)	🗑️ %1 फ़ोटो हटाएँ
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ फ़ाइल फ़ोन से हटाई गई: अगली के लिए जगह
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ मेरे «हमेशा फेंकें» प्रेषक
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ %1 मेल कचरे में डालें
 🗑️ Mettre %1 à la corbeille	🗑️ %1 कूड़ेदान में डालें
 🗑️ Ouvrir %1 pour effacer	🗑️ हटाने के लिए %1 खोलें
 🗑️ Photos bientôt effacées pour de bon	🗑️ फ़ोटो जल्द ही हमेशा के लिए हट जाएँगी
@@ -1107,6 +1126,7 @@ vieux mails	पुराने ईमेल
 🚫 Se désabonner	🚫 सदस्यता छोड़ें
 🛟 Mettre à l'abri	🛟 सुरक्षित करें
 🛟 Mettre à l'abri ce qui compte	🛟 ज़रूरी चीज़ें सुरक्षित करें
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 नया: “सुरक्षित करें”। आप फ़ोटो और मेल चुनते हैं जिन्हें दूसरे ऐप्स से भी बचाना है, 🛡️ ढाल के साथ ताकि वे कभी न मिटें।
 🛟 Rien n'est perdu	🛟 कुछ भी खोया नहीं
 🛟 À l'abri : protégé même des autres applis	🛟 सुरक्षित: दूसरे ऐप्स से भी बचाव
 🛡️ %1 (mises en favori)	🛡️ %1 (पसंदीदा बनाई गईं)
@@ -1117,6 +1137,7 @@ vieux mails	पुराने ईमेल
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ बैंक, सरकारी दफ़्तर या स्वास्थ्य के ईमेल कभी कूड़ेदान में नहीं जाते।
 🛡️ Mes protégés	🛡️ मेरे सुरक्षित
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ कॉपी जाँचे बिना %1 साफ़ नहीं करेंगे: पहले पहले बॉक्स पर निशान लगाएँ।
+🛡️ Protéger	🛡️ सुरक्षित करें
 🛡️ Protéger (%1)	🛡️ सुरक्षित करें (%1)
 🛡️ Ranger mes mails importants	🛡️ मेरे ज़रूरी ईमेल व्यवस्थित करें
 🛡️ Ses mails ne seront jamais jetés	🛡️ उसके ईमेल कभी नहीं फेंके जाएँगे

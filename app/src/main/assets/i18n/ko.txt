@@ -47,6 +47,7 @@
 %1 mises à la corbeille par Clean Smart seront effacées dans %2. Touche ici pour les remettre si tu veux les garder.	Clean Smart가 휴지통에 넣은 %1이(가) %2 후 삭제됩니다. 보관하려면 여기를 눌러 되돌리세요.
 %1 newsletters · %2 gros mails	뉴스레터 %1 · 큰 메일 %2
 %1 newsletters, %2 gros mails (%3).	뉴스레터 %1, 큰 메일 %2(%3).
+%1 photo(s) et %2 mail(s) bien copiés vont partir du téléphone. Ils restent récupérables environ 30 jours dans les corbeilles.	안전하게 복사된 사진 %1장과 메일 %2통이 휴대폰에서 제거돼요. 휴지통에서 약 30일간 복구할 수 있어요.
 %1 photos et vidéos	사진·동영상 %1개
 %1 photos trouvées	사진 %1장을 찾았습니다
 %1 photos · %2 vidéos analysées	사진 %1장 · 동영상 %2개 분석
@@ -109,6 +110,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · 데이터 및 개인정보 보호
 Appli %1 sur %2	앱 %1 / %2
 Appliquer « toujours jeter » maintenant	「항상 버리기」 지금 적용
+Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	복사 후 안전하게 복사된 항목을 휴대폰에서 제거 (🛡️ 항목, 연락처, 중요한 메일은 제외)
 Arrêt après le fichier en cours…	현재 파일 이후 중지합니다…
 Arrêter	중지
 Arrêter le mode automatique ?	자동 모드를 중지할까요?
@@ -118,6 +120,7 @@ Aucun contact en double	중복 연락처 없음
 Aucun dossier choisi	선택한 폴더 없음
 Aucun dossier de sauvegarde	백업 폴더 없음
 Aucun fichier inutile.	불필요한 파일이 없습니다.
+Aucun mail trouvé.	메일을 찾지 못했어요.
 Aucune boîte mail connectée.	연결된 메일함이 없습니다.
 Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cette étape.	USB 메모리나 디스크가 감지되지 않습니다. 연결한 후(USB-C 어댑터) 이 단계를 다시 여세요.
 Aucune vidéo n'a pu être réduite davantage.	더 줄일 수 있는 동영상이 없습니다.
@@ -158,6 +161,8 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	이번 달
 Ce que je nettoie tout seul	제가 알아서 정리하는 것
 Ces 6 mois : %1	최근 6개월: %1
+Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	이 메일은 계정 휴지통으로 이동하며 약 30일간 복구할 수 있어요.
+Cet expéditeur est déjà protégé en entier.	이 보낸 사람은 이미 전체가 보호돼 있어요.
 Cette année	올해
 Changer	변경
 Changer de compte	계정 변경
@@ -196,6 +201,7 @@ Clean Smart trouve en un clic :	Clean Smart가 한 번의 탭으로 찾아냅니
 Clé USB (démonstration)	USB 메모리(데모)
 Clé USB ou disque dur, avec un adaptateur USB-C	USB 메모리 또는 외장 하드, USB-C 어댑터 사용
 Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.	보관할 메일을 체크하세요. 첨부 파일과 함께 백업 폴더로 복사됩니다. 중단되면 다음에 멈춘 곳부터 이어집니다.
+Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.	체크하면 보관합니다. 방패 🛡️는 폴더를 영구히 보호해요(Clean Smart는 절대 삭제하지 않음). 사진 한 장만 보호하려면 👁️를 눌러 고르세요. 중복·실패한 사진은 복사하지 않아요.
 Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Une photo seule se protège avec ⭐ (favori) dans la galerie. Les doublons et photos ratées ne sont pas copiés.	체크하면 보관합니다. 방패 🛡️는 폴더를 영구히 보호해요(Clean Smart는 절대 삭제하지 않음). 사진 한 장은 갤러리에서 ⭐(즐겨찾기)로 보호하세요. 중복·실패한 사진은 복사하지 않아요.
 Colis et livraisons	택배 및 배송
 Combien de place faut-il ?	공간이 얼마나 필요할까요?
@@ -269,6 +275,7 @@ Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) s
 Elles sont déjà toutes en favori 👍	이미 모두 즐겨찾기입니다 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	데모 모드에서는 파일을 처리하지 않습니다. 실제로 하려면 데모를 종료하세요(옵션).
 En pleine forme	최상의 상태
+Enlever du téléphone ?	휴대폰에서 제거할까요?
 Envoyer %1	%1 보내기
 Envoyer le PDF souvenir	추억 PDF 보내기
 Envoyer le lien par e-mail · Exporter une fois	이메일로 다운로드 링크 보내기 · 한 번 내보내기
@@ -336,6 +343,7 @@ J'ai traité tous les fichiers	모든 파일을 처리했습니다
 Jamais jetés, rangés dans « Protégés »	절대 버리지 않고 「보호됨」에 정리
 Je libère la boîte	메일함 비우기
 Je libère la place	공간 확보
+Je lis les mails…	메일을 읽는 중…
 Je mets l'important à l'abri	중요한 것 지키기
 Je mets à l'abri	안전하게 보관해요
 Je mets à l'abri les bonnes	좋은 사진 지키기
@@ -378,6 +386,7 @@ Le disque n'a plus assez de place : il reste %1, il faut environ %2 pour ce fich
 Le disque n'est pas accessible.\n\n• Vérifie qu'il est bien branché (adaptateur USB-C).\n• Dans l'étape « Le disque », choisis le dossier à nouveau.	디스크에 접근할 수 없습니다.\n\n• 제대로 연결되었는지 확인하세요(USB-C 어댑터).\n• 「디스크」 단계에서 폴더를 다시 선택하세요.
 Le dossier de sauvegarde n'est pas accessible. Ouvre Clean Smart > Options pour le choisir.	백업 폴더에 접근할 수 없습니다. Clean Smart > 옵션에서 선택하세요.
 Le dossier de sauvegarde n'est plus accessible. Choisis-le à nouveau.	백업 폴더에 더 이상 접근할 수 없습니다. 다시 선택하세요.
+Le dossier entier est déjà protégé.	폴더 전체가 이미 보호돼 있어요.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	디스크에서 「%1」 폴더를 찾을 수 없습니다. 디스크가 연결되었는지 확인하세요(2단계).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	현재 파일을 먼저 마칩니다. 이미 복사된 파일은 안전하며, 나머지는 다음에 중복 없이.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google 메일의 링크는 약 일주일 후 만료됩니다: 그런 경우 내보내기를 다시 요청하세요(잃는 것 없이 중복 없이 계속합니다).
@@ -446,6 +455,7 @@ Mes règles	내 규칙
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	이미 백업된 %1개월 지난 사진을 휴지통으로 보냅니다
 Mettre à l'abri	안전하게 보관
 Mettre à l'abri l'important	중요한 것을 안전하게 보관하는 중
+Mettre à la corbeille ?	휴지통으로 옮길까요?
 Miniatures	썸네일
 Mise à jour	업데이트 중
 Mise à l'abri	안전하게 보관
@@ -486,6 +496,7 @@ Oublier	삭제
 Oublier ce compte ?	이 계정을 삭제할까요?
 Oui, c'est fini	네, 끝났어요
 Oui, chaque dimanche	네, 매주 일요일
+Oui, enlever	네, 제거
 Oui, vas-y	네, 시작해 주세요
 Ouverte aujourd'hui	오늘 열었음
 Ouverte il y a %1	%1 전에 열었음
@@ -682,6 +693,8 @@ Touche ici : elle se télécharge et s'installe toute seule (Android te demande 
 Touche ici pour la télécharger, puis ouvre le fichier pour l'installer	여기를 탭해 다운로드한 후 파일을 열어 설치하세요
 Touche ici pour la version complète ou une question	정식 버전이나 문의는 여기를 탭하세요
 Touche le gros bouton vert : Clean Smart te guide, un écran après l'autre. Rien n'est effacé pour de bon avant 30 jours.	큰 초록 버튼을 누르세요. Clean Smart가 화면마다 안내합니다. 30일 전에는 아무것도 영구 삭제되지 않습니다.
+Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.	삭제할 메일을 누르세요. 계정 휴지통(30일)으로 이동해요. 보호한 메일은 삭제할 수 없어요.
+Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	삭제할 사진을 누르세요. Android 휴지통(30일)으로 이동해요. 보호한 사진은 삭제할 수 없어요. 먼저 보호를 해제하세요.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	버릴 사진을 누르세요. 나머지는 모두 보관됩니다. 길게 누르기: 크게 보기.
 Touche pour fermer	눌러서 닫기
 Touche pour vérifier à nouveau	다시 확인하려면 누르세요
@@ -690,8 +703,10 @@ Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désab
 Touche un expéditeur dans « Qui t'écrit le plus » pour choisir	「나에게 가장 많이 보내는 사람」에서 보낸 사람을 탭해 선택하세요
 Touche un fichier pour l'ouvrir. Décoche ceux à garder.	파일을 누르면 열려요. 남길 파일은 체크를 해제하세요.
 Touche un mail pour le garder.	남길 메일을 누르세요.
+Touche un mail pour le protéger (🛡️) ou retirer la protection.	메일을 누르면 보호(🛡️)하거나 해제해요.
 Touche une image pour la cocher · appui long pour la voir en grand	이미지를 탭해 체크 · 길게 눌러 크게 보기
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	사진을 눌러 선택한 뒤 "정리"를 누르세요. 길게 누르면 크게 보입니다. 모두 휴지통으로 가며 되돌릴 수 있습니다.
+Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	사진을 누르면 보호(🛡️)하거나 해제해요. 길게 누르면 크게 보기.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	‘저장공간’을 누르고 ‘캐시 삭제’를 누른 다음 Clean Smart로 돌아오세요.
 Toucher pour analyser	탭해서 분석
 Toucher pour voir	탭해서 보기
@@ -933,6 +948,7 @@ vieux mails	통 오래된 메일
 ✅ %1 : %2 récupérés	✅ %1: %2 확보
 ✅ %1 : terminé et vérifié.\n	✅ %1: 완료 및 확인.\n
 ✅ %1 doublon(s) supprimé(s)	✅ 중복 %1개 삭제
+✅ %1 mail(s) mis à la corbeille	✅ 메일 %1통을 휴지통으로 옮겼어요
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 메일 %1통 저장 · PDF %2 · CleanSmart/Mails/index.html 보관함 업데이트
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ 중요한 메일 %1통 안전 · PDF %2개 모음 · index.html 보관함 업데이트
 ✅ %1 mails à l'abri · %2 PDF réunis · archive index.html à jour	✅ 메일 %1통 보관 · PDF %2개 모음 · index.html 보관함 갱신
@@ -1090,8 +1106,11 @@ vieux mails	통 오래된 메일
 🗑️ Corbeille vidée : %1 récupérés pour de bon	🗑️ 휴지통 비움: %1 완전히 확보
 🗑️ Dans la corbeille	🗑️ 휴지통 안
 🗑️ Désinstaller	🗑️ 제거
+🗑️ Effacer	🗑️ 삭제
+🗑️ Effacer %1 photo(s)	🗑️ 사진 %1장 삭제
 🗑️ Fichier supprimé du téléphone : place libre pour le suivant	🗑️ 휴대폰에서 파일 삭제: 다음 파일을 위한 공간 확보
 🗑️ Mes expéditeurs « toujours jeter »	🗑️ 「항상 버리기」 보낸 사람
+🗑️ Mettre %1 mail(s) à la corbeille	🗑️ 메일 %1통을 휴지통으로
 🗑️ Mettre %1 à la corbeille	🗑️ %1 휴지통으로
 🗑️ Ouvrir %1 pour effacer	🗑️ %1 열어서 삭제
 🗑️ Photos bientôt effacées pour de bon	🗑️ 사진이 곧 영구 삭제됩니다
@@ -1108,6 +1127,7 @@ vieux mails	통 오래된 메일
 🚫 Se désabonner	🚫 구독 취소
 🛟 Mettre à l'abri	🛟 안전하게 보관
 🛟 Mettre à l'abri ce qui compte	🛟 중요한 것을 안전하게 보관
+🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer.	🛟 새 기능: ‘안전하게 보관’. 보호할 사진과 메일을 고르면 다른 앱으로부터도 안전하고, 🛡️ 방패로 절대 지워지지 않아요.
 🛟 Rien n'est perdu	🛟 잃어버린 건 없어요
 🛟 À l'abri : protégé même des autres applis	🛟 안전 보관: 다른 앱으로부터도 보호
 🛡️ %1 (mises en favori)	🛡️ %1(즐겨찾기에 추가)
@@ -1118,6 +1138,7 @@ vieux mails	통 오래된 메일
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ 은행, 관공서, 건강 관련 메일은 절대 휴지통으로 가지 않습니다.
 🛡️ Mes protégés	🛡️ 보호한 항목
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ 사본을 확인하기 전에는 %1을(를) 비우지 않습니다: 먼저 첫 번째 항목을 체크하세요.
+🛡️ Protéger	🛡️ 보호
 🛡️ Protéger (%1)	🛡️ 보호(%1)
 🛡️ Ranger mes mails importants	🛡️ 중요한 메일 정리
 🛡️ Ses mails ne seront jamais jetés	🛡️ 이 사람의 메일은 절대 버리지 않습니다
