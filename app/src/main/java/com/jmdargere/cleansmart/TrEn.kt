@@ -1183,5 +1183,9 @@ object TrEn {
         put("Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.", "Tap a photo to protect it (🛡️) or remove protection. Long press: enlarge.")
         put("Le dossier entier est déjà protégé.", "The whole folder is already protected.")
         put("Coche pour mettre à l'abri. Le bouclier 🛡️ protège le dossier pour toujours : Clean Smart ne l'efface jamais. Pour protéger une seule photo, touche 👁️ et choisis-la. Les doublons et photos ratées ne sont pas copiés.", "Tick to put safe. The shield 🛡️ protects the folder forever: Clean Smart never deletes it. To protect a single photo, tap 👁️ and pick it. Duplicates and failed photos are not copied.")
+        put("Touche un mail pour le protéger (🛡️) ou retirer la protection.", "Tap a mail to protect it (🛡️) or remove protection.")
+        put("Cet expéditeur est déjà protégé en entier.", "This sender is already fully protected.")
+        put("Je lis les mails…", "Reading the mails…")
+        put("Aucun mail trouvé.", "No mail found.")
     } }
 }

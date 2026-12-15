@@ -47,6 +47,20 @@ object Proteges {
         return ajout
     }
 
+    /** Mails protégés un par un (« compte|uid »), depuis « Mettre à l'abri › 👁️ ». */
+    fun mailsUid(ctx: Context, compte: String): Set<Long> =
+        (p(ctx).getStringSet("mailsUid", emptySet()) ?: emptySet()).mapNotNull { k ->
+            if (k.substringBefore('|') == compte) k.substringAfter('|').toLongOrNull() else null }.toSet()
+
+    fun mailUidBasculer(ctx: Context, compte: String, uid: Long, nom: String): Boolean {
+        val a = p(ctx).getStringSet("mailsUid", emptySet())?.toSet() ?: emptySet()
+        val k = "$compte|$uid"
+        val ajout = k !in a
+        p(ctx).edit().putStringSet("mailsUid", if (ajout) a + k else a - k).apply()
+        note(ctx, (if (ajout) "🛡️ " else "↩️ ") + nom)
+        return ajout
+    }
+
     // --- journal
     fun journal(ctx: Context): List<String> =
         (p(ctx).getString("journal", "") ?: "").split("\n").filter { it.isNotBlank() }
@@ -58,7 +72,7 @@ object Proteges {
     }
 
     // --- rappel : combien d'éléments protégés depuis la dernière mise à l'abri
-    fun total(ctx: Context): Int = dossiers(ctx).size + mails(ctx).size + photosCles(ctx).size
+    fun total(ctx: Context): Int = dossiers(ctx).size + mails(ctx).size + photosCles(ctx).size + (p(ctx).getStringSet("mailsUid", emptySet())?.size ?: 0)
     fun marquerAbri(ctx: Context) { p(ctx).edit().putInt("abriNb", total(ctx)).putLong("abriQuand", System.currentTimeMillis()).apply() }
     fun nouveauxDepuisAbri(ctx: Context): Int = (total(ctx) - p(ctx).getInt("abriNb", 0)).coerceAtLeast(0)
 }

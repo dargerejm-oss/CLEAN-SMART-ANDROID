@@ -394,7 +394,9 @@ class MailCleaner(private val ctx: Context) {
             val trash = findTrash(st) ?: throw MailException(Tr.t("Dossier Corbeille introuvable sur ce compte."))
             inbox = (((if (dansSpam || c is MailCriteria.Spam) findSpam(st) else st.getFolder("INBOX"))
                 ?: throw MailException(Tr.t("Dossier Spam introuvable sur ce compte."))) as IMAPFolder).apply { open(Folder.READ_WRITE) }
-            val all = trouver(inbox, c, spam = dansSpam || c is MailCriteria.Spam).toTypedArray()
+            val enSpam = dansSpam || c is MailCriteria.Spam
+            val gardes = if (enSpam) emptySet() else Proteges.mailsUid(ctx, account().email)   // mails protégés un par un
+            val all = trouver(inbox, c, spam = enSpam).filter { m -> gardes.isEmpty() || runCatching { inbox.getUID(m) !in gardes }.getOrDefault(true) }.toTypedArray()
             derniersOctets = all.sumOf { m -> runCatching { m.size.toLong().coerceAtLeast(0) }.getOrDefault(0L) }
             derniersIds = if (dansSpam || c is MailCriteria.Spam) emptyList()
                           else all.mapNotNull { m -> runCatching { (m as javax.mail.internet.MimeMessage).messageID }.getOrNull() }
@@ -657,6 +659,27 @@ class MailCleaner(private val ctx: Context) {
                 inbox.search(FromStringTerm(e.trim())).forEach { m -> out += inbox.getUID(m) }
             }
             return out.toList()
+        } finally {
+            runCatching { if (inbox?.isOpen == true) inbox.close(false) }
+            runCatching { st.close() }
+        }
+    }
+
+    /** 2.3.14 : tous les mails d'un expéditeur (même les importants), pour choisir ceux à protéger un par un. */
+    fun mailsDe(email: String, max: Int = 400): List<BigMail> {
+        val st = connect()
+        var inbox: IMAPFolder? = null
+        try {
+            inbox = (st.getFolder("INBOX") as IMAPFolder).apply { open(Folder.READ_ONLY) }
+            val msgs = inbox.search(FromStringTerm(email.trim())).takeLast(max).toTypedArray()
+            inbox.fetch(msgs, FetchProfile().apply { add(FetchProfile.Item.ENVELOPE); add(FetchProfile.Item.SIZE); add(UIDFolder.FetchProfileItem.UID) })
+            return msgs.mapNotNull { m ->
+                runCatching {
+                    val ia = m.from?.firstOrNull() as? InternetAddress
+                    BigMail(ia?.personal?.takeIf { it.isNotBlank() } ?: ia?.address ?: "", m.subject ?: "",
+                        m.size.coerceAtLeast(0).toLong(), (m.receivedDate ?: m.sentDate)?.time ?: 0L, inbox.getUID(m))
+                }.getOrNull()
+            }.sortedByDescending { it.date }
         } finally {
             runCatching { if (inbox?.isOpen == true) inbox.close(false) }
             runCatching { st.close() }

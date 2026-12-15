@@ -54,6 +54,7 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
     var filtre by remember { mutableStateOf("") }
     var mesProteges by remember { mutableStateOf(false) }
     var voir by remember { mutableStateOf<String?>(null) }
+    var voirMails by remember { mutableStateOf<String?>(null) }
     LaunchedEffect(Unit) { if (!vm.abriPret && vm.busy == null) vm.abriPreparer() else vm.abriRafraichir() }
     val v = vm.protegesVersion   // lu pour redessiner quand un 🛡️ change
     val dossiersProteges = remember(v) { Proteges.dossiers(ctx) }
@@ -137,7 +138,7 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
                         val on = s.email in vm.abriExpSel
                         val prot = s.email in mailsProteges
                         LigneAbri(on, { vm.abriExpSel = if (on) vm.abriExpSel - s.email else vm.abriExpSel + s.email },
-                            s.name.ifBlank { s.email }, s.email + " · " + Tr.t("%1 mails", fmtNum(s.count)), prot) { vm.abriProtegerExp(s.email) }
+                            s.name.ifBlank { s.email }, s.email + " · " + Tr.t("%1 mails", fmtNum(s.count)), prot, voir = { voirMails = s.email }) { vm.abriProtegerExp(s.email) }
                     }
                 }
             }
@@ -154,6 +155,7 @@ fun Abri(vm: AppViewModel, chooseFolder: () -> Unit) {
     }
     if (mesProteges) MesProteges(vm) { mesProteges = false }
     voir?.let { PhotosDossier(vm, it) { voir = null } }
+    voirMails?.let { MailsExpediteur(vm, it) { voirMails = null } }
 }
 
 @Composable
@@ -266,6 +268,45 @@ private fun PhotosDossier(vm: AppViewModel, dossier: String, fermer: () -> Unit)
             Box(Modifier.fillMaxSize().background(Color.Black).clickable { grand = null }) {
                 Vignette(m, 1024, Modifier.fillMaxSize(), androidx.compose.ui.layout.ContentScale.Fit)
             }
+        }
+    }
+}
+
+/** 👁️ Les mails d'un expéditeur : touche un mail pour le protéger (🛡️) ou retirer la protection. */
+@Composable
+private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit) {
+    val ctx = LocalContext.current
+    val v = vm.protegesVersion
+    val protegesUid = remember(v) { Proteges.mailsUid(ctx, vm.mailAccount.email) }
+    val expProtege = remember(v) { email.lowercase() in Proteges.mails(ctx) }
+    var liste by remember { mutableStateOf<List<com.jmdargere.cleansmart.data.BigMail>?>(null) }
+    LaunchedEffect(email) { liste = vm.abriMailsDe(email) }
+    val fmt = remember { java.text.SimpleDateFormat("dd/MM/yyyy", java.util.Locale.getDefault()) }
+    androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
+        Column(Modifier.fillMaxSize().background(Carte).padding(12.dp)) {
+            Text("✉️ $email", fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, color = Bleu, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            Text(Tr.t("Touche un mail pour le protéger (🛡️) ou retirer la protection.") +
+                (if (expProtege) "  " + Tr.t("Cet expéditeur est déjà protégé en entier.") else ""),
+                color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(vertical = 6.dp))
+            val l = liste
+            if (l == null) Text(Tr.t("Je lis les mails…"), color = Gris, modifier = Modifier.padding(8.dp))
+            else if (l.isEmpty()) Text(Tr.t("Aucun mail trouvé."), color = Gris, modifier = Modifier.padding(8.dp))
+            LazyColumn(Modifier.weight(1f)) {
+                items(l.orEmpty(), key = { it.uid }) { m ->
+                    val prot = expProtege || m.uid in protegesUid
+                    Row(Modifier.fillMaxWidth().padding(vertical = 3.dp).background(Carte2, RoundedCornerShape(12.dp))
+                        .clickable(enabled = !expProtege) { vm.abriProtegerMail(m) }.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text(m.subject.ifBlank { Tr.t("(sans objet)") }, fontWeight = FontWeight.Bold, fontSize = 14.sp, maxLines = 2, overflow = TextOverflow.Ellipsis, color = Texte)
+                            Text(fmt.format(java.util.Date(m.date)), color = Gris, fontSize = 12.sp)
+                        }
+                        if (prot) Text("🛡️", fontSize = 22.sp, color = Vert)
+                    }
+                }
+            }
+            Gap(8)
+            BigButton(Tr.t("Fermer"), color = Vert, onClick = fermer)
         }
     }
 }

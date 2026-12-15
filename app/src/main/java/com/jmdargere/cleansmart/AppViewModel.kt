@@ -1472,6 +1472,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun abriProtegerPhoto(m: MediaItem) { com.jmdargere.cleansmart.data.Proteges.photoBasculer(ctx, m.key, m.name); abriRafraichir() }
     /** Photos de chaque dossier, pour les voir et en protéger une par une. */
     var abriParDossier: Map<String, List<MediaItem>> = emptyMap(); private set
+    fun abriProtegerMail(m: com.jmdargere.cleansmart.data.BigMail) {
+        com.jmdargere.cleansmart.data.Proteges.mailUidBasculer(ctx, mailAccount.email, m.uid, m.subject.ifBlank { m.from }); abriRafraichir()
+    }
+    /** Les mails d'un expéditeur (pour 👁️), lus sur le serveur. */
+    suspend fun abriMailsDe(email: String): List<com.jmdargere.cleansmart.data.BigMail> =
+        if (demo) emptyList() else withContext(Dispatchers.IO) { runCatching { mail.mailsDe(email) }.getOrDefault(emptyList()) }
     fun abriProtegerExp(email: String) { com.jmdargere.cleansmart.data.Proteges.mailBasculer(ctx, email); abriRafraichir() }
 
     /** Prépare les listes : dossiers de photos, expéditeurs (tes contacts, les importants et les protégés sont cochés d'office). */
@@ -1535,6 +1541,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                     mail.listWithAttachments(3000, progress(Tr.t("Recherche des mails avec PDF"))).filter { it.hasPdf }.map { it.uid }
                 }
                 if (abriFactures && r != null) uids += r.aGarder
+                uids += com.jmdargere.cleansmart.data.Proteges.mailsUid(ctx, mailAccount.email)
             }
             if (uids.isNotEmpty()) {
                 val saved = java.util.concurrent.CopyOnWriteArrayList<com.jmdargere.cleansmart.data.SavedMail>()
