@@ -597,6 +597,8 @@ private fun Accueil(
 /** La carte « mon telephone » : la note de sante dans le cercle, la place libre, ce qui a deja ete libere. */
 @Composable
 private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit) {
+    var histo by remember { mutableStateOf(false) }
+    if (histo) HistoriqueDialog(vm.freed) { histo = false }
     val s = vm.sante
     val couleur = sableCouleur(s.note / 100f)
     BoxCard(onClick = onClick) {
@@ -622,6 +624,8 @@ private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit) {
                 Gap(2)
                 Text(Tr.t("%1 libres sur %2", fmtBytes(vm.storage.free), fmtBytes(vm.storage.total)), color = Texte, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                 if (vm.freed > 0) Text(Tr.t("🎉 %1 libérés au total", fmtBytes(vm.freed)), color = Vert, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                Text(Tr.t("📈 Mon historique"), color = Bleu, fontSize = 13.sp, fontWeight = FontWeight.Bold,
+                    modifier = Modifier.clickable { histo = true }.padding(vertical = 4.dp))
             }
         }
     }

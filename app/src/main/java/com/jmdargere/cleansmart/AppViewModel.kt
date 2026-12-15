@@ -580,7 +580,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     /** Compte Gmail : les mails et Google Photos partagent les memes 15 Go. */
     val mailGmail: Boolean get() = mailAccount.email.endsWith("@gmail.com", true) || mailAccount.email.endsWith("@googlemail.com", true)
 
-    private fun addFreed(b: Long) { freed += b; prefs.edit().putLong("freed", freed).apply() }
+    private fun addFreed(b: Long) { freed += b; prefs.edit().putLong("freed", freed).apply(); com.jmdargere.cleansmart.data.Historique.ajouter(getApplication<Application>(), b) }
     fun resetFreed() {
         freed = 0; mailJetes = 0; mailLibere = 0
         prefs.edit().putLong("freed", 0).putInt("mailJetes", 0).putLong("mailLibere", 0).apply()
@@ -1449,6 +1449,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     fun backupFolderLabel(): String = if (demo) Tr.t("Clé USB (démonstration)") else backup.folderLabel(settings.backupTree)
     fun backupReady(): Boolean = demo || backup.isUsable(settings.backupTree)
+    /** 2.3.14 : nom du cloud si le dossier de sauvegarde est chez OneDrive, Dropbox, Drive… (sinon null). */
+    fun backupCloud(): String? = if (demo) null else backup.cloud(settings.backupTree)
 
     /**
      * Sauvegarde INTELLIGENTE : seulement les bonnes photos. Les doublons en trop, les rafales en trop,

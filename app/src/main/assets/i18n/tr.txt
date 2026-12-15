@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	SD kart, USB bellek, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Bu dosya zaten kopyalandı ve doğrulandı. Tekrarlamak kopya oluşturmaz ama gereksizdir.\n\nMuhtemelen sonrakini (%1) istedin.
 Ce mois-ci	Bu ay
 Ce que je nettoie tout seul	Kendi başıma temizlediklerim
+Ces 6 mois : %1	Bu 6 ay: %1
 Cette année	Bu yıl
 Changer	Değiştir
 Changer de compte	Hesap değiştir
@@ -232,6 +233,7 @@ Disque	Disk
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disk tanınmadı: USB-C (OTG) adaptör kullan. exFAT biçimli bir bellek her yerde çalışır (FAT32 4 GB üzeri dosyaları reddeder).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disk dolu: daha büyük bir disk tak ve «Disk» adımında seç. Kaldığımız yerden kopyasız devam ederiz.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	İndirilenler'de 6 aydır dokunulmamış belgeler. Kontrol edilecek.
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	İki veya daha fazla kopyası olan belgeler, müzik ve diğer dosyalar (bit bit aynı). Bir kopya tutulur, diğerleri Clean Smart çöpüne (7 gün) gider. Fotoğraf ve videolar “Kopyalar”dadır.
 Données traitées	İşlenen veri
 Dossier	Klasör
 Dossier Corbeille introuvable sur ce compte.	Bu hesapta Çöp kutusu klasörü bulunamadı.
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	Boş klasörler
 Dossiers vides…	Boş klasörler…
 Doublons	Kopyalar
+Doublons de fichiers	Yinelenen dosyalar
+Doublons de fichiers…	Yinelenen dosyalar…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	Fazla kopyalar ve seri çekimler (en iyi fotoğraf korunur), siyah veya beyaz fotoğraflar, eski ekran görüntüleri. Tutmak için bir fotoğrafa dokun. Hepsi Galeri çöp kutusuna gider (30 gün).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Kopyalar, fazla seri çekimler, siyah veya beyaz fotoğraflar, eski ekran görüntüleri.
 Doublons, rafales, floues	Kopyalar, seri çekimler, bulanıklar
@@ -435,6 +439,7 @@ Mode d'emploi	Kullanım kılavuzu
 Mode d'emploi introuvable.	Kullanım kılavuzu bulunamadı.
 Mode démonstration terminé	Tanıtım modu bitti
 Modifier ▼	Değiştir ▼
+Mon historique	Geçmişim
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Uygulamayı sahte fotoğraf, e-posta ve kişilerle gösterir. Telefonda hiçbir şeye dokunulmaz: Clean Smart'ı tanıtmak için ideal.
 Mot de passe (vide = garder l'actuel)	Şifre (boş = mevcut şifreyi koru)
 Mot de passe d'application	Uygulama şifresi
@@ -486,6 +491,7 @@ PHOTOS ET VIDÉOS	FOTOĞRAFLAR VE VİDEOLAR
 PROTECTION	KORUMA
 Pas de nouvelle depuis %1 s : j'attends encore	%1 sn'dir haber yok: hâlâ bekliyorum
 Pas de photos pour cette période.	Bu dönem için fotoğraf yok.
+Pas encore d'historique : il se remplit à chaque ménage.	Henüz geçmiş yok: her temizlikte dolar.
 Pas encore de ménage : touche ici pour commencer	Henüz temizlik yok: başlamak için buraya dokun
 Pas encore regardé	Henüz bakılmadı
 Pas maintenant	Şimdi değil
@@ -505,6 +511,7 @@ Photos similaires	Benzer fotoğraflar
 Photos, téléphone et mails, étape par étape	Fotoğraflar, telefon ve e-postalar, adım adım
 Photos, téléphone, mails, sauvegarde, Google Photos…	Fotoğraflar, telefon, e-postalar, yedek, Google Fotoğraflar…
 Place libre sur le téléphone : %1 → %2	Telefondaki boş alan: %1 → %2
+Place libérée chaque mois	Her ay açılan alan
 Place prise : %1	Kapladığı yer: %1
 Plus d'outils	Daha fazla araç
 Plus de 100 Mo chacune	Her biri 100 MB'tan büyük
@@ -874,6 +881,8 @@ vieux mails	eski e-posta
 ⏳ copie en cours…	⏳ kopyalanıyor…
 ⏳ plus tard	⏳ sonra
 ⏹ Arrêter	⏹ Durdur
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Bulut klasörü (%1): kopya %1 uygulaması tarafından gönderilir. Wi-Fi’yi açık tut ve bitmesini bekle: USB belleğe göre daha yavaştır.
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Bulut da olur: açılan pencerede OneDrive, Dropbox, Google Drive veya Nextcloud klasörü seç (sunuluyorsa).
 ☑️ Tout cocher	☑️ Tümünü işaretle
 ⚙️ Cache des applis et fichiers système	⚙️ Uygulama önbelleği ve sistem dosyaları
 ⚙️ Options	⚙️ Seçenekler
@@ -985,6 +994,7 @@ vieux mails	eski e-posta
 👉 À faire maintenant	👉 Şimdi yapılacak
 👉 à télécharger puis traiter	👉 indirilip işlenecek
 👍 Tu as déjà la dernière version (%1)	👍 Zaten en son sürüm sende (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 Yinelenen dosyalar (belgeler, müzik…), kazanılan alanın “📈 Geçmişim”i ve buluta yedekleme.
 👯 Mails en double	👯 Kopya e-postalar
 💡 Aide	💡 Yardım
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 İpucu: artık almamak için abonelikten çık («Sana en çok kim yazıyor» listesindeki düğme).
@@ -1004,6 +1014,7 @@ vieux mails	eski e-posta
 📂 Traiter un fichier ZIP	📂 Bir ZIP dosyası işle
 📂 Traiter un fichier ZIP à la main	📂 Bir ZIP dosyasını elle işle
 📅 Ton rapport du mois	📅 Aylık raporun
+📈 Mon historique	📈 Geçmişim
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Çubuğun altındaki küçük pano her şeyin iyi çalıştığını gösterir.
 📎 Gros mails	📎 Büyük e-postalar
 📕 Cocher les PDF	📕 PDF'leri işaretle

@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	Kartu SD, flashdisk USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	File ini sudah disalin dan diperiksa. Mengulanginya tidak membuat duplikat, tetapi tidak perlu.\n\nMungkin maksudmu yang berikutnya (%1).
 Ce mois-ci	Bulan ini
 Ce que je nettoie tout seul	Yang saya bersihkan sendiri
+Ces 6 mois : %1	6 bulan ini: %1
 Cette année	Tahun ini
 Changer	Ubah
 Changer de compte	Ganti akun
@@ -232,6 +233,7 @@ Disque	Disk
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disk tidak dikenali: gunakan adaptor USB-C (OTG). Flashdisk berformat exFAT berfungsi di mana saja (FAT32 menolak file di atas 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disk penuh: pasang disk yang lebih besar dan pilih di langkah «Disk». Kami lanjut dari posisi terakhir, tanpa duplikat.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Dokumen di Unduhan yang tidak disentuh selama 6 bulan. Perlu dicek.
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	Dokumen, musik, dan file lain yang ada dua salinan atau lebih (identik bit demi bit). Satu salinan disimpan; sisanya masuk ke tempat sampah Clean Smart (7 hari). Foto dan video ada di “Duplikat”.
 Données traitées	Data diproses
 Dossier	Folder
 Dossier Corbeille introuvable sur ce compte.	Folder Sampah tidak ditemukan di akun ini.
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	Folder kosong
 Dossiers vides…	Folder kosong…
 Doublons	Duplikat
+Doublons de fichiers	File duplikat
+Doublons de fichiers…	File duplikat…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	Duplikat dan foto beruntun berlebih (foto terbaik disimpan), foto hitam atau putih, tangkapan layar lama. Ketuk foto untuk menyimpannya. Semua masuk ke tempat sampah Galeri (30 hari).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Duplikat, foto beruntun berlebih, foto hitam atau putih, tangkapan layar lama.
 Doublons, rafales, floues	Duplikat, beruntun, buram
@@ -435,6 +439,7 @@ Mode d'emploi	Panduan penggunaan
 Mode d'emploi introuvable.	Panduan penggunaan tidak ditemukan.
 Mode démonstration terminé	Mode demo selesai
 Modifier ▼	Ubah ▼
+Mon historique	Riwayatku
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Menampilkan aplikasi dengan foto, email, dan kontak palsu. Tidak ada yang disentuh di ponsel: ideal untuk memperkenalkan Clean Smart.
 Mot de passe (vide = garder l'actuel)	Sandi (kosong = pakai yang sekarang)
 Mot de passe d'application	Sandi aplikasi
@@ -486,6 +491,7 @@ PHOTOS ET VIDÉOS	FOTO DAN VIDEO
 PROTECTION	PERLINDUNGAN
 Pas de nouvelle depuis %1 s : j'attends encore	Tidak ada kabar selama %1 dtk: masih menunggu
 Pas de photos pour cette période.	Tidak ada foto untuk periode ini.
+Pas encore d'historique : il se remplit à chaque ménage.	Belum ada riwayat: akan terisi setiap kali membersihkan.
 Pas encore de ménage : touche ici pour commencer	Belum ada pembersihan: sentuh di sini untuk mulai
 Pas encore regardé	Belum diperiksa
 Pas maintenant	Nanti saja
@@ -505,6 +511,7 @@ Photos similaires	Foto mirip
 Photos, téléphone et mails, étape par étape	Foto, ponsel, dan email, langkah demi langkah
 Photos, téléphone, mails, sauvegarde, Google Photos…	Foto, ponsel, email, cadangan, Google Foto…
 Place libre sur le téléphone : %1 → %2	Ruang kosong di ponsel: %1 → %2
+Place libérée chaque mois	Ruang yang dibebaskan tiap bulan
 Place prise : %1	Ruang terpakai: %1
 Plus d'outils	Alat lainnya
 Plus de 100 Mo chacune	Masing-masing di atas 100 MB
@@ -874,6 +881,8 @@ vieux mails	email lama
 ⏳ copie en cours…	⏳ menyalin…
 ⏳ plus tard	⏳ nanti
 ⏹ Arrêter	⏹ Hentikan
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Folder cloud (%1): salinan dikirim oleh aplikasi %1. Biarkan Wi-Fi menyala dan tunggu sampai selesai: lebih lambat daripada flash disk USB.
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Cloud juga bisa: di jendela yang terbuka, pilih folder OneDrive, Dropbox, Google Drive, atau Nextcloud (jika tersedia).
 ☑️ Tout cocher	☑️ Centang semua
 ⚙️ Cache des applis et fichiers système	⚙️ Cache aplikasi dan file sistem
 ⚙️ Options	⚙️ Opsi
@@ -985,6 +994,7 @@ vieux mails	email lama
 👉 À faire maintenant	👉 Yang harus dilakukan sekarang
 👉 à télécharger puis traiter	👉 unduh lalu proses
 👍 Tu as déjà la dernière version (%1)	👍 Kamu sudah punya versi terbaru (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 File duplikat (dokumen, musik…), “📈 Riwayatku” ruang yang didapat, dan pencadangan ke cloud.
 👯 Mails en double	👯 Email ganda
 💡 Aide	💡 Bantuan
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Tips: berhenti berlangganan agar tidak menerimanya lagi (tombol di daftar «Siapa yang paling sering mengirim email»).
@@ -1004,6 +1014,7 @@ vieux mails	email lama
 📂 Traiter un fichier ZIP	📂 Proses file ZIP
 📂 Traiter un fichier ZIP à la main	📂 Proses file ZIP secara manual
 📅 Ton rapport du mois	📅 Laporan bulananmu
+📈 Mon historique	📈 Riwayatku
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Panel kecil di bawah bilah menunjukkan semuanya berjalan baik.
 📎 Gros mails	📎 Email besar
 📕 Cocher les PDF	📕 Centang PDF

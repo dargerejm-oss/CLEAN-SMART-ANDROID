@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	بطاقة SD، ذاكرة USB، Google Driv
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	هذا الملف نُسخ وتم التحقق منه سابقًا. إعادته لن تنشئ مكررات، لكنها غير ضرورية.\n\nربما تقصد الملف التالي (%1).
 Ce mois-ci	هذا الشهر
 Ce que je nettoie tout seul	ما أنظفه بنفسي
+Ces 6 mois : %1	هذه الأشهر الستة: %1
 Cette année	هذه السنة
 Changer	تغيير
 Changer de compte	تغيير الحساب
@@ -232,6 +233,7 @@ Disque	القرص
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	القرص غير معروف: استخدم محول USB-C (OTG). ذاكرة USB بتنسيق exFAT تعمل في كل مكان (FAT32 يرفض الملفات فوق 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	القرص ممتلئ: صِل قرصًا أكبر واختره في خطوة «القرص». نتابع من حيث توقفنا دون تكرار.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	مستندات في Download لم تُلمس منذ 6 أشهر، للمراجعة.
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	مستندات وموسيقى وملفات أخرى موجودة في نسختين أو أكثر (متطابقة بت ببت). تُحفَظ نسخة واحدة وتذهب البقية إلى سلة Clean Smart (7 أيام). الصور والفيديوهات في «المكررات».
 Données traitées	البيانات المعالجة
 Dossier	مجلد
 Dossier Corbeille introuvable sur ce compte.	لم يُعثر على مجلد السلة في هذا الحساب
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	مجلدات فارغة
 Dossiers vides…	مجلدات فارغة…
 Doublons	مكررات
+Doublons de fichiers	الملفات المكررة
+Doublons de fichiers…	الملفات المكررة…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	المكررات والمتتابعات الزائدة (يُحتفظ بالأفضل)، الصور السوداء أو البيضاء، لقطات الشاشة القديمة. المس صورة للاحتفاظ بها. كل شيء يذهب إلى سلة المعرض (30 يومًا).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	مكررات، متتابعات زائدة، صور سوداء أو بيضاء، لقطات شاشة قديمة
 Doublons, rafales, floues	مكررات، متتابعات، ضبابية
@@ -434,6 +438,7 @@ Mode d'emploi	دليل الاستخدام
 Mode d'emploi introuvable.	لم يُعثر على دليل الاستخدام
 Mode démonstration terminé	تم الخروج من وضع العرض
 Modifier ▼	تعديل ▼
+Mon historique	سجلي
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	يعرض التطبيق بصور ورسائل وجهات اتصال وهمية. لا يُلمس شيء على الهاتف: مثالي لعرض Clean Smart.
 Mot de passe (vide = garder l'actuel)	كلمة المرور (فارغة = الإبقاء على الحالية)
 Mot de passe d'application	كلمة مرور التطبيق
@@ -485,6 +490,7 @@ PHOTOS ET VIDÉOS	الصور والفيديوهات
 PROTECTION	الحماية
 Pas de nouvelle depuis %1 s : j'attends encore	لا جديد منذ %1 ث: ما زلت أنتظر
 Pas de photos pour cette période.	لا توجد صور في هذه الفترة
+Pas encore d'historique : il se remplit à chaque ménage.	لا يوجد سجل بعد: يمتلئ مع كل تنظيف.
 Pas encore de ménage : touche ici pour commencer	لم يتم التنظيف بعد: المس هنا للبدء
 Pas encore regardé	لم يُفحص بعد
 Pas maintenant	ليس الآن
@@ -504,6 +510,7 @@ Photos similaires	صور متشابهة
 Photos, téléphone et mails, étape par étape	الصور، الهاتف والرسائل، خطوة بخطوة.
 Photos, téléphone, mails, sauvegarde, Google Photos…	الصور، الهاتف، البريد، النسخ الاحتياطي، صور Google…
 Place libre sur le téléphone : %1 → %2	المساحة الحرة على الهاتف: %1 ← %2
+Place libérée chaque mois	المساحة المحررة كل شهر
 Place prise : %1	المساحة المستخدمة: %1
 Plus d'outils	أدوات إضافية
 Plus de 100 Mo chacune	كل ملف أكبر من 100 MB
@@ -873,6 +880,8 @@ vieux mails	رسائل قديمة
 ⏳ copie en cours…	⏳ جارٍ النسخ…
 ⏳ plus tard	⏳ لاحقًا
 ⏹ Arrêter	⏹ إيقاف
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ مجلد في السحابة (%1): تُرسَل النسخة عبر تطبيق %1. أبقِ الواي فاي مفعّلًا ودعها تنتهي: الأمر أبطأ من قرص USB.
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ السحابة تصلح أيضًا: في النافذة التي تُفتح اختر مجلدًا من OneDrive أو Dropbox أو Google Drive أو Nextcloud (إن كان متاحًا).
 ☑️ Tout cocher	☑️ اختر الكل
 ⚙️ Cache des applis et fichiers système	⚙️ ذاكرة التطبيقات المؤقتة وملفات النظام
 ⚙️ Options	⚙️ الخيارات
@@ -984,6 +993,7 @@ vieux mails	رسائل قديمة
 👉 À faire maintenant	👉 ما يجب فعله الآن
 👉 à télécharger puis traiter	👉 نزّل ثم عالج
 👍 Tu as déjà la dernière version (%1)	👍 لديك أحدث إصدار (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 الملفات المكررة (مستندات، موسيقى…)، و«📈 سجلي» للمساحة المكتسبة، والنسخ الاحتياطي إلى سحابة.
 👯 Mails en double	👯 رسائل مكررة
 💡 Aide	💡 مساعدة
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 نصيحة: ألغِ الاشتراك كي لا تستلمها بعد الآن (زر في قائمة «من يراسلك أكثر»).
@@ -1003,6 +1013,7 @@ vieux mails	رسائل قديمة
 📂 Traiter un fichier ZIP	📂 معالجة ملف ZIP
 📂 Traiter un fichier ZIP à la main	📂 معالجة ملف ZIP يدويًا
 📅 Ton rapport du mois	📅 تقريرك الشهري
+📈 Mon historique	📈 سجلي
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 لوحة صغيرة تحت الشريط تُظهر أن كل شيء يعمل جيدًا.
 📎 Gros mails	📎 رسائل كبيرة
 📕 Cocher les PDF	📕 اختر PDF

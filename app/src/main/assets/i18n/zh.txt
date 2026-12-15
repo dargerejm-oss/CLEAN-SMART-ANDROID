@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	SD 卡、U 盘、Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	此文件已复制并核对。重新运行不会产生重复，但没有必要。\n\n你可能想处理下一个（%1）。
 Ce mois-ci	本月
 Ce que je nettoie tout seul	我自动清理的内容
+Ces 6 mois : %1	这 6 个月：%1
 Cette année	今年
 Changer	更改
 Changer de compte	更换账号
@@ -232,6 +233,7 @@ Disque	磁盘
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	无法识别磁盘：请使用 USB-C（OTG）转接头。exFAT 格式的 U 盘到处可用（FAT32 不支持超过 4 GB 的文件）。
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	磁盘已满：插上更大的磁盘并在「磁盘」步骤中选择。我们会从中断处继续，不会重复。
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	下载中 6 个月未动过的文件。待检查。
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	有两份或更多份的文档、音乐和其他文件（逐位完全相同）。保留一份，其余放入 Clean Smart 回收站（7 天）。照片和视频在“重复项”中。
 Données traitées	已处理数据
 Dossier	文件夹
 Dossier Corbeille introuvable sur ce compte.	此账号中找不到回收站文件夹。
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	空文件夹
 Dossiers vides…	空文件夹…
 Doublons	重复
+Doublons de fichiers	重复文件
+Doublons de fichiers…	重复文件…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	多余的重复和连拍（保留最好的照片）、全黑或全白照片、旧截图。点一下照片即可保留。全部进入相册回收站（30 天）。
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	重复、多余连拍、全黑或全白照片、旧截图。
 Doublons, rafales, floues	重复、连拍、模糊
@@ -435,6 +439,7 @@ Mode d'emploi	使用说明
 Mode d'emploi introuvable.	找不到使用说明。
 Mode démonstration terminé	演示模式已结束
 Modifier ▼	修改 ▼
+Mon historique	我的历史
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	用虚构的照片、邮件和联系人展示应用。不会触碰手机上的任何内容：非常适合介绍 Clean Smart。
 Mot de passe (vide = garder l'actuel)	密码（留空 = 保留当前密码）
 Mot de passe d'application	应用专用密码
@@ -486,6 +491,7 @@ PHOTOS ET VIDÉOS	照片和视频
 PROTECTION	保护
 Pas de nouvelle depuis %1 s : j'attends encore	已有 %1 秒没有新进展：仍在等待
 Pas de photos pour cette période.	这个时段没有照片。
+Pas encore d'historique : il se remplit à chaque ménage.	还没有历史记录：每次清理后都会增加。
 Pas encore de ménage : touche ici pour commencer	还没清理过：点这里开始
 Pas encore regardé	还没查看
 Pas maintenant	暂不
@@ -505,6 +511,7 @@ Photos similaires	相似照片
 Photos, téléphone et mails, étape par étape	照片、手机和邮件，一步一步来
 Photos, téléphone, mails, sauvegarde, Google Photos…	照片、手机、邮件、备份、Google 相册…
 Place libre sur le téléphone : %1 → %2	手机可用空间：%1 → %2
+Place libérée chaque mois	每月释放的空间
 Place prise : %1	占用空间：%1
 Plus d'outils	更多工具
 Plus de 100 Mo chacune	每个超过 100 MB
@@ -874,6 +881,8 @@ vieux mails	封旧邮件
 ⏳ copie en cours…	⏳ 复制中…
 ⏳ plus tard	⏳ 稍后
 ⏹ Arrêter	⏹ 停止
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ 云端文件夹（%1）：备份由 %1 应用发送。请保持 Wi-Fi 连接并等待完成：比 U 盘慢。
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ 云盘也可以：在弹出的窗口中选择 OneDrive、Dropbox、Google Drive 或 Nextcloud 的文件夹（如果有提供）。
 ☑️ Tout cocher	☑️ 全部勾选
 ⚙️ Cache des applis et fichiers système	⚙️ 应用缓存和系统文件
 ⚙️ Options	⚙️ 选项
@@ -985,6 +994,7 @@ vieux mails	封旧邮件
 👉 À faire maintenant	👉 现在要做的
 👉 à télécharger puis traiter	👉 先下载再处理
 👍 Tu as déjà la dernière version (%1)	👍 你已经是最新版本（%1）
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 重复文件（文档、音乐等）、已释放空间的“📈 我的历史”，以及备份到云端。
 👯 Mails en double	👯 重复邮件
 💡 Aide	💡 帮助
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 提示：退订后就不会再收到（「给你发邮件最多的人」列表中的按钮）。
@@ -1004,6 +1014,7 @@ vieux mails	封旧邮件
 📂 Traiter un fichier ZIP	📂 处理 ZIP 文件
 📂 Traiter un fichier ZIP à la main	📂 手动处理 ZIP 文件
 📅 Ton rapport du mois	📅 你的月度报告
+📈 Mon historique	📈 我的历史
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 进度条下方的小面板显示一切运行正常。
 📎 Gros mails	📎 大邮件
 📕 Cocher les PDF	📕 勾选 PDF

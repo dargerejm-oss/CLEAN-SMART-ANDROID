@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	SD कार्ड, USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	यह फ़ाइल पहले ही कॉपी और जाँची जा चुकी है। दोबारा करने से डुप्लिकेट नहीं बनेंगे, पर ज़रूरत नहीं।\n\nशायद आप अगली फ़ाइल (%1) चाहते हैं।
 Ce mois-ci	यह महीना
 Ce que je nettoie tout seul	जो मैं ख़ुद साफ़ करता हूँ
+Ces 6 mois : %1	ये 6 महीने: %1
 Cette année	यह साल
 Changer	बदलें
 Changer de compte	खाता बदलें
@@ -232,6 +233,7 @@ Disque	डिस्क
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	डिस्क पहचानी नहीं गई: USB-C (OTG) एडेप्टर इस्तेमाल करें। exFAT में फ़ॉर्मेट की USB हर जगह काम करती है (FAT32 में 4 GB से बड़ी फ़ाइलें नहीं जातीं)।
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	डिस्क भरी है: बड़ी डिस्क लगाएँ और «डिस्क» चरण में चुनें। हम वहीं से बिना दोहराव के आगे बढ़ते हैं।
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Download में 6 महीने से न छुए दस्तावेज़, जाँचने योग्य।
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	दस्तावेज़, संगीत और अन्य फ़ाइलें जो दो या ज़्यादा प्रतियों में हैं (बिट-दर-बिट एक जैसी)। एक प्रति रखी जाती है, बाकी Clean Smart के कचरे में (7 दिन) जाती हैं। फ़ोटो और वीडियो “डुप्लिकेट” में हैं।
 Données traitées	संसाधित डेटा
 Dossier	फ़ोल्डर
 Dossier Corbeille introuvable sur ce compte.	इस खाते में कूड़ेदान फ़ोल्डर नहीं मिला
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	खाली फ़ोल्डर
 Dossiers vides…	खाली फ़ोल्डर…
 Doublons	डुप्लिकेट
+Doublons de fichiers	डुप्लिकेट फ़ाइलें
+Doublons de fichiers…	डुप्लिकेट फ़ाइलें…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	डुप्लिकेट और अतिरिक्त बर्स्ट (सबसे अच्छी रखी जाती है), काली या सफ़ेद फ़ोटो, पुराने स्क्रीनशॉट। रखने के लिए फ़ोटो पर टैप करें। सब गैलरी के कूड़ेदान में जाता है (30 दिन)।
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	डुप्लिकेट, अतिरिक्त बर्स्ट, काली या सफ़ेद फ़ोटो, पुराने स्क्रीनशॉट
 Doublons, rafales, floues	डुप्लिकेट, बर्स्ट, धुंधली
@@ -434,6 +438,7 @@ Mode d'emploi	उपयोगकर्ता पुस्तिका
 Mode d'emploi introuvable.	उपयोगकर्ता पुस्तिका नहीं मिली
 Mode démonstration terminé	डेमो मोड बंद
 Modifier ▼	बदलें ▼
+Mon historique	मेरा इतिहास
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	नकली फ़ोटो, ईमेल और संपर्कों के साथ ऐप दिखाता है। फ़ोन पर कुछ नहीं छूता: Clean Smart दिखाने के लिए बढ़िया।
 Mot de passe (vide = garder l'actuel)	पासवर्ड (खाली = वही रखें)
 Mot de passe d'application	ऐप पासवर्ड
@@ -485,6 +490,7 @@ PHOTOS ET VIDÉOS	फ़ोटो और वीडियो
 PROTECTION	सुरक्षा
 Pas de nouvelle depuis %1 s : j'attends encore	%1 सेकंड से कोई खबर नहीं: अभी इंतज़ार कर रहा हूँ
 Pas de photos pour cette période.	इस अवधि में कोई फ़ोटो नहीं
+Pas encore d'historique : il se remplit à chaque ménage.	अभी कोई इतिहास नहीं: हर सफ़ाई के साथ भरता जाएगा।
 Pas encore de ménage : touche ici pour commencer	अभी तक सफ़ाई नहीं: शुरू करने के लिए यहाँ टैप करें
 Pas encore regardé	अभी देखा नहीं गया
 Pas maintenant	अभी नहीं
@@ -504,6 +510,7 @@ Photos similaires	मिलती-जुलती फ़ोटो
 Photos, téléphone et mails, étape par étape	फ़ोटो, फ़ोन और ईमेल, चरण दर चरण।
 Photos, téléphone, mails, sauvegarde, Google Photos…	फ़ोटो, फ़ोन, मेल, बैकअप, Google Photos…
 Place libre sur le téléphone : %1 → %2	फ़ोन में खाली जगह: %1 → %2
+Place libérée chaque mois	हर महीने खाली हुई जगह
 Place prise : %1	इस्तेमाल जगह: %1
 Plus d'outils	और औज़ार
 Plus de 100 Mo chacune	हर फ़ाइल 100 MB से ज़्यादा
@@ -873,6 +880,8 @@ vieux mails	पुराने ईमेल
 ⏳ copie en cours…	⏳ कॉपी हो रही है…
 ⏳ plus tard	⏳ बाद में
 ⏹ Arrêter	⏹ रोकें
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ क्लाउड फ़ोल्डर (%1): कॉपी %1 ऐप के ज़रिए भेजी जाती है। Wi-Fi चालू रखें और उसे पूरा होने दें: यह USB ड्राइव से धीमा है।
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ क्लाउड भी चलेगा: खुलने वाली विंडो में OneDrive, Dropbox, Google Drive या Nextcloud का फ़ोल्डर चुनें (अगर दिखे)।
 ☑️ Tout cocher	☑️ सब चुनें
 ⚙️ Cache des applis et fichiers système	⚙️ ऐप्स का कैश और सिस्टम फ़ाइलें
 ⚙️ Options	⚙️ विकल्प
@@ -984,6 +993,7 @@ vieux mails	पुराने ईमेल
 👉 À faire maintenant	👉 अभी क्या करें
 👉 à télécharger puis traiter	👉 डाउनलोड करें फिर प्रोसेस करें
 👍 Tu as déjà la dernière version (%1)	👍 आपके पास नवीनतम संस्करण है (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 डुप्लिकेट फ़ाइलें (दस्तावेज़, संगीत…), जगह के लाभ का “📈 मेरा इतिहास”, और क्लाउड में बैकअप।
 👯 Mails en double	👯 डुप्लिकेट ईमेल
 💡 Aide	💡 मदद
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 सुझाव: फिर न पाने के लिए सदस्यता छोड़ें («कौन आपको सबसे ज़्यादा लिखता है» सूची में बटन)।
@@ -1003,6 +1013,7 @@ vieux mails	पुराने ईमेल
 📂 Traiter un fichier ZIP	📂 ZIP फ़ाइल प्रोसेस करें
 📂 Traiter un fichier ZIP à la main	📂 ZIP फ़ाइल हाथ से प्रोसेस करें
 📅 Ton rapport du mois	📅 आपकी मासिक रिपोर्ट
+📈 Mon historique	📈 मेरा इतिहास
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 बार के नीचे एक छोटा पैनल दिखाता है कि सब ठीक चल रहा है।
 📎 Gros mails	📎 बड़े ईमेल
 📕 Cocher les PDF	📕 PDF चुनें

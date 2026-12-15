@@ -43,6 +43,7 @@ class Inutiles(private val ctx: Context) {
     private val PROTEGES = setOf("android", "dcim", "pictures", "download", "downloads", "music", "movies", "documents", "alarms",
         "notifications", "podcasts", "ringtones", "recordings", "audiobooks", "screenshots", "camera", ".cleansmart_corbeille")
     private val MEDIA = Regex("\\.(jpe?g|png|heic|heif|webp|gif|bmp|dng|mp4|mov|3gp|mkv|webm|mp3|m4a|aac|flac|ogg|wav|opus)$", RegexOption.IGNORE_CASE)
+    private val PHOTO_VIDEO = Regex("\\.(jpe?g|png|heic|heif|webp|gif|bmp|dng|raw|raf|cr2|nef|arw|mp4|mov|3gp|mkv|webm|avi)$", RegexOption.IGNORE_CASE)
     private val TEMP = Regex("\\.(tmp|temp|log|bak|dmp|chk|old)$", RegexOption.IGNORE_CASE)
     private val TELECH_INACHEVE = Regex("\\.(crdownload|part|partial)$", RegexOption.IGNORE_CASE)
     private val DOCS = Regex("\\.(pdf|docx?|xlsx?|pptx?|odt|ods|txt|epub|zip|rar|7z|csv)$", RegexOption.IGNORE_CASE)
@@ -55,6 +56,7 @@ class Inutiles(private val ctx: Context) {
         purgerCorbeille()
         val miniatures = ArrayList<File>(); val caches = ArrayList<File>(); val temp = ArrayList<File>()
         val apk = ArrayList<File>(); val vieux = ArrayList<File>(); val vides = ArrayList<File>()
+        val candidatsDoublons = ArrayList<File>()   // 2.3.14 : doublons de fichiers hors photos et videos
 
         // 1. tout le stockage partage (sauf Android/, la corbeille Clean Smart et les fichiers caches de la Galerie)
         progress(Tr.t("Recherche des fichiers inutiles…"), 5)
@@ -74,6 +76,8 @@ class Inutiles(private val ctx: Context) {
                     }
                 } else {
                     if (n.startsWith(".trashed-") || n.startsWith(".pending-")) continue   // corbeille Galerie / en cours
+                    if (!n.startsWith(".") && !PHOTO_VIDEO.containsMatchIn(n) && !bas.endsWith(".apk") && !TEMP.containsMatchIn(n) &&
+                        f.length() in 20_000L..1_500_000_000L) candidatsDoublons += f
                     val age = maintenant - f.lastModified()
                     when {
                         TEMP.containsMatchIn(n) && age > JOUR -> temp += f
@@ -119,6 +123,10 @@ class Inutiles(private val ctx: Context) {
             }
         }
 
+        // 2 bis (2.3.14). doublons de fichiers (documents, musiques, archives…) : photos et videos exclues (voir « Doublons » des photos)
+        progress(Tr.t("Doublons de fichiers…"), 88)
+        val copies = doublons(candidatsDoublons)
+
         // 3 bis (2.3.14). messageries : notes vocales, audios et documents recus il y a plus de 6 mois (WhatsApp, Telegram).
         // Les photos et videos des messageries restent dans « Medias WhatsApp » (corbeille Android). Ici : corbeille Clean Smart, 7 jours.
         progress(Tr.t("Vieux fichiers de messagerie…"), 90)
@@ -151,9 +159,44 @@ class Inutiles(private val ctx: Context) {
             groupe("vides", "📂", Tr.t("Dossiers vides"), Tr.t("Ils ne contiennent rien."), videsHaut, true),
             groupe("apk", "📦", Tr.t("Autres fichiers d'installation (.apk)"), Tr.t("Des applis téléchargées mais pas installées. À vérifier."), apkAutres, false),
             groupe("restes", "👻", Tr.t("Restes d'applis désinstallées"), Tr.t("Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifier."), restes, false),
+            groupe("doublons", "👯", Tr.t("Doublons de fichiers"), Tr.t("Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons »."), copies, false),
             groupe("messagerie", "💬", Tr.t("Vieux fichiers de messagerie (plus de 6 mois)"), Tr.t("Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier."), messagerie, false),
             groupe("vieux", "📥", Tr.t("Vieux téléchargements (plus de 6 mois)"), Tr.t("Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier."), vieux, false),
         )
+    }
+
+    /**
+     * 2.3.14 : fichiers identiques au bit pres. Meme taille, puis meme debut (64 Ko), puis meme MD5 complet.
+     * Pour chaque famille on garde UN exemplaire (le plus ancien, de preference hors Telechargements) ; on renvoie les autres.
+     * Au plus 90 s de lecture : au-dela on s'arrete (le reste sera vu a la prochaine recherche).
+     */
+    private fun doublons(candidats: List<File>): List<File> {
+        val debut = maintenant
+        val aJeter = ArrayList<File>()
+        fun md5(f: File, max: Long = Long.MAX_VALUE): String? = runCatching {
+            val md = java.security.MessageDigest.getInstance("MD5")
+            f.inputStream().use { ins ->
+                val buf = ByteArray(1 shl 20); var lu = 0L
+                while (lu < max) {
+                    val n = ins.read(buf, 0, minOf(buf.size.toLong(), max - lu).toInt())
+                    if (n <= 0) break
+                    md.update(buf, 0, n); lu += n
+                }
+            }
+            md.digest().joinToString("") { "%02x".format(it) }
+        }.getOrNull()
+        for ((_, memeTaille) in candidats.groupBy { it.length() }.filter { it.value.size >= 2 }) {
+            if (System.currentTimeMillis() - debut > 90_000) break
+            val parDebut = memeTaille.groupBy { md5(it, 64 * 1024) }.filterKeys { it != null }.filter { it.value.size >= 2 }
+            for ((_, famille) in parDebut) {
+                if (System.currentTimeMillis() - debut > 90_000) break
+                for ((_, identiques) in famille.groupBy { md5(it) }.filterKeys { it != null }.filter { it.value.size >= 2 }) {
+                    val garde = identiques.sortedWith(compareBy<File>({ it.path.contains("/download", true) }, { it.lastModified() }, { it.path.length })).first()
+                    aJeter += identiques.filter { it != garde }
+                }
+            }
+        }
+        return aJeter
     }
 
     private fun groupe(cle: String, emoji: String, titre: String, aide: String, l: List<File>, sur: Boolean): GroupeInutile? {

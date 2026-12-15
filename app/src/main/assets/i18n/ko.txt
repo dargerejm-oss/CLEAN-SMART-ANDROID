@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	SD 카드, USB 메모리, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	이 파일은 이미 복사 및 확인되었습니다. 다시 해도 중복은 생기지 않지만 필요 없습니다.\n\n아마 다음 파일(%1)을 원하셨을 거예요.
 Ce mois-ci	이번 달
 Ce que je nettoie tout seul	제가 알아서 정리하는 것
+Ces 6 mois : %1	최근 6개월: %1
 Cette année	올해
 Changer	변경
 Changer de compte	계정 변경
@@ -232,6 +233,7 @@ Disque	디스크
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	디스크를 인식하지 못합니다: USB-C(OTG) 어댑터를 사용하세요. exFAT로 포맷한 메모리는 어디서나 작동합니다(FAT32는 4GB 넘는 파일 불가).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	디스크가 가득 참: 더 큰 디스크를 연결하고 「디스크」 단계에서 선택하세요. 중복 없이 이어서 진행합니다.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	다운로드 폴더에서 6개월 동안 손대지 않은 문서. 확인 필요.
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	두 개 이상 복사본이 있는 문서, 음악 등 파일입니다(비트 단위로 동일). 하나는 남기고 나머지는 Clean Smart 휴지통(7일)으로 갑니다. 사진과 동영상은 ‘중복’에 있어요.
 Données traitées	처리된 데이터
 Dossier	폴더
 Dossier Corbeille introuvable sur ce compte.	이 계정에서 휴지통 폴더를 찾을 수 없습니다.
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	빈 폴더
 Dossiers vides…	빈 폴더…
 Doublons	중복
+Doublons de fichiers	중복 파일
+Doublons de fichiers…	중복 파일…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	남는 중복과 연속 촬영(가장 좋은 사진은 유지), 검거나 흰 사진, 오래된 스크린샷. 보관할 사진은 탭하세요. 모두 갤러리 휴지통으로 갑니다(30일).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	중복, 남는 연속 촬영, 검거나 흰 사진, 오래된 스크린샷.
 Doublons, rafales, floues	중복, 연속 촬영, 흐림
@@ -435,6 +439,7 @@ Mode d'emploi	사용 설명서
 Mode d'emploi introuvable.	사용 설명서를 찾을 수 없습니다.
 Mode démonstration terminé	데모 모드 종료
 Modifier ▼	편집 ▼
+Mon historique	내 기록
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	가짜 사진, 메일, 연락처로 앱을 보여줍니다. 휴대폰에는 아무것도 건드리지 않습니다: Clean Smart 소개에 딱 좋습니다.
 Mot de passe (vide = garder l'actuel)	비밀번호(비워 두면 현재 것 유지)
 Mot de passe d'application	앱 비밀번호
@@ -486,6 +491,7 @@ PHOTOS ET VIDÉOS	사진과 동영상
 PROTECTION	보호
 Pas de nouvelle depuis %1 s : j'attends encore	%1초째 소식이 없습니다: 계속 기다리는 중
 Pas de photos pour cette période.	이 기간에는 사진이 없습니다.
+Pas encore d'historique : il se remplit à chaque ménage.	아직 기록이 없어요. 정리할 때마다 채워집니다.
 Pas encore de ménage : touche ici pour commencer	아직 정리 전이에요: 여기를 눌러 시작하세요
 Pas encore regardé	아직 살펴보지 않았어요
 Pas maintenant	나중에
@@ -505,6 +511,7 @@ Photos similaires	비슷한 사진
 Photos, téléphone et mails, étape par étape	사진, 휴대폰, 메일을 단계별로
 Photos, téléphone, mails, sauvegarde, Google Photos…	사진, 휴대폰, 메일, 백업, Google 포토…
 Place libre sur le téléphone : %1 → %2	휴대폰 여유 공간: %1 → %2
+Place libérée chaque mois	매달 확보한 공간
 Place prise : %1	사용 공간: %1
 Plus d'outils	도구 더 보기
 Plus de 100 Mo chacune	각 100MB 이상
@@ -874,6 +881,8 @@ vieux mails	통 오래된 메일
 ⏳ copie en cours…	⏳ 복사 중…
 ⏳ plus tard	⏳ 나중에
 ⏹ Arrêter	⏹ 중지
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ 클라우드 폴더(%1): 복사본은 %1 앱이 전송합니다. Wi-Fi를 켜 두고 끝날 때까지 기다리세요. USB보다 느려요.
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ 클라우드도 가능해요. 열리는 창에서 OneDrive, Dropbox, Google Drive 또는 Nextcloud 폴더를 선택하세요(표시되는 경우).
 ☑️ Tout cocher	☑️ 모두 체크
 ⚙️ Cache des applis et fichiers système	⚙️ 앱 캐시와 시스템 파일
 ⚙️ Options	⚙️ 옵션
@@ -985,6 +994,7 @@ vieux mails	통 오래된 메일
 👉 À faire maintenant	👉 지금 할 일
 👉 à télécharger puis traiter	👉 다운로드 후 처리
 👍 Tu as déjà la dernière version (%1)	👍 이미 최신 버전입니다(%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 중복 파일(문서, 음악 등), 확보한 공간의 ‘📈 내 기록’, 클라우드 백업.
 👯 Mails en double	👯 중복 메일
 💡 Aide	💡 도움말
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 팁: 구독을 취소하면 더 이상 받지 않습니다(「나에게 가장 많이 보내는 사람」 목록의 버튼).
@@ -1004,6 +1014,7 @@ vieux mails	통 오래된 메일
 📂 Traiter un fichier ZIP	📂 ZIP 파일 처리
 📂 Traiter un fichier ZIP à la main	📂 ZIP 파일 직접 처리
 📅 Ton rapport du mois	📅 월간 보고서
+📈 Mon historique	📈 내 기록
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 막대 아래의 작은 표가 잘 진행 중임을 보여 줍니다.
 📎 Gros mails	📎 큰 메일
 📕 Cocher les PDF	📕 PDF 체크

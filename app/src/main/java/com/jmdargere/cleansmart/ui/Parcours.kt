@@ -283,6 +283,12 @@ private fun Etape4(vm: AppViewModel, a: ParcoursActions) {
     if (!pret) Ligne("📁", Tr.t("Dossier de sauvegarde"), Tr.t("Choisis d'abord un dossier : carte SD, clé USB ou Google Drive."),
         Tr.t("Choisir"), onClick = a.choisirDossier)
     else Ligne("📁", Tr.t("Dossier de sauvegarde"), vm.backupFolderLabel(), Tr.t("Changer"), onClick = a.choisirDossier)
+    // 2.3.14 : sauvegarde vers un cloud (dossier propose par OneDrive, Dropbox, Google Drive, Nextcloud dans le selecteur d'Android)
+    val cloud = vm.backupCloud()
+    if (!pret) Text(Tr.t("☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé)."),
+        color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(horizontal = 4.dp))
+    else if (cloud != null) Text(Tr.t("☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.", cloud),
+        color = Gris, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(horizontal = 4.dp))
     Ligne("📸", Tr.t("Mes bonnes photos"), Tr.t("Les favoris vont aussi dans « Mes meilleures »."),
         if (pret) Tr.t("Sauvegarder") else null, fait = 3 in vm.guideDone) { vm.backupEverything() }
     if (vm.mailAccount.ready) Ligne("✉️", Tr.t("Mes mails importants"), Tr.t("Banque, impôts, santé, factures et tous les mails avec un PDF."),

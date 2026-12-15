@@ -79,6 +79,7 @@ fun NouveautesDialog(onClose: () -> Unit) {
                     Tr.t("🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique."),
                     Tr.t("🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget."),
                     Tr.t("💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone »."),
+                    Tr.t("👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud."),
                 ).forEach {
                     Text(it, color = Texte, fontSize = 15.sp, lineHeight = 21.sp, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
                 }

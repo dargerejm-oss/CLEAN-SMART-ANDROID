@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	SD カード、USB メモリ、Google Drive�
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	このファイルはコピー・確認済みです。やり直しても重複はできませんが、不要です。\n\nたぶん次のファイル（%1）のことですね。
 Ce mois-ci	今月
 Ce que je nettoie tout seul	自動でお掃除するもの
+Ces 6 mois : %1	この 6 か月：%1
 Cette année	今年
 Changer	変更
 Changer de compte	アカウントを変更
@@ -232,6 +233,7 @@ Disque	ディスク
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	ディスクが認識されません：USB-C（OTG）アダプタを使ってください。exFAT でフォーマットしたメモリはどこでも使えます（FAT32 は 4 GB を超えるファイル不可）。
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	ディスクがいっぱい：もっと大きなディスクをつなぎ、手順「ディスク」で選んでください。重複なしで続きから再開します。
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	ダウンロード内の 6 か月間触れていない書類。要確認。
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	2 つ以上のコピーがある書類、音楽などのファイル（ビット単位で同一）。1 つを残し、残りは Clean Smart のゴミ箱（7 日間）に入ります。写真と動画は「重複」にあります。
 Données traitées	処理したデータ
 Dossier	フォルダ
 Dossier Corbeille introuvable sur ce compte.	このアカウントにごみ箱フォルダが見つかりません。
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	空のフォルダ
 Dossiers vides…	空のフォルダ…
 Doublons	重複
+Doublons de fichiers	重複ファイル
+Doublons de fichiers…	重複ファイル…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	余分な重複と連写（いちばん良い写真は残ります）、真っ黒・真っ白な写真、古いスクリーンショット。残したい写真はタップ。すべてギャラリーのごみ箱へ（30 日間）。
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	重複、余分な連写、真っ黒・真っ白な写真、古いスクリーンショット。
 Doublons, rafales, floues	重複、連写、ピンぼけ
@@ -435,6 +439,7 @@ Mode d'emploi	使い方ガイド
 Mode d'emploi introuvable.	使い方ガイドが見つかりません。
 Mode démonstration terminé	デモモードを終了しました
 Modifier ▼	編集 ▼
+Mon historique	履歴
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	偽の写真、メール、連絡先でアプリを紹介します。スマホには何も触れません：Clean Smart の紹介に最適。
 Mot de passe (vide = garder l'actuel)	パスワード（空欄 = 今のものを使う）
 Mot de passe d'application	アプリ パスワード
@@ -486,6 +491,7 @@ PHOTOS ET VIDÉOS	写真と動画
 PROTECTION	保護
 Pas de nouvelle depuis %1 s : j'attends encore	%1 秒間進展がありません：まだ待っています
 Pas de photos pour cette période.	この期間の写真はありません。
+Pas encore d'historique : il se remplit à chaque ménage.	まだ履歴はありません。クリーンアップのたびに増えていきます。
 Pas encore de ménage : touche ici pour commencer	まだお掃除していません：ここをタップして開始
 Pas encore regardé	まだ確認していません
 Pas maintenant	今はしない
@@ -505,6 +511,7 @@ Photos similaires	似ている写真
 Photos, téléphone et mails, étape par étape	写真、スマホ、メールを順番に
 Photos, téléphone, mails, sauvegarde, Google Photos…	写真・スマホ・メール・バックアップ・Google フォト…
 Place libre sur le téléphone : %1 → %2	スマホの空き容量：%1 → %2
+Place libérée chaque mois	毎月増えた空き容量
 Place prise : %1	使用容量：%1
 Plus d'outils	その他のツール
 Plus de 100 Mo chacune	1 本 100 MB 超
@@ -874,6 +881,8 @@ vieux mails	通の古いメール
 ⏳ copie en cours…	⏳ コピー中…
 ⏳ plus tard	⏳ あとで
 ⏹ Arrêter	⏹ 停止
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ クラウドのフォルダ（%1）：コピーは %1 アプリが送信します。Wi-Fi をつないだまま、終わるまでお待ちください。USB メモリより遅くなります。
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ クラウドも使えます。開いた画面で OneDrive、Dropbox、Google Drive、Nextcloud のフォルダを選んでください（表示される場合）。
 ☑️ Tout cocher	☑️ すべてチェック
 ⚙️ Cache des applis et fichiers système	⚙️ アプリのキャッシュとシステムファイル
 ⚙️ Options	⚙️ オプション
@@ -985,6 +994,7 @@ vieux mails	通の古いメール
 👉 À faire maintenant	👉 今やること
 👉 à télécharger puis traiter	👉 ダウンロードしてから処理
 👍 Tu as déjà la dernière version (%1)	👍 すでに最新バージョンです（%1）
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 重複ファイル（書類、音楽など）、増えた空き容量の「📈 履歴」、クラウドへのバックアップ。
 👯 Mails en double	👯 重複メール
 💡 Aide	💡 ヘルプ
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 ヒント：配信停止すればもう届きません（「よくメールを送ってくる人」一覧のボタン）。
@@ -1004,6 +1014,7 @@ vieux mails	通の古いメール
 📂 Traiter un fichier ZIP	📂 ZIP ファイルを処理
 📂 Traiter un fichier ZIP à la main	📂 ZIP ファイルを手動で処理
 📅 Ton rapport du mois	📅 今月のレポート
+📈 Mon historique	📈 履歴
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 バーの下の小さな表示で、順調に動いていることが分かります。
 📎 Gros mails	📎 大きなメール
 📕 Cocher les PDF	📕 PDF をチェック

@@ -64,6 +64,22 @@ class Backup(private val ctx: Context) {
         return d?.name ?: tree.lastPathSegment ?: "Dossier choisi"
     }
 
+    /**
+     * 2.3.14 : le dossier choisi est-il chez un service cloud (OneDrive, Dropbox, Google Drive, Nextcloud) ?
+     * Android les propose dans le selecteur de dossiers ; la copie part alors par l'appli du cloud. Null = telephone, carte SD, cle USB.
+     */
+    fun cloud(tree: Uri?): String? {
+        val a = tree?.authority.orEmpty().lowercase()
+        return when {
+            a.isEmpty() -> null
+            "skydrive" in a || "microsoft" in a -> "OneDrive"
+            "dropbox" in a -> "Dropbox"
+            "google.android.apps.docs" in a -> "Google Drive"
+            "nextcloud" in a || "owncloud" in a -> "Nextcloud"
+            else -> null
+        }
+    }
+
     fun isUsable(tree: Uri?): Boolean = tree != null &&
             (DocumentFile.fromTreeUri(ctx, tree)?.let { it.exists() && it.canWrite() } ?: false)
 

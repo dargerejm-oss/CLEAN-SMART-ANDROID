@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	SD-Karte, USB-Stick, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Diese Datei ist schon kopiert und geprüft. Wiederholen erzeugt keine Duplikate, ist aber unnötig.\n\nDu wolltest wohl die nächste (%1).
 Ce mois-ci	Diesen Monat
 Ce que je nettoie tout seul	Was ich allein reinige
+Ces 6 mois : %1	Diese 6 Monate: %1
 Cette année	Dieses Jahr
 Changer	Ändern
 Changer de compte	Konto wechseln
@@ -232,6 +233,7 @@ Disque	Datenträger
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Datenträger nicht erkannt: Verwende einen USB-C-(OTG-)Adapter. Ein exFAT-formatierter Stick funktioniert überall (FAT32 lehnt Dateien über 4 GB ab).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Datenträger voll: Schließe einen größeren an und wähle ihn im Schritt „Der Datenträger“. Wir machen ohne Duplikate weiter.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Dokumente in Downloads, seit 6 Monaten unverändert. Zu prüfen.
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	Dokumente, Musik und andere Dateien, die in zwei oder mehr Exemplaren vorliegen (Bit für Bit identisch). Ein Exemplar bleibt, die anderen kommen in den Clean-Smart-Papierkorb (7 Tage). Fotos und Videos findest du unter „Duplikate“.
 Données traitées	Verarbeitete Daten
 Dossier	Ordner
 Dossier Corbeille introuvable sur ce compte.	Papierkorb-Ordner in diesem Konto nicht gefunden.
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	Leere Ordner
 Dossiers vides…	Leere Ordner…
 Doublons	Duplikate
+Doublons de fichiers	Doppelte Dateien
+Doublons de fichiers…	Doppelte Dateien…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	Überzählige Duplikate und Serienbilder (das beste Foto bleibt), schwarze oder weiße Fotos, alte Screenshots. Tippe auf ein Foto, um es zu behalten. Alles kommt in den Papierkorb der Galerie (30 Tage).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Duplikate, überzählige Serienbilder, schwarze oder weiße Fotos, alte Screenshots.
 Doublons, rafales, floues	Duplikate, Serien, unscharf
@@ -435,6 +439,7 @@ Mode d'emploi	Anleitung
 Mode d'emploi introuvable.	Anleitung nicht gefunden.
 Mode démonstration terminé	Demomodus beendet
 Modifier ▼	Ändern ▼
+Mon historique	Mein Verlauf
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Zeigt die App mit falschen Fotos, Mails und Kontakten. Am Handy wird nichts angerührt: ideal, um Clean Smart vorzuführen.
 Mot de passe (vide = garder l'actuel)	Passwort (leer = aktuelles behalten)
 Mot de passe d'application	App-Passwort
@@ -486,6 +491,7 @@ PHOTOS ET VIDÉOS	FOTOS UND VIDEOS
 PROTECTION	SCHUTZ
 Pas de nouvelle depuis %1 s : j'attends encore	Seit %1 s nichts Neues: ich warte noch
 Pas de photos pour cette période.	Keine Fotos für diesen Zeitraum.
+Pas encore d'historique : il se remplit à chaque ménage.	Noch kein Verlauf: Er füllt sich bei jeder Reinigung.
 Pas encore de ménage : touche ici pour commencer	Noch keine Reinigung: Hier tippen zum Starten
 Pas encore regardé	Noch nicht angeschaut
 Pas maintenant	Jetzt nicht
@@ -505,6 +511,7 @@ Photos similaires	Ähnliche Fotos
 Photos, téléphone et mails, étape par étape	Fotos, Handy und Mails, Schritt für Schritt
 Photos, téléphone, mails, sauvegarde, Google Photos…	Fotos, Telefon, Mails, Sicherung, Google Fotos…
 Place libre sur le téléphone : %1 → %2	Freier Speicher auf dem Telefon: %1 → %2
+Place libérée chaque mois	Jeden Monat freigewordener Platz
 Place prise : %1	Belegter Platz: %1
 Plus d'outils	Mehr Werkzeuge
 Plus de 100 Mo chacune	Jeweils über 100 MB
@@ -874,6 +881,8 @@ vieux mails	alte Mails
 ⏳ copie en cours…	⏳ wird kopiert…
 ⏳ plus tard	⏳ später
 ⏹ Arrêter	⏹ Stoppen
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Cloud-Ordner (%1): Die Kopie wird von der App %1 gesendet. Lass das WLAN an und warte, bis sie fertig ist: Das ist langsamer als ein USB-Stick.
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Eine Cloud geht auch: Wähle im sich öffnenden Fenster einen Ordner von OneDrive, Dropbox, Google Drive oder Nextcloud (falls angeboten).
 ☑️ Tout cocher	☑️ Alle ankreuzen
 ⚙️ Cache des applis et fichiers système	⚙️ App-Cache und Systemdateien
 ⚙️ Options	⚙️ Optionen
@@ -985,6 +994,7 @@ vieux mails	alte Mails
 👉 À faire maintenant	👉 Jetzt zu tun
 👉 à télécharger puis traiter	👉 herunterladen, dann verarbeiten
 👍 Tu as déjà la dernière version (%1)	👍 Du hast schon die neueste Version (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 Doppelte Dateien (Dokumente, Musik…), „📈 Mein Verlauf“ des gewonnenen Platzes und Sicherung in eine Cloud.
 👯 Mails en double	👯 Doppelte Mails
 💡 Aide	💡 Hilfe
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Tipp: Melde dich ab, um sie nicht mehr zu bekommen (Taste in der Liste „Wer dir am meisten schreibt“).
@@ -1004,6 +1014,7 @@ vieux mails	alte Mails
 📂 Traiter un fichier ZIP	📂 ZIP-Datei verarbeiten
 📂 Traiter un fichier ZIP à la main	📂 ZIP-Datei von Hand verarbeiten
 📅 Ton rapport du mois	📅 Dein Monatsbericht
+📈 Mon historique	📈 Mein Verlauf
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Eine kleine Tafel unter dem Balken zeigt, dass alles gut läuft.
 📎 Gros mails	📎 Große Mails
 📕 Cocher les PDF	📕 Die PDFs ankreuzen

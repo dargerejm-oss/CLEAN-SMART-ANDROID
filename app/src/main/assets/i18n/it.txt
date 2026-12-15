@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	Scheda SD, chiavetta USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Questo file è già copiato e verificato. Rifarlo non crea doppioni, ma è inutile.\n\nForse volevi prendere il successivo (%1).
 Ce mois-ci	Questo mese
 Ce que je nettoie tout seul	Quello che pulisco da solo
+Ces 6 mois : %1	Questi 6 mesi: %1
 Cette année	Quest'anno
 Changer	Cambia
 Changer de compte	Cambia account
@@ -232,6 +233,7 @@ Disque	Disco
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disco non riconosciuto: usa un adattatore USB-C (OTG). Una chiavetta in exFAT funziona ovunque (FAT32 rifiuta i file oltre 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disco pieno: collega un disco più grande e sceglilo al passo «Il disco». Riprendiamo da dove eravamo, senza doppioni.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Documenti in Download non toccati da 6 mesi. Da controllare.
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	Documenti, musica e altri file presenti in due o più copie (identici bit per bit). Una copia viene tenuta, le altre vanno nel cestino di Clean Smart (7 giorni). Le foto e i video sono in «Duplicati».
 Données traitées	Dati elaborati
 Dossier	Cartella
 Dossier Corbeille introuvable sur ce compte.	Cartella Cestino non trovata su questo account.
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	Cartelle vuote
 Dossiers vides…	Cartelle vuote…
 Doublons	Doppioni
+Doublons de fichiers	File duplicati
+Doublons de fichiers…	File duplicati…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	Doppioni e raffiche in più (la foto migliore viene tenuta), foto nere o bianche, vecchi screenshot. Tocca una foto per tenerla. Tutto va nel cestino della Galleria (30 giorni).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Doppioni, raffiche in più, foto nere o bianche, vecchi screenshot.
 Doublons, rafales, floues	Doppioni, raffiche, sfocate
@@ -435,6 +439,7 @@ Mode d'emploi	Istruzioni
 Mode d'emploi introuvable.	Istruzioni non trovate.
 Mode démonstration terminé	Modalità demo terminata
 Modifier ▼	Modifica ▼
+Mon historique	La mia cronologia
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Mostra l'app con foto, email e contatti finti. Sul telefono non si tocca niente: ideale per presentare Clean Smart.
 Mot de passe (vide = garder l'actuel)	Password (vuota = tieni quella attuale)
 Mot de passe d'application	Password per le app
@@ -486,6 +491,7 @@ PHOTOS ET VIDÉOS	FOTO E VIDEO
 PROTECTION	PROTEZIONE
 Pas de nouvelle depuis %1 s : j'attends encore	Nessuna novità da %1 s: sto ancora aspettando
 Pas de photos pour cette période.	Nessuna foto per questo periodo.
+Pas encore d'historique : il se remplit à chaque ménage.	Ancora nessuna cronologia: si riempie a ogni pulizia.
 Pas encore de ménage : touche ici pour commencer	Ancora nessuna pulizia: tocca qui per iniziare
 Pas encore regardé	Non ancora controllato
 Pas maintenant	Non ora
@@ -505,6 +511,7 @@ Photos similaires	Foto simili
 Photos, téléphone et mails, étape par étape	Foto, telefono ed email, passo dopo passo
 Photos, téléphone, mails, sauvegarde, Google Photos…	Foto, telefono, email, backup, Google Foto…
 Place libre sur le téléphone : %1 → %2	Spazio libero sul telefono: %1 → %2
+Place libérée chaque mois	Spazio liberato ogni mese
 Place prise : %1	Spazio occupato: %1
 Plus d'outils	Altri strumenti
 Plus de 100 Mo chacune	Oltre 100 MB ciascuno
@@ -874,6 +881,8 @@ vieux mails	email vecchie
 ⏳ copie en cours…	⏳ copia in corso…
 ⏳ plus tard	⏳ più tardi
 ⏹ Arrêter	⏹ Ferma
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Cartella nel cloud (%1): la copia viene inviata dall’app %1. Tieni il Wi-Fi attivo e lasciala finire: è più lento di una chiavetta USB.
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Va bene anche un cloud: nella finestra che si apre scegli una cartella di OneDrive, Dropbox, Google Drive o Nextcloud (se proposta).
 ☑️ Tout cocher	☑️ Spunta tutto
 ⚙️ Cache des applis et fichiers système	⚙️ Cache delle app e file di sistema
 ⚙️ Options	⚙️ Opzioni
@@ -985,6 +994,7 @@ vieux mails	email vecchie
 👉 À faire maintenant	👉 Da fare ora
 👉 à télécharger puis traiter	👉 da scaricare poi elaborare
 👍 Tu as déjà la dernière version (%1)	👍 Hai già l'ultima versione (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 I file duplicati (documenti, musica…), «📈 La mia cronologia» dello spazio guadagnato e il backup su un cloud.
 👯 Mails en double	👯 Email doppie
 💡 Aide	💡 Aiuto
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Suggerimento: annulla l'iscrizione per non riceverle più (pulsante nell'elenco «Chi ti scrive di più»).
@@ -1004,6 +1014,7 @@ vieux mails	email vecchie
 📂 Traiter un fichier ZIP	📂 Elabora un file ZIP
 📂 Traiter un fichier ZIP à la main	📂 Elabora un file ZIP a mano
 📅 Ton rapport du mois	📅 Il tuo resoconto del mese
+📈 Mon historique	📈 La mia cronologia
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Un piccolo pannello sotto la barra mostra che tutto funziona.
 📎 Gros mails	📎 Email grandi
 📕 Cocher les PDF	📕 Spunta i PDF

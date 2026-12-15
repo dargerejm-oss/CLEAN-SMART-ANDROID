@@ -1132,5 +1132,16 @@ object TrEn {
         put("%1 : +%2 en %3.", "%1: +%2 in %3.")
         put("🧊 Tes caches pèsent %1", "🧊 Your caches weigh %1")
         put("Facebook, WhatsApp, Chrome… gardent des copies temporaires qui se recréent toutes seules. Ouvre Clean Smart > Téléphone > Vider les caches : je te guide, appli par appli.", "Facebook, WhatsApp, Chrome… keep temporary copies that rebuild themselves. Open Clean Smart > Phone > Clear caches: I guide you, app by app.")
+        put("☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).", "☁️ A cloud works too: in the window that opens, pick a OneDrive, Dropbox, Google Drive or Nextcloud folder (if it is offered).")
+        put("☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.", "☁️ Cloud folder (%1): the copy is sent by the %1 app. Keep Wi-Fi on and let it finish: it is slower than a USB drive.")
+        put("👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.", "👯 Duplicate files (documents, music…), “📈 My history” of the space you gained, and backup to a cloud.")
+        put("Mon historique", "My history")
+        put("Place libérée chaque mois", "Space freed each month")
+        put("Pas encore d'historique : il se remplit à chaque ménage.", "No history yet: it fills in with every clean-up.")
+        put("Ces 6 mois : %1", "These 6 months: %1")
+        put("📈 Mon historique", "📈 My history")
+        put("Doublons de fichiers…", "Duplicate files…")
+        put("Doublons de fichiers", "Duplicate files")
+        put("Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».", "Documents, music and other files that exist in two or more copies (identical bit for bit). One copy is kept; the others go to the Clean Smart bin (7 days). Photos and videos are in “Duplicates”.")
     } }
 }

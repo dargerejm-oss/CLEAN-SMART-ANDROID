@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	Κάρτα SD, στικάκι USB, Google Dr
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Αυτό το αρχείο έχει ήδη αντιγραφεί και ελεγχθεί. Η επανάληψη δεν δημιουργεί διπλότυπα, αλλά είναι άχρηστη.\n\nΜάλλον ήθελες το επόμενο (%1).
 Ce mois-ci	Αυτόν τον μήνα
 Ce que je nettoie tout seul	Ό,τι καθαρίζω μόνος μου
+Ces 6 mois : %1	Αυτοί οι 6 μήνες: %1
 Cette année	Φέτος
 Changer	Αλλαγή
 Changer de compte	Αλλαγή λογαριασμού
@@ -232,6 +233,7 @@ Disque	Δίσκος
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Ο δίσκος δεν αναγνωρίζεται: χρησιμοποίησε αντάπτορα USB-C (OTG). Ένα στικάκι σε exFAT δουλεύει παντού (το FAT32 δεν δέχεται αρχεία πάνω από 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Ο δίσκος γέμισε: σύνδεσε μεγαλύτερο δίσκο και διάλεξέ τον στο βήμα «Ο δίσκος». Συνεχίζουμε από εκεί που ήμασταν, χωρίς διπλότυπα.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Έγγραφα στις Λήψεις που δεν άλλαξαν εδώ και 6 μήνες. Για έλεγχο.
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	Έγγραφα, μουσική και άλλα αρχεία που υπάρχουν σε δύο ή περισσότερα αντίγραφα (ίδια bit προς bit). Κρατιέται ένα αντίγραφο· τα υπόλοιπα πάνε στον κάδο του Clean Smart (7 ημέρες). Οι φωτογραφίες και τα βίντεο είναι στα «Διπλότυπα».
 Données traitées	Δεδομένα που επεξεργάστηκαν
 Dossier	Φάκελος
 Dossier Corbeille introuvable sur ce compte.	Ο φάκελος Κάδου δεν βρέθηκε σε αυτόν τον λογαριασμό.
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	Κενοί φάκελοι
 Dossiers vides…	Κενοί φάκελοι…
 Doublons	Διπλότυπα
+Doublons de fichiers	Διπλά αρχεία
+Doublons de fichiers…	Διπλά αρχεία…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	Περιττά διπλότυπα και ριπές (κρατιέται η καλύτερη), μαύρες ή λευκές φωτογραφίες, παλιά στιγμιότυπα. Πάτησε μια φωτογραφία για να την κρατήσεις. Όλα πάνε στον κάδο της Συλλογής (30 ημέρες).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Διπλότυπα, περιττές ριπές, μαύρες ή λευκές φωτογραφίες, παλιά στιγμιότυπα.
 Doublons, rafales, floues	Διπλότυπα, ριπές, θολές
@@ -434,6 +438,7 @@ Mode d'emploi	Οδηγίες χρήσης
 Mode d'emploi introuvable.	Οι οδηγίες χρήσης δεν βρέθηκαν.
 Mode démonstration terminé	Η επίδειξη τελείωσε
 Modifier ▼	Αλλαγή ▼
+Mon historique	Το ιστορικό μου
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Δείχνει την εφαρμογή με ψεύτικες φωτογραφίες, email και επαφές. Δεν αγγίζεται τίποτα στο τηλέφωνο: ιδανικό για παρουσίαση του Clean Smart.
 Mot de passe (vide = garder l'actuel)	Κωδικός (κενό = κρατάει τον τωρινό)
 Mot de passe d'application	Κωδικός εφαρμογής
@@ -485,6 +490,7 @@ PHOTOS ET VIDÉOS	ΦΩΤΟΓΡΑΦΙΕΣ ΚΑΙ ΒΙΝΤΕΟ
 PROTECTION	ΠΡΟΣΤΑΣΙΑ
 Pas de nouvelle depuis %1 s : j'attends encore	Καμία νέα εδώ και %1 δ: περιμένω ακόμη
 Pas de photos pour cette période.	Δεν υπάρχουν φωτογραφίες για αυτή την περίοδο.
+Pas encore d'historique : il se remplit à chaque ménage.	Δεν υπάρχει ακόμη ιστορικό: γεμίζει σε κάθε καθάρισμα.
 Pas encore de ménage : touche ici pour commencer	Δεν έγινε ακόμη καθαρισμός: πάτα εδώ για να ξεκινήσεις
 Pas encore regardé	Δεν ελέγχθηκε ακόμη
 Pas maintenant	Όχι τώρα
@@ -504,6 +510,7 @@ Photos similaires	Παρόμοιες φωτογραφίες
 Photos, téléphone et mails, étape par étape	Φωτογραφίες, τηλέφωνο και email, βήμα βήμα
 Photos, téléphone, mails, sauvegarde, Google Photos…	Φωτογραφίες, κινητό, email, αντίγραφα, Google Photos…
 Place libre sur le téléphone : %1 → %2	Ελεύθερος χώρος στο τηλέφωνο: %1 → %2
+Place libérée chaque mois	Χώρος που ελευθερώθηκε κάθε μήνα
 Place prise : %1	Χώρος που πιάνει: %1
 Plus d'outils	Περισσότερα εργαλεία
 Plus de 100 Mo chacune	Πάνω από 100 MB το καθένα
@@ -873,6 +880,8 @@ vieux mails	παλιά email
 ⏳ copie en cours…	⏳ αντιγραφή…
 ⏳ plus tard	⏳ αργότερα
 ⏹ Arrêter	⏹ Διακοπή
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Φάκελος στο cloud (%1): το αντίγραφο στέλνεται από την εφαρμογή %1. Κράτα το Wi-Fi ανοιχτό και άφησέ το να τελειώσει: είναι πιο αργό από ένα USB.
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Κι ένα cloud κάνει: στο παράθυρο που ανοίγει, διάλεξε φάκελο του OneDrive, του Dropbox, του Google Drive ή του Nextcloud (αν προσφέρεται).
 ☑️ Tout cocher	☑️ Επιλογή όλων
 ⚙️ Cache des applis et fichiers système	⚙️ Προσωρινή μνήμη εφαρμογών και αρχεία συστήματος
 ⚙️ Options	⚙️ Επιλογές
@@ -984,6 +993,7 @@ vieux mails	παλιά email
 👉 À faire maintenant	👉 Για να γίνει τώρα
 👉 à télécharger puis traiter	👉 για λήψη και μετά επεξεργασία
 👍 Tu as déjà la dernière version (%1)	👍 Έχεις ήδη την τελευταία έκδοση (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 Διπλά αρχεία (έγγραφα, μουσική…), το «📈 Το ιστορικό μου» του χώρου που κέρδισες και αντίγραφο ασφαλείας σε cloud.
 👯 Mails en double	👯 Διπλά email
 💡 Aide	💡 Βοήθεια
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Συμβουλή: κατάργησε την εγγραφή για να μην τα λαμβάνεις πια (κουμπί στη λίστα «Ποιος σου γράφει πιο συχνά»).
@@ -1003,6 +1013,7 @@ vieux mails	παλιά email
 📂 Traiter un fichier ZIP	📂 Επεξεργασία αρχείου ZIP
 📂 Traiter un fichier ZIP à la main	📂 Επεξεργασία αρχείου ZIP με το χέρι
 📅 Ton rapport du mois	📅 Η μηνιαία αναφορά σου
+📈 Mon historique	📈 Το ιστορικό μου
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Ένας μικρός πίνακας κάτω από τη μπάρα δείχνει ότι όλα πάνε καλά.
 📎 Gros mails	📎 Μεγάλα email
 📕 Cocher les PDF	📕 Επιλογή των PDF

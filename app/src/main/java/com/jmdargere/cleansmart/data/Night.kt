@@ -100,6 +100,7 @@ object Night {
         }
         val compteur = ctx.getSharedPreferences("compteur", Context.MODE_PRIVATE)
         compteur.edit().putLong("freed", compteur.getLong("freed", 0) + libere).apply()
+        Historique.ajouter(ctx, libere)
         val photos = runCatching {
             val r = MediaScanner(ctx).scan(s) { _, _ -> }
             (r.duplicates + r.similar).sumOf { g -> g.items.count { it.key != g.keep } }

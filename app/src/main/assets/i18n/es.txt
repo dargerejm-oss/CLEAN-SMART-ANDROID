@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	Tarjeta SD, memoria USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Este archivo ya está copiado y verificado. Repetirlo no crea duplicados, pero es inútil.\n\nSeguramente querías el siguiente (%1).
 Ce mois-ci	Este mes
 Ce que je nettoie tout seul	Lo que limpio solo
+Ces 6 mois : %1	Estos 6 meses: %1
 Cette année	Este año
 Changer	Cambiar
 Changer de compte	Cambiar de cuenta
@@ -232,6 +233,7 @@ Disque	Disco
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disco no reconocido: usa un adaptador USB-C (OTG). Una memoria en exFAT funciona en todas partes (FAT32 rechaza archivos de más de 4 GB).
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	Disco lleno: conecta un disco más grande y elígelo en el paso «El disco». Seguimos donde estábamos, sin duplicados.
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	Documentos de Descargas sin tocar desde hace 6 meses. Por revisar.
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	Documentos, música y otros archivos que existen en dos o más copias (idénticos bit a bit). Se conserva una copia; las demás van a la papelera de Clean Smart (7 días). Las fotos y los vídeos están en «Duplicados».
 Données traitées	Datos procesados
 Dossier	Carpeta
 Dossier Corbeille introuvable sur ce compte.	Carpeta Papelera no encontrada en esta cuenta.
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	Carpetas vacías
 Dossiers vides…	Carpetas vacías…
 Doublons	Duplicados
+Doublons de fichiers	Archivos duplicados
+Doublons de fichiers…	Archivos duplicados…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	Duplicados y ráfagas de más (se conserva la mejor foto), fotos negras o blancas, capturas viejas. Toca una foto para conservarla. Todo va a la papelera de la Galería (30 días).
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Duplicados, ráfagas de más, fotos negras o blancas, capturas viejas.
 Doublons, rafales, floues	Duplicados, ráfagas, borrosas
@@ -435,6 +439,7 @@ Mode d'emploi	Manual de uso
 Mode d'emploi introuvable.	Manual de uso no encontrado.
 Mode démonstration terminé	Modo demostración terminado
 Modifier ▼	Modificar ▼
+Mon historique	Mi historial
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Muestra la app con fotos, correos y contactos falsos. No se toca nada en el teléfono: ideal para presentar Clean Smart.
 Mot de passe (vide = garder l'actuel)	Contraseña (vacía = conservar la actual)
 Mot de passe d'application	Contraseña de aplicación
@@ -486,6 +491,7 @@ PHOTOS ET VIDÉOS	FOTOS Y VÍDEOS
 PROTECTION	PROTECCIÓN
 Pas de nouvelle depuis %1 s : j'attends encore	Sin novedades desde hace %1 s: sigo esperando
 Pas de photos pour cette période.	No hay fotos para este periodo.
+Pas encore d'historique : il se remplit à chaque ménage.	Aún no hay historial: se va llenando con cada limpieza.
 Pas encore de ménage : touche ici pour commencer	Aún no hay limpieza: toca aquí para empezar
 Pas encore regardé	Aún no revisado
 Pas maintenant	Ahora no
@@ -505,6 +511,7 @@ Photos similaires	Fotos parecidas
 Photos, téléphone et mails, étape par étape	Fotos, teléfono y correos, paso a paso
 Photos, téléphone, mails, sauvegarde, Google Photos…	Fotos, teléfono, correos, copia, Google Fotos…
 Place libre sur le téléphone : %1 → %2	Espacio libre en el teléfono: %1 → %2
+Place libérée chaque mois	Espacio liberado cada mes
 Place prise : %1	Espacio ocupado: %1
 Plus d'outils	Más herramientas
 Plus de 100 Mo chacune	Más de 100 MB cada uno
@@ -874,6 +881,8 @@ vieux mails	correos antiguos
 ⏳ copie en cours…	⏳ copiando…
 ⏳ plus tard	⏳ más tarde
 ⏹ Arrêter	⏹ Detener
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Carpeta en la nube (%1): la copia la envía la aplicación de %1. Mantén el Wi-Fi y déjala terminar: es más lento que una memoria USB.
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Una nube también sirve: en la ventana que se abre, elige una carpeta de OneDrive, Dropbox, Google Drive o Nextcloud (si se ofrece).
 ☑️ Tout cocher	☑️ Marcar todo
 ⚙️ Cache des applis et fichiers système	⚙️ Caché de las apps y archivos del sistema
 ⚙️ Options	⚙️ Opciones
@@ -985,6 +994,7 @@ vieux mails	correos antiguos
 👉 À faire maintenant	👉 Para hacer ahora
 👉 à télécharger puis traiter	👉 para descargar y luego tratar
 👍 Tu as déjà la dernière version (%1)	👍 Ya tienes la última versión (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 Los archivos duplicados (documentos, música…), «📈 Mi historial» del espacio ganado y la copia de seguridad en una nube.
 👯 Mails en double	👯 Correos duplicados
 💡 Aide	💡 Ayuda
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Consejo: date de baja para no recibirlos más (botón en la lista «Quién te escribe más»).
@@ -1004,6 +1014,7 @@ vieux mails	correos antiguos
 📂 Traiter un fichier ZIP	📂 Tratar un archivo ZIP
 📂 Traiter un fichier ZIP à la main	📂 Tratar un archivo ZIP a mano
 📅 Ton rapport du mois	📅 Tu informe del mes
+📈 Mon historique	📈 Mi historial
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Un pequeño panel bajo la barra muestra que todo va bien.
 📎 Gros mails	📎 Correos grandes
 📕 Cocher les PDF	📕 Marcar los PDF

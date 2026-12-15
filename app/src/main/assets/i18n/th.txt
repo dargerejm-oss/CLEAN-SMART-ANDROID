@@ -155,6 +155,7 @@ Carte SD, clé USB, Google Drive…	การ์ด SD, แฟลชไดรฟ
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	ไฟล์นี้คัดลอกและตรวจแล้ว ทำซ้ำจะไม่เกิดรูปซ้ำ แต่ไม่จำเป็น\n\nคุณน่าจะต้องการไฟล์ถัดไป (%1)
 Ce mois-ci	เดือนนี้
 Ce que je nettoie tout seul	สิ่งที่ฉันล้างเองได้
+Ces 6 mois : %1	6 เดือนนี้: %1
 Cette année	ปีนี้
 Changer	เปลี่ยน
 Changer de compte	เปลี่ยนบัญชี
@@ -232,6 +233,7 @@ Disque	ดิสก์
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	ไม่รู้จักดิสก์: ใช้อะแดปเตอร์ USB-C (OTG) แฟลชไดรฟ์ที่ฟอร์แมตเป็น exFAT ใช้ได้ทุกที่ (FAT32 ไม่รับไฟล์เกิน 4 GB)
 Disque plein : branche un disque plus grand et choisis-le dans l'étape « Le disque ». On reprend là où on en était, sans doublon.	ดิสก์เต็ม: เสียบดิสก์ที่ใหญ่กว่าแล้วเลือกในขั้นตอน «ดิสก์» เราทำต่อจากจุดเดิมโดยไม่ซ้ำ
 Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier.	เอกสารในดาวน์โหลดที่ไม่ได้แตะมา 6 เดือน ต้องตรวจ
+Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons ».	เอกสาร เพลง และไฟล์อื่นที่มีตั้งแต่สองสำเนาขึ้นไป (เหมือนกันทุกบิต) จะเก็บไว้หนึ่งสำเนา ที่เหลือไปที่ถังขยะของ Clean Smart (7 วัน) รูปและวิดีโออยู่ใน “รูปซ้ำ”
 Données traitées	ข้อมูลที่ประมวลผลแล้ว
 Dossier	โฟลเดอร์
 Dossier Corbeille introuvable sur ce compte.	ไม่พบโฟลเดอร์ถังขยะในบัญชีนี้
@@ -244,6 +246,8 @@ Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifi
 Dossiers vides	โฟลเดอร์ว่าง
 Dossiers vides…	โฟลเดอร์ว่าง…
 Doublons	รูปซ้ำ
+Doublons de fichiers	ไฟล์ซ้ำ
+Doublons de fichiers…	ไฟล์ซ้ำ…
 Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou blanches, vieilles captures. Touche une photo pour la garder. Tout va dans la corbeille de la Galerie (30 jours).	รูปซ้ำและรูปถ่ายต่อเนื่องเกิน (เก็บรูปที่ดีที่สุด) รูปดำหรือขาว ภาพหน้าจอเก่า แตะรูปเพื่อเก็บไว้ ทั้งหมดไปที่ถังขยะของแกลเลอรี (30 วัน)
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	รูปซ้ำ รูปถ่ายต่อเนื่องเกิน รูปดำหรือขาว ภาพหน้าจอเก่า
 Doublons, rafales, floues	รูปซ้ำ ถ่ายต่อเนื่อง เบลอ
@@ -434,6 +438,7 @@ Mode d'emploi	คู่มือการใช้งาน
 Mode d'emploi introuvable.	ไม่พบคู่มือการใช้งาน
 Mode démonstration terminé	ออกจากโหมดสาธิตแล้ว
 Modifier ▼	แก้ไข ▼
+Mon historique	ประวัติของฉัน
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	แสดงแอปด้วยรูป อีเมล และรายชื่อติดต่อปลอม ไม่แตะอะไรในโทรศัพท์: เหมาะสำหรับแนะนำ Clean Smart
 Mot de passe (vide = garder l'actuel)	รหัสผ่าน (เว้นว่าง = ใช้รหัสเดิม)
 Mot de passe d'application	รหัสผ่านสำหรับแอป
@@ -485,6 +490,7 @@ PHOTOS ET VIDÉOS	รูปและวิดีโอ
 PROTECTION	การปกป้อง
 Pas de nouvelle depuis %1 s : j'attends encore	ไม่มีความคืบหน้ามา %1 วินาที: ยังรออยู่
 Pas de photos pour cette période.	ไม่มีรูปในช่วงเวลานี้
+Pas encore d'historique : il se remplit à chaque ménage.	ยังไม่มีประวัติ: จะเพิ่มขึ้นทุกครั้งที่ทำความสะอาด
 Pas encore de ménage : touche ici pour commencer	ยังไม่เคยล้าง: แตะที่นี่เพื่อเริ่ม
 Pas encore regardé	ยังไม่ได้ตรวจ
 Pas maintenant	ไม่ใช่ตอนนี้
@@ -504,6 +510,7 @@ Photos similaires	รูปที่คล้ายกัน
 Photos, téléphone et mails, étape par étape	รูป โทรศัพท์ และอีเมล ทีละขั้นตอน
 Photos, téléphone, mails, sauvegarde, Google Photos…	รูป โทรศัพท์ อีเมล สำรองข้อมูล Google Photos…
 Place libre sur le téléphone : %1 → %2	พื้นที่ว่างในโทรศัพท์: %1 → %2
+Place libérée chaque mois	พื้นที่ที่ได้คืนในแต่ละเดือน
 Place prise : %1	พื้นที่ที่ใช้: %1
 Plus d'outils	เครื่องมือเพิ่มเติม
 Plus de 100 Mo chacune	แต่ละไฟล์มากกว่า 100 MB
@@ -873,6 +880,8 @@ vieux mails	อีเมลเก่า
 ⏳ copie en cours…	⏳ กำลังคัดลอก…
 ⏳ plus tard	⏳ ภายหลัง
 ⏹ Arrêter	⏹ หยุด
+☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ โฟลเดอร์บนคลาวด์ (%1): การคัดลอกส่งผ่านแอป %1 เปิด Wi-Fi ไว้และรอให้เสร็จ ช้ากว่าแฟลชไดรฟ์ USB
+☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ คลาวด์ก็ใช้ได้: ในหน้าต่างที่เปิดขึ้น เลือกโฟลเดอร์ของ OneDrive, Dropbox, Google Drive หรือ Nextcloud (หากมีให้เลือก)
 ☑️ Tout cocher	☑️ เลือกทั้งหมด
 ⚙️ Cache des applis et fichiers système	⚙️ แคชของแอปและไฟล์ระบบ
 ⚙️ Options	⚙️ ตัวเลือก
@@ -984,6 +993,7 @@ vieux mails	อีเมลเก่า
 👉 À faire maintenant	👉 สิ่งที่ต้องทำตอนนี้
 👉 à télécharger puis traiter	👉 ดาวน์โหลดแล้วจัดการ
 👍 Tu as déjà la dernière version (%1)	👍 คุณมีเวอร์ชันล่าสุดแล้ว (%1)
+👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 ไฟล์ซ้ำ (เอกสาร เพลง…) “📈 ประวัติของฉัน” ของพื้นที่ที่ได้คืน และการสำรองข้อมูลไปยังคลาวด์
 👯 Mails en double	👯 อีเมลซ้ำ
 💡 Aide	💡 ช่วยเหลือ
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 เคล็ดลับ: ยกเลิกการติดตามเพื่อไม่ให้ได้รับอีก (ปุ่มในรายการ «ใครส่งอีเมลถึงคุณมากที่สุด»)
@@ -1003,6 +1013,7 @@ vieux mails	อีเมลเก่า
 📂 Traiter un fichier ZIP	📂 จัดการไฟล์ ZIP
 📂 Traiter un fichier ZIP à la main	📂 จัดการไฟล์ ZIP ด้วยตนเอง
 📅 Ton rapport du mois	📅 รายงานประจำเดือนของคุณ
+📈 Mon historique	📈 ประวัติของฉัน
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 แผงเล็ก ๆ ใต้แถบแสดงว่าทำงานปกติดี
 📎 Gros mails	📎 อีเมลขนาดใหญ่
 📕 Cocher les PDF	📕 เลือก PDF
