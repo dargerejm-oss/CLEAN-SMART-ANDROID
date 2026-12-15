@@ -1495,6 +1495,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             say(Tr.t("✅ %1 mail(s) mis à la corbeille", fmtNum(n)))
         }
     }
+    suspend fun abriLireMail(uid: Long): Pair<String, List<String>>? =
+        if (demo) null else withContext(Dispatchers.IO) { runCatching { mail.lireMail(uid) }.getOrNull() }
     fun abriProtegerExp(email: String) { com.jmdargere.cleansmart.data.Proteges.mailBasculer(ctx, email); abriRafraichir() }
 
     /** Prépare les listes : dossiers de photos, expéditeurs (tes contacts, les importants et les protégés sont cochés d'office). */

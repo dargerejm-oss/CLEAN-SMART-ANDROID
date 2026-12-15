@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.ui.graphics.Color
@@ -312,6 +313,7 @@ private fun PhotosDossier(vm: AppViewModel, dossier: String, effacer: (List<com.
 }
 
 /** 👁️ Les mails d'un expéditeur : touche un mail pour le protéger (🛡️) ou retirer la protection. */
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
 private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit) {
     val ctx = LocalContext.current
@@ -322,6 +324,7 @@ private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit)
     var effacerMode by remember { mutableStateOf(false) }
     var aEffacer by remember { mutableStateOf<Set<Long>>(emptySet()) }
     var sur by remember { mutableStateOf(false) }
+    var lire by remember { mutableStateOf<com.jmdargere.cleansmart.data.BigMail?>(null) }
     LaunchedEffect(email) { liste = vm.abriMailsDe(email) }
     val fmt = remember { java.text.SimpleDateFormat("dd/MM/yyyy", java.util.Locale.getDefault()) }
     androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
@@ -332,6 +335,7 @@ private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit)
                 Box(Modifier.weight(1f)) { BigButton(Tr.t("🛡️ Protéger"), color = if (!effacerMode) Vert else Gris) { effacerMode = false } }
                 Box(Modifier.weight(1f)) { BigButton(Tr.t("🗑️ Effacer"), color = if (effacerMode) Rouge else Gris) { effacerMode = true } }
             }
+            Text(Tr.t("Appui long sur un mail : le lire."), color = Violet, fontSize = 13.sp, fontWeight = FontWeight.Bold)
             Text((if (effacerMode) Tr.t("Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours). Un mail protégé ne peut pas être effacé.")
                   else Tr.t("Touche un mail pour le protéger (🛡️) ou retirer la protection.")) +
                 (if (expProtege) "  " + Tr.t("Cet expéditeur est déjà protégé en entier.") else ""),
@@ -343,10 +347,11 @@ private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit)
                 items(l.orEmpty(), key = { it.uid }) { m ->
                     val prot = expProtege || m.uid in protegesUid
                     Row(Modifier.fillMaxWidth().padding(vertical = 3.dp).background(Carte2, RoundedCornerShape(12.dp))
-                        .clickable(enabled = !expProtege) {
+                        .combinedClickable(onLongClick = { lire = m }, onClick = {
+                            if (expProtege) return@combinedClickable
                             if (effacerMode) { if (m.uid !in protegesUid) aEffacer = if (m.uid in aEffacer) aEffacer - m.uid else aEffacer + m.uid }
                             else vm.abriProtegerMail(m)
-                        }.padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
+                        }).padding(10.dp), verticalAlignment = Alignment.CenterVertically) {
                         Column(Modifier.weight(1f)) {
                             Text(m.subject.ifBlank { Tr.t("(sans objet)") }, fontWeight = FontWeight.Bold, fontSize = 14.sp, maxLines = 2, overflow = TextOverflow.Ellipsis, color = Texte)
                             Text(fmt.format(java.util.Date(m.date)), color = Gris, fontSize = 12.sp)
@@ -363,9 +368,38 @@ private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit)
             BigButton(Tr.t("Fermer"), color = Vert, onClick = fermer)
         }
     }
+    lire?.let { m -> LireMail(vm, m) { lire = null } }
     if (sur) ConfirmDialog(Confirm(Tr.t("Mettre à la corbeille ?"), Tr.t("Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours."),
         Tr.t("Oui, enlever")) {
         val l = aEffacer.toList(); aEffacer = emptySet(); vm.abriEffacerMails(l)
         liste = liste?.filter { it.uid !in l }
     }) { sur = false }
+}
+
+/** Lecture d'un mail, sans le marquer « lu ». */
+@Composable
+private fun LireMail(vm: AppViewModel, m: com.jmdargere.cleansmart.data.BigMail, fermer: () -> Unit) {
+    var contenu by remember { mutableStateOf<Pair<String, List<String>>?>(null) }
+    var fini by remember { mutableStateOf(false) }
+    LaunchedEffect(m.uid) { contenu = vm.abriLireMail(m.uid); fini = true }
+    androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
+        properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
+        Column(Modifier.fillMaxSize().background(Carte).padding(14.dp)) {
+            Text(m.subject.ifBlank { Tr.t("(sans objet)") }, fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, color = Bleu)
+            Text(m.from + " · " + java.text.SimpleDateFormat("dd/MM/yyyy", java.util.Locale.getDefault()).format(java.util.Date(m.date)), color = Gris, fontSize = 12.sp)
+            Gap(8)
+            val c = contenu
+            Column(Modifier.weight(1f).verticalScroll(androidx.compose.foundation.rememberScrollState())) {
+                if (!fini) Text(Tr.t("Je lis le mail…"), color = Gris)
+                else if (c == null || (c.first.isBlank() && c.second.isEmpty())) Text(Tr.t("Mail illisible ou vide."), color = Gris)
+                else {
+                    if (c.second.isNotEmpty()) Text("📎 " + Tr.t("Pièces jointes : %1", c.second.joinToString(", ")), color = Violet, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                    Gap(6)
+                    Text(c.first, color = Texte, fontSize = 14.sp, lineHeight = 20.sp)
+                }
+            }
+            Gap(8)
+            BigButton(Tr.t("Fermer"), color = Vert, onClick = fermer)
+        }
+    }
 }

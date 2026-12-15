@@ -1200,5 +1200,8 @@ object TrEn {
         put("Mettre à la corbeille ?", "Move to the bin?")
         put("Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.", "These mails go to your account's bin, recoverable for about 30 days.")
         put("✅ %1 mail(s) mis à la corbeille", "✅ %1 mail(s) moved to the bin")
+        put("Appui long sur un mail : le lire.", "Long press a mail to read it.")
+        put("Mail illisible ou vide.", "Mail unreadable or empty.")
+        put("Pièces jointes : %1", "Attachments: %1")
     } }
 }

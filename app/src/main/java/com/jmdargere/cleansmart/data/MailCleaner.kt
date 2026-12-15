@@ -665,6 +665,36 @@ class MailCleaner(private val ctx: Context) {
         }
     }
 
+    /** 2.3.14 : le texte d'un mail (lecture seule : le mail n'est pas marqué « lu »), avec les noms des pièces jointes. */
+    fun lireMail(uid: Long, maxCar: Int = 20000): Pair<String, List<String>> {
+        val st = connect()
+        var inbox: IMAPFolder? = null
+        try {
+            inbox = (st.getFolder("INBOX") as IMAPFolder).apply { open(Folder.READ_ONLY) }
+            val m = inbox.getMessageByUID(uid) ?: return "" to emptyList()
+            val textes = ArrayList<String>(); val html = ArrayList<String>(); val pj = ArrayList<String>()
+            fun parcourir(p: javax.mail.Part) {
+                when {
+                    p.isMimeType("multipart/*") -> { val mp = p.content as Multipart; for (i in 0 until mp.count) parcourir(mp.getBodyPart(i)) }
+                    p.isMimeType("message/rfc822") -> parcourir(p.content as javax.mail.Part)
+                    Part.ATTACHMENT.equals(p.disposition, true) || (p.fileName != null && !p.isMimeType("text/*")) -> p.fileName?.let { pj += it }
+                    p.isMimeType("text/plain") -> textes += p.content.toString()
+                    p.isMimeType("text/html") -> html += p.content.toString()
+                }
+            }
+            parcourir(m)
+            val brut = if (textes.isNotEmpty()) textes.joinToString("\n\n")
+                else html.joinToString("\n\n").replace(Regex("(?is)<(script|style).*?</\\1>"), " ")
+                    .replace(Regex("(?i)<br\\s*/?>|</p>|</div>|</tr>"), "\n").replace(Regex("<[^>]+>"), " ")
+                    .replace("&nbsp;", " ").replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">").replace("&#39;", "'").replace("&quot;", "\"")
+                    .replace(Regex("[ \\t]+"), " ").replace(Regex("\\n\\s*\\n\\s*\\n+"), "\n\n")
+            return brut.trim().take(maxCar) to pj
+        } finally {
+            runCatching { if (inbox?.isOpen == true) inbox.close(false) }
+            runCatching { st.close() }
+        }
+    }
+
     /** 2.3.14 : tous les mails d'un expéditeur (même les importants), pour choisir ceux à protéger un par un. */
     fun mailsDe(email: String, max: Int = 400): List<BigMail> {
         val st = connect()
