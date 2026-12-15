@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.grid.items as gridItems
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.CheckboxDefaults
@@ -247,7 +248,7 @@ private fun PhotosDossier(vm: AppViewModel, dossier: String, fermer: () -> Unit)
             androidx.compose.foundation.lazy.grid.LazyVerticalGrid(
                 androidx.compose.foundation.lazy.grid.GridCells.Fixed(3), Modifier.weight(1f),
                 horizontalArrangement = Arrangement.spacedBy(4.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                items(liste.take(600), key = { it.key }) { m ->
+                gridItems(liste.take(600), key = { it.key }) { m ->
                     val prot = m.favorite || dossierProtege || m.key in protegees
                     Box(Modifier.fillMaxWidth().aspectRatio(1f).background(Gris.copy(alpha = 0.15f))
                         .combinedClickable(onClick = { if (!dossierProtege && !m.favorite) vm.abriProtegerPhoto(m) }, onLongClick = { grand = m })) {
