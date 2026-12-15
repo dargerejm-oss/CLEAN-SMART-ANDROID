@@ -1203,5 +1203,6 @@ object TrEn {
         put("Appui long sur un mail : le lire.", "Long press a mail to read it.")
         put("Mail illisible ou vide.", "Mail unreadable or empty.")
         put("Pièces jointes : %1", "Attachments: %1")
+        put("Je lis le mail…", "Reading the mail…")
     } }
 }
