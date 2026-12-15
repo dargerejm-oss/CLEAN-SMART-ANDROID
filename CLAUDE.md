@@ -12,7 +12,10 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
-- 2.3.14 : « 🧊 Vider les caches » (Facebook, WhatsApp, Chrome…). Android interdit de vider le cache des autres applis : `data/Caches.kt` MESURE
+- 2.3.14 (suite) : (1) « 👯 Doublons de fichiers » dans `data/Inutiles.kt` (documents, musiques, archives ≥ 20 Ko identiques : taille → MD5 des 64 premiers Ko → MD5 complet, un exemplaire gardé, `sur=false`, corbeille Clean Smart 7 jours, 90 s maximum) ;
+  (2) sauvegarde vers un cloud : `Backup.cloud(tree)` reconnaît OneDrive/Dropbox/Google Drive/Nextcloud d'après l'autorité du dossier choisi (sélecteur Android) ; seulement un texte d'explication à l'étape 4 (`vm.backupCloud()`), PAS de code d'envoi propre ; Google Drive n'expose pas toujours un dossier inscriptible : à vérifier sur un téléphone ;
+  (3) « 📈 Mon historique » : `data/Historique.kt` (totaux par mois, prefs « historique », alimenté par `addFreed` et `Night`) + `ui/Historique.kt` (`HistoriqueDialog`, 6 barres) ouvert depuis `MonTelephone`. 11 textes de plus (`store/i18n/textes_2_3_14b.py`), 5 de plus au mode d'emploi.
+- 2.3.14 : « 🧊 Vider les caches" (Facebook, WhatsApp, Chrome…). Android interdit de vider le cache des autres applis : `data/Caches.kt` MESURE
   (`StorageStatsManager`, avec « Accès aux données d'utilisation », applis lançables y compris celles livrées avec le téléphone, cache ≥ 50 Mo),
   `ui/Caches.kt` (écran `Ecran.CACHES`) emmène appli par appli sur sa page Android (Stockage › Vider le cache), remesure au retour (`vm.cachesRetour`,
   ON_RESUME ≥ 1,2 s après l'ouverture), ouvre la suivante toute seule après 2,5 s, bilan « Place libre : A → B ».

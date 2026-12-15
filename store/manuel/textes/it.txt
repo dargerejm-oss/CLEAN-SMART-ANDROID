@@ -31,84 +31,89 @@
 30	Questi due link compaiono solo dopo una pulizia.
 31	Vedi cosa c'è dentro
 32	Prima di svuotare un cestino, tocca "Vedi": vedi ogni file e puoi tenere tutto.
-33	Foto
-34	In Altri strumenti › Foto, per scegliere da te:
-35	Doppioni
-36	Copie identiche. L'originale viene tenuto.
-37	Foto simili
-38	Raffiche scattate a pochi secondi. Viene tenuta la migliore (occhi aperti, la più nitida).
-39	Foto venute male
-40	Sfocate, troppo scure, troppo chiare o troppo piccole.
-41	Screenshot
-42	Spesso inutili dopo.
-43	Video grandi
-44	Oltre 100 MB. «Comprimi» li rende da 3 a 5 volte più leggeri.
-45	Media di WhatsApp
-46	Foto e video ricevuti o inviati.
-47	Ordinamento rapido
-48	Una foto alla volta: scorri a sinistra per buttare, a destra per tenere.
-49	Proteggere o inviare
-50	Seleziona foto in una categoria: proteggi (preferita, mai più proposta) o invia.
-51	Telefono: file inutili
-52	File temporanei, miniature, cartelle vuote, resti di app. Foto, video e musica non vengono mai toccati.
-53	Una sola volta: consenti «Accesso a tutti i file». La ricerca parte da sola.
-54	I file sicuri vanno via subito. Quelli «da controllare» restano 7 giorni nel cestino di Clean Smart.
-55	Le mie app: le più grandi e quelle che non apri da 3 mesi.
-56	Svuota le cache: Clean Smart misura la cache di Facebook, WhatsApp, Chrome… poi ti guida app per app (2 tocchi: Spazio di archiviazione, poi Svuota cache). Alla fine vedi lo spazio libero prima e dopo.
-57	Un promemoria una volta al mese se le cache superano 1 GB e un pulsante Cache nel widget.
-58	Vecchi file dei messaggi: note vocali, audio e documenti di WhatsApp o Telegram di oltre 6 mesi. Da controllare, poi 7 giorni nel cestino di Clean Smart.
-59	Email
-60	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
-61	Collegare: Gmail, Yahoo e iCloud chiedono una PASSWORD PER LE APP (16 lettere). Clean Smart apre la pagina giusta.
-62	Pubblicità, newsletter, notifiche e spam vanno via senza controllo, nel cestino della tua posta (30 giorni).
-63	Le email della tua banca, del fisco o della sanità non vengono MAI toccate.
-64	Tocca un mittente: butta sempre, tieni sempre, o avvisami quando scrive.
-65	«Rimetti le email» recupera quelle nel cestino. «Salva le email» tiene le email e i loro PDF.
-66	Se il backup si interrompe, riprende da dove si era fermato. Se una mail importante non è stata salvata, compare un avviso rosso con il pulsante "Riprova quelle".
-67	Lasciare Google Foto o iCloud
-68	Tutte le tue foto su una chiavetta o un disco, ordinate per anno, senza doppioni.
-69	Collega la chiavetta o il disco (adattatore USB-C) e scegli una cartella.
-70	Chiedi la copia a Google (Takeout) o ad Apple (privacy.apple.com): il modello mostra cosa spuntare.
-71	Tocca i file ricevuti: ognuno viene copiato, verificato e ordinato per anno.
-72	«Libera Google» compare solo quando tutto è copiato e verificato. Sei tu a cancellare.
-73	Backup e automatico
-74	Clean Smart può anche lavorare da solo.
-75	Scegli una cartella di backup: scheda SD, chiavetta USB o Google Drive.
-76	Backup ogni notte: verso le 2, le nuove foto vengono copiate.
-77	Pulizia della domenica: file inutili sicuri, spam e pubblicità vanno via da soli; una notifica fa il bilancio.
-78	Aggiornamento: compare una fascia arancione. Toccala: la nuova versione si scarica e si installa.
-79	Le opzioni spiegate
-80	Dimensione del testo
-81	Normale, grande o molto grande.
-82	Da sapere: c'è un po' più da scorrere.
-83	Lingua
-84	Come il telefono, o una delle 16 lingue.
-85	Da sapere: il cambio vale subito.
-86	Proteggi le mie preferite
-87	Le foto preferite non vengono mai proposte.
-88	Da sapere: attivo per impostazione predefinita.
-89	Severità
-90	Prudente: meno foto proposte. Severa: di più.
-91	Da sapere: rifai l'analisi dopo un cambio.
-92	Salva prima di cancellare
-93	Copia le foto nella tua cartella prima di ogni pulizia.
-94	Da sapere: disattivato per impostazione predefinita.
-95	Dimostrazione
-96	Mostra l'app con foto ed email finte.
-97	Da sapere: sul telefono non si tocca niente.
-98	Una domanda, o la versione completa? Scrivimi: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
-99	Domande frequenti
-100	Le mie foto vengono cancellate subito?
-101	No. Vanno nel cestino per 30 giorni. «Annulla» le rimette.
-102	Le mie foto vanno su Internet?
-103	No. Tutto avviene sul telefono. Solo il backup va dove hai scelto.
-104	La password per le app viene rifiutata?
-105	Scrivi le 16 lettere senza spazi, create sull'account Google giusto. Cambiare la password di Google annulla i vecchi codici.
-106	Lo spazio non torna dopo la pulizia?
-107	Il cestino tiene le foto 30 giorni. Tocca «Svuota il cestino» nella schermata iniziale.
-108	Come avere l'ultima versione?
-109	Compare una fascia arancione nella schermata iniziale: toccala. Oppure Opzioni › «Cerca un aggiornamento».
-110	La clessidra è lenta: è bloccato?
-111	Guarda il piccolo pannello sotto la barra. Finché il punto verde lampeggia e i dati aumentano, sta lavorando. Un backup di mail può durare diversi minuti.
-112	Un problema: come avvisarti?
-113	Opzioni › Impostazioni avanzate › "Invia il rapporto all'autore": una mail già compilata, senza le tue foto né il contenuto delle tue mail.
+33	La mia cronologia
+34	Tocca «La mia cronologia» sotto il voto di salute: lo spazio liberato ogni mese, su 6 mesi.
+35	Backup su un cloud
+36	Quando scegli la cartella di backup, prendi una cartella di OneDrive, Dropbox, Google Drive o Nextcloud, se proposta. La copia viene inviata dall’app del cloud: tieni il Wi-Fi.
+37	Foto
+38	In Altri strumenti › Foto, per scegliere da te:
+39	Doppioni
+40	Copie identiche. L'originale viene tenuto.
+41	Foto simili
+42	Raffiche scattate a pochi secondi. Viene tenuta la migliore (occhi aperti, la più nitida).
+43	Foto venute male
+44	Sfocate, troppo scure, troppo chiare o troppo piccole.
+45	Screenshot
+46	Spesso inutili dopo.
+47	Video grandi
+48	Oltre 100 MB. «Comprimi» li rende da 3 a 5 volte più leggeri.
+49	Media di WhatsApp
+50	Foto e video ricevuti o inviati.
+51	Ordinamento rapido
+52	Una foto alla volta: scorri a sinistra per buttare, a destra per tenere.
+53	Proteggere o inviare
+54	Seleziona foto in una categoria: proteggi (preferita, mai più proposta) o invia.
+55	Telefono: file inutili
+56	File temporanei, miniature, cartelle vuote, resti di app. Foto, video e musica non vengono mai toccati.
+57	Una sola volta: consenti «Accesso a tutti i file». La ricerca parte da sola.
+58	I file sicuri vanno via subito. Quelli «da controllare» restano 7 giorni nel cestino di Clean Smart.
+59	Le mie app: le più grandi e quelle che non apri da 3 mesi.
+60	Svuota le cache: Clean Smart misura la cache di Facebook, WhatsApp, Chrome… poi ti guida app per app (2 tocchi: Spazio di archiviazione, poi Svuota cache). Alla fine vedi lo spazio libero prima e dopo.
+61	Un promemoria una volta al mese se le cache superano 1 GB e un pulsante Cache nel widget.
+62	Vecchi file dei messaggi: note vocali, audio e documenti di WhatsApp o Telegram di oltre 6 mesi. Da controllare, poi 7 giorni nel cestino di Clean Smart.
+63	File duplicati: documenti, musica e archivi identici bit per bit. Uno viene tenuto, le copie vanno 7 giorni nel cestino di Clean Smart. Foto e video restano in «Duplicati».
+64	Email
+65	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
+66	Collegare: Gmail, Yahoo e iCloud chiedono una PASSWORD PER LE APP (16 lettere). Clean Smart apre la pagina giusta.
+67	Pubblicità, newsletter, notifiche e spam vanno via senza controllo, nel cestino della tua posta (30 giorni).
+68	Le email della tua banca, del fisco o della sanità non vengono MAI toccate.
+69	Tocca un mittente: butta sempre, tieni sempre, o avvisami quando scrive.
+70	«Rimetti le email» recupera quelle nel cestino. «Salva le email» tiene le email e i loro PDF.
+71	Se il backup si interrompe, riprende da dove si era fermato. Se una mail importante non è stata salvata, compare un avviso rosso con il pulsante "Riprova quelle".
+72	Lasciare Google Foto o iCloud
+73	Tutte le tue foto su una chiavetta o un disco, ordinate per anno, senza doppioni.
+74	Collega la chiavetta o il disco (adattatore USB-C) e scegli una cartella.
+75	Chiedi la copia a Google (Takeout) o ad Apple (privacy.apple.com): il modello mostra cosa spuntare.
+76	Tocca i file ricevuti: ognuno viene copiato, verificato e ordinato per anno.
+77	«Libera Google» compare solo quando tutto è copiato e verificato. Sei tu a cancellare.
+78	Backup e automatico
+79	Clean Smart può anche lavorare da solo.
+80	Scegli una cartella di backup: scheda SD, chiavetta USB o Google Drive.
+81	Backup ogni notte: verso le 2, le nuove foto vengono copiate.
+82	Pulizia della domenica: file inutili sicuri, spam e pubblicità vanno via da soli; una notifica fa il bilancio.
+83	Aggiornamento: compare una fascia arancione. Toccala: la nuova versione si scarica e si installa.
+84	Le opzioni spiegate
+85	Dimensione del testo
+86	Normale, grande o molto grande.
+87	Da sapere: c'è un po' più da scorrere.
+88	Lingua
+89	Come il telefono, o una delle 16 lingue.
+90	Da sapere: il cambio vale subito.
+91	Proteggi le mie preferite
+92	Le foto preferite non vengono mai proposte.
+93	Da sapere: attivo per impostazione predefinita.
+94	Severità
+95	Prudente: meno foto proposte. Severa: di più.
+96	Da sapere: rifai l'analisi dopo un cambio.
+97	Salva prima di cancellare
+98	Copia le foto nella tua cartella prima di ogni pulizia.
+99	Da sapere: disattivato per impostazione predefinita.
+100	Dimostrazione
+101	Mostra l'app con foto ed email finte.
+102	Da sapere: sul telefono non si tocca niente.
+103	Una domanda, o la versione completa? Scrivimi: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
+104	Domande frequenti
+105	Le mie foto vengono cancellate subito?
+106	No. Vanno nel cestino per 30 giorni. «Annulla» le rimette.
+107	Le mie foto vanno su Internet?
+108	No. Tutto avviene sul telefono. Solo il backup va dove hai scelto.
+109	La password per le app viene rifiutata?
+110	Scrivi le 16 lettere senza spazi, create sull'account Google giusto. Cambiare la password di Google annulla i vecchi codici.
+111	Lo spazio non torna dopo la pulizia?
+112	Il cestino tiene le foto 30 giorni. Tocca «Svuota il cestino» nella schermata iniziale.
+113	Come avere l'ultima versione?
+114	Compare una fascia arancione nella schermata iniziale: toccala. Oppure Opzioni › «Cerca un aggiornamento».
+115	La clessidra è lenta: è bloccato?
+116	Guarda il piccolo pannello sotto la barra. Finché il punto verde lampeggia e i dati aumentano, sta lavorando. Un backup di mail può durare diversi minuti.
+117	Un problema: come avvisarti?
+118	Opzioni › Impostazioni avanzate › "Invia il rapporto all'autore": una mail già compilata, senza le tue foto né il contenuto delle tue mail.

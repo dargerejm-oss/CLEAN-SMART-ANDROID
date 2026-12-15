@@ -31,84 +31,89 @@
 30	Estos dos enlaces solo aparecen después de una limpieza.
 31	Ver lo que hay dentro
 32	Antes de vaciar una papelera, toca "Ver": ves cada archivo y puedes conservarlo todo.
-33	Fotos
-34	En Más herramientas › Fotos, para elegir tú mismo:
-35	Duplicados
-36	Copias idénticas. Se conserva el original.
-37	Fotos similares
-38	Ráfagas tomadas con segundos de diferencia. Se conserva la mejor (ojos abiertos, la más nítida).
-39	Fotos fallidas
-40	Borrosas, demasiado oscuras, demasiado claras o demasiado pequeñas.
-41	Capturas de pantalla
-42	A menudo inútiles después.
-43	Vídeos grandes
-44	Más de 100 MB. «Comprimir» los hace de 3 a 5 veces más ligeros.
-45	Archivos de WhatsApp
-46	Fotos y vídeos recibidos o enviados.
-47	Orden rápido
-48	Una foto a la vez: desliza a la izquierda para tirar, a la derecha para conservar.
-49	Proteger o enviar
-50	Marca fotos en una categoría: proteger (favorita, nunca más propuesta) o enviar.
-51	Teléfono: archivos inútiles
-52	Archivos temporales, miniaturas, carpetas vacías, restos de apps. Las fotos, vídeos y música nunca se tocan.
-53	Una sola vez: permite «Acceso a todos los archivos». La búsqueda empieza sola.
-54	Los archivos seguros se van enseguida. Los «por revisar» quedan 7 días en la papelera de Clean Smart.
-55	Mis apps: las más grandes y las que no abres desde hace 3 meses.
-56	Borrar cachés: Clean Smart mide el caché de Facebook, WhatsApp, Chrome… y te guía aplicación por aplicación (2 toques: Almacenamiento y luego Borrar caché). Al final ves el espacio libre antes y después.
-57	Un aviso una vez al mes si los cachés pesan más de 1 GB, y un botón Cachés en el widget.
-58	Archivos antiguos de mensajería: notas de voz, audios y documentos de WhatsApp o Telegram de más de 6 meses. A revisar y luego 7 días en la papelera de Clean Smart.
-59	Correos
-60	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
-61	Conectar: Gmail, Yahoo e iCloud piden una CONTRASEÑA DE APLICACIÓN (16 letras). Clean Smart abre la página correcta.
-62	La publicidad, los boletines, las notificaciones y el spam se van sin revisión, a la papelera de tu correo (30 días).
-63	Los correos de tu banco, de Hacienda o de salud NUNCA se tocan.
-64	Toca un remitente: tirar siempre, conservar siempre o avisarme cuando escriba.
-65	«Recuperar correos» devuelve los de la papelera. «Guardar correos» conserva los correos y sus PDF.
-66	Si la copia se interrumpe, continúa donde se quedó. Si un correo importante no se pudo guardar, aparece una alerta roja con el botón "Reintentar esos".
-67	Dejar Google Fotos o iCloud
-68	Todas tus fotos en un USB o un disco, ordenadas por año, sin duplicados.
-69	Conecta el USB o el disco (adaptador USB-C) y elige una carpeta en él.
-70	Pide la copia a Google (Takeout) o a Apple (privacy.apple.com): el modelo muestra qué marcar.
-71	Toca los archivos recibidos: cada uno se copia, se verifica y se ordena por año.
-72	«Liberar Google» solo aparece cuando todo está copiado y verificado. Eres tú quien borra.
-73	Copia de seguridad y automático
-74	Clean Smart también puede trabajar solo.
-75	Elige una carpeta de copia: tarjeta SD, USB o Google Drive.
-76	Copia cada noche: hacia las 2 h, se copian las fotos nuevas.
-77	Limpieza del domingo: archivos inútiles seguros, spam y publicidad se van solos; una notificación hace el resumen.
-78	Actualización: aparece un aviso naranja. Tócalo: la nueva versión se descarga e instala.
-79	Las opciones explicadas
-80	Tamaño del texto
-81	Normal, grande o muy grande.
-82	Bueno saber: hay que desplazarse un poco más.
-83	Idioma
-84	Como el teléfono, o uno de los 16 idiomas.
-85	Bueno saber: el cambio se aplica enseguida.
-86	Proteger mis favoritas
-87	Las fotos favoritas nunca se proponen.
-88	Bueno saber: activado por defecto.
-89	Severidad
-90	Prudente: menos fotos propuestas. Estricta: más.
-91	Bueno saber: vuelve a analizar después de un cambio.
-92	Copiar antes de borrar
-93	Copia las fotos en tu carpeta antes de cada limpieza.
-94	Bueno saber: desactivado por defecto.
-95	Demostración
-96	Muestra la app con fotos y correos falsos.
-97	Bueno saber: no se toca nada del teléfono.
-98	¿Una pregunta, o la versión completa? Escríbeme: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
-99	Preguntas frecuentes
-100	¿Se borran mis fotos enseguida?
-101	No. Van a la papelera durante 30 días. «Deshacer» las recupera.
-102	¿Mis fotos van a Internet?
-103	No. Todo ocurre en el teléfono. Solo la copia de seguridad va adonde tú elegiste.
-104	¿Me rechazan la contraseña de aplicación?
-105	Escribe las 16 letras sin espacios, creadas en la cuenta de Google correcta. Cambiar tu contraseña de Google anula los códigos antiguos.
-106	¿El espacio no vuelve después de limpiar?
-107	La papelera guarda las fotos 30 días. Toca «Vaciar la papelera» en la pantalla de inicio.
-108	¿Cómo tener la última versión?
-109	Aparece un aviso naranja en la pantalla de inicio: tócalo. O Opciones › «Buscar una actualización».
-110	El reloj de arena va lento: ¿está bloqueado?
-111	Mira el pequeño panel bajo la barra. Mientras el punto verde parpadee y los datos aumenten, está trabajando. Una copia de correos puede durar varios minutos.
-112	Un problema: ¿cómo avisarte?
-113	Opciones › Ajustes avanzados › "Enviar el informe al autor": un correo ya rellenado, sin tus fotos ni el contenido de tus correos.
+33	Mi historial
+34	Toca «Mi historial» bajo la nota de salud: el espacio liberado cada mes, en 6 meses.
+35	Copia de seguridad en una nube
+36	Al elegir la carpeta de copia, escoge una carpeta de OneDrive, Dropbox, Google Drive o Nextcloud si se ofrece. La copia la envía la aplicación de la nube: mantén el Wi-Fi.
+37	Fotos
+38	En Más herramientas › Fotos, para elegir tú mismo:
+39	Duplicados
+40	Copias idénticas. Se conserva el original.
+41	Fotos similares
+42	Ráfagas tomadas con segundos de diferencia. Se conserva la mejor (ojos abiertos, la más nítida).
+43	Fotos fallidas
+44	Borrosas, demasiado oscuras, demasiado claras o demasiado pequeñas.
+45	Capturas de pantalla
+46	A menudo inútiles después.
+47	Vídeos grandes
+48	Más de 100 MB. «Comprimir» los hace de 3 a 5 veces más ligeros.
+49	Archivos de WhatsApp
+50	Fotos y vídeos recibidos o enviados.
+51	Orden rápido
+52	Una foto a la vez: desliza a la izquierda para tirar, a la derecha para conservar.
+53	Proteger o enviar
+54	Marca fotos en una categoría: proteger (favorita, nunca más propuesta) o enviar.
+55	Teléfono: archivos inútiles
+56	Archivos temporales, miniaturas, carpetas vacías, restos de apps. Las fotos, vídeos y música nunca se tocan.
+57	Una sola vez: permite «Acceso a todos los archivos». La búsqueda empieza sola.
+58	Los archivos seguros se van enseguida. Los «por revisar» quedan 7 días en la papelera de Clean Smart.
+59	Mis apps: las más grandes y las que no abres desde hace 3 meses.
+60	Borrar cachés: Clean Smart mide el caché de Facebook, WhatsApp, Chrome… y te guía aplicación por aplicación (2 toques: Almacenamiento y luego Borrar caché). Al final ves el espacio libre antes y después.
+61	Un aviso una vez al mes si los cachés pesan más de 1 GB, y un botón Cachés en el widget.
+62	Archivos antiguos de mensajería: notas de voz, audios y documentos de WhatsApp o Telegram de más de 6 meses. A revisar y luego 7 días en la papelera de Clean Smart.
+63	Archivos duplicados: documentos, música y archivos comprimidos idénticos bit a bit. Se conserva uno y las copias van 7 días a la papelera de Clean Smart. Las fotos y los vídeos quedan en «Duplicados».
+64	Correos
+65	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
+66	Conectar: Gmail, Yahoo e iCloud piden una CONTRASEÑA DE APLICACIÓN (16 letras). Clean Smart abre la página correcta.
+67	La publicidad, los boletines, las notificaciones y el spam se van sin revisión, a la papelera de tu correo (30 días).
+68	Los correos de tu banco, de Hacienda o de salud NUNCA se tocan.
+69	Toca un remitente: tirar siempre, conservar siempre o avisarme cuando escriba.
+70	«Recuperar correos» devuelve los de la papelera. «Guardar correos» conserva los correos y sus PDF.
+71	Si la copia se interrumpe, continúa donde se quedó. Si un correo importante no se pudo guardar, aparece una alerta roja con el botón "Reintentar esos".
+72	Dejar Google Fotos o iCloud
+73	Todas tus fotos en un USB o un disco, ordenadas por año, sin duplicados.
+74	Conecta el USB o el disco (adaptador USB-C) y elige una carpeta en él.
+75	Pide la copia a Google (Takeout) o a Apple (privacy.apple.com): el modelo muestra qué marcar.
+76	Toca los archivos recibidos: cada uno se copia, se verifica y se ordena por año.
+77	«Liberar Google» solo aparece cuando todo está copiado y verificado. Eres tú quien borra.
+78	Copia de seguridad y automático
+79	Clean Smart también puede trabajar solo.
+80	Elige una carpeta de copia: tarjeta SD, USB o Google Drive.
+81	Copia cada noche: hacia las 2 h, se copian las fotos nuevas.
+82	Limpieza del domingo: archivos inútiles seguros, spam y publicidad se van solos; una notificación hace el resumen.
+83	Actualización: aparece un aviso naranja. Tócalo: la nueva versión se descarga e instala.
+84	Las opciones explicadas
+85	Tamaño del texto
+86	Normal, grande o muy grande.
+87	Bueno saber: hay que desplazarse un poco más.
+88	Idioma
+89	Como el teléfono, o uno de los 16 idiomas.
+90	Bueno saber: el cambio se aplica enseguida.
+91	Proteger mis favoritas
+92	Las fotos favoritas nunca se proponen.
+93	Bueno saber: activado por defecto.
+94	Severidad
+95	Prudente: menos fotos propuestas. Estricta: más.
+96	Bueno saber: vuelve a analizar después de un cambio.
+97	Copiar antes de borrar
+98	Copia las fotos en tu carpeta antes de cada limpieza.
+99	Bueno saber: desactivado por defecto.
+100	Demostración
+101	Muestra la app con fotos y correos falsos.
+102	Bueno saber: no se toca nada del teléfono.
+103	¿Una pregunta, o la versión completa? Escríbeme: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
+104	Preguntas frecuentes
+105	¿Se borran mis fotos enseguida?
+106	No. Van a la papelera durante 30 días. «Deshacer» las recupera.
+107	¿Mis fotos van a Internet?
+108	No. Todo ocurre en el teléfono. Solo la copia de seguridad va adonde tú elegiste.
+109	¿Me rechazan la contraseña de aplicación?
+110	Escribe las 16 letras sin espacios, creadas en la cuenta de Google correcta. Cambiar tu contraseña de Google anula los códigos antiguos.
+111	¿El espacio no vuelve después de limpiar?
+112	La papelera guarda las fotos 30 días. Toca «Vaciar la papelera» en la pantalla de inicio.
+113	¿Cómo tener la última versión?
+114	Aparece un aviso naranja en la pantalla de inicio: tócalo. O Opciones › «Buscar una actualización».
+115	El reloj de arena va lento: ¿está bloqueado?
+116	Mira el pequeño panel bajo la barra. Mientras el punto verde parpadee y los datos aumenten, está trabajando. Una copia de correos puede durar varios minutos.
+117	Un problema: ¿cómo avisarte?
+118	Opciones › Ajustes avanzados › "Enviar el informe al autor": un correo ya rellenado, sin tus fotos ni el contenido de tus correos.
