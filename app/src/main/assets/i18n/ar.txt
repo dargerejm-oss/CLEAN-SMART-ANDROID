@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	تم نسخ %1 ملفات احتياطيًا
 %1 gardés	%1 محفوظة
 %1 jetés	تم حذف %1
+%1 libres	%1 متاحة
 %1 libres sur %2	%1 متاحة من %2
 %1 libérés sur le téléphone	تم تحرير %1 على الهاتف
 %1 mails	%1 رسالة
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	%1 محددة من %2 · %3
 %1 sur %2 fichiers faits	اكتمل %1 من %2 ملفات
 %1 sur %2 · %3	%1 من %2 · %3
+%1 utilisés sur %2	%1 مستخدمة من %2
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	ستذهب %1 إلى سلة المعرض (يمكن استرجاعها 30 يومًا).
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1 إلى سلة المعرض (يمكن استرجاعها 30 يومًا)
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: مكررات، متتابعات زائدة، صور سوداء أو بيضاء، لقطات شاشة أقدم من شهر. يُحتفظ بأفضل صورة.
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · البيانات والخصوصية
 Appli %1 sur %2	التطبيق %1 من %2
 Appliquer « toujours jeter » maintenant	طبّق «احذف دائمًا» الآن
+Applis	التطبيقات
 Appui long sur un mail : le lire.	اضغط مطولًا على رسالة لقراءتها.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	بعد النسخ، أزل من الهاتف ما نُسخ بأمان (ليس أبدًا عناصر 🛡️ ولا جهات اتصالك ولا الرسائل المهمة)
 Arrêt après le fichier en cours…	سيتوقف بعد الملف الحالي…
@@ -117,6 +120,7 @@ Arrêter	إيقاف
 Arrêter le mode automatique ?	إيقاف الوضع التلقائي؟
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	تم الإيقاف. الملفات المنسوخة في أمان، والباقي يُنسخ في المرة القادمة دون تكرار.
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	نصيحة: في الإعدادات › التطبيقات، المس تطبيقًا (Chrome، Facebook…) › التخزين › «مسح ذاكرة التخزين المؤقت».
+Attention : la suppression est synchronisée avec ton compte (Google…).	تنبيه: يُزامَن الحذف مع حسابك (Google…).
 Aucun contact en double	لا توجد جهات اتصال مكررة
 Aucun dossier choisi	لم يُختر أي مجلد
 Aucun dossier de sauvegarde	لا يوجد مجلد نسخ احتياطي
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	لا يوجد فيديو يمكن تصغيره أكثر
 Autoriser	السماح
 Autre	أخرى
+Autres (documents, système…)	أخرى (مستندات، النظام…)
 Autres fichiers d'installation (.apk)	ملفات تثبيت أخرى (‎.apk)
 Avant tout : analyser	أولًا: التحليل
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	بتفعيل «الوصول إلى بيانات الاستخدام» يرى Clean Smart الحجم الحقيقي لكل تطبيق وآخر مرة فتحته. لا يُرسل شيء إلى أي مكان.
@@ -155,6 +160,7 @@ CONSEILLÉ	مُقترح
 CONTACT	جهة اتصال
 CONTACTS	جهات الاتصال
 Cache : %1	الذاكرة المؤقتة: %1
+Caches des applis	الذاكرة المؤقتة للتطبيقات
 Captures d'écran	لقطات الشاشة
 Carte SD, clé USB, Drive… choisis où tu veux	بطاقة SD، ذاكرة USB، Drive… كما تشاء.
 Carte SD, clé USB, Google Drive…	بطاقة SD، ذاكرة USB، Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	يقرأ Clean Smart آخر 3,000 رسالة (لا يحذف شيئًا).
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	لا يحذف Clean Smart شيئًا دون موافقتك: كل شيء يمر عبر سلة، وما تحميه لا يُقترح حذفه أبدًا.
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	لا يحذفها Clean Smart أبدًا، وتشملها النسخة الآمنة دائمًا. الصور المعلّمة بـ ⭐ محمية أيضًا.
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	لا يحذف Clean Smart هذه: عليك إكمالها أو إزالتها في تطبيق جهات الاتصال.
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	يفحص Clean Smart هاتفك وصورك وبريدك. لا يُحذف شيء في هذه الخطوة.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	يفحص Clean Smart كل صورك (لا يحذف شيئًا).
 Clean Smart trouve en un clic :	يجد Clean Smart بلمسة واحدة:
@@ -222,6 +229,8 @@ Connexion impossible : 	تعذّر الاتصال:
 Connexion à la messagerie	الاتصال بخدمة البريد
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	يُنصح: صنعت نسخة ثانية (قرص آخر أو حاسوب)
 Contacts en double	جهات اتصال مكررة
+Contacts vides	جهات اتصال فارغة
+Contacts à réunir	جهات اتصال للدمج
 Continuer quand même	متابعة
 Copie automatique	نسخ تلقائي
 Copier les fichiers un par un	نسخ الملفات واحدًا تلو الآخر
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	عرض…
 Déplacement vers la corbeille…	النقل إلى السلة…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	معطل افتراضيًا. عند تفعيله تُنسخ الصور (وجهات الاتصال بصيغة ‎.vcf) إلى هذا المجلد قبل كل تنظيف، للاحتياط.
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	تُصدَّر أولًا إلى ملف .vcf في مجلد النسخ الاحتياطي.
 Elles sont déjà toutes en favori 👍	كل الصور مفضلة بالفعل 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	في وضع العرض لا تتم معالجة أي ملف. اخرج من وضع العرض (الخيارات) للعمل الحقيقي.
 En pleine forme	بحالة ممتازة
@@ -345,6 +355,7 @@ Je libère la boîte	أنظف صندوق البريد
 Je libère la place	أحرر المساحة
 Je lis le mail…	أقرأ الرسالة…
 Je lis les mails…	أقرأ الرسائل…
+Je mesure…	جارٍ القياس…
 Je mets l'important à l'abri	أضع المهم في أمان
 Je mets à l'abri	أحفظ نسخة آمنة
 Je mets à l'abri les bonnes	أضع الصور الجيدة في أمان
@@ -470,6 +481,7 @@ Mon historique	سجلي
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	يعرض التطبيق بصور ورسائل وجهات اتصال وهمية. لا يُلمس شيء على الهاتف: مثالي لعرض Clean Smart.
 Mot de passe (vide = garder l'actuel)	كلمة المرور (فارغة = الإبقاء على الحالية)
 Mot de passe d'application	كلمة مرور التطبيق
+Musiques et audio	الموسيقى والصوت
 Médias WhatsApp	وسائط WhatsApp
 Ménage complet	تنظيف شامل
 Ménage fait aujourd'hui	تم التنظيف اليوم
@@ -478,6 +490,7 @@ Ménage guidé	تنظيف موجّه
 Ménage guidé des mails	تنظيف موجّه للبريد
 Ménage sûr de la boîte mail	تنظيف آمن لصندوق البريد
 Ménage terminé !	انتهى التنظيف!
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	الرقم نفسه والأسماء مختلفة قليلًا («Marie» و«Marie Dupont»). الدمج لا يحذف شيئًا: يعرضهما أندرويد كجهة اتصال واحدة مع كل الأرقام والبريد والصور.
 NOUVEAU	جديد
 Nettoyage de la boîte mail	تنظيف صندوق البريد
 Nettoyage des fichiers inutiles	تنظيف الملفات غير المفيدة
@@ -486,9 +499,11 @@ Nettoyer	تنظيف
 Nettoyer %1 ?	تنظيف %1؟
 Nettoyer le téléphone	تنظيف الهاتف
 Nettoyer les fichiers inutiles ?	تنظيف الملفات غير المفيدة؟
+Nettoyer ›	تنظيف ›
 Newsletters et notifications…	النشرات والإشعارات…
 Newsletters et pubs	النشرات والإعلانات
 Newsletters, pubs, notifications et mails en double.	النشرات والإعلانات والإشعارات والرسائل المكررة
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	لا اسم ولا رقم ولا بريد: لا شيء بداخلها.
 Nombre de fichiers dans le mail	عدد الملفات في الرسالة
 Normale	عادي
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	ملاحظات صوتية وملفات صوتية ومستندات وصلتك عبر واتساب أو تيليغرام قبل أكثر من 6 أشهر. الصور والفيديوهات في «وسائط واتساب». للمراجعة.
@@ -603,6 +618,7 @@ Rien n'a été vidé	لم يُمحَ شيء
 Rien n'est perdu	لا يضيع شيء.
 Rien n'est protégé pour l'instant.	لا شيء محمي حتى الآن.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	لا يُحذف شيء دون موافقتك: كل شيء يمر بالسلة.
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	لا يُحذف شيء. للفصل من جديد، افتح جهة الاتصال في تطبيق جهات الاتصال في أندرويد ثم اختر «فصل».
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	لا شيء لتحريره: لا توجد صور قديمة في النسخة الاحتياطية بعد. شغّل أولًا «نسخ كل صوري احتياطيًا».
 Rien à nettoyer	لا شيء للتنظيف
 Rien à nettoyer · Suivant ›	لا شيء للتنظيف · التالي ›
@@ -615,9 +631,12 @@ Réduire mes vidéos	تصغير فيديوهاتي
 Réglages avancés	إعدادات متقدمة
 Réglages de stockage Android	إعدادات تخزين Android
 Réponse du serveur : %1	رد الخادم: %1
+Réunir	دمج
+Réunir %1 ?	دمج %1؟
 SAUVEGARDE	النسخ الاحتياطي
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	دون الوصول إلى الصور لا يستطيع Clean Smart تحليل أي شيء.
 Sans risque	بلا مخاطر
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	من دون «الوصول إلى بيانات الاستخدام» لا أستطيع عدّ إلا الصور والفيديوهات. ومعه ترى كل شيء: التطبيقات والذاكرة المؤقتة والموسيقى… لا يُرسَل شيء إلى أي مكان.
 Santé	الصحة
 Sauvegarde %1 / %2	النسخ الاحتياطي %1 / %2
 Sauvegarde automatique chaque nuit	نسخ احتياطي تلقائي كل ليلة
@@ -657,6 +676,7 @@ Supprimer %1 ?	حذف %1؟
 Supprimer ce fichier du téléphone ?	حذف هذا الملف من الهاتف؟
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	حذف كل ملف من الهاتف بعد نسخه والتحقق منه (يُنصح: يحافظ على المساحة).
 Supprimer les doublons	حذف المكررات
+Supprimer les fiches vides	حذف الجهات الفارغة
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	في Gmail تبقى الرسائل في صندوق الوارد وتحصل على التصنيف «محمية». يتكرر كل ليلة.
 Sur Google Takeout, en 1 minute	على Google Takeout، في دقيقة
 Sur account.apple.com → Mots de passe pour applications → en créer un.	على account.apple.com ← كلمات المرور الخاصة بالتطبيقات ← أنشئ واحدة.
@@ -708,6 +728,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	المس ملفًا ل
 Touche un mail pour le garder.	المس رسالة للاحتفاظ بها.
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	المس رسالة لحمايتها (🛡️) أو إزالة الحماية.
 Touche une image pour la cocher · appui long pour la voir en grand	المس صورة للاختيار · اضغط مطولًا للتكبير
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	المس سطرًا لتنظيفه. هنا ننظر فقط: لا يتغير أي شيء.
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	المس صورة لتحديدها ثم «تنظيف». الضغط المطول يعرضها كبيرة. كل شيء يذهب إلى سلة المحذوفات ويمكنك إعادته.
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	المس صورة لحمايتها (🛡️) أو إزالة الحماية. ضغطة مطوّلة: تكبير.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	المس «مساحة التخزين» ثم «محو ذاكرة التخزين المؤقت» ثم ارجع إلى Clean Smart.
@@ -787,6 +808,7 @@ Vider la corbeille Clean Smart ?	إفراغ سلة Clean Smart؟
 Vider la corbeille maintenant	أفرغ السلة الآن
 Vider les caches	محو الذاكرة المؤقتة
 Vider maintenant	أفرغ الآن
+Vidéos	الفيديو
 Vieux fichiers de messagerie (plus de 6 mois)	ملفات المراسلة القديمة (أكثر من 6 أشهر)
 Vieux fichiers de messagerie…	ملفات المراسلة القديمة…
 Vieux mails vers la corbeille…	الرسائل القديمة إلى السلة…
@@ -826,6 +848,12 @@ erreurs	أخطاء
 expéditeur	مرسل
 expéditeurs	مرسلون
 fais le ménage de ta boîte mail	نظّف صندوق بريدك
+fiche	جهة
+fiche vide	جهة اتصال فارغة
+fiche à réunir	جهة اتصال للدمج
+fiches	جهات
+fiches vides	جهات اتصال فارغة
+fiches à réunir	جهات اتصال للدمج
 fichier	ملف
 fichier copié	ملف منسوخ
 fichier copié et vérifié	ملف منسوخ وتم التحقق منه
@@ -850,8 +878,12 @@ mails	رسائل
 mails remis	رسائل مسترجعة
 mails à la corbeille	رسائل في سلة المهملات
 nettoie les fichiers inutiles du téléphone	تنظيف الملفات غير المفيدة في الهاتف
+nom sans numéro ni mail	اسم بلا رقم ولا بريد
+noms sans numéro ni mail	أسماء بلا رقم ولا بريد
 nouveau fichier	ملف جديد
 nouveaux fichiers	ملفات جديدة
+numéro sans nom	رقم بلا اسم
+numéros sans nom	أرقام بلا اسم
 pas à pas	خطوة بخطوة
 photo	صورة
 photo gardée	صورة محتفظ بها
@@ -951,6 +983,8 @@ vieux mails	رسائل قديمة
 ✅ %1 : %2 récupérés	✅ %1: تم استرجاع %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: مكتمل وتم التحقق منه\n
 ✅ %1 doublon(s) supprimé(s)	✅ تم حذف %1 مكررات
+✅ %1 fiche(s) réunie(s)	✅ تم دمج %1 من الجهات
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ تم حذف %1 من الجهات الفارغة
 ✅ %1 mail(s) mis à la corbeille	✅ نُقلت %1 رسالة إلى السلة
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ حُفظت %1 رسائل · %2 PDF · تم تحديث الأرشيف CleanSmart/Mails/index.html
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 رسائل مهمة في أمان · %2 PDF مجمعة · تم تحديث الأرشيف index.html
@@ -965,6 +999,8 @@ vieux mails	رسائل قديمة
 ✅ Boîte mail connectée	✅ صندوق البريد متصل
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ تم التحقق من القرص: أُعيدت قراءة %1، لا توجد ملفات تالفة.
 ✅ Doublons supprimés (démonstration)	✅ تم حذف المكررات (عرض)
+✅ Fiches réunies (démonstration)	✅ تم دمج الجهات (عرض تجريبي)
+✅ Fiches vides supprimées (démonstration)	✅ تم حذف الجهات الفارغة (عرض تجريبي)
 ✅ Fichier %1 terminé	✅ الملف %1 مكتمل
 ✅ La copie sur le disque est complète et vérifiée.	✅ النسخة على القرص مكتملة وتم التحقق منها
 ✅ Mails sauvegardés (démonstration)	✅ حُفظت الرسائل (عرض)
@@ -1061,7 +1097,10 @@ vieux mails	رسائل قديمة
 📂 Traiter un fichier ZIP	📂 معالجة ملف ZIP
 📂 Traiter un fichier ZIP à la main	📂 معالجة ملف ZIP يدويًا
 📅 Ton rapport du mois	📅 تقريرك الشهري
+📇 Ouvrir mes contacts	📇 فتح جهات الاتصال
 📈 Mon historique	📈 سجلي
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 جديد: «أين تذهب مساحتي؟». حلقة وأشرطة: الصور والفيديوهات والتطبيقات والذاكرة المؤقتة… المس سطرًا لتنظيفه.
+📊 Où part ma place ?	📊 أين تذهب مساحتي؟
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 لوحة صغيرة تحت الشريط تُظهر أن كل شيء يعمل جيدًا.
 📎 Gros mails	📎 رسائل كبيرة
 📕 Cocher les PDF	📕 اختر PDF
@@ -1157,6 +1196,8 @@ vieux mails	رسائل قديمة
 🧊 Vider les caches	🧊 محو الذاكرة المؤقتة
 🧊 Vider les caches pas à pas	🧊 محو الذاكرة المؤقتة خطوة بخطوة
 🧊 Vider son cache	🧊 مسح الذاكرة المؤقتة
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 جهات اتصال أكثر اكتمالًا: جهات للدمج (لا يُحذف شيء)، جهات فارغة، أرقام بلا اسم.
+🧩 Réunir les fiches	🧩 دمج الجهات
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 استُبعدت %1 مكررات و🎞️ %2 متتابعات.\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 مكررات   🎞️ متتابعات فاشلة\n📱 لقطات شاشة   🎬 فيديوهات ثقيلة\n💬 وسائط WhatsApp   👥 جهات اتصال مكررة\n✉️ نشرات ورسائل كبيرة
 🧭 Ménage	🧭 التنظيف

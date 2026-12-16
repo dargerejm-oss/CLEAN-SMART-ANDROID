@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	파일 %1개 백업됨
 %1 gardés	%1 보관
 %1 jetés	%1 버림
+%1 libres	%1 남음
 %1 libres sur %2	%2 중 %1 남음
 %1 libérés sur le téléphone	휴대폰에서 %1 확보
 %1 mails	%1통
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	%2 중 %1 선택 · %3
 %1 sur %2 fichiers faits	%2개 파일 중 %1개 완료
 %1 sur %2 · %3	%2 중 %1 · %3
+%1 utilisés sur %2	%2 중 %1 사용
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	%1이(가) 갤러리 휴지통으로 갑니다(30일 동안 복원 가능).
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1이(가) 갤러리 휴지통으로 갑니다(30일 동안 복원 가능).
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: 중복, 남는 연속 촬영, 검거나 흰 사진, 한 달 넘은 스크린샷. 가장 좋은 사진은 남깁니다.
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · 데이터 및 개인정보 보호
 Appli %1 sur %2	앱 %1 / %2
 Appliquer « toujours jeter » maintenant	「항상 버리기」 지금 적용
+Applis	앱
 Appui long sur un mail : le lire.	메일을 길게 누르면 읽을 수 있어요.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	복사 후 안전하게 복사된 항목을 휴대폰에서 제거 (🛡️ 항목, 연락처, 중요한 메일은 제외)
 Arrêt après le fichier en cours…	현재 파일 이후 중지합니다…
@@ -117,6 +120,7 @@ Arrêter	중지
 Arrêter le mode automatique ?	자동 모드를 중지할까요?
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	중지했습니다. 이미 복사된 파일은 안전하며, 나머지는 다음에 중복 없이 복사됩니다.
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	팁: 설정 › 애플리케이션에서 앱(Chrome, Facebook 등)을 탭 › 저장공간 › 「캐시 지우기」.
+Attention : la suppression est synchronisée avec ton compte (Google…).	주의: 삭제는 계정(Google 등)과 동기화됩니다.
 Aucun contact en double	중복 연락처 없음
 Aucun dossier choisi	선택한 폴더 없음
 Aucun dossier de sauvegarde	백업 폴더 없음
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	더 줄일 수 있는 동영상이 없습니다.
 Autoriser	허용
 Autre	기타
+Autres (documents, système…)	기타 (문서, 시스템…)
 Autres fichiers d'installation (.apk)	기타 설치 파일(.apk)
 Avant tout : analyser	먼저: 분석
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	「사용 정보 접근」을 허용하면 Clean Smart가 각 앱의 실제 용량과 마지막으로 연 시기를 알 수 있습니다. 아무것도 전송되지 않습니다.
@@ -155,6 +160,7 @@ CONSEILLÉ	추천
 CONTACT	문의
 CONTACTS	연락처
 Cache : %1	캐시: %1
+Caches des applis	앱 캐시
 Captures d'écran	스크린샷
 Carte SD, clé USB, Drive… choisis où tu veux	SD 카드, USB 메모리, Drive… 원하는 곳을 선택
 Carte SD, clé USB, Google Drive…	SD 카드, USB 메모리, Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart가 최근 메일 3,000통을 읽습니다(아무것도 삭제하지 않음).
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart는 동의 없이 아무것도 삭제하지 않습니다. 모두 휴지통을 거치며, 보호한 항목은 삭제 대상으로 제안되지 않아요.
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart는 절대 삭제하지 않으며 안전 보관에 항상 포함돼요. ⭐ 사진도 보호됩니다.
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	이 항목은 Clean Smart가 삭제하지 않아요. 연락처 앱에서 직접 채우거나 지워 주세요.
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart가 휴대폰, 사진, 메일함을 살펴봐요. 이 단계에서는 아무것도 삭제하지 않아요.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart가 모든 사진을 살펴봅니다(아무것도 삭제하지 않음).
 Clean Smart trouve en un clic :	Clean Smart가 한 번의 탭으로 찾아냅니다:
@@ -222,6 +229,8 @@ Connexion impossible : 	연결할 수 없음:
 Connexion à la messagerie	메일 서비스에 연결 중
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	권장: 두 번째 사본을 만들었습니다(다른 디스크나 PC).
 Contacts en double	중복 연락처
+Contacts vides	빈 연락처
+Contacts à réunir	합칠 연락처
 Continuer quand même	그래도 계속
 Copie automatique	자동 복사
 Copier les fichiers un par un	파일을 하나씩 복사
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	데모…
 Déplacement vers la corbeille…	휴지통으로 이동 중…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	기본값은 꺼짐. 켜면 정리 전에 사진(과 연락처 .vcf)을 안전을 위해 폴더에 복사합니다.
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	먼저 백업 폴더에 .vcf 파일로 내보냅니다.
 Elles sont déjà toutes en favori 👍	이미 모두 즐겨찾기입니다 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	데모 모드에서는 파일을 처리하지 않습니다. 실제로 하려면 데모를 종료하세요(옵션).
 En pleine forme	최상의 상태
@@ -346,6 +356,7 @@ Je libère la boîte	메일함 비우기
 Je libère la place	공간 확보
 Je lis le mail…	메일을 읽는 중…
 Je lis les mails…	메일을 읽는 중…
+Je mesure…	측정 중…
 Je mets l'important à l'abri	중요한 것 지키기
 Je mets à l'abri	안전하게 보관해요
 Je mets à l'abri les bonnes	좋은 사진 지키기
@@ -471,6 +482,7 @@ Mon historique	내 기록
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	가짜 사진, 메일, 연락처로 앱을 보여줍니다. 휴대폰에는 아무것도 건드리지 않습니다: Clean Smart 소개에 딱 좋습니다.
 Mot de passe (vide = garder l'actuel)	비밀번호(비워 두면 현재 것 유지)
 Mot de passe d'application	앱 비밀번호
+Musiques et audio	음악과 오디오
 Médias WhatsApp	WhatsApp 미디어
 Ménage complet	전체 정리
 Ménage fait aujourd'hui	오늘 정리 완료
@@ -479,6 +491,7 @@ Ménage guidé	가이드 정리
 Ménage guidé des mails	메일 가이드 정리
 Ménage sûr de la boîte mail	메일함 안전 정리
 Ménage terminé !	정리 완료!
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	같은 번호에 이름이 조금 다릅니다(「Marie」와 「Marie Dupont」). 합쳐도 아무것도 삭제되지 않습니다. 안드로이드가 하나의 연락처로 보여 주며 모든 번호, 메일, 사진이 유지됩니다.
 NOUVEAU	신규
 Nettoyage de la boîte mail	메일함 정리 중
 Nettoyage des fichiers inutiles	불필요한 파일 정리 중
@@ -487,9 +500,11 @@ Nettoyer	정리
 Nettoyer %1 ?	%1 정리할까요?
 Nettoyer le téléphone	휴대폰 정리
 Nettoyer les fichiers inutiles ?	불필요한 파일을 정리할까요?
+Nettoyer ›	정리 ›
 Newsletters et notifications…	뉴스레터와 알림…
 Newsletters et pubs	뉴스레터와 광고
 Newsletters, pubs, notifications et mails en double.	뉴스레터, 광고, 알림, 중복 메일.
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	이름도 번호도 메일도 없어요. 안에 아무것도 없습니다.
 Nombre de fichiers dans le mail	메일의 파일 수
 Normale	보통
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6개월 넘게 전에 WhatsApp이나 Telegram으로 받은 음성 메모, 오디오, 문서입니다. 사진과 동영상은 ‘WhatsApp 미디어’에 있어요. 확인이 필요해요.
@@ -604,6 +619,7 @@ Rien n'a été vidé	아무것도 지워지지 않았어요
 Rien n'est perdu	잃는 것은 없습니다
 Rien n'est protégé pour l'instant.	아직 보호한 항목이 없어요.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	동의 없이는 아무것도 삭제하지 않습니다: 모두 휴지통을 거칩니다.
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	아무것도 삭제되지 않습니다. 다시 분리하려면 안드로이드 연락처 앱에서 연락처를 열고 「분리」를 누르세요.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	확보할 것이 없습니다: 아직 백업에 오래된 사진이 없습니다. 먼저 「모든 사진 백업」을 실행하세요.
 Rien à nettoyer	정리할 게 없어요
 Rien à nettoyer · Suivant ›	정리할 게 없어요 · 다음 ›
@@ -616,9 +632,12 @@ Réduire mes vidéos	동영상 줄이기
 Réglages avancés	고급 설정
 Réglages de stockage Android	Android 저장공간 설정
 Réponse du serveur : %1	서버 응답: %1
+Réunir	합치기
+Réunir %1 ?	%1을(를) 합칠까요?
 SAUVEGARDE	백업
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	사진 접근 권한이 없으면 Clean Smart가 아무것도 분석할 수 없습니다.
 Sans risque	위험 없음
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	「사용 데이터 접근」이 없으면 사진과 동영상만 셀 수 있습니다. 허용하면 앱, 캐시, 음악 등 모든 것을 볼 수 있습니다. 어디로도 전송되지 않습니다.
 Santé	건강
 Sauvegarde %1 / %2	백업 %1 / %2
 Sauvegarde automatique chaque nuit	매일 밤 자동 백업
@@ -658,6 +677,7 @@ Supprimer %1 ?	%1 삭제할까요?
 Supprimer ce fichier du téléphone ?	이 파일을 휴대폰에서 삭제할까요?
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	복사 및 확인 후 각 파일을 휴대폰에서 삭제(권장: 공간 유지)
 Supprimer les doublons	중복 삭제
+Supprimer les fiches vides	빈 연락처 삭제
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	Gmail에서는 받은편지함에 그대로 두고 「보호됨」 라벨을 붙입니다. 매일 밤 반복.
 Sur Google Takeout, en 1 minute	Google 테이크아웃에서 1분
 Sur account.apple.com → Mots de passe pour applications → en créer un.	account.apple.com → 앱 암호 → 하나 만들기.
@@ -709,6 +729,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	파일을 누르면 �
 Touche un mail pour le garder.	남길 메일을 누르세요.
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	메일을 누르면 보호(🛡️)하거나 해제해요.
 Touche une image pour la cocher · appui long pour la voir en grand	이미지를 탭해 체크 · 길게 눌러 크게 보기
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	줄을 누르면 정리할 수 있어요. 여기서는 보기만 하며 아무것도 바뀌지 않아요.
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	사진을 눌러 선택한 뒤 "정리"를 누르세요. 길게 누르면 크게 보입니다. 모두 휴지통으로 가며 되돌릴 수 있습니다.
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	사진을 누르면 보호(🛡️)하거나 해제해요. 길게 누르면 크게 보기.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	‘저장공간’을 누르고 ‘캐시 삭제’를 누른 다음 Clean Smart로 돌아오세요.
@@ -788,6 +809,7 @@ Vider la corbeille Clean Smart ?	Clean Smart 휴지통을 비울까요?
 Vider la corbeille maintenant	지금 휴지통 비우기
 Vider les caches	캐시 삭제
 Vider maintenant	지금 비우기
+Vidéos	동영상
 Vieux fichiers de messagerie (plus de 6 mois)	오래된 메신저 파일(6개월 이상)
 Vieux fichiers de messagerie…	오래된 메신저 파일…
 Vieux mails vers la corbeille…	오래된 메일을 휴지통으로…
@@ -827,6 +849,12 @@ erreurs	오류
 expéditeur	보낸 사람
 expéditeurs	보낸 사람
 fais le ménage de ta boîte mail	메일함을 정리하세요
+fiche	개
+fiche vide	개 빈 연락처
+fiche à réunir	개 합칠 연락처
+fiches	개
+fiches vides	개 빈 연락처
+fiches à réunir	개 합칠 연락처
 fichier	파일
 fichier copié	파일 복사됨
 fichier copié et vérifié	파일 복사 및 확인됨
@@ -851,8 +879,12 @@ mails	통
 mails remis	통 되돌림
 mails à la corbeille	개 메일 휴지통으로
 nettoie les fichiers inutiles du téléphone	휴대폰의 불필요한 파일을 정리하세요
+nom sans numéro ni mail	개 번호·메일 없는 이름
+noms sans numéro ni mail	개 번호·메일 없는 이름
 nouveau fichier	개 새 파일
 nouveaux fichiers	개 새 파일
+numéro sans nom	개 이름 없는 번호
+numéros sans nom	개 이름 없는 번호
 pas à pas	단계별
 photo	장
 photo gardée	장 보관
@@ -952,6 +984,8 @@ vieux mails	통 오래된 메일
 ✅ %1 : %2 récupérés	✅ %1: %2 확보
 ✅ %1 : terminé et vérifié.\n	✅ %1: 완료 및 확인.\n
 ✅ %1 doublon(s) supprimé(s)	✅ 중복 %1개 삭제
+✅ %1 fiche(s) réunie(s)	✅ 연락처 %1개를 합쳤어요
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ 빈 연락처 %1개를 삭제했어요
 ✅ %1 mail(s) mis à la corbeille	✅ 메일 %1통을 휴지통으로 옮겼어요
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 메일 %1통 저장 · PDF %2 · CleanSmart/Mails/index.html 보관함 업데이트
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ 중요한 메일 %1통 안전 · PDF %2개 모음 · index.html 보관함 업데이트
@@ -966,6 +1000,8 @@ vieux mails	통 오래된 메일
 ✅ Boîte mail connectée	✅ 메일함 연결됨
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ 디스크 확인: %1 다시 읽음, 손상 없음.
 ✅ Doublons supprimés (démonstration)	✅ 중복 삭제(데모)
+✅ Fiches réunies (démonstration)	✅ 연락처를 합쳤어요 (시연)
+✅ Fiches vides supprimées (démonstration)	✅ 빈 연락처를 삭제했어요 (시연)
 ✅ Fichier %1 terminé	✅ 파일 %1 완료
 ✅ La copie sur le disque est complète et vérifiée.	✅ 디스크의 사본이 완전하며 확인되었습니다.
 ✅ Mails sauvegardés (démonstration)	✅ 메일 저장(데모)
@@ -1062,7 +1098,10 @@ vieux mails	통 오래된 메일
 📂 Traiter un fichier ZIP	📂 ZIP 파일 처리
 📂 Traiter un fichier ZIP à la main	📂 ZIP 파일 직접 처리
 📅 Ton rapport du mois	📅 월간 보고서
+📇 Ouvrir mes contacts	📇 내 연락처 열기
 📈 Mon historique	📈 내 기록
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 새 기능: 「내 저장공간은 어디에 쓰일까요?」 링과 막대로 사진, 동영상, 앱, 캐시 등을 보여 줘요. 줄을 누르면 정리할 수 있어요.
+📊 Où part ma place ?	📊 내 저장공간은 어디에 쓰일까요?
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 막대 아래의 작은 표가 잘 진행 중임을 보여 줍니다.
 📎 Gros mails	📎 큰 메일
 📕 Cocher les PDF	📕 PDF 체크
@@ -1158,6 +1197,8 @@ vieux mails	통 오래된 메일
 🧊 Vider les caches	🧊 캐시 삭제
 🧊 Vider les caches pas à pas	🧊 캐시를 차례로 삭제
 🧊 Vider son cache	🧊 캐시 지우기
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 더 충실해진 연락처: 합칠 연락처(아무것도 삭제되지 않아요), 빈 연락처, 이름 없는 번호.
+🧩 Réunir les fiches	🧩 연락처 합치기
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 중복 %1개와 🎞️ 연속 촬영 사진 %2장 제외\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 중복   🎞️ 실패한 연속 촬영\n📱 스크린샷   🎬 큰 동영상\n💬 WhatsApp 미디어   👥 중복 연락처\n✉️ 뉴스레터와 큰 메일
 🧭 Ménage	🧭 정리

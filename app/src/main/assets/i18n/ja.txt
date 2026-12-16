@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	%1 件のファイルをバックアップ
 %1 gardés	%1 を残す
 %1 jetés	%1 件削除
+%1 libres	空き %1
 %1 libres sur %2	空き %1 / %2
 %1 libérés sur le téléphone	スマホで %1 空きました
 %1 mails	%1 通
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	%1 / %2 を選択 · %3
 %1 sur %2 fichiers faits	%1 / %2 ファイル完了
 %1 sur %2 · %3	%1 / %2 · %3
+%1 utilisés sur %2	%2 のうち %1 を使用
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	%1 はギャラリーのごみ箱に入ります（30 日間復元可）。
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1 はギャラリーのごみ箱に入ります（30 日間復元可）。
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2：重複、余分な連写、真っ黒・真っ白な写真、1 か月以上前のスクリーンショット。いちばん良いものは残ります。
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · データとプライバシー
 Appli %1 sur %2	アプリ %1 / %2
 Appliquer « toujours jeter » maintenant	「常に削除」を今すぐ適用
+Applis	アプリ
 Appui long sur un mail : le lire.	メールを長押しすると読めます。
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	コピー後、きちんとコピーできたものをスマホから外す（🛡️、連絡先、重要なメールは対象外）
 Arrêt après le fichier en cours…	現在のファイルの後で停止します…
@@ -117,6 +120,7 @@ Arrêter	停止
 Arrêter le mode automatique ?	自動モードを停止しますか？
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	停止しました。コピー済みのファイルは安全です。残りは次回、重複なしでコピーされます。
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	ヒント：設定 › アプリ で、アプリ（Chrome、Facebook など）をタップ › ストレージ › 「キャッシュを削除」。
+Attention : la suppression est synchronisée avec ton compte (Google…).	ご注意：削除はアカウント（Google など）と同期されます。
 Aucun contact en double	重複した連絡先はありません
 Aucun dossier choisi	フォルダが選ばれていません
 Aucun dossier de sauvegarde	バックアップフォルダがありません
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	これ以上小さくできる動画はありませんでした。
 Autoriser	許可
 Autre	その他
+Autres (documents, système…)	その他（書類、システムなど）
 Autres fichiers d'installation (.apk)	その他のインストールファイル（.apk）
 Avant tout : analyser	まず：分析
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	「使用状況へのアクセス」があると、Clean Smart は各アプリの実際のサイズと最後に開いた日がわかります。どこにも何も送信されません。
@@ -155,6 +160,7 @@ CONSEILLÉ	おすすめ
 CONTACT	お問い合わせ
 CONTACTS	連絡先
 Cache : %1	キャッシュ：%1
+Caches des applis	アプリのキャッシュ
 Captures d'écran	スクリーンショット
 Carte SD, clé USB, Drive… choisis où tu veux	SD カード、USB メモリ、Drive… 好きな場所を選べます
 Carte SD, clé USB, Google Drive…	SD カード、USB メモリ、Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart は最新 3,000 通のメールを読みます（何も削除しません）。
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart は許可なく何も削除しません。すべてゴミ箱を経由し、保護したものは削除の候補になりません。
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart は決して削除せず、安全な保存には必ず含まれます。⭐ の写真も保護されます。
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	これらは Clean Smart では削除しません。連絡先アプリで、補うか削除するかを決めてください。
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart がスマホ・写真・メールボックスを確認します。この段階では何も削除しません。
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart はすべての写真を確認します（何も削除しません）。
 Clean Smart trouve en un clic :	Clean Smart がワンタップで見つけます：
@@ -222,6 +229,8 @@ Connexion impossible : 	接続できません：
 Connexion à la messagerie	メールサービスに接続中
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	おすすめ：2 つ目のコピーを作った（別のディスクか PC）。
 Contacts en double	重複した連絡先
+Contacts vides	空の連絡先
+Contacts à réunir	まとめる連絡先
 Continuer quand même	それでも続ける
 Copie automatique	自動コピー
 Copier les fichiers un par un	ファイルを 1 つずつコピー
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	デモ…
 Déplacement vers la corbeille…	ごみ箱へ移動中…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	初期設定ではオフ。オンにすると、整理の前に写真（と連絡先の .vcf）を念のためフォルダにコピーします。
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	先にバックアップフォルダへ .vcf ファイルとして書き出されます。
 Elles sont déjà toutes en favori 👍	すべてお気に入り済みです 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	デモモードではファイルは処理されません。実際に行うにはデモを終了してください（オプション）。
 En pleine forme	絶好調
@@ -346,6 +356,7 @@ Je libère la boîte	受信箱をすっきり
 Je libère la place	空き容量を作る
 Je lis le mail…	メールを読み込み中…
 Je lis les mails…	メールを読み込み中…
+Je mesure…	測定中…
 Je mets l'important à l'abri	大事なものを守る
 Je mets à l'abri	安全に保管します
 Je mets à l'abri les bonnes	良い写真を守る
@@ -471,6 +482,7 @@ Mon historique	履歴
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	偽の写真、メール、連絡先でアプリを紹介します。スマホには何も触れません：Clean Smart の紹介に最適。
 Mot de passe (vide = garder l'actuel)	パスワード（空欄 = 今のものを使う）
 Mot de passe d'application	アプリ パスワード
+Musiques et audio	音楽とオーディオ
 Médias WhatsApp	WhatsApp のメディア
 Ménage complet	まるごと整理
 Ménage fait aujourd'hui	今日お掃除済み
@@ -479,6 +491,7 @@ Ménage guidé	ガイド付き整理
 Ménage guidé des mails	メールのガイド付き整理
 Ménage sûr de la boîte mail	メールボックスの安全な整理
 Ménage terminé !	整理完了！
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	同じ番号で、名前が少し違う連絡先（「Marie」と「Marie Dupont」）。まとめても何も削除されません。Android が1件の連絡先として表示し、すべての番号、メール、写真が残ります。
 NOUVEAU	新機能
 Nettoyage de la boîte mail	メールボックスを整理中
 Nettoyage des fichiers inutiles	不要ファイルを整理中
@@ -487,9 +500,11 @@ Nettoyer	整理する
 Nettoyer %1 ?	%1 を整理しますか？
 Nettoyer le téléphone	スマホを整理
 Nettoyer les fichiers inutiles ?	不要ファイルを整理しますか？
+Nettoyer ›	お掃除 ›
 Newsletters et notifications…	メルマガと通知…
 Newsletters et pubs	メルマガと広告
 Newsletters, pubs, notifications et mails en double.	メルマガ、広告、通知、重複メール。
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	名前も番号もメールもありません。中身は空です。
 Nombre de fichiers dans le mail	メール内のファイル数
 Normale	標準
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 か月以上前に WhatsApp や Telegram で受け取ったボイスメッセージ、音声、書類です。写真と動画は「WhatsApp のメディア」にあります。要確認。
@@ -604,6 +619,7 @@ Rien n'a été vidé	何も削除されませんでした
 Rien n'est perdu	何も失われません
 Rien n'est protégé pour l'instant.	まだ保護したものはありません。
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	あなたの同意なしには何も削除しません：すべてごみ箱を経由します。
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	何も削除されません。もう一度分けるには、Android の連絡先アプリで連絡先を開き、「分割」を選びます。
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	空けられるものはありません：古い写真はまだバックアップにありません。先に「すべての写真をバックアップ」を実行してください。
 Rien à nettoyer	お掃除するものはありません
 Rien à nettoyer · Suivant ›	お掃除なし · 次へ ›
@@ -616,9 +632,12 @@ Réduire mes vidéos	動画を小さくする
 Réglages avancés	詳細設定
 Réglages de stockage Android	Android のストレージ設定
 Réponse du serveur : %1	サーバーの応答：%1
+Réunir	まとめる
+Réunir %1 ?	%1 をまとめますか？
 SAUVEGARDE	バックアップ
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	写真へのアクセスがないと、Clean Smart は何も分析できません。
 Sans risque	安全
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	「使用状況データへのアクセス」がないと、写真と動画しか数えられません。許可すれば、アプリ、キャッシュ、音楽などすべて見られます。何もどこにも送信されません。
 Santé	医療
 Sauvegarde %1 / %2	バックアップ %1 / %2
 Sauvegarde automatique chaque nuit	毎晩自動バックアップ
@@ -658,6 +677,7 @@ Supprimer %1 ?	%1 を削除しますか？
 Supprimer ce fichier du téléphone ?	このファイルをスマホから削除しますか？
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	コピー・確認後に各ファイルをスマホから削除（おすすめ：空きを保てます）
 Supprimer les doublons	重複を削除
+Supprimer les fiches vides	空の連絡先を削除
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	Gmail では受信箱に残ったまま「保護」ラベルが付きます。毎晩くり返します。
 Sur Google Takeout, en 1 minute	Google データ エクスポートで 1 分
 Sur account.apple.com → Mots de passe pour applications → en créer un.	account.apple.com → App 用パスワード → 作成。
@@ -709,6 +729,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	ファイルをタッ�
 Touche un mail pour le garder.	残すメールをタップしてください。
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	メールをタップして保護（🛡️）または解除します。
 Touche une image pour la cocher · appui long pour la voir en grand	画像をタップしてチェック · 長押しで大きく表示
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	行をタップするとお掃除できます。ここでは見るだけで、何も変更されません。
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	写真をタップして選び、「クリーン」をタップ。長押しで大きく表示。すべてゴミ箱に入り、元に戻せます。
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	写真をタップして保護（🛡️）または解除します。長押しで拡大。
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	「ストレージ」→「キャッシュを削除」をタップして、Clean Smart に戻ってください。
@@ -788,6 +809,7 @@ Vider la corbeille Clean Smart ?	Clean Smart のごみ箱を空にしますか�
 Vider la corbeille maintenant	今すぐごみ箱を空にする
 Vider les caches	キャッシュを削除
 Vider maintenant	今すぐ空にする
+Vidéos	動画
 Vieux fichiers de messagerie (plus de 6 mois)	古いメッセージアプリのファイル（6 か月以上前）
 Vieux fichiers de messagerie…	古いメッセージアプリのファイル…
 Vieux mails vers la corbeille…	古いメールをごみ箱へ…
@@ -827,6 +849,12 @@ erreurs	エラー
 expéditeur	送信者
 expéditeurs	送信者
 fais le ménage de ta boîte mail	メールボックスを整理する
+fiche	件
+fiche vide	件の空の連絡先
+fiche à réunir	件をまとめる
+fiches	件
+fiches vides	件の空の連絡先
+fiches à réunir	件をまとめる
 fichier	ファイル
 fichier copié	ファイルをコピー
 fichier copié et vérifié	ファイルをコピー・確認
@@ -851,8 +879,12 @@ mails	通
 mails remis	通を戻しました
 mails à la corbeille	通のメールをゴミ箱へ
 nettoie les fichiers inutiles du téléphone	スマホの不要ファイルを整理する
+nom sans numéro ni mail	件の番号もメールもない名前
+noms sans numéro ni mail	件の番号もメールもない名前
 nouveau fichier	件の新しいファイル
 nouveaux fichiers	件の新しいファイル
+numéro sans nom	件の名前なし番号
+numéros sans nom	件の名前なし番号
 pas à pas	順番に
 photo	枚
 photo gardée	枚を残しました
@@ -952,6 +984,8 @@ vieux mails	通の古いメール
 ✅ %1 : %2 récupérés	✅ %1：%2 を取り戻しました
 ✅ %1 : terminé et vérifié.\n	✅ %1：完了・確認済み。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 重複 %1 件を削除
+✅ %1 fiche(s) réunie(s)	✅ %1 件の連絡先をまとめました
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ 空の連絡先を %1 件削除しました
 ✅ %1 mail(s) mis à la corbeille	✅ メール %1 通をゴミ箱に入れました
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ メール %1 通を保存 · PDF %2 · CleanSmart/Mails/index.html アーカイブを更新
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ 重要なメール %1 通を保護 · PDF %2 件をまとめ · index.html アーカイブを更新
@@ -966,6 +1000,8 @@ vieux mails	通の古いメール
 ✅ Boîte mail connectée	✅ メールボックスを接続しました
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ ディスクを確認しました：%1 を再読み込み、破損なし。
 ✅ Doublons supprimés (démonstration)	✅ 重複を削除しました（デモ）
+✅ Fiches réunies (démonstration)	✅ 連絡先をまとめました（デモ）
+✅ Fiches vides supprimées (démonstration)	✅ 空の連絡先を削除しました（デモ）
 ✅ Fichier %1 terminé	✅ ファイル %1 完了
 ✅ La copie sur le disque est complète et vérifiée.	✅ ディスク上のコピーは完全で確認済みです。
 ✅ Mails sauvegardés (démonstration)	✅ メールを保存しました（デモ）
@@ -1062,7 +1098,10 @@ vieux mails	通の古いメール
 📂 Traiter un fichier ZIP	📂 ZIP ファイルを処理
 📂 Traiter un fichier ZIP à la main	📂 ZIP ファイルを手動で処理
 📅 Ton rapport du mois	📅 今月のレポート
+📇 Ouvrir mes contacts	📇 連絡先を開く
 📈 Mon historique	📈 履歴
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 新機能：「容量はどこに使われている？」リングとバーで、写真、動画、アプリ、キャッシュなどを表示。行をタップするとお掃除できます。
+📊 Où part ma place ?	📊 容量はどこに使われている？
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 バーの下の小さな表示で、順調に動いていることが分かります。
 📎 Gros mails	📎 大きなメール
 📕 Cocher les PDF	📕 PDF をチェック
@@ -1158,6 +1197,8 @@ vieux mails	通の古いメール
 🧊 Vider les caches	🧊 キャッシュを削除
 🧊 Vider les caches pas à pas	🧊 キャッシュを順番に削除
 🧊 Vider son cache	🧊 キャッシュを削除
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 連絡先がより充実：まとめる連絡先（何も削除されません）、空の連絡先、名前のない番号。
+🧩 Réunir les fiches	🧩 連絡先をまとめる
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 重複 %1 と 🎞️ 連写 %2 枚を除外\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 重複   🎞️ 失敗した連写\n📱 スクリーンショット   🎬 大きな動画\n💬 WhatsApp のメディア   👥 重複した連絡先\n✉️ メルマガと大きなメール
 🧭 Ménage	🧭 整理

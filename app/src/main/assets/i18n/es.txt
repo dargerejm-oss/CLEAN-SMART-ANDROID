@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	%1 archivo(s) guardado(s)
 %1 gardés	%1 conservados
 %1 jetés	%1 tirados
+%1 libres	%1 libres
 %1 libres sur %2	%1 libres de %2
 %1 libérés sur le téléphone	%1 liberados en el teléfono
 %1 mails	%1 correos
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	%1 de %2 elegidos · %3
 %1 sur %2 fichiers faits	%1 de %2 archivos hechos
 %1 sur %2 · %3	%1 de %2 · %3
+%1 utilisés sur %2	%1 usados de %2
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	%1 irán a la papelera de la Galería (recuperables 30 días).
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1 van a la papelera de la Galería (recuperables 30 días).
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: duplicados, ráfagas de más, fotos negras o blancas, capturas de más de un mes. Se conservan las mejores.
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · Datos y privacidad
 Appli %1 sur %2	Aplicación %1 de %2
 Appliquer « toujours jeter » maintenant	Aplicar «tirar siempre» ahora
+Applis	Apps
 Appui long sur un mail : le lire.	Pulsación larga en un correo para leerlo.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Tras copiar, quitar del teléfono lo que está bien copiado (nunca los 🛡️, tus contactos ni los correos importantes)
 Arrêt après le fichier en cours…	Parada tras el archivo en curso…
@@ -117,6 +120,7 @@ Arrêter	Detener
 Arrêter le mode automatique ?	¿Detener el modo automático?
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Detenido. Los archivos ya copiados están a salvo; los demás lo estarán la próxima vez, sin duplicados.
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	Consejo: en Ajustes › Aplicaciones, toca una app (Chrome, Facebook…) › Almacenamiento › «Borrar caché».
+Attention : la suppression est synchronisée avec ton compte (Google…).	Atención: la eliminación se sincroniza con tu cuenta (Google…).
 Aucun contact en double	Ningún contacto duplicado
 Aucun dossier choisi	Ninguna carpeta elegida
 Aucun dossier de sauvegarde	Ninguna carpeta de copia
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	Ningún vídeo se pudo reducir más.
 Autoriser	Permitir
 Autre	Otro
+Autres (documents, système…)	Otros (documentos, sistema…)
 Autres fichiers d'installation (.apk)	Otros archivos de instalación (.apk)
 Avant tout : analyser	Antes de nada: analizar
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	Con «Acceso a datos de uso», Clean Smart ve el espacio real de cada app y desde cuándo no la abres. No se envía nada a ningún sitio.
@@ -155,6 +160,7 @@ CONSEILLÉ	RECOMENDADO
 CONTACT	CONTACTO
 CONTACTS	CONTACTOS
 Cache : %1	Caché: %1
+Caches des applis	Cachés de las apps
 Captures d'écran	Capturas de pantalla
 Carte SD, clé USB, Drive… choisis où tu veux	Tarjeta SD, memoria USB, Drive… elige dónde quieras
 Carte SD, clé USB, Google Drive…	Tarjeta SD, memoria USB, Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart lee los últimos 3.000 correos (no se borra nada).
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart no borra nada sin tu permiso: todo pasa por una papelera, y lo que proteges nunca se propone para borrar.
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart nunca los borra, y la copia a salvo siempre los incluye. Las fotos con ⭐ también están protegidas.
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	Clean Smart no elimina estos: te toca a ti completarlos o quitarlos en la app Contactos.
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart revisa tu teléfono, tus fotos y tu correo. En este paso no se borra nada.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart mira todas tus fotos (no se borra nada).
 Clean Smart trouve en un clic :	Clean Smart encuentra en un toque:
@@ -222,6 +229,8 @@ Connexion impossible : 	No se puede conectar:
 Connexion à la messagerie	Conexión al correo
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Recomendado: hice una 2.ª copia (otro disco o PC).
 Contacts en double	Contactos duplicados
+Contacts vides	Contactos vacíos
+Contacts à réunir	Contactos por reunir
 Continuer quand même	Continuar igualmente
 Copie automatique	Copia automática
 Copier les fichiers un par un	Copiar los archivos uno a uno
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	Demostración…
 Déplacement vers la corbeille…	Moviendo a la papelera…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	Desactivado por defecto. Si lo activas, las fotos (y los contactos en .vcf) se copian en la carpeta antes de cada limpieza, por seguridad.
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	Primero se exportan a un archivo .vcf en tu carpeta de copia.
 Elles sont déjà toutes en favori 👍	Ya son todas favoritas 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	En modo demostración no se trata ningún archivo. Sal de la demostración (Opciones) para hacerlo de verdad.
 En pleine forme	En plena forma
@@ -346,6 +356,7 @@ Je libère la boîte	Libero el buzón
 Je libère la place	Libero espacio
 Je lis le mail…	Leo el correo…
 Je lis les mails…	Leo los correos…
+Je mesure…	Midiendo…
 Je mets l'important à l'abri	Pongo a salvo lo importante
 Je mets à l'abri	Pongo a salvo
 Je mets à l'abri les bonnes	Pongo a salvo las buenas
@@ -471,6 +482,7 @@ Mon historique	Mi historial
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Muestra la app con fotos, correos y contactos falsos. No se toca nada en el teléfono: ideal para presentar Clean Smart.
 Mot de passe (vide = garder l'actuel)	Contraseña (vacía = conservar la actual)
 Mot de passe d'application	Contraseña de aplicación
+Musiques et audio	Música y audio
 Médias WhatsApp	Archivos de WhatsApp
 Ménage complet	Limpieza completa
 Ménage fait aujourd'hui	Limpieza hecha hoy
@@ -479,6 +491,7 @@ Ménage guidé	Limpieza guiada
 Ménage guidé des mails	Limpieza guiada de los correos
 Ménage sûr de la boîte mail	Limpieza segura del buzón
 Ménage terminé !	¡Limpieza terminada!
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	Mismo número, nombres algo distintos («Marie» y «Marie Dupont»). Reunir no elimina nada: Android los muestra como un solo contacto, con todos los números, correos y fotos.
 NOUVEAU	NUEVO
 Nettoyage de la boîte mail	Limpieza del buzón
 Nettoyage des fichiers inutiles	Limpieza de archivos inútiles
@@ -487,9 +500,11 @@ Nettoyer	Limpiar
 Nettoyer %1 ?	¿Limpiar %1?
 Nettoyer le téléphone	Limpiar el teléfono
 Nettoyer les fichiers inutiles ?	¿Limpiar los archivos inútiles?
+Nettoyer ›	Limpiar ›
 Newsletters et notifications…	Boletines y notificaciones…
 Newsletters et pubs	Boletines y publicidad
 Newsletters, pubs, notifications et mails en double.	Boletines, publicidad, notificaciones y correos duplicados.
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	Ni nombre, ni número, ni correo: no hay nada dentro.
 Nombre de fichiers dans le mail	Número de archivos en el correo
 Normale	Normal
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	Notas de voz, audios y documentos recibidos por WhatsApp o Telegram hace más de 6 meses. Las fotos y los vídeos están en «Archivos de WhatsApp». A revisar.
@@ -604,6 +619,7 @@ Rien n'a été vidé	No se ha borrado nada
 Rien n'est perdu	No se pierde nada
 Rien n'est protégé pour l'instant.	Todavía no hay nada protegido.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	No se borra nada sin tu permiso: todo pasa por la papelera.
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	No se elimina nada. Para separarlas de nuevo, abre el contacto en la app Contactos de Android y toca «Separar».
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Nada que liberar: ninguna foto antigua está aún en la copia. Lanza primero «Guardar todas mis fotos».
 Rien à nettoyer	Nada que limpiar
 Rien à nettoyer · Suivant ›	Nada que limpiar · Siguiente ›
@@ -616,9 +632,12 @@ Réduire mes vidéos	Reducir mis vídeos
 Réglages avancés	Ajustes avanzados
 Réglages de stockage Android	Ajustes de almacenamiento de Android
 Réponse du serveur : %1	Respuesta del servidor: %1
+Réunir	Reunir
+Réunir %1 ?	¿Reunir %1?
 SAUVEGARDE	COPIA DE SEGURIDAD
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	Sin acceso a las fotos, Clean Smart no puede analizar nada.
 Sans risque	Sin riesgo
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	Sin «Acceso a los datos de uso» solo puedo contar fotos y vídeos. Con él, ves todo: apps, cachés, música… No se envía nada a ningún sitio.
 Santé	Salud
 Sauvegarde %1 / %2	Copia %1 / %2
 Sauvegarde automatique chaque nuit	Copia automática cada noche
@@ -658,6 +677,7 @@ Supprimer %1 ?	¿Borrar %1?
 Supprimer ce fichier du téléphone ?	¿Borrar este archivo del teléfono?
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	Borrar cada archivo del teléfono una vez copiado y verificado (recomendado: libera espacio)
 Supprimer les doublons	Borrar los duplicados
+Supprimer les fiches vides	Eliminar las fichas vacías
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	En Gmail, se quedan en la bandeja y reciben una etiqueta «Protegidos». Se repite cada noche.
 Sur Google Takeout, en 1 minute	En Google Takeout, en 1 minuto
 Sur account.apple.com → Mots de passe pour applications → en créer un.	En account.apple.com → Contraseñas de apps → crear una.
@@ -709,6 +729,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Toca un archivo para a
 Touche un mail pour le garder.	Toca un correo para conservarlo.
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	Toca un correo para protegerlo (🛡️) o quitarle la protección.
 Touche une image pour la cocher · appui long pour la voir en grand	Toca una imagen para marcarla · pulsación larga para verla en grande
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	Toca una línea para limpiarla. Aquí solo se mira: no se modifica nada.
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Toca una foto para marcarla y luego "Limpiar". Una pulsación larga la muestra grande. Todo va a la papelera y puedes recuperarlo.
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Toca una foto para protegerla (🛡️) o quitarle la protección. Pulsación larga: ampliar.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Toca «Almacenamiento», luego «Borrar caché» y vuelve a Clean Smart.
@@ -788,6 +809,7 @@ Vider la corbeille Clean Smart ?	¿Vaciar la papelera de Clean Smart?
 Vider la corbeille maintenant	Vaciar la papelera ahora
 Vider les caches	Borrar cachés
 Vider maintenant	Vaciar ahora
+Vidéos	Vídeos
 Vieux fichiers de messagerie (plus de 6 mois)	Archivos antiguos de mensajería (más de 6 meses)
 Vieux fichiers de messagerie…	Archivos antiguos de mensajería…
 Vieux mails vers la corbeille…	Correos antiguos a la papelera…
@@ -827,6 +849,12 @@ erreurs	errores
 expéditeur	remitente
 expéditeurs	remitentes
 fais le ménage de ta boîte mail	limpia tu buzón
+fiche	ficha
+fiche vide	ficha vacía
+fiche à réunir	ficha por reunir
+fiches	fichas
+fiches vides	fichas vacías
+fiches à réunir	fichas por reunir
 fichier	archivo
 fichier copié	archivo copiado
 fichier copié et vérifié	archivo copiado y verificado
@@ -851,8 +879,12 @@ mails	correos
 mails remis	correos recuperados
 mails à la corbeille	correos a la papelera
 nettoie les fichiers inutiles du téléphone	limpia los archivos inútiles del teléfono
+nom sans numéro ni mail	nombre sin número ni correo
+noms sans numéro ni mail	nombres sin número ni correo
 nouveau fichier	archivo nuevo
 nouveaux fichiers	archivos nuevos
+numéro sans nom	número sin nombre
+numéros sans nom	números sin nombre
 pas à pas	paso a paso
 photo	foto
 photo gardée	foto conservada
@@ -952,6 +984,8 @@ vieux mails	correos antiguos
 ✅ %1 : %2 récupérés	✅ %1: %2 recuperados
 ✅ %1 : terminé et vérifié.\n	✅ %1: terminado y verificado.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplicado(s) borrado(s)
+✅ %1 fiche(s) réunie(s)	✅ %1 ficha(s) reunida(s)
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ %1 ficha(s) vacía(s) eliminada(s)
 ✅ %1 mail(s) mis à la corbeille	✅ %1 correo(s) movidos a la papelera
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 correo(s) guardado(s) · %2 PDF · archivo CleanSmart/Mails/index.html al día
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 correos importantes a salvo · %2 PDF reunidos · archivo index.html al día
@@ -966,6 +1000,8 @@ vieux mails	correos antiguos
 ✅ Boîte mail connectée	✅ Buzón conectado
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Disco comprobado: %1 releídas, ninguna dañada.
 ✅ Doublons supprimés (démonstration)	✅ Duplicados borrados (demostración)
+✅ Fiches réunies (démonstration)	✅ Fichas reunidas (demostración)
+✅ Fiches vides supprimées (démonstration)	✅ Fichas vacías eliminadas (demostración)
 ✅ Fichier %1 terminé	✅ Archivo %1 terminado
 ✅ La copie sur le disque est complète et vérifiée.	✅ La copia del disco está completa y verificada.
 ✅ Mails sauvegardés (démonstration)	✅ Correos guardados (demostración)
@@ -1062,7 +1098,10 @@ vieux mails	correos antiguos
 📂 Traiter un fichier ZIP	📂 Tratar un archivo ZIP
 📂 Traiter un fichier ZIP à la main	📂 Tratar un archivo ZIP a mano
 📅 Ton rapport du mois	📅 Tu informe del mes
+📇 Ouvrir mes contacts	📇 Abrir mis contactos
 📈 Mon historique	📈 Mi historial
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Nuevo: «¿Adónde va mi espacio?». Un anillo y barras: fotos, vídeos, apps, cachés… Toca una línea para limpiarla.
+📊 Où part ma place ?	📊 ¿Adónde va mi espacio?
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Un pequeño panel bajo la barra muestra que todo va bien.
 📎 Gros mails	📎 Correos grandes
 📕 Cocher les PDF	📕 Marcar los PDF
@@ -1158,6 +1197,8 @@ vieux mails	correos antiguos
 🧊 Vider les caches	🧊 Borrar cachés
 🧊 Vider les caches pas à pas	🧊 Borrar cachés paso a paso
 🧊 Vider son cache	🧊 Vaciar su caché
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Contactos más completos: fichas por reunir (no se elimina nada), fichas vacías, números sin nombre.
+🧩 Réunir les fiches	🧩 Reunir las fichas
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 duplicados y 🎞️ %2 fotos de ráfaga descartados\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 los duplicados   🎞️ las fotos fallidas en ráfaga\n📱 las capturas de pantalla   🎬 los vídeos grandes\n💬 los archivos de WhatsApp   👥 los contactos duplicados\n✉️ los boletines y correos grandes
 🧭 Ménage	🧭 Limpieza

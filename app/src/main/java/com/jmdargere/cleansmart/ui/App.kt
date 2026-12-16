@@ -78,7 +78,7 @@ import com.jmdargere.cleansmart.data.fmtNum
 import com.jmdargere.cleansmart.data.plural
 
 /** Les ecrans de l'appli (navigation simple, sans bibliotheque). */
-private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS, CACHES, ABRI }
+private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS, CACHES, ABRI, PLACE }
 
 private fun mediaPerms(): Array<String> =
     if (Build.VERSION.SDK_INT >= 33) arrayOf(Manifest.permission.READ_MEDIA_IMAGES, Manifest.permission.READ_MEDIA_VIDEO)
@@ -327,6 +327,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                         Ecran.APPLIS -> Tr.t("📱 Mes applis")
                         Ecran.CACHES -> Tr.t("🧊 Vider les caches")
                         Ecran.ABRI -> Tr.t("🛟 Mettre à l'abri")
+                        Ecran.PLACE -> Tr.t("📊 Où part ma place ?")
                     }, fontWeight = FontWeight.ExtraBold)
                 },
                 navigationIcon = {
@@ -363,6 +364,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                     openInutiles = { ecran = Ecran.INUTILES },
                     openPhotos = { ecran = Ecran.PHOTOS },
                     openAbri = { ecran = Ecran.ABRI },
+                    openPlace = { ecran = Ecran.PLACE },
                     chooseFolder = { folderLauncher.launch(null) },
                     ask = { confirm = it })
                 Ecran.CATEGORIE -> Categorie(vm, cat, envoyer = ::envoyer, proteger = ::proteger, compresser = ::compresser)
@@ -429,6 +431,8 @@ fun CleanSmartApp(vm: AppViewModel) {
                 Ecran.APPLIS -> Applis(vm)
                 Ecran.CACHES -> Caches(vm, fermer = { retour() })
                 Ecran.ABRI -> Abri(vm, chooseFolder = { folderLauncher.launch(null) })
+                Ecran.PLACE -> Place(vm, openPhotos = { ecran = Ecran.PHOTOS }, openApplis = { ecran = Ecran.APPLIS },
+                    openCaches = { ecran = Ecran.CACHES }, openInutiles = { ecran = Ecran.INUTILES })
                 Ecran.PHOTOS -> Photos(vm, ::analyser, ::souvenir,
                     openCat = { cat = it; ecran = Ecran.CATEGORIE },
                     openTri = { if (granted(ctx, mediaPerms())) ecran = Ecran.TRI else permLauncher.launch(mediaPerms() + contactPerms) },
@@ -493,6 +497,7 @@ private fun Accueil(
     openInutiles: () -> Unit,
     openPhotos: () -> Unit,
     openAbri: () -> Unit,
+    openPlace: () -> Unit,
     chooseFolder: () -> Unit,
     ask: (Confirm) -> Unit,
 ) {
@@ -550,7 +555,7 @@ private fun Accueil(
         }
         // 2.3 : l'accueil = 3 choses seulement (mon telephone, le gros bouton, plus d'outils)
         item {
-            MonTelephone(vm, toutFaire)
+            MonTelephone(vm, toutFaire, openPlace)
             Gap(10)
             GrosBouton(vm, toutFaire)
             Gap(8)
@@ -606,7 +611,7 @@ private fun Accueil(
 
 /** La carte « mon telephone » : la note de sante dans le cercle, la place libre, ce qui a deja ete libere. */
 @Composable
-private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit) {
+private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit, openPlace: () -> Unit) {
     var histo by remember { mutableStateOf(false) }
     if (histo) HistoriqueDialog(vm.freed) { histo = false }
     val s = vm.sante
@@ -634,6 +639,10 @@ private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit) {
                 Gap(2)
                 Text(Tr.t("%1 libres sur %2", fmtBytes(vm.storage.free), fmtBytes(vm.storage.total)), color = Texte, fontWeight = FontWeight.Bold, fontSize = 15.sp)
                 if (vm.freed > 0) Text(Tr.t("🎉 %1 libérés au total", fmtBytes(vm.freed)), color = Vert, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                Row {
+                    Text(Tr.t("📊 Où part ma place ?"), color = Bleu, fontSize = 13.sp, fontWeight = FontWeight.Bold,
+                        modifier = Modifier.clickable(onClick = openPlace).padding(vertical = 4.dp))
+                }
                 Text(Tr.t("📈 Mon historique"), color = Bleu, fontSize = 13.sp, fontWeight = FontWeight.Bold,
                     modifier = Modifier.clickable { histo = true }.padding(vertical = 4.dp))
             }
@@ -790,6 +799,50 @@ private fun Photos(
                                         (if (vm.settings.backupBeforeDelete && vm.backupReady()) Tr.t("\n\nLes copies sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.") else "") +
                                         Tr.t("\n\nAttention : la suppression est synchronisée avec ton compte (Google…)."),
                                 Tr.t("Supprimer")) { vm.deleteDuplicateContacts() })
+                        }
+                    }
+                }
+                // 2.3.16 : fiches proches, fiches vides, numeros sans nom, noms sans numero
+                if (c.aVoir) BoxCard {
+                    if (c.proches.isNotEmpty()) {
+                        InfoRow("🧩", plural(c.proches.size, Tr.t("fiche à réunir"), Tr.t("fiches à réunir")),
+                            c.proches.take(3).joinToString(" · ") { it.noms.joinToString(" = ") } + if (c.proches.size > 3) "…" else "")
+                        Text(Tr.t("Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos."),
+                            color = Gris, fontSize = 12.sp, lineHeight = 16.sp)
+                        Gap(6)
+                        BigButton(Tr.t("🧩 Réunir les fiches")) {
+                            ask(Confirm(Tr.t("Réunir %1 ?", plural(c.proches.size, "fiche")),
+                                Tr.t("Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer »."),
+                                Tr.t("Réunir")) { vm.reunirContacts() })
+                        }
+                        Gap(10)
+                    }
+                    if (c.vides.isNotEmpty()) {
+                        InfoRow("🕳️", plural(c.vides.size, Tr.t("fiche vide"), Tr.t("fiches vides")), Tr.t("Ni nom, ni numéro, ni mail : il n'y a rien dedans."))
+                        Gap(6)
+                        BigButton(Tr.t("Supprimer les fiches vides"), color = Rouge) {
+                            ask(Confirm(Tr.t("Supprimer %1 ?", plural(c.vides.size, Tr.t("fiche vide"), Tr.t("fiches vides"))),
+                                (if (vm.settings.backupBeforeDelete && vm.backupReady()) Tr.t("Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.") + "\n\n" else "") +
+                                        Tr.t("Attention : la suppression est synchronisée avec ton compte (Google…)."),
+                                Tr.t("Supprimer")) { vm.supprimerContactsVides() })
+                        }
+                        Gap(10)
+                    }
+                    val ctxC = androidx.compose.ui.platform.LocalContext.current
+                    if (c.sansNom.isNotEmpty()) {
+                        InfoRow("❓", plural(c.sansNom.size, Tr.t("numéro sans nom"), Tr.t("numéros sans nom")),
+                            c.sansNom.take(3).joinToString(", ") + if (c.sansNom.size > 3) "…" else "")
+                    }
+                    if (c.sansCoordonnees.isNotEmpty()) {
+                        InfoRow("📵", plural(c.sansCoordonnees.size, Tr.t("nom sans numéro ni mail"), Tr.t("noms sans numéro ni mail")),
+                            c.sansCoordonnees.take(3).joinToString(", ") + if (c.sansCoordonnees.size > 3) "…" else "")
+                    }
+                    if (c.sansNom.isNotEmpty() || c.sansCoordonnees.isNotEmpty()) {
+                        Text(Tr.t("Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts."),
+                            color = Gris, fontSize = 12.sp, lineHeight = 16.sp)
+                        Gap(6)
+                        BigButton(Tr.t("📇 Ouvrir mes contacts"), color = Carte2) {
+                            runCatching { ctxC.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.provider.ContactsContract.Contacts.CONTENT_URI)) }
                         }
                     }
                 }

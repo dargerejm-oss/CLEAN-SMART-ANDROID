@@ -75,12 +75,10 @@ fun NouveautesDialog(onClose: () -> Unit) {
                     color = Bleu, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(12.dp))
                 listOf(
-                    Tr.t("🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place."),
-                    Tr.t("🎁 Un bonus à la fin du Ménage complet : « Fais tout pour moi » reste 100 % automatique."),
-                    Tr.t("🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget."),
-                    Tr.t("💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone »."),
-                    Tr.t("👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud."),
+                    Tr.t("📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer."),
+                    Tr.t("🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom."),
                     Tr.t("🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer."),
+                    Tr.t("🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place."),
                 ).forEach {
                     Text(it, color = Texte, fontSize = 15.sp, lineHeight = 21.sp, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
                 }

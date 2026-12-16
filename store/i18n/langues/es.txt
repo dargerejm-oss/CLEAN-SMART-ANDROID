@@ -39,1139 +39,1180 @@
 38	%1 archivo(s) guardado(s)
 39	%1 conservados
 40	%1 tirados
-41	%1 libres de %2
-42	%1 liberados en el teléfono
-43	%1 correos
-44	%1 correos en el buzón · %2 analizados
-45	%1 min %2 s
-46	%1 enviadas a la papelera por Clean Smart se borrarán dentro de %2. Toca aquí para devolverlas si quieres conservarlas.
-47	%1 boletines · %2 correos grandes
-48	%1 boletines, %2 correos grandes (%3).
-49	%1 foto(s) y %2 correo(s) bien copiados saldrán del teléfono. Se pueden recuperar unos 30 días en las papeleras.
-50	%1 fotos y vídeos
-51	%1 fotos encontradas
-52	%1 fotos · %2 vídeos analizados
-53	%1 fotos · %2 vídeos · %3 duplicados y ráfagas descartados
-54	%1 prepara una copia de todas tus fotos. Hazlo exactamente como en este modelo:
-55	%1 se borrarán: ya no sirven o se vuelven a crear solos.
-56	%1 se borrarán para siempre.
-57	%1 de %2 elegidos · %3
-58	%1 de %2 archivos hechos
-59	%1 de %2 · %3
-60	%1 irán a la papelera de la Galería (recuperables 30 días).
-61	%1 van a la papelera de la Galería (recuperables 30 días).
-63	%1 · %2: duplicados, ráfagas de más, fotos negras o blancas, capturas de más de un mes. Se conservan las mejores.
-64	%1 · %2 en total. Toca una app para desinstalarla o vaciar su caché.
-65	%1 para tirar
-66	%1 para liberar sin riesgo
-67	%1 para limpiar sin riesgo
-68	%1 para limpiar sin riesgo · %2 esperan tu decisión
-69	%1 por revisar: algo borrosas, recibidas por WhatsApp, capturas recientes.
-70	%1 para mirar una a una. Desliza a la izquierda para tirar, a la derecha para conservar (pasa a favorita ⭐).
-71	%1 por recuperar en %2 (Facebook, WhatsApp, Chrome…). Te guío aplicación por aplicación, son 2 minutos. No se pierde nada: se vuelve a crear solo.
-72	%1 por ordenar: conservas o tiras todos sus correos.
-73	%1, %2, %3 copiados · %4 y %5 descartados.
-74	%1los correos de más de %2 años van a la papelera (excepto los importantes).
-75	(sin asunto)
-76	. %1 duplicadas o en ráfaga para ordenar: toca aquí.
-77	1 botón
-78	1 mes
-79	1. Desactivé la copia: app Google Fotos › tu foto arriba a la derecha › Ajustes de Fotos › Copia de seguridad › desactivar.
-80	1. En el iPhone, desactivé «Fotos de iCloud» (Ajustes › tu nombre › iCloud › Fotos).
-81	12 meses
-82	2. Abrí el disco en un PC y veo bien mis fotos, año por año.
-83	3 meses
-84	3. Recomendado: hice una 2.ª copia (otro disco o PC).
-85	4 pasos
-86	6 meses
-87	PANTALLA
-88	AUTOMÁTICO
-89	OTROS
-90	Dirección de correo
-91	Dirección, servidor y contraseña son obligatorios.
-92	Ayuda
-93	Alerta quitada
-94	Alertas e informe del mes
-95	Análisis del buzón
-96	Analiza los 3.000 correos más recientes de la bandeja de entrada.
-97	Análisis de correos (%1 / %2)
-98	Análisis del teléfono
-99	Analiza tu buzón «%1»: boletines, correos grandes, correos antiguos. Los importantes siempre se conservan.
-100	Analizar mi buzón
-101	Analizar mi teléfono
-102	Android no deja que una aplicación borre el caché de las demás. Por eso te llevo aplicación por aplicación: en cada página, 2 toques (Almacenamiento y luego Borrar caché), y vuelves para que pase a la siguiente.
-103	Android te pedirá una confirmación para las fotos: responde «Permitir».
-104	Cancelar
-105	Deshacer la limpieza de hoy
-106	¿Deshacer la limpieza de hoy?
-107	Cancelar, no tirar nada
-108	Llamar
-110	Apple revisa la solicitud y luego envía un correo, normalmente en 3 a 7 días. Los archivos se descargan después en privacy.apple.com (inicia sesión desde el teléfono).
-111	Apple · Datos y privacidad
-112	Aplicación %1 de %2
-113	Aplicar «tirar siempre» ahora
-114	Pulsación larga en un correo para leerlo.
-115	Tras copiar, quitar del teléfono lo que está bien copiado (nunca los 🛡️, tus contactos ni los correos importantes)
-116	Parada tras el archivo en curso…
-117	Detener
-118	¿Detener el modo automático?
-119	Detenido. Los archivos ya copiados están a salvo; los demás lo estarán la próxima vez, sin duplicados.
-120	Consejo: en Ajustes › Aplicaciones, toca una app (Chrome, Facebook…) › Almacenamiento › «Borrar caché».
-121	Ningún contacto duplicado
-122	Ninguna carpeta elegida
-123	Ninguna carpeta de copia
-124	Ningún archivo inútil.
-125	No se encontró ningún correo.
-126	Ningún buzón conectado.
-127	No se detecta ninguna memoria ni disco. Conéctalo (adaptador USB-C) y vuelve a abrir este paso.
-128	Ningún vídeo se pudo reducir más.
-129	Permitir
-130	Otro
-131	Otros archivos de instalación (.apk)
-132	Antes de nada: analizar
-133	Con «Acceso a datos de uso», Clean Smart ve el espacio real de cada app y desde cuándo no la abres. No se envía nada a ningún sitio.
-134	BUZÓN
-135	Banco
-136	Banco, administración, salud, facturas y todos los correos con PDF: guardados, PDF reunidos, archivo index.html en el PC.
-137	Banco, administración, salud, facturas y todos los correos con PDF: guardados, PDF reunidos, archivo index.html en el PC. En tu buzón se guardan en «Protegidos».
-138	Banco, impuestos, salud, facturas y todos los correos con un PDF.
-139	Banco, impuestos, salud, hogar, familia (tus contactos): guardados aparte, nunca tirados
-140	Batería baja (%1 %)
-141	Resumen
-142	Hola
-143	Tienda de moda
-144	¡Buzón en orden!
-145	Correo aún no conectado
-146	Buzón lleno al %1 % (%2 / %3)
-147	Buzón protegido
-148	Buzón lleno al %1 % (%2 / %3).
-149	Conecta el cargador: un archivo puede tardar de 10 a 30 minutos.\n\nSi el teléfono se apaga, no se pierde nada: basta con volver a lanzar el mismo archivo.
-150	Conecta el cargador durante el proceso: un archivo grande puede tardar de 10 a 30 minutos. La pantalla sigue encendida.
-151	Conecta tu memoria o tu disco al teléfono y elige (o crea) una carpeta en él.
-152	Conectar la memoria o el disco
-153	Hecho: el próximo archivo se volverá a copiar entero.
-154	Anotado
-156	RECOMENDADO
-157	CONTACTO
-158	CONTACTOS
-159	Caché: %1
-160	Capturas de pantalla
-161	Tarjeta SD, memoria USB, Drive… elige dónde quieras
-162	Tarjeta SD, memoria USB, Google Drive…
-163	Este archivo ya está copiado y verificado. Repetirlo no crea duplicados, pero es inútil.\n\nSeguramente querías el siguiente (%1).
-164	Este mes
-165	Lo que limpio solo
-166	Estos 6 meses: %1
-167	Estos correos irán a la papelera de tu cuenta, recuperables unos 30 días.
-168	Este remitente ya está protegido por completo.
-169	Este año
-170	Cambiar
-171	Cambiar de cuenta
-172	Cambiar de carpeta
-173	Cada domingo, los archivos inútiles seguros y el spam se van solos. Una notificación te dice cuánto espacio se ha liberado y si hay fotos que ordenar.
-174	Cada domingo, los archivos inútiles seguros, el spam, la publicidad y los boletines se van solos (recuperables 30 días). Una notificación te dice cuánto espacio se liberó y si hay fotos por ordenar.
-175	Cada correo elegido se guarda en tu carpeta de copia:
-176	Cada vídeo se rehace en 720p, a menudo de 3 a 5 veces más ligero, y se guarda en Películas / Clean Smart.
-177	Buscar un remitente
-178	Elegir
-179	Elegir la carpeta en el disco
-180	Elegir con precisión
-181	Elegir una carpeta
-182	Primero elige la carpeta en tu memoria o disco (paso 2).
-183	Primero elige la carpeta en tu memoria o disco (paso «El disco»).
-184	Primero elige una carpeta: tarjeta SD, memoria USB o Google Drive.
-185	Primero elige una carpeta de copia (Opciones).
-186	Primero elige una carpeta de copia (tarjeta SD, memoria USB, Drive).
-187	Primero elige una carpeta de copia y haz una copia.
-188	Primero elige una carpeta de copia.
-189	Elige tus correos: se guardan con sus adjuntos, los PDF en una carpeta aparte
-190	Elige las fotos y los correos que proteger, incluso de otras apps.
-191	Elige una tarjeta SD, una memoria USB o Google Drive
-192	Elige una tarjeta SD, una memoria USB o una nube
-193	Elige una categoría (duplicados, fotos fallidas, capturas…) para ver lo que propone Clean Smart. No se borra nada hasta que toques "Limpiar".
-194	Elección de las mejores fotos…
-197	Clean Smart: copia automática
-198	Clean Smart espera los archivos en Download…
-199	Clean Smart busca archivos temporales e inútiles. Tus fotos, vídeos y música nunca se tocan. Lo dudoso espera 7 días en una papelera.
-200	Clean Smart lee los últimos 3.000 correos (no se borra nada).
-201	Clean Smart no borra nada sin tu permiso: todo pasa por una papelera, y lo que proteges nunca se propone para borrar.
-202	Clean Smart nunca los borra, y la copia a salvo siempre los incluye. Las fotos con ⭐ también están protegidas.
-203	Clean Smart revisa tu teléfono, tus fotos y tu correo. En este paso no se borra nada.
-204	Clean Smart mira todas tus fotos (no se borra nada).
-205	Clean Smart encuentra en un toque:
-206	Memoria USB (demostración)
-207	Memoria USB o disco duro, con un adaptador USB-C
-208	Marca los correos que quieres guardar: se copian con sus adjuntos a tu carpeta de copia. Si se interrumpe, la próxima vez continúa donde se quedó.
-209	Marca para poner a salvo. El escudo 🛡️ protege la carpeta para siempre: Clean Smart nunca la borra. Para proteger una sola foto, toca 👁️ y elígela. Los duplicados y las fotos fallidas no se copian.
-210	Marca para poner a salvo. El escudo 🛡️ protege la carpeta para siempre: Clean Smart nunca la borra. Una foto suelta se protege con ⭐ (favorito) en la galería. Los duplicados y las fotos fallidas no se copian.
-211	Paquetes y entregas
-212	¿Cuánto espacio hace falta?
-213	Como el teléfono
-214	Empezar
-215	Comprimir
-216	¿Comprimir %1?
-217	Compresión de vídeos
-218	Entendido
-219	Conecta tu buzón (Gmail, Outlook, Yahoo, Orange, Free…): boletines, correos grandes y antiguos para ordenar; los importantes siempre se conservan.
-220	Conecta tu buzón en «Correos» para elegir aquí los remitentes a poner a salvo.
-221	Conecta tu correo y elige: ordenar remitentes, poner a salvo lo importante o vaciar correos antiguos. Los correos del banco, de Hacienda y de salud nunca se tocan.
-222	Conectar
-223	Conectar mi buzón
-224	Conexión al servidor
-225	No se puede conectar:
-226	Conexión al correo
-227	Recomendado: hice una 2.ª copia (otro disco o PC).
-228	Contactos duplicados
-229	Continuar igualmente
-230	Copia automática
-231	Copiar los archivos uno a uno
-232	Copias idénticas — se conserva el original
-233	Papelera
-234	Papelera: %1
-235	Papelera de Clean Smart
-236	Papelera del correo
-237	Correcto, pero puede mejorar
-238	Crear exportación
-239	En Google Fotos: mantén pulsada una foto, marca días enteros y luego «Eliminar». La papelera de Google lo guarda todo 60 días.
-240	En Google Takeout, elige archivos de 2 GB: los tratamos uno a uno, el teléfono nunca necesita mucho espacio.
-241	En la solicitud de Apple, elige archivos de 1 o 2 GB: los tratamos uno a uno, el teléfono nunca necesita mucho espacio.
-242	En el correo de Google, cuenta los botones «Descargar»: es el número de archivos.
-243	Pedir la copia a %1
-244	Solicitar una copia de tus datos
-245	Pedida · espera el correo de %1
-246	Desde Android 11, ninguna app de limpieza puede vaciar la caché de otras apps ni los archivos del sistema. Android lo hace él mismo: este botón abre su pantalla «Liberar espacio».
-247	Desde la instalación
-248	Última limpieza hace %1
-249	Última: %1 (%2)
-250	Última novedad
-251	Última comprobación
-252	Apps descargadas pero no instaladas. Por revisar.
-253	Disco
-254	Disco no reconocido: usa un adaptador USB-C (OTG). Una memoria en exFAT funciona en todas partes (FAT32 rechaza archivos de más de 4 GB).
-255	Disco lleno: conecta un disco más grande y elígelo en el paso «El disco». Seguimos donde estábamos, sin duplicados.
-256	Documentos de Descargas sin tocar desde hace 6 meses. Por revisar.
-257	Documentos, música y otros archivos que existen en dos o más copias (idénticos bit a bit). Se conserva una copia; las demás van a la papelera de Clean Smart (7 días). Las fotos y los vídeos están en «Duplicados».
-258	Datos procesados
-259	Carpeta
-260	Carpeta Papelera no encontrada en esta cuenta.
-261	Carpeta Papelera no encontrada.
-262	Carpeta Spam no encontrada en esta cuenta.
-263	Carpeta de copia
-264	Carpeta de copia no encontrada.
-265	Carpetas de caché
-266	Carpetas dejadas por apps que ya no están en el teléfono. Por revisar.
-267	Carpetas vacías
-268	Carpetas vacías…
-269	Duplicados
-270	Archivos duplicados
-271	Archivos duplicados…
-272	Duplicados y ráfagas de más (se conserva la mejor foto), fotos negras o blancas, capturas viejas. Toca una foto para conservarla. Todo va a la papelera de la Galería (30 días).
-273	Duplicados, ráfagas de más, fotos negras o blancas, capturas viejas.
-274	Duplicados, ráfagas, borrosas
-275	Duplicados, ráfagas, fotos fallidas, capturas
-277	Desmarca los correos que quieras conservar. Los correos de tu banco, de impuestos, de salud y los remitentes «conservar siempre» nunca están en esta lista. Todo va a la papelera de tu correo (recuperable).
-278	Demostración…
-279	Moviendo a la papelera…
-280	Desactivado por defecto. Si lo activas, las fotos (y los contactos en .vcf) se copian en la carpeta antes de cada limpieza, por seguridad.
-281	Ya son todas favoritas 👍
-282	En modo demostración no se trata ningún archivo. Sal de la demostración (Opciones) para hacerlo de verdad.
-283	En plena forma
-284	¿Quitar del teléfono?
-285	Enviar %1
-286	Enviar el PDF recuerdo
-287	Enviar enlace de descarga por correo · Exportar una vez
-288	Enviar el informe al autor
-289	Error inesperado
-290	Espacio liberado
-291	Espacio liberado desde el principio: %1. ¿Un pequeño análisis?
-292	Espacio para recuperar
-293	Y %1 en la carpeta Spam.
-294	Y tus correos
-295	Facebook, WhatsApp, Chrome…: te guío aplicación por aplicación para liberar espacio
-296	Facebook, WhatsApp, Chrome… guardan copias temporales que se vuelven a crear solas. Abre Clean Smart > Teléfono > Borrar cachés: te guío, aplicación por aplicación.
-297	Facebook, WhatsApp, Chrome… guardan copias temporales. Autoriza una vez el «Acceso a datos de uso» para verlas y borrarlas.
-298	Facturas y papeles
-299	Facturas y papeles (impuestos, contratos, certificados…)
-300	¿Hacer la limpieza segura?
-301	Hecho ✔
-302	Familia
-303	Cerrar
-304	Archivo %1
-305	Archivo %1 ya hecho
-306	Archivo ilegible
-307	Archivos de instalación ya instalados
-308	Archivos de trabajo de las apps, en el almacenamiento del teléfono. Se vuelven a crear si hace falta.
-309	Archivos inútiles
-310	Archivos apartados, se vacía sola a los 7 días
-311	Archivos temporales
-312	Archivos temporales, miniaturas, carpetas vacías, restos de apps
-313	Archivos temporales, miniaturas, carpetas vacías, restos de apps. Las fotos y la música nunca se tocan.
-314	Borrosa
-315	Borrosas, demasiado oscuras o claras — revisa antes de marcar
-318	CONSERVADA
-319	Conservar en el teléfono las fotos de los últimos…
-320	Conservado ✔
-321	Conservados
-322	Conservados: %1
-324	Gmail exige una CONTRASEÑA DE APLICACIÓN (16 letras):\n1. Activa la verificación en 2 pasos en tu cuenta de Google.\n2. Abre myaccount.google.com/apppasswords\n3. Crea una contraseña llamada «Clean Smart» y pégala aquí.
-327	Google Fotos
-329	Google envía un correo cuando está listo: en unas horas o unos días. Puedes cerrar la app mientras tanto.
-330	Grande
-331	Correos grandes (+ 5 MB)
-332	Vídeos grandes
-333	Grupo %1 · %2 fotos
-334	Aquí copias todas tus fotos de Google o iCloud a una llave USB o disco. Tú borras al final, solo cuando todo esté verificado.
-335	Aquí es personal: tú eliges. Una cosa a la vez: desliza a la izquierda para tirar, a la derecha para conservar.
-336	Aquí no hay ningún riesgo: no tienes nada que ordenar. Todo va a una papelera, recuperable durante 30 días.
-337	Acceso rechazado. Gmail, Yahoo o iCloud necesitan una CONTRASEÑA DE APLICACIÓN, no tu contraseña habitual.
-338	Necesita una buena limpieza
-339	Hay que dar una vez acceso a los archivos para limpiarlos.
-340	Solo quedan %1. Abre Clean Smart para liberar espacio en un toque.
-341	No contienen nada.
-342	Todavía ocupan espacio durante 30 días
-343	Se guardan en la carpeta «Protegidos» de tu correo. Se repite cada noche.
-344	No se puede deshacer: puede que los archivos ya se hayan borrado definitivamente.
-345	No se puede crear la carpeta %1
-346	No se pueden proteger estas fotos
-347	No se puede vaciar la papelera
-348	Impuestos
-349	Impuestos - Administración
-350	Indica el servidor IMAP de tu correo (puerto 993, SSL).
-351	Entendido
-352	Pedí la copia
-353	Abrí el disco en un PC y veo bien mis fotos, año por año.
-354	Traté todos los archivos
-355	Nunca tirados, guardados en «Protegidos»
-356	Libero el buzón
-357	Libero espacio
-358	Leo el correo…
-359	Leo los correos…
-360	Pongo a salvo lo importante
-361	Pongo a salvo
-362	Pongo a salvo las buenas
-363	Solo limpio lo que no tiene riesgo, conservo todo lo demás y te muestro el resumen. Podrás deshacerlo todo.
-364	Preparo la lista
-365	Preparo la lista…
-366	Reviso
-367	Estoy mirando el caché de tus aplicaciones…
-368	Lo reviso todo
-369	Te llevo a la página de %1 en un momento…
-370	Ordeno por remitente
-371	Reviso lo dudoso
-372	¿Tirar %1?
-373	¿Tirar estos correos?
-374	¿Tirar las copias?
-375	¿Tirar los correos grandes?
-376	¿Tirar los boletines?
-377	¿Tirar los originales?
-378	¿Tirar los correos antiguos?
-379	Registro
-380	Registros, copias temporales, descargas abandonadas. Ya no sirven.
-381	La dirección y la contraseña se borrarán del teléfono.
-382	Lo importante está a salvo, el resto se ha ido
-383	El original no se toca: después te propondré mandarlo a la papelera.\n\nPuede tardar unos minutos.
-384	DE NOCHE
-385	LIBERAR ESPACIO
-387	El correo no respondió: inténtalo más tarde.
-388	La copia del disco se ha borrado: Clean Smart lo vuelve a copiar todo desde el principio.
-389	La papelera está vacía.
-390	El servidor de correo no los envió a tiempo. No pasa nada: siguen en tu buzón.
-391	El espacio de los correos se libera cuando se vacía la papelera de tu correo (normalmente en 30 días).
-392	No se pudo hacer la copia. Abre Clean Smart para comprobar la carpeta.
-393	Dejar que se borren
-394	Idioma
-395	La limpieza guiada lo hace todo en el orden correcto. El botón verde es siempre el siguiente paso.
-396	El resumen, y cómo liberar tu cuenta %1
-397	Se conserva el contacto original.
-398	El disco (o el teléfono) está lleno: la copia se detuvo limpiamente.\n\nConecta un disco más grande, elígelo en el paso 2 y vuelve a lanzar el modo automático: seguimos sin duplicados.
-399	El disco no tiene espacio suficiente: quedan %1, hacen falta unos %2 para este archivo.\n\n• Libera espacio en el disco, o\n• conecta un disco más grande y elígelo en el paso «El disco» (seguiremos donde estamos).\n\nNo se ha tocado nada.
-400	El disco no es accesible.\n\n• Comprueba que esté bien conectado (adaptador USB-C).\n• En el paso «El disco», elige la carpeta de nuevo.
-401	La carpeta de copia no es accesible. Abre Clean Smart > Opciones para elegirla.
-402	La carpeta de copia ya no es accesible. Elígela de nuevo.
-403	Toda la carpeta ya está protegida.
-404	La carpeta «%1» no se encuentra en el disco. Comprueba que el disco esté conectado (paso 2).
-405	Primero se termina el archivo en curso. Los archivos ya copiados están a salvo; los demás lo estarán la próxima vez, sin duplicados.
-406	El enlace del correo de Google caduca en una semana aproximadamente: si es el caso, vuelve a pedir la exportación (no se pierde nada, seguimos sin duplicados).
-407	El mes pasado
-408	La limpieza segura
-409	Repetirlo igualmente
-410	La descarga no funcionó: probamos con el navegador.
-411	El teléfono
-412	El teléfono está casi lleno (hacen falta al menos 300 MB libres para trabajar).\n\n• Vacía la papelera de la Galería.\n• Borra los ZIP ya tratados (Descargas).\n• Haz la limpieza guiada de Clean Smart.\n\nNo se ha tocado nada.
-413	¿El teléfono se apagó o el disco se desconectó? Vuelve a lanzar el mismo ZIP: Clean Smart sigue sin perder ni duplicar nada.
-414	Lectura de la galería
-415	Lectura de las fechas de las fotos…
-416	Lectura de los vídeos
-417	No se puede leer: %1
-418	Los .apk de apps ya instaladas: ya no sirven.
-419	Los 200 últimos correos de la papelera de tu correo. Marca los que quieras devolver a tu bandeja de entrada.
-420	Las 30 fotos y vídeos que más espacio ocupan
-421	Los 5 círculos de arriba muestran dónde estás. Toca el botón grande para continuar; puedes saltar un paso.
-422	Las apps que ocupan más espacio y las que ya no abres. Toca una para desinstalarla, si quieres.
-423	Las demás casillas: no hace falta
-424	Los favoritos también van a «Mis mejores».
-425	Los archivos de Apple siguen disponibles unas 2 semanas en privacy.apple.com: si ya pasó, haz una nueva solicitud (no se pierde nada, seguimos sin duplicados).
-426	Los archivos ya enviados a la papelera se pueden recuperar en la Galería.
-427	Los correos de más de %1 años van a la papelera de tu correo. Los importantes se conservan.
-428	Los correos de más de 2 años van a la papelera de tu correo.
-429	Los correos de más de 5 MB van a la papelera de tu correo.
-430	Los correos importantes (banco, impuestos, salud…) nunca se tocan.
-431	Los correos eliminados por error están aquí 30 días. Tócalos para devolverlos a tu buzón.
-432	Los boletines, la publicidad, las notificaciones y los correos duplicados van a la papelera de tu correo (toda la bandeja de entrada).\n\nLos correos importantes nunca se tocan.
-433	Primero las fotos (ordenar, conservar lo mejor, guardar, liberar), luego los archivos inútiles del teléfono, luego los correos.
-434	Las fotos de más de %1 meses ya guardadas salen del teléfono (papelera, 30 días).
-435	Las fotos favoritas (o protegidas con el botón 🛡️) nunca se proponen
-436	Las fotos vuelven a la galería y los correos a tu bandeja de entrada. Los archivos inútiles no vuelven (no servían para nada).
-437	Fotos algo borrosas, WhatsApp, capturas recientes: tú decides.
-438	Las fotos, los vídeos y la música nunca se tocan.
-439	Las más antiguas solo se proponen para la papelera si ya están en tu copia.
-440	Las mejores fotos del mes o del año, para enviar a un ser querido
-441	Las más grandes y las que ya no abres: desinstálalas en un gesto
-442	Los ajustes siguen siendo simples. Los poco usados están en "Ajustes avanzados". ¿Un problema? "Enviar el informe" me escribe un correo ya rellenado.
-443	El spam va a la papelera de tu correo. Desmarca un correo si no es spam.
-444	Liberar
-445	¿Liberar %1?
-446	Liberar %1 es opcional. %2 no permite a ninguna app borrar tus fotos: lo haces tú, cuando estés seguro.
-447	Liberar el buzón
-448	Liberando el buzón
-449	¿Liberar el buzón?
-450	Liberar espacio
-451	Liberar espacio, PDF recuerdo…
-452	Lista de las fotos del disco…
-453	AHORA
-454	Correo (opcional, para tus correos)
-455	Correo ilegible o vacío.
-456	Correos
-457	Correos de Gmail: %1
-458	Correos con adjuntos
-459	Correos de más de 2 años
-460	Correos duplicados
-461	Correos duplicados…
-462	Hogar
-463	Avisarme
-464	¡Gracias por probar Clean Smart! Instala la versión completa para seguir limpiando tu teléfono.
-465	Mis apps
-466	Mis buenas fotos
-467	Mis correos importantes
-468	Mis archivos más grandes
-469	Mis reglas
-470	Manda a la papelera las fotos de más de %1 meses ya guardadas
-471	Poner a salvo
-472	Poniendo a salvo lo importante
-473	¿Mover a la papelera?
-474	Miniaturas
-475	Actualización
-476	Puesta a salvo
-477	Moviendo a la papelera…
-478	Manual de uso
-479	Manual de uso no encontrado.
-480	Modo demostración terminado
-481	Modificar ▼
-482	Mi historial
-483	Muestra la app con fotos, correos y contactos falsos. No se toca nada en el teléfono: ideal para presentar Clean Smart.
-484	Contraseña (vacía = conservar la actual)
-485	Contraseña de aplicación
-486	Archivos de WhatsApp
-487	Limpieza completa
-488	Limpieza hecha hoy
-489	Limpieza hecha hace %1
-490	Limpieza guiada
-491	Limpieza guiada de los correos
-492	Limpieza segura del buzón
-493	¡Limpieza terminada!
-494	NUEVO
-495	Limpieza del buzón
-496	Limpieza de archivos inútiles
-497	Limpieza sin riesgo
-498	Limpiar
-499	¿Limpiar %1?
-500	Limpiar el teléfono
-501	¿Limpiar los archivos inútiles?
-502	Boletines y notificaciones…
-503	Boletines y publicidad
-504	Boletines, publicidad, notificaciones y correos duplicados.
-505	Número de archivos en el correo
-506	Normal
-507	Notas de voz, audios y documentos recibidos por WhatsApp o Telegram hace más de 6 meses. Las fotos y los vídeos están en «Archivos de WhatsApp». A revisar.
-508	Novedades de la versión %1
-509	Nueva versión %1 disponible
-511	Olvidar
-512	¿Olvidar esta cuenta?
-513	Sí, terminado
-514	Sí, cada domingo
-515	Sí, quitar
-516	Sí, adelante
-518	Abierta hoy
-519	Abierta hace %1
-520	Abriendo %1…
-521	Abre Clean Smart para ver qué hacer. No se pierde nada.
-522	Abre tu página de Google y mira el espacio usado por Google Fotos. Escríbelo aquí (en GB).
-523	Abre «Vídeos grandes», márcalos y luego «Comprimir»
-524	Abrir
-525	Abrir Google Fotos
-526	Abrir Google Takeout
-527	Abrir Fotos de iCloud
-528	Abrir la página de %1
-529	Abrir la página de contraseña de aplicación
-530	Abrir privacy.apple.com
-531	Abrir «Liberar espacio» de Android
-532	Dónde ponerlo a salvo
-533	PDF recuerdo
-534	FOTOS Y VÍDEOS
-535	PROTECCIÓN
-536	Sin novedades desde hace %1 s: sigo esperando
-537	No hay fotos para este periodo.
-538	Aún no hay historial: se va llenando con cada limpieza.
-539	Aún no hay limpieza: toca aquí para empezar
-540	Aún no revisado
-541	Ahora no
-542	No abierta desde hace más de un año
-543	Saltar
-544	Saltar esta aplicación ›
-545	Saltar este paso ›
-547	Pequeñas copias de las fotos para mostrarlas. Se vuelven a crear solas.
-548	Fotos
-549	Fotos: %1 · vídeos: %2 · duplicados descartados: %3
-550	Fotos del fin de semana
-551	Fotos duplicadas, ráfagas, fotos fallidas, vídeos grandes, correos inútiles… todo ocupa espacio.
-552	Fotos y vídeos recibidos o enviados
-553	Fotos borrosas o fallidas
-554	Fotos de iCloud
-555	Fotos parecidas
-556	Fotos, teléfono y correos, paso a paso
-557	Fotos, teléfono, correos, copia, Google Fotos…
-558	Adjuntos: %1
-559	Espacio libre en el teléfono: %1 → %2
-560	Espacio liberado cada mes
-561	Espacio ocupado: %1
-562	Más herramientas
-563	Más de 100 MB cada uno
-564	Más tarde · Siguiente ›
-565	Para ganar puntos: %1.
-566	Para obtener la versión completa de Clean Smart, o para cualquier pregunta, escríbeme:
-567	Para obtener la versión completa, escríbeme:
-568	Para encontrar los archivos inútiles, Clean Smart debe poder ver el almacenamiento del teléfono: autoriza «Acceso a todos los archivos». No se envía nada a ningún sitio.
-569	Para otra cuenta u otro disco. Los archivos ya copiados en el disco no se tocan.
-570	Para ver el caché de cada aplicación, Clean Smart necesita «Acceso a datos de uso». No se envía nada a ningún sitio.
-571	Proteger mis favoritas
-572	Prudente
-573	Prudente: se proponen menos fotos. Estricta: más.
-574	Preparación
-575	Preparación…
-576	Avísame si el teléfono casi no tiene espacio (menos de 1 GB), y un pequeño resumen el día 1 de cada mes.
-577	Prevé al menos %1 en la memoria o el disco (10 % de margen).
-578	QUIÉN TE ESCRIBE MÁS
-579	Cuando haya llegado el correo de %1
-580	Cuatro pasos para un buzón ordenado. Los correos eliminados van a la papelera de tu correo durante 30 días.
-581	Qué carpetas de fotos, qué remitentes de correo y lo que proteges para siempre (🛡️).
-582	Salir
-583	Dejar Google Fotos
-584	Dejar Fotos de iCloud
-585	BÚSQUEDA DE FOTOS FALLIDAS
-586	Ráfagas: conservamos la mejor…
-587	Ráfagas — se conserva la más nítida
-588	Guardando: %1
-589	Búsqueda de duplicados
-590	Búsqueda de archivos inútiles…
-591	Búsqueda de correos
-592	Búsqueda de correos con PDF
-593	Búsqueda de correos importantes (%1 / %2)
-594	Búsqueda de fotos borrosas
-595	Búsqueda de fotos fallidas
-596	Búsqueda de fotos parecidas
-597	Búsqueda de adjuntos (%1 / %2)
-598	Buscar una actualización
-599	Empezar de nuevo
-600	Empezar de nuevo con otra cuenta
-601	¿Empezar desde el principio?
-602	Revisar
-603	Ver el tamaño de %1
-604	Vuelve a analizar tras un cambio.
-605	Recuperar correos
-606	Poner el contador a cero
-607	Devolviendo los archivos
-608	Plegar ▲
-609	Restos de apps desinstaladas
-610	Restos de apps desinstaladas…
-611	Quitar
-612	Ha vuelto: +%1 en %2
-613	Revisar lo que conservé
-614	Volver a ver los cachés ›
-615	Recibidos varias veces con segundos de diferencia: %1
-616	Nada
-617	No se ha borrado nada.
-618	No se ha borrado nada
-619	No se pierde nada
-620	Todavía no hay nada protegido.
-621	No se borra nada sin tu permiso: todo pasa por la papelera.
-622	Nada que liberar: ninguna foto antigua está aún en la copia. Lanza primero «Guardar todas mis fotos».
-623	Nada que limpiar
-624	Nada que limpiar · Siguiente ›
-625	Nada que ordenar
-626	RESULTADO
-627	Regla quitada
-628	Recupera correos enviados a la papelera de tu correo
-629	Recuperar mis fotos de iCloud (antiguo iPhone)
-630	Reducir mis vídeos
-631	Ajustes avanzados
-632	Ajustes de almacenamiento de Android
-633	Respuesta del servidor: %1
-634	COPIA DE SEGURIDAD
-636	Sin acceso a las fotos, Clean Smart no puede analizar nada.
-637	Sin riesgo
-638	Salud
-639	Copia %1 / %2
-640	Copia automática cada noche
-641	Copia antes de borrar
-642	Guardando mis buenas fotos
-643	Guardando correos
-644	Guardando correos importantes
-645	Copia de los correos omitidos
-646	Guardando el correo %1 / %2
-647	Guardar copia
-648	Guardar antes de borrar
-649	Guardar correos
-650	Guardar mis buenas fotos
-651	Inicia sesión con tu ID de Apple
-652	Servidor IMAP
-653	Servidor no encontrado: comprueba internet y el nombre del servidor.
-654	Sus correos van a la papelera cada noche, solos
-655	Solo lo que no tiene riesgo (archivos inútiles, spam, publicidad). Recibes una notificación con el espacio ganado.
-656	Solo las buenas fotos: nunca duplicados, ráfagas de más o fallidas. Las favoritas van también a «Mes meilleures» (Mis mejores).
-657	Solo se guardan las buenas fotos, en una memoria, un disco o Google Drive. Incluso Google Fotos se puede recuperar.
-658	Solo se copian las fotos nuevas cada vez.
-659	Solo se envían los 20 primeros archivos.
-660	Si se rechaza la conexión, crea una contraseña de aplicación en la seguridad de la cuenta Microsoft (verificación en 2 pasos necesaria).
-661	Si algo se bloqueó: un correo ya rellenado con los tiempos y los problemas, nunca tus fotos ni el contenido de tus correos. Lo lees antes de enviarlo.
-662	Si no, el iPhone vuelve a enviar las fotos a iCloud, y borrar en iCloud también puede borrarlas del iPhone.
-663	Si no, el teléfono vuelve a enviar las fotos a Google, y borrar en Google también puede borrarlas de este teléfono.
-664	Rebajas de invierno
-665	A menudo inútiles después
-667	Almacenamiento del teléfono
-668	Estricta
-669	Sigue los pasos en orden. Cada paso te dice lo que va a hacer antes de hacerlo.
-670	Siguiente
-671	Siguiente ›
-672	Borra tú mismo este archivo en Descargas para hacer sitio.
-673	Borrar
-674	¿Borrar %1?
-675	¿Borrar este archivo del teléfono?
-676	Borrar cada archivo del teléfono una vez copiado y verificado (recomendado: libera espacio)
-677	Borrar los duplicados
-678	En Gmail, se quedan en la bandeja y reciben una etiqueta «Protegidos». Se repite cada noche.
-679	En Google Takeout, en 1 minuto
-680	En account.apple.com → Contraseñas de apps → crear una.
-681	En el iPhone: Ajustes › tu nombre › iCloud: se muestra el espacio usado por «Fotos». O mira en icloud.com. Escríbelo aquí (en GB).
-682	En el iPhone o en icloud.com/photos: selecciona fotos y luego «Eliminar». El álbum «Eliminado» las guarda 30 días.
-683	En la página de cada aplicación hay que tocar «Almacenamiento» y luego «Borrar caché». Puedes volver a empezar cuando quieras.
-684	En la página que se abre: Almacenamiento › «Borrar caché». Android lo exige, Clean Smart no puede hacerlo por ti.
-685	En la página que se abre: toca «Almacenamiento», luego «Borrar caché» y vuelve a Clean Smart.
-686	En el teléfono bastan 2 o 3 GB libres: un solo archivo a la vez. Libre ahora: %1.
-687	En privacy.apple.com, en 2 minutos
-688	En privacy.apple.com, los archivos se llaman «iCloud Photos Part 1 of 12»: el último número (aquí 12) es el número de archivos. Clean Smart también lo lee solo.
-689	Seguridad de la cuenta → Generar contraseña de aplicación, y pégala aquí.
-690	Seguridad, fotos fallidas, demostración…
-691	Severidad
-692	TERMINADO
-693	Tu correo
-694	Tu periodo de prueba de 30 días ha terminado.
-695	Tamaño de %1 (GB)
-696	Tamaño del texto
-697	Tamaño máximo de los archivos: 1 GB o 2 GB
-698	Tiempo transcurrido
-699	Tiempo restante
-700	Terminar
-701	Terminar la solicitud
-702	Terminado
-703	Tus contactos, bancos, administración, salud y remitentes protegidos están marcados de entrada. Marca o desmarca los demás. El escudo 🛡️ conserva al remitente para siempre.
-704	Las fotos de tu iPhone en una memoria o un disco, por año, sin duplicados
-705	Tus fotos de los 2 últimos meses aún no están en el disco. Pide una nueva copia en Google Takeout y el modo automático solo añadirá las fotos nuevas, sin duplicados.
-706	Tus fotos de los 2 últimos meses aún no están en el disco. Pide una nueva copia a Apple: Clean Smart solo añadirá las fotos nuevas, sin duplicados.
-707	Tus fotos a salvo
-708	Tus ajustes y tu buzón se conservarán.
-709	Tu mensaje ya incluye el nombre de la app, su versión y tu modelo de teléfono: escribe solo tu problema. Respondo en francés (usa un traductor para leer mi respuesta).
-710	¿Tu teléfono está lleno?
-711	Tu teléfono está limpio y tus fotos a salvo
-712	Tu teléfono y tu buzón están limpios, tus fotos a salvo
-713	Toca aquí: se descarga e instala sola (Android solo te pide «Actualizar»)
-714	Toca aquí para descargarla y luego abre el archivo para instalarla
-715	Toca aquí para la versión completa o una pregunta
-716	Toca el botón verde grande: Clean Smart te guía, una pantalla tras otra. Nada se borra definitivamente antes de 30 días.
-717	Toca los correos que quieres borrar. Irán a la papelera de tu cuenta (30 días). Un correo protegido no se puede borrar.
-718	Toca las fotos que quieres borrar. Irán a la papelera de Android (30 días). Una foto protegida no se puede borrar: quítale antes la protección.
-719	Toca las fotos que quieras tirar. Todas las demás se conservan. Pulsación larga: verla en grande.
-720	Toca para cerrar
-721	Toca para revisar de nuevo
-722	Solo toca los enlaces «Descargar» del correo de Google. Clean Smart copia cada archivo al disco en cuanto llega a Download, incluso mientras se descargan los demás.
-723	Toca un remitente: tirar siempre, conservar siempre, avisarme, darme de baja.
-724	Toca un remitente en «Quién te escribe más» para elegir
-725	Toca un archivo para abrirlo. Desmarca los que quieras conservar.
-726	Toca un correo para conservarlo.
-727	Toca un correo para protegerlo (🛡️) o quitarle la protección.
-728	Toca una imagen para marcarla · pulsación larga para verla en grande
-729	Toca una foto para marcarla y luego "Limpiar". Una pulsación larga la muestra grande. Todo va a la papelera y puedes recuperarlo.
-730	Toca una foto para protegerla (🛡️) o quitarle la protección. Pulsación larga: ampliar.
-731	Toca «Almacenamiento», luego «Borrar caché» y vuelve a Clean Smart.
-732	Tocar para analizar
-733	Tocar para ver
-734	Conservar siempre
-735	Tirar siempre
-736	¿Todos los archivos están tratados?
-737	Todos los correos con PDF
-738	Todos los correos de %1 (al menos %2 correos) van a la papelera de tu correo.
-739	Todos los correos de %1 remitente(s) de boletines van a la papelera de tu correo (toda la bandeja de entrada, no solo los analizados).\n\nPuedes recuperarlos desde la papelera.
-740	Todo lo que se fue está en una papelera durante 30 días. Puedes recuperarlo todo de un toque.
-741	Marcar todo
-742	Desmarcar todo
-743	Deseleccionar todo
-744	Todo está limpio
-745	Mandar todo a la papelera
-746	Limpiar todo
-747	Todo pasa por la papelera: 30 días para recuperar. Y «Me he equivocado» lo deshace en un gesto.
-748	Empezar todo de nuevo
-749	¿Empezar todo de nuevo?
-750	Recuperarlo todo
-751	Guardarlo todo (toda la bandeja de entrada)
-752	Todo su contenido está copiado y verificado en el disco. Borrarlo deja sitio al siguiente.\n\nTus fotos también siguen en Google Fotos.
-753	¡Todo va bien, sigue así!
-754	Todo estaba ya guardado 👍
-755	Todas tus fotos en una memoria o un disco, por año, sin duplicados
-756	Orden antes de la copia
-757	Orden de remitentes
-758	Orden rápido
-759	¡Orden terminado!
-760	Ordenar
-761	Primero ordenar, conservar lo mejor, guardar solo las buenas fotos, liberar espacio y luego limpiar los correos.
-762	Primero ordenar, conservar lo mejor, guardar solo las buenas fotos y luego liberar espacio.
-763	Primero ordenar, poner a salvo lo importante y luego vaciar el buzón. Los correos de tu banco, la administración o la salud nunca se tiran.
-764	Ordenar deslizando
-765	Ordenar los remitentes
-766	Ordenar, conservar, guardar, liberar
-767	Ordenar, poner a salvo lo importante, vaciar el buzón
-768	Ordenar, proteger
-769	Demasiado clara
-770	Demasiado pequeña
-771	Demasiado oscura
-772	Muy grande
-773	¿Borraste tu copia del disco y ya no se copia nada? Toca «Empezar todo de nuevo (borré mi copia)» abajo de la pantalla y vuelve a lanzar tus archivos ZIP.
-774	¿Tenías un iPhone? Tus fotos de iCloud en una memoria o un disco
-775	Puedes salir de la app para tocar los enlaces: la copia continúa (notificación «Copia automática»).
-776	Tipo: .zip   ·   Tamaño: 2 GB
-777	Descarga UN solo ZIP a la vez, con Wi-Fi. Trátalo, bórralo y luego descarga el siguiente.
-778	Solo descarga los archivos en privacy.apple.com. Clean Smart copia cada archivo al disco en cuanto llega a Download.
-779	Descargando: %1 de %2
-780	Teléfono
-781	Teléfono lleno: vacía la papelera de la Galería, borra los ZIP ya tratados, haz la limpieza guiada. Hacen falta al menos 300 MB libres.
-782	Teléfono, fotos y correos: te guío, una pantalla tras otra
-783	Un botón y está ordenado
-784	Un caché son copias temporales que las aplicaciones guardan para ir más rápido (imágenes de Facebook, archivos de WhatsApp, páginas de Chrome…). Se vuelven a crear solas: no pierdes ni fotos, ni mensajes, ni contraseñas. La primera apertura de una aplicación es solo un poco más lenta.
-785	¿Algún problema? Escríbeme
-786	Una tarjeta por remitente: desliza a la izquierda para tirar TODOS sus correos, a la derecha para conservarlo.
-787	Una tarjeta por remitente: desliza a la izquierda para tirar TODOS sus correos, a la derecha para conservarlos.
-788	Una copia de lo importante, en una tarjeta SD, un USB o Google Drive. Solo las buenas fotos: nunca duplicados ni fallidas.
-789	Se guarda una copia fuera del teléfono. Si otra app (galería, limpiador, nube…) borra un archivo, o el teléfono se avería o se pierde, tu copia sigue ahí.
-790	Una notificación cuando te escribe
-791	Una foto a la vez: desliza a la izquierda para tirar, a la derecha para conservar
-792	Una foto cada vez: desliza a la izquierda para tirarla, a la derecha para conservarla.
-793	¿Una pregunta, un problema, la versión completa? Escríbeme:
-794	Usa tu dirección y tu contraseña de Free.
-795	Usa tu dirección y tu contraseña de La Poste.
-796	Usa tu dirección y tu contraseña de Orange.
-797	Usa tu dirección y tu contraseña de SFR.
-798	Hacia las 2 h, las fotos nuevas se copian en tu carpeta de copia. Una notificación te avisa si no ha funcionado.
-799	Versión completa
-800	Versión instalada: %1
-801	Vaciar
-802	¿Vaciar la papelera?
-803	Vaciar la papelera de Clean Smart
-804	¿Vaciar la papelera de Clean Smart?
-805	Vaciar la papelera ahora
-806	Borrar cachés
-807	Vaciar ahora
-808	Archivos antiguos de mensajería (más de 6 meses)
-809	Archivos antiguos de mensajería…
-810	Correos antiguos a la papelera…
-811	Descargas antiguas (más de 6 meses)
-812	Velocidad
-813	Ver
-814	Ver en mosaico ›
-815	Ver la lista y tirar
-816	Ver la lista y liberar
-817	Ver el correo no deseado y mandarlo a la papelera
-818	Ver los consejos
-819	Ver los archivos ›
-820	Ver mi espacio de Google
-821	Ver mi espacio de iCloud
-822	Ver una a una ›
-823	Tu factura
-824	Viajes y reservas
-825	Comprobación de la copia
-826	Comprobación del disco
-827	Comprueba en el correo de Google que cada archivo (001, 002, 003…) se ha tratado.
-828	Comprobar y luego liberar %1 (si quieres)
-830	Ojos cerrados
-831	app
-832	apps
-833	calculando…
-834	compresión imposible
-835	contacto duplicado
-836	contactos duplicados
-837	copia
-838	copias
-839	de tu fototeca está a salvo
-840	últimos archivos
-841	duplicado
-842	duplicados
-843	error
-844	errores
-845	remitente
-846	remitentes
-847	limpia tu buzón
-848	archivo
-849	archivo copiado
-850	archivo copiado y verificado
-851	archivo no se pudo
-852	archivos
-853	archivos copiados
-854	archivos copiados y verificados
-855	archivos no se pudieron
-856	Fotos de iCloud
-857	hace %1 s
-858	día
-859	día restante
-860	días
-861	días restantes
-862	lo más sencillo
-863	libres · %1 % usado
-864	libera espacio con la Limpieza completa
-865	liberados
-866	correo
-867	correo recuperado
-868	correos
-869	correos recuperados
-870	correos a la papelera
-871	limpia los archivos inútiles del teléfono
-872	archivo nuevo
-873	archivos nuevos
-874	paso a paso
-875	foto
-876	foto conservada
-877	foto o vídeo
-878	foto o vídeo tomado
-879	foto protegida
-880	fotos
-881	fotos conservadas
-882	fotos o vídeos
-883	fotos o vídeos tomados
-884	fotos protegidas
-885	luego «Paso siguiente»:
-886	ráfaga
-887	ráfagas
-888	recuperados en %1
-889	guarda tus fotos en una memoria o tarjeta SD
-890	ya están a salvo en tu copia (mismo nombre, mismo tamaño).\n\nVan a la papelera de la Galería (recuperables 30 días). Las más recientes se quedan en el teléfono.
-893	de %1 contactos
-894	ordena tus fotos (duplicados, ráfagas, borrosas)
-895	descarga
-896	descargas
-897	usado
-898	vídeo
-899	vídeo comprimido
-900	vídeos
-901	vídeos comprimidos
-902	correo antiguo
-903	correos antiguos
-904	«Archivo dañado»: la descarga se cortó. Vuelve a descargar este ZIP desde el correo de Google y lánzalo otra vez: lo ya copiado no se volverá a copiar.
-905	«Liberar espacio»: conservar en el teléfono las fotos de los últimos…
-906	CONSERVAR
-907	TIRAR
-908	PARA ENCONTRAR RÁPIDO
-909	A salvo
-910	Para limpiar
-911	Tú decides
-912	Tú decides
-913	Úsalo si borraste tu copia del disco: Clean Smart olvida lo que ya copió y el próximo archivo ZIP se volverá a copiar entero.\n\nSe conservan el disco elegido y tus ajustes. No se borra nada en el disco ni en %1.
-914	Todo va bien: puedes esperar
-915	No se puede escribir
-916	Electricidad
-917	Paso %1 de %2
-918	para tirar
-919	ahora mismo
-920	a recuperar en %1
-921	elemento
-922	elementos
-923	… y %1 correos más del mismo tipo (marcados).
-924	‹ Volver
-925	ℹ️ %1 leídas sin error. Las huellas de la copia ya no están en este teléfono: imposible comparar.
-926	↩️ %1 en la bandeja de entrada
-927	↩️ %1 correo(s) ya guardados antes de la interrupción: se continuó donde se quedó.
-928	↩️ %1 devueltos a la galería
-929	↩️ %1 devueltos a su sitio
-930	↩️ Deshacer
-931	↩️ Deshacer la limpieza de hoy
-932	↩️ Me he equivocado: devolver los %1
-933	↩️ Devolverlas a la galería
-934	↩️ Correos recuperados (demostración)
-935	↩️ Limpieza deshecha (demostración)
-936	↩️ Devolver %1 a mi bandeja
-937	↩️ Recuperar correos
-938	↩️ Reintentar esos
-939	↩️ Devolver todo a su sitio
-940	↩️ Una copia de correos interrumpida continúa donde se quedó.
-941	⏳ Esperando el siguiente archivo en Download. Toca los enlaces «Descargar» del correo.
-942	⏳ Esperando el siguiente archivo en Download…
-943	⏳ copiando…
-944	⏳ más tarde
-945	⏹ Detener
-946	☁️ Carpeta en la nube (%1): la copia la envía la aplicación de %1. Mantén el Wi-Fi y déjala terminar: es más lento que una memoria USB.
-947	☁️ Una nube también sirve: en la ventana que se abre, elige una carpeta de OneDrive, Dropbox, Google Drive o Nextcloud (si se ofrece).
-948	☑️ Marcar todo
-949	⚙️ Caché de las apps y archivos del sistema
-950	⚙️ Opciones
-951	⚠️ %1: volver a lanzar.\n
-952	⚠️ %1 con error: vuelve a lanzar los ZIP marcados «volver a lanzar» antes de seguir.
-953	⚠️ %1 correo(s) no se pudieron guardar
-954	⚠️ %1 correo(s) omitidos (demasiado lentos de descargar o ilegibles): repite este paso más tarde.
-955	⚠️ %1 no se han podido poner a salvo: se quedan en el teléfono.
-956	⚠️ %1 del disco ya no es idéntico o ya no se lee:\n
-957	⚠️ Ninguna copia esta noche
-958	⚠️ Archivo %1 por repetir
-959	⚠️ Hacen falta unos %1, quedan %2. Puedes empezar: cuando esté lleno, conectarás otro disco y seguiremos sin duplicados.
-960	⚠️ La copia se ha detenido: %1\n\nNo se pierde nada: vuelve a lanzar el modo automático, seguiremos sin duplicados.
-961	⚠️ No se puede acceder a la carpeta de copia (¿memoria o tarjeta quitada?): no se ha borrado nada.
-962	⚠️ No empezamos
-963	⚠️ Copia de la noche
-964	⚠️ dañado: vuelve a descargarlo desde el correo, se copiará solo
-965	⚠️ disco lleno
-966	⚠️ sin empezar
-967	⚠️ volver a lanzar
-968	⚠️ volver a lanzar (%1)
-969	⚡ Hazlo todo por mí
-970	⚡ Los correos se guardan más rápido y el reloj de arena se mueve de verdad.
-971	⛔ La copia no está completa (archivo dañado, por repetir o aún sin copiar). Termina primero la copia: no borres nada en %1.
-972	✅ %1: %2 recuperados
-973	✅ %1: terminado y verificado.\n
-974	✅ %1 duplicado(s) borrado(s)
-975	✅ %1 correo(s) movidos a la papelera
-976	✅ %1 correo(s) guardado(s) · %2 PDF · archivo CleanSmart/Mails/index.html al día
-977	✅ %1 correos importantes a salvo · %2 PDF reunidos · archivo index.html al día
-978	✅ %1 correos a salvo · %2 PDF reunidos · archivo index.html al día
-979	✅ %1 foto(s) nueva(s) guardada(s)
-980	✅ %1 fotos copiadas a salvo
-981	✅ %1 · desde hace %2
-982	✅ %1 a salvo
-983	✅ 312 correos importantes a salvo (demostración)
-984	✅ 7.958 buenas fotos guardadas (demostración)
-985	✅ Espacio suficiente en «%1».
-986	✅ Buzón conectado
-987	✅ Disco comprobado: %1 releídas, ninguna dañada.
-988	✅ Duplicados borrados (demostración)
-989	✅ Archivo %1 terminado
-990	✅ La copia del disco está completa y verificada.
-991	✅ Correos guardados (demostración)
-992	✅ Puesta a salvo terminada (demostración)
-993	✅ copia completa y verificada\n✅ copia del teléfono desactivada\n✅ fotos revisadas en el disco\n\n¿Abrir %1? Tú eliges qué borrar.
-994	✅ copiado y verificado
-995	✅ copiado, verificado, borrado del teléfono
-996	✉️ %1 tirados · %2 liberados en tu buzón
-997	✉️ %1 correos
-998	✉️ %1 correos (carpeta «Mails Gmail», abre index.html)\n
-999	✉️ Buzón
-1000	✉️ CORREOS: QUÉ REMITENTES
-1001	✉️ Correos
-1002	✉️ Correos de %1
-1003	✉️ Correos sin riesgo
-1004	✋ Conservar todo, no ordenar (%1)
-1005	✋ Conservar todo, no ordenar ›
-1006	✓ %1 elegido
-1007	✓ Listo
-1008	✨ %1 liberados (recuperables 30 días en la papelera de la Galería)
-1009	✨ %1 correos enviados a la papelera
-1010	✨ %1 enviados a la papelera (demostración)
-1011	✨ %1 enviados a la papelera de tu correo (recuperables con «Recuperar correos»)
-1012	✨ %1 limpiados · %2 liberados
-1013	✨ %1 correos antiguos a la papelera (los importantes se conservan)
-1014	✨ 1.249 correos a la papelera (demostración)
-1015	✨ 1,1 GB liberados (demostración)
-1016	✨ 6,4 GB liberados (demostración)
-1017	✨ Anotado: cada domingo, la limpieza sin riesgo se hará sola.
-1018	✨ ¿Y cada domingo lo hago yo solo?
-1019	✨ Correos a la papelera (demostración)
-1020	✨ Limpieza automática del domingo
-1021	✨ Limpieza completa
-1022	✨ Limpieza completa guiada
-1023	✨ Limpieza del domingo
-1024	✨ Novedades: %1
-1025	✨ Correos antiguos a la papelera (demostración)
-1026	❓ Un pequeño "?" arriba de cada pantalla explica para qué sirve.
-1027	❤️ Salud del teléfono: %1 / 100
-1028	⬅ Desliza a la izquierda: todos sus correos a la papelera   ·   Desliza a la derecha: se conserva ➡
-1029	⬅ Desliza a la izquierda para tirar   ·   Desliza a la derecha para conservar ➡
-1030	⬇️ %1 en curso: la copia empezará en cuanto termine.
-1031	⬜ Desmarcar todo
-1032	⭐ Proteger mis %1
-1035	🍏 Mis fotos de iCloud
-1036	🍏 Piensa en una nueva copia de iCloud
-1037	🍏 Dejar Fotos de iCloud
-1038	🎁 Un extra al final de la Limpieza completa: «Hazlo todo por mí» sigue siendo 100 % automático.
-1039	🎁 Versión de prueba · %1
-1040	🎉 %1 liberados en total
-1041	🎉 Ningún caché supera los 50 MB: no hay nada que borrar.
-1042	🎉 Ningún archivo inútil: ¡el teléfono está limpio!
-1043	🎉 Ningún correo que tirar aquí.
-1044	🎉 Ninguna app olvidada: ¡las usas todas!
-1045	🎉 Ya no queda nada aquí.
-1046	🎉 Nada que limpiar, ¡todo está limpio!
-1047	🎉 ¡Listo!
-1048	🎉 Terminado: %1 copiados y verificados. En total en el disco: %2 y %3.
-1049	🎉 Todos los archivos están hechos
-1050	🎬 Demostración
-1051	🎬 MODO DEMOSTRACIÓN: no se toca nada en el teléfono
-1052	🎬 Modo demostración: no se toca nada en el teléfono
-1053	👀 Cada botón muestra primero la lista de correos: desmarcas los que quieras conservar y validas.
-1054	👀 Ver y tirar sus correos ahora
-1055	👁️ Antes de vaciar una papelera, puedes ver lo que contiene.
-1056	👁️ Ver
-1057	👁️ Ver qué hay dentro
-1058	👆 Los remitentes que has tirado
-1059	👆 Orden de remitentes
-1060	👆 Orden rápido
-1061	👉 Ahora: en el correo de Google, descarga el archivo %1 (con Wi-Fi). Luego toca el botón verde y elígelo en Descargas.
-1062	👉 Ahora: en privacy.apple.com, descarga «Part %1» (con Wi-Fi). Luego toca el botón verde y elígelo en Descargas.
-1063	👉 Para hacer ahora
-1064	👉 para descargar y luego tratar
-1065	👍 Ya tienes la última versión (%1)
-1066	👯 Los archivos duplicados (documentos, música…), «📈 Mi historial» del espacio ganado y la copia de seguridad en una nube.
-1067	👯 Correos duplicados
-1068	💡 Ayuda
-1069	💡 Consejo: date de baja para no recibirlos más (botón en la lista «Quién te escribe más»).
-1070	💡 Si se bloquea
-1071	💡 Si se bloquea: todos los consejos
-1072	💬 Los archivos antiguos de mensajería (WhatsApp, Telegram) aparecen ahora en «Teléfono».
-1073	💬 ¿Algún problema? Escríbeme
-1074	💾 %1 en «%2»
-1075	💾 Copia de la noche
-1076	💾 Guardar %1
-1077	💾 Guardar todas mis fotos
-1078	💾 Guardar correos
-1079	📁 Elige primero la carpeta
-1080	📁 Elegir la carpeta de copia
-1081	📁 Elegir una carpeta
-1082	📁 CleanSmart / Mails: el correo completo (.eml)\n📕 CleanSmart / PDF: todos los PDF reunidos\n📎 CleanSmart / Pieces jointes: los demás archivos
-1083	📁 Carpeta de copia guardada
-1084	📂 Tratar un archivo ZIP
-1085	📂 Tratar un archivo ZIP a mano
-1086	📅 Tu informe del mes
-1087	📈 Mi historial
-1088	📊 Un pequeño panel bajo la barra muestra que todo va bien.
-1089	📎 Correos grandes
-1090	📕 Marcar los PDF
-1091	📕 PDF guardado en Descargas / Clean Smart
-1092	📕 PDF recuerdo creado (demostración)
-1093	📖 Manual de uso
-1094	📖 Ver el manual
-1095	📤 Enviar (%1)
-1096	📦 Las más grandes
-1097	📦 Dejar Google Fotos
-1098	📦 Tu nueva copia de Google quizá esté lista
-1099	📧 Abrir el correo de Google
-1100	📰 Boletines y publicidad
-1101	📱 Mis apps
-1102	📱 Abrir la app Google Fotos
-1103	📱 Teléfono
-1104	📱 Teléfono casi lleno
-1105	📸 %1 fotos y %2 vídeos copiados y verificados, ordenados por año\n
-1106	📸 FOTOS: QUÉ CARPETAS
-1107	📸 Fotos
-1108	🔄 %1 y %2 se volverán a proponer en la próxima limpieza.
-1109	🔄 Analizar de nuevo
-1110	🔄 Buscar de nuevo
-1111	🔄 Empezar todo de nuevo (borré mi copia)
-1112	🔍 Analizar mi buzón
-1113	🔍 Analizar mi teléfono
-1114	🔍 Buscar los correos con adjuntos
-1115	🔍 Empezar
-1116	🔎 Comprobar el disco (relee cada foto)
-1117	🔑 Cambiar la contraseña
-1118	🔑 Tu correo rechaza la contraseña guardada
-1119	🔒 Tu contraseña se queda cifrada en tu teléfono. Solo se envía al servidor de tu correo.
-1120	🔓 Autorizar
-1121	🔓 Autorizar el acceso a los archivos
-1122	🔓 Un permiso para saber más
-1123	🔓 Un permiso, una sola vez
-1124	🔓 Una sola vez: autoriza «Acceso a todos los archivos» para que Clean Smart vea la carpeta Download. Solo lee los archivos de %1.
-1125	🔔 Desde tu última puesta a salvo, has protegido %1 elemento(s) más: lánzala para copiarlos.
-1126	🔔 Correo de %1
-1127	🔔 Te avisaremos cuando te escriba
-1128	🔔 Un aviso al mes si los cachés pesan más de 1 GB y un botón «🧊 Cachés» en el widget.
-1129	🕰️ Correos antiguos
-1130	🕰️ Correos antiguos (se conservan los importantes)
-1131	🗑️ Pronto se borrarán para siempre
-1132	🗑️ Papelera vaciada: %1 recuperados para siempre
-1133	🗑️ En la papelera
-1134	🗑️ Desinstalar
-1135	🗑️ Borrar
-1136	🗑️ Borrar %1 foto(s)
-1137	🗑️ Archivo borrado del teléfono: sitio libre para el siguiente
-1138	🗑️ Mis remitentes «tirar siempre»
-1139	🗑️ Mover %1 correo(s) a la papelera
-1140	🗑️ Mandar %1 a la papelera
-1141	🗑️ Abrir %1 para borrar
-1142	🗑️ Fotos que pronto se borrarán para siempre
-1143	🗑️ Sus correos irán a la papelera cada noche
-1144	🗑️ Borrar este ZIP del teléfono (recomendado)
-1145	🗑️ Tirar siempre: %1   🛡️ Conservar siempre: %2   🔔 Avisarme: %3
-1146	🗑️ Vaciar definitivamente
-1147	🗑️ Vaciar la papelera (%1)
-1148	🗜️ Comprimir (%1)
-1149	😴 Sin abrir desde hace 3 meses
-1150	🚨 %1 correo(s) importante(s) NO están a salvo
-1151	🚨 Atención: %1 correo(s) importante(s) NO se pudieron guardar.
-1152	🚨 Si un correo importante no se pudo guardar, te avisamos y puedes reintentarlo.
-1153	🚫 Darse de baja
-1155	🛟 Poner a salvo
-1156	🛟 Poner a salvo lo que importa
-1157	🛟 Nuevo: «Poner a salvo». Eliges las fotos y correos que proteger, incluso de otras apps, con un escudo 🛡️ para no borrarlos nunca.
-1158	🛟 No se pierde nada
-1159	🛟 A salvo: protegido incluso de otras apps
-1160	🛡️ %1 (marcadas como favoritas)
-1161	🛡️ %1 guardados en la carpeta «Protegidos» de tu correo
-1162	🛡️ Ya protegido por Clean Smart
-1163	🛡️ Remitente importante (banco, administración, salud…): sus correos nunca se tiran.
-1164	🛡️ El botón para borrar aparece cuando la copia está completa y las casillas 1 y 2 están marcadas.
-1165	🛡️ Los correos de tu banco, de la administración o de salud nunca van a la papelera.
-1166	🛡️ Mis protegidos
-1167	🛡️ Nunca se libera %1 antes de comprobar la copia: marca primero la primera casilla.
-1168	🛡️ Proteger
-1169	🛡️ Proteger (%1)
-1170	🛡️ Guardar mis correos importantes
-1171	🛡️ Sus correos nunca se tirarán
-1172	🛡️ Ver mis protegidos
-1173	🤖 Copia automática de tus fotos
-1174	🤖 Iniciar el modo automático
-1175	🤖 Todo automático (lo más sencillo)
-1176	🧊 Extra: los cachés de tus aplicaciones
-1177	🧊 Cachés
-1178	🧊 Los cachés de tus aplicaciones
-1179	🧊 Novedad: «Borrar cachés» (Facebook, WhatsApp, Chrome…). Te guío aplicación por aplicación para liberar espacio.
-1180	🧊 Tus cachés pesan %1
-1181	🧊 Borrar cachés
-1182	🧊 Borrar cachés paso a paso
-1183	🧊 Vaciar su caché
-1184	🧬 %1 duplicados y 🎞️ %2 fotos de ráfaga descartados\n
-1185	🧬 los duplicados   🎞️ las fotos fallidas en ráfaga\n📱 las capturas de pantalla   🎬 los vídeos grandes\n💬 los archivos de WhatsApp   👥 los contactos duplicados\n✉️ los boletines y correos grandes
-1186	🧭 Limpieza
-1187	🧭 Limpieza de correos
-1188	🧭 Limpieza guiada
-1189	🧹 Archivos inútiles
-1190	🧹 Tirar %1, conservar las demás
-1191	🧹 Tirar los correos de %1
-1192	🧹 La limpieza segura
-1193	🧹 Correos ordenados esta noche
-1194	🧹 Mandar %1 a la papelera
-1195	🧹 Limpieza segura
-1196	🧹 Limpieza segura: boletines, notificaciones, duplicados
-1197	🧹 Limpiar todo esto
-1198	🧹 Limpiar · %1
-1199	🧹 Limpiar · %1 · %2
-1200	🧹 Teléfono
+41	%1 libres
+42	%1 libres de %2
+43	%1 liberados en el teléfono
+44	%1 correos
+45	%1 correos en el buzón · %2 analizados
+46	%1 min %2 s
+47	%1 enviadas a la papelera por Clean Smart se borrarán dentro de %2. Toca aquí para devolverlas si quieres conservarlas.
+48	%1 boletines · %2 correos grandes
+49	%1 boletines, %2 correos grandes (%3).
+50	%1 foto(s) y %2 correo(s) bien copiados saldrán del teléfono. Se pueden recuperar unos 30 días en las papeleras.
+51	%1 fotos y vídeos
+52	%1 fotos encontradas
+53	%1 fotos · %2 vídeos analizados
+54	%1 fotos · %2 vídeos · %3 duplicados y ráfagas descartados
+55	%1 prepara una copia de todas tus fotos. Hazlo exactamente como en este modelo:
+56	%1 se borrarán: ya no sirven o se vuelven a crear solos.
+57	%1 se borrarán para siempre.
+58	%1 de %2 elegidos · %3
+59	%1 de %2 archivos hechos
+60	%1 de %2 · %3
+61	%1 usados de %2
+62	%1 irán a la papelera de la Galería (recuperables 30 días).
+63	%1 van a la papelera de la Galería (recuperables 30 días).
+65	%1 · %2: duplicados, ráfagas de más, fotos negras o blancas, capturas de más de un mes. Se conservan las mejores.
+66	%1 · %2 en total. Toca una app para desinstalarla o vaciar su caché.
+67	%1 para tirar
+68	%1 para liberar sin riesgo
+69	%1 para limpiar sin riesgo
+70	%1 para limpiar sin riesgo · %2 esperan tu decisión
+71	%1 por revisar: algo borrosas, recibidas por WhatsApp, capturas recientes.
+72	%1 para mirar una a una. Desliza a la izquierda para tirar, a la derecha para conservar (pasa a favorita ⭐).
+73	%1 por recuperar en %2 (Facebook, WhatsApp, Chrome…). Te guío aplicación por aplicación, son 2 minutos. No se pierde nada: se vuelve a crear solo.
+74	%1 por ordenar: conservas o tiras todos sus correos.
+75	%1, %2, %3 copiados · %4 y %5 descartados.
+76	%1los correos de más de %2 años van a la papelera (excepto los importantes).
+77	(sin asunto)
+78	. %1 duplicadas o en ráfaga para ordenar: toca aquí.
+79	1 botón
+80	1 mes
+81	1. Desactivé la copia: app Google Fotos › tu foto arriba a la derecha › Ajustes de Fotos › Copia de seguridad › desactivar.
+82	1. En el iPhone, desactivé «Fotos de iCloud» (Ajustes › tu nombre › iCloud › Fotos).
+83	12 meses
+84	2. Abrí el disco en un PC y veo bien mis fotos, año por año.
+85	3 meses
+86	3. Recomendado: hice una 2.ª copia (otro disco o PC).
+87	4 pasos
+88	6 meses
+89	PANTALLA
+90	AUTOMÁTICO
+91	OTROS
+92	Dirección de correo
+93	Dirección, servidor y contraseña son obligatorios.
+94	Ayuda
+95	Alerta quitada
+96	Alertas e informe del mes
+97	Análisis del buzón
+98	Analiza los 3.000 correos más recientes de la bandeja de entrada.
+99	Análisis de correos (%1 / %2)
+100	Análisis del teléfono
+101	Analiza tu buzón «%1»: boletines, correos grandes, correos antiguos. Los importantes siempre se conservan.
+102	Analizar mi buzón
+103	Analizar mi teléfono
+104	Android no deja que una aplicación borre el caché de las demás. Por eso te llevo aplicación por aplicación: en cada página, 2 toques (Almacenamiento y luego Borrar caché), y vuelves para que pase a la siguiente.
+105	Android te pedirá una confirmación para las fotos: responde «Permitir».
+106	Cancelar
+107	Deshacer la limpieza de hoy
+108	¿Deshacer la limpieza de hoy?
+109	Cancelar, no tirar nada
+110	Llamar
+112	Apple revisa la solicitud y luego envía un correo, normalmente en 3 a 7 días. Los archivos se descargan después en privacy.apple.com (inicia sesión desde el teléfono).
+113	Apple · Datos y privacidad
+114	Aplicación %1 de %2
+115	Aplicar «tirar siempre» ahora
+116	Apps
+117	Pulsación larga en un correo para leerlo.
+118	Tras copiar, quitar del teléfono lo que está bien copiado (nunca los 🛡️, tus contactos ni los correos importantes)
+119	Parada tras el archivo en curso…
+120	Detener
+121	¿Detener el modo automático?
+122	Detenido. Los archivos ya copiados están a salvo; los demás lo estarán la próxima vez, sin duplicados.
+123	Consejo: en Ajustes › Aplicaciones, toca una app (Chrome, Facebook…) › Almacenamiento › «Borrar caché».
+124	Atención: la eliminación se sincroniza con tu cuenta (Google…).
+125	Ningún contacto duplicado
+126	Ninguna carpeta elegida
+127	Ninguna carpeta de copia
+128	Ningún archivo inútil.
+129	No se encontró ningún correo.
+130	Ningún buzón conectado.
+131	No se detecta ninguna memoria ni disco. Conéctalo (adaptador USB-C) y vuelve a abrir este paso.
+132	Ningún vídeo se pudo reducir más.
+133	Permitir
+134	Otro
+135	Otros (documentos, sistema…)
+136	Otros archivos de instalación (.apk)
+137	Antes de nada: analizar
+138	Con «Acceso a datos de uso», Clean Smart ve el espacio real de cada app y desde cuándo no la abres. No se envía nada a ningún sitio.
+139	BUZÓN
+140	Banco
+141	Banco, administración, salud, facturas y todos los correos con PDF: guardados, PDF reunidos, archivo index.html en el PC.
+142	Banco, administración, salud, facturas y todos los correos con PDF: guardados, PDF reunidos, archivo index.html en el PC. En tu buzón se guardan en «Protegidos».
+143	Banco, impuestos, salud, facturas y todos los correos con un PDF.
+144	Banco, impuestos, salud, hogar, familia (tus contactos): guardados aparte, nunca tirados
+145	Batería baja (%1 %)
+146	Resumen
+147	Hola
+148	Tienda de moda
+149	¡Buzón en orden!
+150	Correo aún no conectado
+151	Buzón lleno al %1 % (%2 / %3)
+152	Buzón protegido
+153	Buzón lleno al %1 % (%2 / %3).
+154	Conecta el cargador: un archivo puede tardar de 10 a 30 minutos.\n\nSi el teléfono se apaga, no se pierde nada: basta con volver a lanzar el mismo archivo.
+155	Conecta el cargador durante el proceso: un archivo grande puede tardar de 10 a 30 minutos. La pantalla sigue encendida.
+156	Conecta tu memoria o tu disco al teléfono y elige (o crea) una carpeta en él.
+157	Conectar la memoria o el disco
+158	Hecho: el próximo archivo se volverá a copiar entero.
+159	Anotado
+161	RECOMENDADO
+162	CONTACTO
+163	CONTACTOS
+164	Caché: %1
+165	Cachés de las apps
+166	Capturas de pantalla
+167	Tarjeta SD, memoria USB, Drive… elige dónde quieras
+168	Tarjeta SD, memoria USB, Google Drive…
+169	Este archivo ya está copiado y verificado. Repetirlo no crea duplicados, pero es inútil.\n\nSeguramente querías el siguiente (%1).
+170	Este mes
+171	Lo que limpio solo
+172	Estos 6 meses: %1
+173	Estos correos irán a la papelera de tu cuenta, recuperables unos 30 días.
+174	Este remitente ya está protegido por completo.
+175	Este año
+176	Cambiar
+177	Cambiar de cuenta
+178	Cambiar de carpeta
+179	Cada domingo, los archivos inútiles seguros y el spam se van solos. Una notificación te dice cuánto espacio se ha liberado y si hay fotos que ordenar.
+180	Cada domingo, los archivos inútiles seguros, el spam, la publicidad y los boletines se van solos (recuperables 30 días). Una notificación te dice cuánto espacio se liberó y si hay fotos por ordenar.
+181	Cada correo elegido se guarda en tu carpeta de copia:
+182	Cada vídeo se rehace en 720p, a menudo de 3 a 5 veces más ligero, y se guarda en Películas / Clean Smart.
+183	Buscar un remitente
+184	Elegir
+185	Elegir la carpeta en el disco
+186	Elegir con precisión
+187	Elegir una carpeta
+188	Primero elige la carpeta en tu memoria o disco (paso 2).
+189	Primero elige la carpeta en tu memoria o disco (paso «El disco»).
+190	Primero elige una carpeta: tarjeta SD, memoria USB o Google Drive.
+191	Primero elige una carpeta de copia (Opciones).
+192	Primero elige una carpeta de copia (tarjeta SD, memoria USB, Drive).
+193	Primero elige una carpeta de copia y haz una copia.
+194	Primero elige una carpeta de copia.
+195	Elige tus correos: se guardan con sus adjuntos, los PDF en una carpeta aparte
+196	Elige las fotos y los correos que proteger, incluso de otras apps.
+197	Elige una tarjeta SD, una memoria USB o Google Drive
+198	Elige una tarjeta SD, una memoria USB o una nube
+199	Elige una categoría (duplicados, fotos fallidas, capturas…) para ver lo que propone Clean Smart. No se borra nada hasta que toques "Limpiar".
+200	Elección de las mejores fotos…
+203	Clean Smart: copia automática
+204	Clean Smart espera los archivos en Download…
+205	Clean Smart busca archivos temporales e inútiles. Tus fotos, vídeos y música nunca se tocan. Lo dudoso espera 7 días en una papelera.
+206	Clean Smart lee los últimos 3.000 correos (no se borra nada).
+207	Clean Smart no borra nada sin tu permiso: todo pasa por una papelera, y lo que proteges nunca se propone para borrar.
+208	Clean Smart nunca los borra, y la copia a salvo siempre los incluye. Las fotos con ⭐ también están protegidas.
+209	Clean Smart no elimina estos: te toca a ti completarlos o quitarlos en la app Contactos.
+210	Clean Smart revisa tu teléfono, tus fotos y tu correo. En este paso no se borra nada.
+211	Clean Smart mira todas tus fotos (no se borra nada).
+212	Clean Smart encuentra en un toque:
+213	Memoria USB (demostración)
+214	Memoria USB o disco duro, con un adaptador USB-C
+215	Marca los correos que quieres guardar: se copian con sus adjuntos a tu carpeta de copia. Si se interrumpe, la próxima vez continúa donde se quedó.
+216	Marca para poner a salvo. El escudo 🛡️ protege la carpeta para siempre: Clean Smart nunca la borra. Para proteger una sola foto, toca 👁️ y elígela. Los duplicados y las fotos fallidas no se copian.
+217	Marca para poner a salvo. El escudo 🛡️ protege la carpeta para siempre: Clean Smart nunca la borra. Una foto suelta se protege con ⭐ (favorito) en la galería. Los duplicados y las fotos fallidas no se copian.
+218	Paquetes y entregas
+219	¿Cuánto espacio hace falta?
+220	Como el teléfono
+221	Empezar
+222	Comprimir
+223	¿Comprimir %1?
+224	Compresión de vídeos
+225	Entendido
+226	Conecta tu buzón (Gmail, Outlook, Yahoo, Orange, Free…): boletines, correos grandes y antiguos para ordenar; los importantes siempre se conservan.
+227	Conecta tu buzón en «Correos» para elegir aquí los remitentes a poner a salvo.
+228	Conecta tu correo y elige: ordenar remitentes, poner a salvo lo importante o vaciar correos antiguos. Los correos del banco, de Hacienda y de salud nunca se tocan.
+229	Conectar
+230	Conectar mi buzón
+231	Conexión al servidor
+232	No se puede conectar:
+233	Conexión al correo
+234	Recomendado: hice una 2.ª copia (otro disco o PC).
+235	Contactos duplicados
+236	Contactos vacíos
+237	Contactos por reunir
+238	Continuar igualmente
+239	Copia automática
+240	Copiar los archivos uno a uno
+241	Copias idénticas — se conserva el original
+242	Papelera
+243	Papelera: %1
+244	Papelera de Clean Smart
+245	Papelera del correo
+246	Correcto, pero puede mejorar
+247	Crear exportación
+248	En Google Fotos: mantén pulsada una foto, marca días enteros y luego «Eliminar». La papelera de Google lo guarda todo 60 días.
+249	En Google Takeout, elige archivos de 2 GB: los tratamos uno a uno, el teléfono nunca necesita mucho espacio.
+250	En la solicitud de Apple, elige archivos de 1 o 2 GB: los tratamos uno a uno, el teléfono nunca necesita mucho espacio.
+251	En el correo de Google, cuenta los botones «Descargar»: es el número de archivos.
+252	Pedir la copia a %1
+253	Solicitar una copia de tus datos
+254	Pedida · espera el correo de %1
+255	Desde Android 11, ninguna app de limpieza puede vaciar la caché de otras apps ni los archivos del sistema. Android lo hace él mismo: este botón abre su pantalla «Liberar espacio».
+256	Desde la instalación
+257	Última limpieza hace %1
+258	Última: %1 (%2)
+259	Última novedad
+260	Última comprobación
+261	Apps descargadas pero no instaladas. Por revisar.
+262	Disco
+263	Disco no reconocido: usa un adaptador USB-C (OTG). Una memoria en exFAT funciona en todas partes (FAT32 rechaza archivos de más de 4 GB).
+264	Disco lleno: conecta un disco más grande y elígelo en el paso «El disco». Seguimos donde estábamos, sin duplicados.
+265	Documentos de Descargas sin tocar desde hace 6 meses. Por revisar.
+266	Documentos, música y otros archivos que existen en dos o más copias (idénticos bit a bit). Se conserva una copia; las demás van a la papelera de Clean Smart (7 días). Las fotos y los vídeos están en «Duplicados».
+267	Datos procesados
+268	Carpeta
+269	Carpeta Papelera no encontrada en esta cuenta.
+270	Carpeta Papelera no encontrada.
+271	Carpeta Spam no encontrada en esta cuenta.
+272	Carpeta de copia
+273	Carpeta de copia no encontrada.
+274	Carpetas de caché
+275	Carpetas dejadas por apps que ya no están en el teléfono. Por revisar.
+276	Carpetas vacías
+277	Carpetas vacías…
+278	Duplicados
+279	Archivos duplicados
+280	Archivos duplicados…
+281	Duplicados y ráfagas de más (se conserva la mejor foto), fotos negras o blancas, capturas viejas. Toca una foto para conservarla. Todo va a la papelera de la Galería (30 días).
+282	Duplicados, ráfagas de más, fotos negras o blancas, capturas viejas.
+283	Duplicados, ráfagas, borrosas
+284	Duplicados, ráfagas, fotos fallidas, capturas
+286	Desmarca los correos que quieras conservar. Los correos de tu banco, de impuestos, de salud y los remitentes «conservar siempre» nunca están en esta lista. Todo va a la papelera de tu correo (recuperable).
+287	Demostración…
+288	Moviendo a la papelera…
+289	Desactivado por defecto. Si lo activas, las fotos (y los contactos en .vcf) se copian en la carpeta antes de cada limpieza, por seguridad.
+290	Primero se exportan a un archivo .vcf en tu carpeta de copia.
+291	Ya son todas favoritas 👍
+292	En modo demostración no se trata ningún archivo. Sal de la demostración (Opciones) para hacerlo de verdad.
+293	En plena forma
+294	¿Quitar del teléfono?
+295	Enviar %1
+296	Enviar el PDF recuerdo
+297	Enviar enlace de descarga por correo · Exportar una vez
+298	Enviar el informe al autor
+299	Error inesperado
+300	Espacio liberado
+301	Espacio liberado desde el principio: %1. ¿Un pequeño análisis?
+302	Espacio para recuperar
+303	Y %1 en la carpeta Spam.
+304	Y tus correos
+305	Facebook, WhatsApp, Chrome…: te guío aplicación por aplicación para liberar espacio
+306	Facebook, WhatsApp, Chrome… guardan copias temporales que se vuelven a crear solas. Abre Clean Smart > Teléfono > Borrar cachés: te guío, aplicación por aplicación.
+307	Facebook, WhatsApp, Chrome… guardan copias temporales. Autoriza una vez el «Acceso a datos de uso» para verlas y borrarlas.
+308	Facturas y papeles
+309	Facturas y papeles (impuestos, contratos, certificados…)
+310	¿Hacer la limpieza segura?
+311	Hecho ✔
+312	Familia
+313	Cerrar
+314	Archivo %1
+315	Archivo %1 ya hecho
+316	Archivo ilegible
+317	Archivos de instalación ya instalados
+318	Archivos de trabajo de las apps, en el almacenamiento del teléfono. Se vuelven a crear si hace falta.
+319	Archivos inútiles
+320	Archivos apartados, se vacía sola a los 7 días
+321	Archivos temporales
+322	Archivos temporales, miniaturas, carpetas vacías, restos de apps
+323	Archivos temporales, miniaturas, carpetas vacías, restos de apps. Las fotos y la música nunca se tocan.
+324	Borrosa
+325	Borrosas, demasiado oscuras o claras — revisa antes de marcar
+328	CONSERVADA
+329	Conservar en el teléfono las fotos de los últimos…
+330	Conservado ✔
+331	Conservados
+332	Conservados: %1
+334	Gmail exige una CONTRASEÑA DE APLICACIÓN (16 letras):\n1. Activa la verificación en 2 pasos en tu cuenta de Google.\n2. Abre myaccount.google.com/apppasswords\n3. Crea una contraseña llamada «Clean Smart» y pégala aquí.
+337	Google Fotos
+339	Google envía un correo cuando está listo: en unas horas o unos días. Puedes cerrar la app mientras tanto.
+340	Grande
+341	Correos grandes (+ 5 MB)
+342	Vídeos grandes
+343	Grupo %1 · %2 fotos
+344	Aquí copias todas tus fotos de Google o iCloud a una llave USB o disco. Tú borras al final, solo cuando todo esté verificado.
+345	Aquí es personal: tú eliges. Una cosa a la vez: desliza a la izquierda para tirar, a la derecha para conservar.
+346	Aquí no hay ningún riesgo: no tienes nada que ordenar. Todo va a una papelera, recuperable durante 30 días.
+347	Acceso rechazado. Gmail, Yahoo o iCloud necesitan una CONTRASEÑA DE APLICACIÓN, no tu contraseña habitual.
+348	Necesita una buena limpieza
+349	Hay que dar una vez acceso a los archivos para limpiarlos.
+350	Solo quedan %1. Abre Clean Smart para liberar espacio en un toque.
+351	No contienen nada.
+352	Todavía ocupan espacio durante 30 días
+353	Se guardan en la carpeta «Protegidos» de tu correo. Se repite cada noche.
+354	No se puede deshacer: puede que los archivos ya se hayan borrado definitivamente.
+355	No se puede crear la carpeta %1
+356	No se pueden proteger estas fotos
+357	No se puede vaciar la papelera
+358	Impuestos
+359	Impuestos - Administración
+360	Indica el servidor IMAP de tu correo (puerto 993, SSL).
+361	Entendido
+362	Pedí la copia
+363	Abrí el disco en un PC y veo bien mis fotos, año por año.
+364	Traté todos los archivos
+365	Nunca tirados, guardados en «Protegidos»
+366	Libero el buzón
+367	Libero espacio
+368	Leo el correo…
+369	Leo los correos…
+370	Midiendo…
+371	Pongo a salvo lo importante
+372	Pongo a salvo
+373	Pongo a salvo las buenas
+374	Solo limpio lo que no tiene riesgo, conservo todo lo demás y te muestro el resumen. Podrás deshacerlo todo.
+375	Preparo la lista
+376	Preparo la lista…
+377	Reviso
+378	Estoy mirando el caché de tus aplicaciones…
+379	Lo reviso todo
+380	Te llevo a la página de %1 en un momento…
+381	Ordeno por remitente
+382	Reviso lo dudoso
+383	¿Tirar %1?
+384	¿Tirar estos correos?
+385	¿Tirar las copias?
+386	¿Tirar los correos grandes?
+387	¿Tirar los boletines?
+388	¿Tirar los originales?
+389	¿Tirar los correos antiguos?
+390	Registro
+391	Registros, copias temporales, descargas abandonadas. Ya no sirven.
+392	La dirección y la contraseña se borrarán del teléfono.
+393	Lo importante está a salvo, el resto se ha ido
+394	El original no se toca: después te propondré mandarlo a la papelera.\n\nPuede tardar unos minutos.
+395	DE NOCHE
+396	LIBERAR ESPACIO
+398	El correo no respondió: inténtalo más tarde.
+399	La copia del disco se ha borrado: Clean Smart lo vuelve a copiar todo desde el principio.
+400	La papelera está vacía.
+401	El servidor de correo no los envió a tiempo. No pasa nada: siguen en tu buzón.
+402	El espacio de los correos se libera cuando se vacía la papelera de tu correo (normalmente en 30 días).
+403	No se pudo hacer la copia. Abre Clean Smart para comprobar la carpeta.
+404	Dejar que se borren
+405	Idioma
+406	La limpieza guiada lo hace todo en el orden correcto. El botón verde es siempre el siguiente paso.
+407	El resumen, y cómo liberar tu cuenta %1
+408	Se conserva el contacto original.
+409	El disco (o el teléfono) está lleno: la copia se detuvo limpiamente.\n\nConecta un disco más grande, elígelo en el paso 2 y vuelve a lanzar el modo automático: seguimos sin duplicados.
+410	El disco no tiene espacio suficiente: quedan %1, hacen falta unos %2 para este archivo.\n\n• Libera espacio en el disco, o\n• conecta un disco más grande y elígelo en el paso «El disco» (seguiremos donde estamos).\n\nNo se ha tocado nada.
+411	El disco no es accesible.\n\n• Comprueba que esté bien conectado (adaptador USB-C).\n• En el paso «El disco», elige la carpeta de nuevo.
+412	La carpeta de copia no es accesible. Abre Clean Smart > Opciones para elegirla.
+413	La carpeta de copia ya no es accesible. Elígela de nuevo.
+414	Toda la carpeta ya está protegida.
+415	La carpeta «%1» no se encuentra en el disco. Comprueba que el disco esté conectado (paso 2).
+416	Primero se termina el archivo en curso. Los archivos ya copiados están a salvo; los demás lo estarán la próxima vez, sin duplicados.
+417	El enlace del correo de Google caduca en una semana aproximadamente: si es el caso, vuelve a pedir la exportación (no se pierde nada, seguimos sin duplicados).
+418	El mes pasado
+419	La limpieza segura
+420	Repetirlo igualmente
+421	La descarga no funcionó: probamos con el navegador.
+422	El teléfono
+423	El teléfono está casi lleno (hacen falta al menos 300 MB libres para trabajar).\n\n• Vacía la papelera de la Galería.\n• Borra los ZIP ya tratados (Descargas).\n• Haz la limpieza guiada de Clean Smart.\n\nNo se ha tocado nada.
+424	¿El teléfono se apagó o el disco se desconectó? Vuelve a lanzar el mismo ZIP: Clean Smart sigue sin perder ni duplicar nada.
+425	Lectura de la galería
+426	Lectura de las fechas de las fotos…
+427	Lectura de los vídeos
+428	No se puede leer: %1
+429	Los .apk de apps ya instaladas: ya no sirven.
+430	Los 200 últimos correos de la papelera de tu correo. Marca los que quieras devolver a tu bandeja de entrada.
+431	Las 30 fotos y vídeos que más espacio ocupan
+432	Los 5 círculos de arriba muestran dónde estás. Toca el botón grande para continuar; puedes saltar un paso.
+433	Las apps que ocupan más espacio y las que ya no abres. Toca una para desinstalarla, si quieres.
+434	Las demás casillas: no hace falta
+435	Los favoritos también van a «Mis mejores».
+436	Los archivos de Apple siguen disponibles unas 2 semanas en privacy.apple.com: si ya pasó, haz una nueva solicitud (no se pierde nada, seguimos sin duplicados).
+437	Los archivos ya enviados a la papelera se pueden recuperar en la Galería.
+438	Los correos de más de %1 años van a la papelera de tu correo. Los importantes se conservan.
+439	Los correos de más de 2 años van a la papelera de tu correo.
+440	Los correos de más de 5 MB van a la papelera de tu correo.
+441	Los correos importantes (banco, impuestos, salud…) nunca se tocan.
+442	Los correos eliminados por error están aquí 30 días. Tócalos para devolverlos a tu buzón.
+443	Los boletines, la publicidad, las notificaciones y los correos duplicados van a la papelera de tu correo (toda la bandeja de entrada).\n\nLos correos importantes nunca se tocan.
+444	Primero las fotos (ordenar, conservar lo mejor, guardar, liberar), luego los archivos inútiles del teléfono, luego los correos.
+445	Las fotos de más de %1 meses ya guardadas salen del teléfono (papelera, 30 días).
+446	Las fotos favoritas (o protegidas con el botón 🛡️) nunca se proponen
+447	Las fotos vuelven a la galería y los correos a tu bandeja de entrada. Los archivos inútiles no vuelven (no servían para nada).
+448	Fotos algo borrosas, WhatsApp, capturas recientes: tú decides.
+449	Las fotos, los vídeos y la música nunca se tocan.
+450	Las más antiguas solo se proponen para la papelera si ya están en tu copia.
+451	Las mejores fotos del mes o del año, para enviar a un ser querido
+452	Las más grandes y las que ya no abres: desinstálalas en un gesto
+453	Los ajustes siguen siendo simples. Los poco usados están en "Ajustes avanzados". ¿Un problema? "Enviar el informe" me escribe un correo ya rellenado.
+454	El spam va a la papelera de tu correo. Desmarca un correo si no es spam.
+455	Liberar
+456	¿Liberar %1?
+457	Liberar %1 es opcional. %2 no permite a ninguna app borrar tus fotos: lo haces tú, cuando estés seguro.
+458	Liberar el buzón
+459	Liberando el buzón
+460	¿Liberar el buzón?
+461	Liberar espacio
+462	Liberar espacio, PDF recuerdo…
+463	Lista de las fotos del disco…
+464	AHORA
+465	Correo (opcional, para tus correos)
+466	Correo ilegible o vacío.
+467	Correos
+468	Correos de Gmail: %1
+469	Correos con adjuntos
+470	Correos de más de 2 años
+471	Correos duplicados
+472	Correos duplicados…
+473	Hogar
+474	Avisarme
+475	¡Gracias por probar Clean Smart! Instala la versión completa para seguir limpiando tu teléfono.
+476	Mis apps
+477	Mis buenas fotos
+478	Mis correos importantes
+479	Mis archivos más grandes
+480	Mis reglas
+481	Manda a la papelera las fotos de más de %1 meses ya guardadas
+482	Poner a salvo
+483	Poniendo a salvo lo importante
+484	¿Mover a la papelera?
+485	Miniaturas
+486	Actualización
+487	Puesta a salvo
+488	Moviendo a la papelera…
+489	Manual de uso
+490	Manual de uso no encontrado.
+491	Modo demostración terminado
+492	Modificar ▼
+493	Mi historial
+494	Muestra la app con fotos, correos y contactos falsos. No se toca nada en el teléfono: ideal para presentar Clean Smart.
+495	Contraseña (vacía = conservar la actual)
+496	Contraseña de aplicación
+497	Música y audio
+498	Archivos de WhatsApp
+499	Limpieza completa
+500	Limpieza hecha hoy
+501	Limpieza hecha hace %1
+502	Limpieza guiada
+503	Limpieza guiada de los correos
+504	Limpieza segura del buzón
+505	¡Limpieza terminada!
+506	Mismo número, nombres algo distintos («Marie» y «Marie Dupont»). Reunir no elimina nada: Android los muestra como un solo contacto, con todos los números, correos y fotos.
+507	NUEVO
+508	Limpieza del buzón
+509	Limpieza de archivos inútiles
+510	Limpieza sin riesgo
+511	Limpiar
+512	¿Limpiar %1?
+513	Limpiar el teléfono
+514	¿Limpiar los archivos inútiles?
+515	Limpiar ›
+516	Boletines y notificaciones…
+517	Boletines y publicidad
+518	Boletines, publicidad, notificaciones y correos duplicados.
+519	Ni nombre, ni número, ni correo: no hay nada dentro.
+520	Número de archivos en el correo
+521	Normal
+522	Notas de voz, audios y documentos recibidos por WhatsApp o Telegram hace más de 6 meses. Las fotos y los vídeos están en «Archivos de WhatsApp». A revisar.
+523	Novedades de la versión %1
+524	Nueva versión %1 disponible
+526	Olvidar
+527	¿Olvidar esta cuenta?
+528	Sí, terminado
+529	Sí, cada domingo
+530	Sí, quitar
+531	Sí, adelante
+533	Abierta hoy
+534	Abierta hace %1
+535	Abriendo %1…
+536	Abre Clean Smart para ver qué hacer. No se pierde nada.
+537	Abre tu página de Google y mira el espacio usado por Google Fotos. Escríbelo aquí (en GB).
+538	Abre «Vídeos grandes», márcalos y luego «Comprimir»
+539	Abrir
+540	Abrir Google Fotos
+541	Abrir Google Takeout
+542	Abrir Fotos de iCloud
+543	Abrir la página de %1
+544	Abrir la página de contraseña de aplicación
+545	Abrir privacy.apple.com
+546	Abrir «Liberar espacio» de Android
+547	Dónde ponerlo a salvo
+548	PDF recuerdo
+549	FOTOS Y VÍDEOS
+550	PROTECCIÓN
+551	Sin novedades desde hace %1 s: sigo esperando
+552	No hay fotos para este periodo.
+553	Aún no hay historial: se va llenando con cada limpieza.
+554	Aún no hay limpieza: toca aquí para empezar
+555	Aún no revisado
+556	Ahora no
+557	No abierta desde hace más de un año
+558	Saltar
+559	Saltar esta aplicación ›
+560	Saltar este paso ›
+562	Pequeñas copias de las fotos para mostrarlas. Se vuelven a crear solas.
+563	Fotos
+564	Fotos: %1 · vídeos: %2 · duplicados descartados: %3
+565	Fotos del fin de semana
+566	Fotos duplicadas, ráfagas, fotos fallidas, vídeos grandes, correos inútiles… todo ocupa espacio.
+567	Fotos y vídeos recibidos o enviados
+568	Fotos borrosas o fallidas
+569	Fotos de iCloud
+570	Fotos parecidas
+571	Fotos, teléfono y correos, paso a paso
+572	Fotos, teléfono, correos, copia, Google Fotos…
+573	Adjuntos: %1
+574	Espacio libre en el teléfono: %1 → %2
+575	Espacio liberado cada mes
+576	Espacio ocupado: %1
+577	Más herramientas
+578	Más de 100 MB cada uno
+579	Más tarde · Siguiente ›
+580	Para ganar puntos: %1.
+581	Para obtener la versión completa de Clean Smart, o para cualquier pregunta, escríbeme:
+582	Para obtener la versión completa, escríbeme:
+583	Para encontrar los archivos inútiles, Clean Smart debe poder ver el almacenamiento del teléfono: autoriza «Acceso a todos los archivos». No se envía nada a ningún sitio.
+584	Para otra cuenta u otro disco. Los archivos ya copiados en el disco no se tocan.
+585	Para ver el caché de cada aplicación, Clean Smart necesita «Acceso a datos de uso». No se envía nada a ningún sitio.
+586	Proteger mis favoritas
+587	Prudente
+588	Prudente: se proponen menos fotos. Estricta: más.
+589	Preparación
+590	Preparación…
+591	Avísame si el teléfono casi no tiene espacio (menos de 1 GB), y un pequeño resumen el día 1 de cada mes.
+592	Prevé al menos %1 en la memoria o el disco (10 % de margen).
+593	QUIÉN TE ESCRIBE MÁS
+594	Cuando haya llegado el correo de %1
+595	Cuatro pasos para un buzón ordenado. Los correos eliminados van a la papelera de tu correo durante 30 días.
+596	Qué carpetas de fotos, qué remitentes de correo y lo que proteges para siempre (🛡️).
+597	Salir
+598	Dejar Google Fotos
+599	Dejar Fotos de iCloud
+600	BÚSQUEDA DE FOTOS FALLIDAS
+601	Ráfagas: conservamos la mejor…
+602	Ráfagas — se conserva la más nítida
+603	Guardando: %1
+604	Búsqueda de duplicados
+605	Búsqueda de archivos inútiles…
+606	Búsqueda de correos
+607	Búsqueda de correos con PDF
+608	Búsqueda de correos importantes (%1 / %2)
+609	Búsqueda de fotos borrosas
+610	Búsqueda de fotos fallidas
+611	Búsqueda de fotos parecidas
+612	Búsqueda de adjuntos (%1 / %2)
+613	Buscar una actualización
+614	Empezar de nuevo
+615	Empezar de nuevo con otra cuenta
+616	¿Empezar desde el principio?
+617	Revisar
+618	Ver el tamaño de %1
+619	Vuelve a analizar tras un cambio.
+620	Recuperar correos
+621	Poner el contador a cero
+622	Devolviendo los archivos
+623	Plegar ▲
+624	Restos de apps desinstaladas
+625	Restos de apps desinstaladas…
+626	Quitar
+627	Ha vuelto: +%1 en %2
+628	Revisar lo que conservé
+629	Volver a ver los cachés ›
+630	Recibidos varias veces con segundos de diferencia: %1
+631	Nada
+632	No se ha borrado nada.
+633	No se ha borrado nada
+634	No se pierde nada
+635	Todavía no hay nada protegido.
+636	No se borra nada sin tu permiso: todo pasa por la papelera.
+637	No se elimina nada. Para separarlas de nuevo, abre el contacto en la app Contactos de Android y toca «Separar».
+638	Nada que liberar: ninguna foto antigua está aún en la copia. Lanza primero «Guardar todas mis fotos».
+639	Nada que limpiar
+640	Nada que limpiar · Siguiente ›
+641	Nada que ordenar
+642	RESULTADO
+643	Regla quitada
+644	Recupera correos enviados a la papelera de tu correo
+645	Recuperar mis fotos de iCloud (antiguo iPhone)
+646	Reducir mis vídeos
+647	Ajustes avanzados
+648	Ajustes de almacenamiento de Android
+649	Respuesta del servidor: %1
+650	Reunir
+651	¿Reunir %1?
+652	COPIA DE SEGURIDAD
+654	Sin acceso a las fotos, Clean Smart no puede analizar nada.
+655	Sin riesgo
+656	Sin «Acceso a los datos de uso» solo puedo contar fotos y vídeos. Con él, ves todo: apps, cachés, música… No se envía nada a ningún sitio.
+657	Salud
+658	Copia %1 / %2
+659	Copia automática cada noche
+660	Copia antes de borrar
+661	Guardando mis buenas fotos
+662	Guardando correos
+663	Guardando correos importantes
+664	Copia de los correos omitidos
+665	Guardando el correo %1 / %2
+666	Guardar copia
+667	Guardar antes de borrar
+668	Guardar correos
+669	Guardar mis buenas fotos
+670	Inicia sesión con tu ID de Apple
+671	Servidor IMAP
+672	Servidor no encontrado: comprueba internet y el nombre del servidor.
+673	Sus correos van a la papelera cada noche, solos
+674	Solo lo que no tiene riesgo (archivos inútiles, spam, publicidad). Recibes una notificación con el espacio ganado.
+675	Solo las buenas fotos: nunca duplicados, ráfagas de más o fallidas. Las favoritas van también a «Mes meilleures» (Mis mejores).
+676	Solo se guardan las buenas fotos, en una memoria, un disco o Google Drive. Incluso Google Fotos se puede recuperar.
+677	Solo se copian las fotos nuevas cada vez.
+678	Solo se envían los 20 primeros archivos.
+679	Si se rechaza la conexión, crea una contraseña de aplicación en la seguridad de la cuenta Microsoft (verificación en 2 pasos necesaria).
+680	Si algo se bloqueó: un correo ya rellenado con los tiempos y los problemas, nunca tus fotos ni el contenido de tus correos. Lo lees antes de enviarlo.
+681	Si no, el iPhone vuelve a enviar las fotos a iCloud, y borrar en iCloud también puede borrarlas del iPhone.
+682	Si no, el teléfono vuelve a enviar las fotos a Google, y borrar en Google también puede borrarlas de este teléfono.
+683	Rebajas de invierno
+684	A menudo inútiles después
+686	Almacenamiento del teléfono
+687	Estricta
+688	Sigue los pasos en orden. Cada paso te dice lo que va a hacer antes de hacerlo.
+689	Siguiente
+690	Siguiente ›
+691	Borra tú mismo este archivo en Descargas para hacer sitio.
+692	Borrar
+693	¿Borrar %1?
+694	¿Borrar este archivo del teléfono?
+695	Borrar cada archivo del teléfono una vez copiado y verificado (recomendado: libera espacio)
+696	Borrar los duplicados
+697	Eliminar las fichas vacías
+698	En Gmail, se quedan en la bandeja y reciben una etiqueta «Protegidos». Se repite cada noche.
+699	En Google Takeout, en 1 minuto
+700	En account.apple.com → Contraseñas de apps → crear una.
+701	En el iPhone: Ajustes › tu nombre › iCloud: se muestra el espacio usado por «Fotos». O mira en icloud.com. Escríbelo aquí (en GB).
+702	En el iPhone o en icloud.com/photos: selecciona fotos y luego «Eliminar». El álbum «Eliminado» las guarda 30 días.
+703	En la página de cada aplicación hay que tocar «Almacenamiento» y luego «Borrar caché». Puedes volver a empezar cuando quieras.
+704	En la página que se abre: Almacenamiento › «Borrar caché». Android lo exige, Clean Smart no puede hacerlo por ti.
+705	En la página que se abre: toca «Almacenamiento», luego «Borrar caché» y vuelve a Clean Smart.
+706	En el teléfono bastan 2 o 3 GB libres: un solo archivo a la vez. Libre ahora: %1.
+707	En privacy.apple.com, en 2 minutos
+708	En privacy.apple.com, los archivos se llaman «iCloud Photos Part 1 of 12»: el último número (aquí 12) es el número de archivos. Clean Smart también lo lee solo.
+709	Seguridad de la cuenta → Generar contraseña de aplicación, y pégala aquí.
+710	Seguridad, fotos fallidas, demostración…
+711	Severidad
+712	TERMINADO
+713	Tu correo
+714	Tu periodo de prueba de 30 días ha terminado.
+715	Tamaño de %1 (GB)
+716	Tamaño del texto
+717	Tamaño máximo de los archivos: 1 GB o 2 GB
+718	Tiempo transcurrido
+719	Tiempo restante
+720	Terminar
+721	Terminar la solicitud
+722	Terminado
+723	Tus contactos, bancos, administración, salud y remitentes protegidos están marcados de entrada. Marca o desmarca los demás. El escudo 🛡️ conserva al remitente para siempre.
+724	Las fotos de tu iPhone en una memoria o un disco, por año, sin duplicados
+725	Tus fotos de los 2 últimos meses aún no están en el disco. Pide una nueva copia en Google Takeout y el modo automático solo añadirá las fotos nuevas, sin duplicados.
+726	Tus fotos de los 2 últimos meses aún no están en el disco. Pide una nueva copia a Apple: Clean Smart solo añadirá las fotos nuevas, sin duplicados.
+727	Tus fotos a salvo
+728	Tus ajustes y tu buzón se conservarán.
+729	Tu mensaje ya incluye el nombre de la app, su versión y tu modelo de teléfono: escribe solo tu problema. Respondo en francés (usa un traductor para leer mi respuesta).
+730	¿Tu teléfono está lleno?
+731	Tu teléfono está limpio y tus fotos a salvo
+732	Tu teléfono y tu buzón están limpios, tus fotos a salvo
+733	Toca aquí: se descarga e instala sola (Android solo te pide «Actualizar»)
+734	Toca aquí para descargarla y luego abre el archivo para instalarla
+735	Toca aquí para la versión completa o una pregunta
+736	Toca el botón verde grande: Clean Smart te guía, una pantalla tras otra. Nada se borra definitivamente antes de 30 días.
+737	Toca los correos que quieres borrar. Irán a la papelera de tu cuenta (30 días). Un correo protegido no se puede borrar.
+738	Toca las fotos que quieres borrar. Irán a la papelera de Android (30 días). Una foto protegida no se puede borrar: quítale antes la protección.
+739	Toca las fotos que quieras tirar. Todas las demás se conservan. Pulsación larga: verla en grande.
+740	Toca para cerrar
+741	Toca para revisar de nuevo
+742	Solo toca los enlaces «Descargar» del correo de Google. Clean Smart copia cada archivo al disco en cuanto llega a Download, incluso mientras se descargan los demás.
+743	Toca un remitente: tirar siempre, conservar siempre, avisarme, darme de baja.
+744	Toca un remitente en «Quién te escribe más» para elegir
+745	Toca un archivo para abrirlo. Desmarca los que quieras conservar.
+746	Toca un correo para conservarlo.
+747	Toca un correo para protegerlo (🛡️) o quitarle la protección.
+748	Toca una imagen para marcarla · pulsación larga para verla en grande
+749	Toca una línea para limpiarla. Aquí solo se mira: no se modifica nada.
+750	Toca una foto para marcarla y luego "Limpiar". Una pulsación larga la muestra grande. Todo va a la papelera y puedes recuperarlo.
+751	Toca una foto para protegerla (🛡️) o quitarle la protección. Pulsación larga: ampliar.
+752	Toca «Almacenamiento», luego «Borrar caché» y vuelve a Clean Smart.
+753	Tocar para analizar
+754	Tocar para ver
+755	Conservar siempre
+756	Tirar siempre
+757	¿Todos los archivos están tratados?
+758	Todos los correos con PDF
+759	Todos los correos de %1 (al menos %2 correos) van a la papelera de tu correo.
+760	Todos los correos de %1 remitente(s) de boletines van a la papelera de tu correo (toda la bandeja de entrada, no solo los analizados).\n\nPuedes recuperarlos desde la papelera.
+761	Todo lo que se fue está en una papelera durante 30 días. Puedes recuperarlo todo de un toque.
+762	Marcar todo
+763	Desmarcar todo
+764	Deseleccionar todo
+765	Todo está limpio
+766	Mandar todo a la papelera
+767	Limpiar todo
+768	Todo pasa por la papelera: 30 días para recuperar. Y «Me he equivocado» lo deshace en un gesto.
+769	Empezar todo de nuevo
+770	¿Empezar todo de nuevo?
+771	Recuperarlo todo
+772	Guardarlo todo (toda la bandeja de entrada)
+773	Todo su contenido está copiado y verificado en el disco. Borrarlo deja sitio al siguiente.\n\nTus fotos también siguen en Google Fotos.
+774	¡Todo va bien, sigue así!
+775	Todo estaba ya guardado 👍
+776	Todas tus fotos en una memoria o un disco, por año, sin duplicados
+777	Orden antes de la copia
+778	Orden de remitentes
+779	Orden rápido
+780	¡Orden terminado!
+781	Ordenar
+782	Primero ordenar, conservar lo mejor, guardar solo las buenas fotos, liberar espacio y luego limpiar los correos.
+783	Primero ordenar, conservar lo mejor, guardar solo las buenas fotos y luego liberar espacio.
+784	Primero ordenar, poner a salvo lo importante y luego vaciar el buzón. Los correos de tu banco, la administración o la salud nunca se tiran.
+785	Ordenar deslizando
+786	Ordenar los remitentes
+787	Ordenar, conservar, guardar, liberar
+788	Ordenar, poner a salvo lo importante, vaciar el buzón
+789	Ordenar, proteger
+790	Demasiado clara
+791	Demasiado pequeña
+792	Demasiado oscura
+793	Muy grande
+794	¿Borraste tu copia del disco y ya no se copia nada? Toca «Empezar todo de nuevo (borré mi copia)» abajo de la pantalla y vuelve a lanzar tus archivos ZIP.
+795	¿Tenías un iPhone? Tus fotos de iCloud en una memoria o un disco
+796	Puedes salir de la app para tocar los enlaces: la copia continúa (notificación «Copia automática»).
+797	Tipo: .zip   ·   Tamaño: 2 GB
+798	Descarga UN solo ZIP a la vez, con Wi-Fi. Trátalo, bórralo y luego descarga el siguiente.
+799	Solo descarga los archivos en privacy.apple.com. Clean Smart copia cada archivo al disco en cuanto llega a Download.
+800	Descargando: %1 de %2
+801	Teléfono
+802	Teléfono lleno: vacía la papelera de la Galería, borra los ZIP ya tratados, haz la limpieza guiada. Hacen falta al menos 300 MB libres.
+803	Teléfono, fotos y correos: te guío, una pantalla tras otra
+804	Un botón y está ordenado
+805	Un caché son copias temporales que las aplicaciones guardan para ir más rápido (imágenes de Facebook, archivos de WhatsApp, páginas de Chrome…). Se vuelven a crear solas: no pierdes ni fotos, ni mensajes, ni contraseñas. La primera apertura de una aplicación es solo un poco más lenta.
+806	¿Algún problema? Escríbeme
+807	Una tarjeta por remitente: desliza a la izquierda para tirar TODOS sus correos, a la derecha para conservarlo.
+808	Una tarjeta por remitente: desliza a la izquierda para tirar TODOS sus correos, a la derecha para conservarlos.
+809	Una copia de lo importante, en una tarjeta SD, un USB o Google Drive. Solo las buenas fotos: nunca duplicados ni fallidas.
+810	Se guarda una copia fuera del teléfono. Si otra app (galería, limpiador, nube…) borra un archivo, o el teléfono se avería o se pierde, tu copia sigue ahí.
+811	Una notificación cuando te escribe
+812	Una foto a la vez: desliza a la izquierda para tirar, a la derecha para conservar
+813	Una foto cada vez: desliza a la izquierda para tirarla, a la derecha para conservarla.
+814	¿Una pregunta, un problema, la versión completa? Escríbeme:
+815	Usa tu dirección y tu contraseña de Free.
+816	Usa tu dirección y tu contraseña de La Poste.
+817	Usa tu dirección y tu contraseña de Orange.
+818	Usa tu dirección y tu contraseña de SFR.
+819	Hacia las 2 h, las fotos nuevas se copian en tu carpeta de copia. Una notificación te avisa si no ha funcionado.
+820	Versión completa
+821	Versión instalada: %1
+822	Vaciar
+823	¿Vaciar la papelera?
+824	Vaciar la papelera de Clean Smart
+825	¿Vaciar la papelera de Clean Smart?
+826	Vaciar la papelera ahora
+827	Borrar cachés
+828	Vaciar ahora
+829	Vídeos
+830	Archivos antiguos de mensajería (más de 6 meses)
+831	Archivos antiguos de mensajería…
+832	Correos antiguos a la papelera…
+833	Descargas antiguas (más de 6 meses)
+834	Velocidad
+835	Ver
+836	Ver en mosaico ›
+837	Ver la lista y tirar
+838	Ver la lista y liberar
+839	Ver el correo no deseado y mandarlo a la papelera
+840	Ver los consejos
+841	Ver los archivos ›
+842	Ver mi espacio de Google
+843	Ver mi espacio de iCloud
+844	Ver una a una ›
+845	Tu factura
+846	Viajes y reservas
+847	Comprobación de la copia
+848	Comprobación del disco
+849	Comprueba en el correo de Google que cada archivo (001, 002, 003…) se ha tratado.
+850	Comprobar y luego liberar %1 (si quieres)
+852	Ojos cerrados
+853	app
+854	apps
+855	calculando…
+856	compresión imposible
+857	contacto duplicado
+858	contactos duplicados
+859	copia
+860	copias
+861	de tu fototeca está a salvo
+862	últimos archivos
+863	duplicado
+864	duplicados
+865	error
+866	errores
+867	remitente
+868	remitentes
+869	limpia tu buzón
+870	ficha
+871	ficha vacía
+872	ficha por reunir
+873	fichas
+874	fichas vacías
+875	fichas por reunir
+876	archivo
+877	archivo copiado
+878	archivo copiado y verificado
+879	archivo no se pudo
+880	archivos
+881	archivos copiados
+882	archivos copiados y verificados
+883	archivos no se pudieron
+884	Fotos de iCloud
+885	hace %1 s
+886	día
+887	día restante
+888	días
+889	días restantes
+890	lo más sencillo
+891	libres · %1 % usado
+892	libera espacio con la Limpieza completa
+893	liberados
+894	correo
+895	correo recuperado
+896	correos
+897	correos recuperados
+898	correos a la papelera
+899	limpia los archivos inútiles del teléfono
+900	nombre sin número ni correo
+901	nombres sin número ni correo
+902	archivo nuevo
+903	archivos nuevos
+904	número sin nombre
+905	números sin nombre
+906	paso a paso
+907	foto
+908	foto conservada
+909	foto o vídeo
+910	foto o vídeo tomado
+911	foto protegida
+912	fotos
+913	fotos conservadas
+914	fotos o vídeos
+915	fotos o vídeos tomados
+916	fotos protegidas
+917	luego «Paso siguiente»:
+918	ráfaga
+919	ráfagas
+920	recuperados en %1
+921	guarda tus fotos en una memoria o tarjeta SD
+922	ya están a salvo en tu copia (mismo nombre, mismo tamaño).\n\nVan a la papelera de la Galería (recuperables 30 días). Las más recientes se quedan en el teléfono.
+925	de %1 contactos
+926	ordena tus fotos (duplicados, ráfagas, borrosas)
+927	descarga
+928	descargas
+929	usado
+930	vídeo
+931	vídeo comprimido
+932	vídeos
+933	vídeos comprimidos
+934	correo antiguo
+935	correos antiguos
+936	«Archivo dañado»: la descarga se cortó. Vuelve a descargar este ZIP desde el correo de Google y lánzalo otra vez: lo ya copiado no se volverá a copiar.
+937	«Liberar espacio»: conservar en el teléfono las fotos de los últimos…
+938	CONSERVAR
+939	TIRAR
+940	PARA ENCONTRAR RÁPIDO
+941	A salvo
+942	Para limpiar
+943	Tú decides
+944	Tú decides
+945	Úsalo si borraste tu copia del disco: Clean Smart olvida lo que ya copió y el próximo archivo ZIP se volverá a copiar entero.\n\nSe conservan el disco elegido y tus ajustes. No se borra nada en el disco ni en %1.
+946	Todo va bien: puedes esperar
+947	No se puede escribir
+948	Electricidad
+949	Paso %1 de %2
+950	para tirar
+951	ahora mismo
+952	a recuperar en %1
+953	elemento
+954	elementos
+955	… y %1 correos más del mismo tipo (marcados).
+956	‹ Volver
+957	ℹ️ %1 leídas sin error. Las huellas de la copia ya no están en este teléfono: imposible comparar.
+958	↩️ %1 en la bandeja de entrada
+959	↩️ %1 correo(s) ya guardados antes de la interrupción: se continuó donde se quedó.
+960	↩️ %1 devueltos a la galería
+961	↩️ %1 devueltos a su sitio
+962	↩️ Deshacer
+963	↩️ Deshacer la limpieza de hoy
+964	↩️ Me he equivocado: devolver los %1
+965	↩️ Devolverlas a la galería
+966	↩️ Correos recuperados (demostración)
+967	↩️ Limpieza deshecha (demostración)
+968	↩️ Devolver %1 a mi bandeja
+969	↩️ Recuperar correos
+970	↩️ Reintentar esos
+971	↩️ Devolver todo a su sitio
+972	↩️ Una copia de correos interrumpida continúa donde se quedó.
+973	⏳ Esperando el siguiente archivo en Download. Toca los enlaces «Descargar» del correo.
+974	⏳ Esperando el siguiente archivo en Download…
+975	⏳ copiando…
+976	⏳ más tarde
+977	⏹ Detener
+978	☁️ Carpeta en la nube (%1): la copia la envía la aplicación de %1. Mantén el Wi-Fi y déjala terminar: es más lento que una memoria USB.
+979	☁️ Una nube también sirve: en la ventana que se abre, elige una carpeta de OneDrive, Dropbox, Google Drive o Nextcloud (si se ofrece).
+980	☑️ Marcar todo
+981	⚙️ Caché de las apps y archivos del sistema
+982	⚙️ Opciones
+983	⚠️ %1: volver a lanzar.\n
+984	⚠️ %1 con error: vuelve a lanzar los ZIP marcados «volver a lanzar» antes de seguir.
+985	⚠️ %1 correo(s) no se pudieron guardar
+986	⚠️ %1 correo(s) omitidos (demasiado lentos de descargar o ilegibles): repite este paso más tarde.
+987	⚠️ %1 no se han podido poner a salvo: se quedan en el teléfono.
+988	⚠️ %1 del disco ya no es idéntico o ya no se lee:\n
+989	⚠️ Ninguna copia esta noche
+990	⚠️ Archivo %1 por repetir
+991	⚠️ Hacen falta unos %1, quedan %2. Puedes empezar: cuando esté lleno, conectarás otro disco y seguiremos sin duplicados.
+992	⚠️ La copia se ha detenido: %1\n\nNo se pierde nada: vuelve a lanzar el modo automático, seguiremos sin duplicados.
+993	⚠️ No se puede acceder a la carpeta de copia (¿memoria o tarjeta quitada?): no se ha borrado nada.
+994	⚠️ No empezamos
+995	⚠️ Copia de la noche
+996	⚠️ dañado: vuelve a descargarlo desde el correo, se copiará solo
+997	⚠️ disco lleno
+998	⚠️ sin empezar
+999	⚠️ volver a lanzar
+1000	⚠️ volver a lanzar (%1)
+1001	⚡ Hazlo todo por mí
+1002	⚡ Los correos se guardan más rápido y el reloj de arena se mueve de verdad.
+1003	⛔ La copia no está completa (archivo dañado, por repetir o aún sin copiar). Termina primero la copia: no borres nada en %1.
+1004	✅ %1: %2 recuperados
+1005	✅ %1: terminado y verificado.\n
+1006	✅ %1 duplicado(s) borrado(s)
+1007	✅ %1 ficha(s) reunida(s)
+1008	✅ %1 ficha(s) vacía(s) eliminada(s)
+1009	✅ %1 correo(s) movidos a la papelera
+1010	✅ %1 correo(s) guardado(s) · %2 PDF · archivo CleanSmart/Mails/index.html al día
+1011	✅ %1 correos importantes a salvo · %2 PDF reunidos · archivo index.html al día
+1012	✅ %1 correos a salvo · %2 PDF reunidos · archivo index.html al día
+1013	✅ %1 foto(s) nueva(s) guardada(s)
+1014	✅ %1 fotos copiadas a salvo
+1015	✅ %1 · desde hace %2
+1016	✅ %1 a salvo
+1017	✅ 312 correos importantes a salvo (demostración)
+1018	✅ 7.958 buenas fotos guardadas (demostración)
+1019	✅ Espacio suficiente en «%1».
+1020	✅ Buzón conectado
+1021	✅ Disco comprobado: %1 releídas, ninguna dañada.
+1022	✅ Duplicados borrados (demostración)
+1023	✅ Fichas reunidas (demostración)
+1024	✅ Fichas vacías eliminadas (demostración)
+1025	✅ Archivo %1 terminado
+1026	✅ La copia del disco está completa y verificada.
+1027	✅ Correos guardados (demostración)
+1028	✅ Puesta a salvo terminada (demostración)
+1029	✅ copia completa y verificada\n✅ copia del teléfono desactivada\n✅ fotos revisadas en el disco\n\n¿Abrir %1? Tú eliges qué borrar.
+1030	✅ copiado y verificado
+1031	✅ copiado, verificado, borrado del teléfono
+1032	✉️ %1 tirados · %2 liberados en tu buzón
+1033	✉️ %1 correos
+1034	✉️ %1 correos (carpeta «Mails Gmail», abre index.html)\n
+1035	✉️ Buzón
+1036	✉️ CORREOS: QUÉ REMITENTES
+1037	✉️ Correos
+1038	✉️ Correos de %1
+1039	✉️ Correos sin riesgo
+1040	✋ Conservar todo, no ordenar (%1)
+1041	✋ Conservar todo, no ordenar ›
+1042	✓ %1 elegido
+1043	✓ Listo
+1044	✨ %1 liberados (recuperables 30 días en la papelera de la Galería)
+1045	✨ %1 correos enviados a la papelera
+1046	✨ %1 enviados a la papelera (demostración)
+1047	✨ %1 enviados a la papelera de tu correo (recuperables con «Recuperar correos»)
+1048	✨ %1 limpiados · %2 liberados
+1049	✨ %1 correos antiguos a la papelera (los importantes se conservan)
+1050	✨ 1.249 correos a la papelera (demostración)
+1051	✨ 1,1 GB liberados (demostración)
+1052	✨ 6,4 GB liberados (demostración)
+1053	✨ Anotado: cada domingo, la limpieza sin riesgo se hará sola.
+1054	✨ ¿Y cada domingo lo hago yo solo?
+1055	✨ Correos a la papelera (demostración)
+1056	✨ Limpieza automática del domingo
+1057	✨ Limpieza completa
+1058	✨ Limpieza completa guiada
+1059	✨ Limpieza del domingo
+1060	✨ Novedades: %1
+1061	✨ Correos antiguos a la papelera (demostración)
+1062	❓ Un pequeño "?" arriba de cada pantalla explica para qué sirve.
+1063	❤️ Salud del teléfono: %1 / 100
+1064	⬅ Desliza a la izquierda: todos sus correos a la papelera   ·   Desliza a la derecha: se conserva ➡
+1065	⬅ Desliza a la izquierda para tirar   ·   Desliza a la derecha para conservar ➡
+1066	⬇️ %1 en curso: la copia empezará en cuanto termine.
+1067	⬜ Desmarcar todo
+1068	⭐ Proteger mis %1
+1071	🍏 Mis fotos de iCloud
+1072	🍏 Piensa en una nueva copia de iCloud
+1073	🍏 Dejar Fotos de iCloud
+1074	🎁 Un extra al final de la Limpieza completa: «Hazlo todo por mí» sigue siendo 100 % automático.
+1075	🎁 Versión de prueba · %1
+1076	🎉 %1 liberados en total
+1077	🎉 Ningún caché supera los 50 MB: no hay nada que borrar.
+1078	🎉 Ningún archivo inútil: ¡el teléfono está limpio!
+1079	🎉 Ningún correo que tirar aquí.
+1080	🎉 Ninguna app olvidada: ¡las usas todas!
+1081	🎉 Ya no queda nada aquí.
+1082	🎉 Nada que limpiar, ¡todo está limpio!
+1083	🎉 ¡Listo!
+1084	🎉 Terminado: %1 copiados y verificados. En total en el disco: %2 y %3.
+1085	🎉 Todos los archivos están hechos
+1086	🎬 Demostración
+1087	🎬 MODO DEMOSTRACIÓN: no se toca nada en el teléfono
+1088	🎬 Modo demostración: no se toca nada en el teléfono
+1089	👀 Cada botón muestra primero la lista de correos: desmarcas los que quieras conservar y validas.
+1090	👀 Ver y tirar sus correos ahora
+1091	👁️ Antes de vaciar una papelera, puedes ver lo que contiene.
+1092	👁️ Ver
+1093	👁️ Ver qué hay dentro
+1094	👆 Los remitentes que has tirado
+1095	👆 Orden de remitentes
+1096	👆 Orden rápido
+1097	👉 Ahora: en el correo de Google, descarga el archivo %1 (con Wi-Fi). Luego toca el botón verde y elígelo en Descargas.
+1098	👉 Ahora: en privacy.apple.com, descarga «Part %1» (con Wi-Fi). Luego toca el botón verde y elígelo en Descargas.
+1099	👉 Para hacer ahora
+1100	👉 para descargar y luego tratar
+1101	👍 Ya tienes la última versión (%1)
+1102	👯 Los archivos duplicados (documentos, música…), «📈 Mi historial» del espacio ganado y la copia de seguridad en una nube.
+1103	👯 Correos duplicados
+1104	💡 Ayuda
+1105	💡 Consejo: date de baja para no recibirlos más (botón en la lista «Quién te escribe más»).
+1106	💡 Si se bloquea
+1107	💡 Si se bloquea: todos los consejos
+1108	💬 Los archivos antiguos de mensajería (WhatsApp, Telegram) aparecen ahora en «Teléfono».
+1109	💬 ¿Algún problema? Escríbeme
+1110	💾 %1 en «%2»
+1111	💾 Copia de la noche
+1112	💾 Guardar %1
+1113	💾 Guardar todas mis fotos
+1114	💾 Guardar correos
+1115	📁 Elige primero la carpeta
+1116	📁 Elegir la carpeta de copia
+1117	📁 Elegir una carpeta
+1118	📁 CleanSmart / Mails: el correo completo (.eml)\n📕 CleanSmart / PDF: todos los PDF reunidos\n📎 CleanSmart / Pieces jointes: los demás archivos
+1119	📁 Carpeta de copia guardada
+1120	📂 Tratar un archivo ZIP
+1121	📂 Tratar un archivo ZIP a mano
+1122	📅 Tu informe del mes
+1123	📇 Abrir mis contactos
+1124	📈 Mi historial
+1125	📊 Nuevo: «¿Adónde va mi espacio?». Un anillo y barras: fotos, vídeos, apps, cachés… Toca una línea para limpiarla.
+1126	📊 ¿Adónde va mi espacio?
+1127	📊 Un pequeño panel bajo la barra muestra que todo va bien.
+1128	📎 Correos grandes
+1129	📕 Marcar los PDF
+1130	📕 PDF guardado en Descargas / Clean Smart
+1131	📕 PDF recuerdo creado (demostración)
+1132	📖 Manual de uso
+1133	📖 Ver el manual
+1134	📤 Enviar (%1)
+1135	📦 Las más grandes
+1136	📦 Dejar Google Fotos
+1137	📦 Tu nueva copia de Google quizá esté lista
+1138	📧 Abrir el correo de Google
+1139	📰 Boletines y publicidad
+1140	📱 Mis apps
+1141	📱 Abrir la app Google Fotos
+1142	📱 Teléfono
+1143	📱 Teléfono casi lleno
+1144	📸 %1 fotos y %2 vídeos copiados y verificados, ordenados por año\n
+1145	📸 FOTOS: QUÉ CARPETAS
+1146	📸 Fotos
+1147	🔄 %1 y %2 se volverán a proponer en la próxima limpieza.
+1148	🔄 Analizar de nuevo
+1149	🔄 Buscar de nuevo
+1150	🔄 Empezar todo de nuevo (borré mi copia)
+1151	🔍 Analizar mi buzón
+1152	🔍 Analizar mi teléfono
+1153	🔍 Buscar los correos con adjuntos
+1154	🔍 Empezar
+1155	🔎 Comprobar el disco (relee cada foto)
+1156	🔑 Cambiar la contraseña
+1157	🔑 Tu correo rechaza la contraseña guardada
+1158	🔒 Tu contraseña se queda cifrada en tu teléfono. Solo se envía al servidor de tu correo.
+1159	🔓 Autorizar
+1160	🔓 Autorizar el acceso a los archivos
+1161	🔓 Un permiso para saber más
+1162	🔓 Un permiso, una sola vez
+1163	🔓 Una sola vez: autoriza «Acceso a todos los archivos» para que Clean Smart vea la carpeta Download. Solo lee los archivos de %1.
+1164	🔔 Desde tu última puesta a salvo, has protegido %1 elemento(s) más: lánzala para copiarlos.
+1165	🔔 Correo de %1
+1166	🔔 Te avisaremos cuando te escriba
+1167	🔔 Un aviso al mes si los cachés pesan más de 1 GB y un botón «🧊 Cachés» en el widget.
+1168	🕰️ Correos antiguos
+1169	🕰️ Correos antiguos (se conservan los importantes)
+1170	🗑️ Pronto se borrarán para siempre
+1171	🗑️ Papelera vaciada: %1 recuperados para siempre
+1172	🗑️ En la papelera
+1173	🗑️ Desinstalar
+1174	🗑️ Borrar
+1175	🗑️ Borrar %1 foto(s)
+1176	🗑️ Archivo borrado del teléfono: sitio libre para el siguiente
+1177	🗑️ Mis remitentes «tirar siempre»
+1178	🗑️ Mover %1 correo(s) a la papelera
+1179	🗑️ Mandar %1 a la papelera
+1180	🗑️ Abrir %1 para borrar
+1181	🗑️ Fotos que pronto se borrarán para siempre
+1182	🗑️ Sus correos irán a la papelera cada noche
+1183	🗑️ Borrar este ZIP del teléfono (recomendado)
+1184	🗑️ Tirar siempre: %1   🛡️ Conservar siempre: %2   🔔 Avisarme: %3
+1185	🗑️ Vaciar definitivamente
+1186	🗑️ Vaciar la papelera (%1)
+1187	🗜️ Comprimir (%1)
+1188	😴 Sin abrir desde hace 3 meses
+1189	🚨 %1 correo(s) importante(s) NO están a salvo
+1190	🚨 Atención: %1 correo(s) importante(s) NO se pudieron guardar.
+1191	🚨 Si un correo importante no se pudo guardar, te avisamos y puedes reintentarlo.
+1192	🚫 Darse de baja
+1194	🛟 Poner a salvo
+1195	🛟 Poner a salvo lo que importa
+1196	🛟 Nuevo: «Poner a salvo». Eliges las fotos y correos que proteger, incluso de otras apps, con un escudo 🛡️ para no borrarlos nunca.
+1197	🛟 No se pierde nada
+1198	🛟 A salvo: protegido incluso de otras apps
+1199	🛡️ %1 (marcadas como favoritas)
+1200	🛡️ %1 guardados en la carpeta «Protegidos» de tu correo
+1201	🛡️ Ya protegido por Clean Smart
+1202	🛡️ Remitente importante (banco, administración, salud…): sus correos nunca se tiran.
+1203	🛡️ El botón para borrar aparece cuando la copia está completa y las casillas 1 y 2 están marcadas.
+1204	🛡️ Los correos de tu banco, de la administración o de salud nunca van a la papelera.
+1205	🛡️ Mis protegidos
+1206	🛡️ Nunca se libera %1 antes de comprobar la copia: marca primero la primera casilla.
+1207	🛡️ Proteger
+1208	🛡️ Proteger (%1)
+1209	🛡️ Guardar mis correos importantes
+1210	🛡️ Sus correos nunca se tirarán
+1211	🛡️ Ver mis protegidos
+1212	🤖 Copia automática de tus fotos
+1213	🤖 Iniciar el modo automático
+1214	🤖 Todo automático (lo más sencillo)
+1215	🧊 Extra: los cachés de tus aplicaciones
+1216	🧊 Cachés
+1217	🧊 Los cachés de tus aplicaciones
+1218	🧊 Novedad: «Borrar cachés» (Facebook, WhatsApp, Chrome…). Te guío aplicación por aplicación para liberar espacio.
+1219	🧊 Tus cachés pesan %1
+1220	🧊 Borrar cachés
+1221	🧊 Borrar cachés paso a paso
+1222	🧊 Vaciar su caché
+1223	🧩 Contactos más completos: fichas por reunir (no se elimina nada), fichas vacías, números sin nombre.
+1224	🧩 Reunir las fichas
+1225	🧬 %1 duplicados y 🎞️ %2 fotos de ráfaga descartados\n
+1226	🧬 los duplicados   🎞️ las fotos fallidas en ráfaga\n📱 las capturas de pantalla   🎬 los vídeos grandes\n💬 los archivos de WhatsApp   👥 los contactos duplicados\n✉️ los boletines y correos grandes
+1227	🧭 Limpieza
+1228	🧭 Limpieza de correos
+1229	🧭 Limpieza guiada
+1230	🧹 Archivos inútiles
+1231	🧹 Tirar %1, conservar las demás
+1232	🧹 Tirar los correos de %1
+1233	🧹 La limpieza segura
+1234	🧹 Correos ordenados esta noche
+1235	🧹 Mandar %1 a la papelera
+1236	🧹 Limpieza segura
+1237	🧹 Limpieza segura: boletines, notificaciones, duplicados
+1238	🧹 Limpiar todo esto
+1239	🧹 Limpiar · %1
+1240	🧹 Limpiar · %1 · %2
+1241	🧹 Teléfono

@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	%1 फ़ाइलों का बैकअप हुआ
 %1 gardés	%1 रखी गईं
 %1 jetés	%1 फेंकी गईं
+%1 libres	%1 खाली
 %1 libres sur %2	%2 में से %1 खाली
 %1 libérés sur le téléphone	फ़ोन पर %1 जगह बनी
 %1 mails	%1 मेल
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	%2 में से %1 चुनी · %3
 %1 sur %2 fichiers faits	%2 में से %1 फ़ाइलें पूरी
 %1 sur %2 · %3	%2 में से %1 · %3
+%1 utilisés sur %2	%2 में से %1 उपयोग में
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	%1 गैलरी के कूड़ेदान में जाएँगी (30 दिन तक वापस ला सकते हैं)।
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1 गैलरी के कूड़ेदान में (30 दिन तक वापस ला सकते हैं)
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: डुप्लिकेट, अतिरिक्त बर्स्ट, काली या सफ़ेद फ़ोटो, एक महीने से पुराने स्क्रीनशॉट। सबसे अच्छी फ़ोटो रखी जाती है।
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · डेटा और गोपनीयता
 Appli %1 sur %2	ऐप %1 / %2
 Appliquer « toujours jeter » maintenant	अभी «हमेशा फेंकें» लागू करें
+Applis	ऐप्स
 Appui long sur un mail : le lire.	पढ़ने के लिए मेल को देर तक दबाएँ।
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	कॉपी के बाद, जो ठीक से कॉपी हो गया उसे फ़ोन से हटाएँ (🛡️ वाले, आपके संपर्क और ज़रूरी मेल कभी नहीं)
 Arrêt après le fichier en cours…	मौजूदा फ़ाइल के बाद रुकेगा…
@@ -117,6 +120,7 @@ Arrêter	रोकें
 Arrêter le mode automatique ?	स्वचालित मोड रोकें?
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	रोका गया। कॉपी हुई फ़ाइलें सुरक्षित हैं, बाकी अगली बार बिना दोहराव के कॉपी होंगी।
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	सुझाव: सेटिंग › ऐप्स में किसी ऐप (Chrome, Facebook…) पर टैप करें › स्टोरेज › «कैश साफ़ करें»।
+Attention : la suppression est synchronisée avec ton compte (Google…).	ध्यान दें: हटाना आपके खाते (Google…) से सिंक होता है।
 Aucun contact en double	कोई डुप्लिकेट संपर्क नहीं
 Aucun dossier choisi	कोई फ़ोल्डर नहीं चुना
 Aucun dossier de sauvegarde	कोई बैकअप फ़ोल्डर नहीं
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	कोई वीडियो और छोटा नहीं हो सकता
 Autoriser	अनुमति दें
 Autre	अन्य
+Autres (documents, système…)	अन्य (दस्तावेज़, सिस्टम…)
 Autres fichiers d'installation (.apk)	अन्य इंस्टॉलेशन फ़ाइलें (.apk)
 Avant tout : analyser	सबसे पहले: विश्लेषण
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	«उपयोग डेटा तक पहुँच» चालू करने पर Clean Smart हर ऐप का असली आकार और आपने उसे आखिरी बार कब खोला, देख सकता है। कुछ भी कहीं नहीं भेजा जाता।
@@ -155,6 +160,7 @@ CONSEILLÉ	सुझाया गया
 CONTACT	संपर्क
 CONTACTS	संपर्क
 Cache : %1	कैश: %1
+Caches des applis	ऐप्स के कैश
 Captures d'écran	स्क्रीनशॉट
 Carte SD, clé USB, Drive… choisis où tu veux	SD कार्ड, USB, Drive… आपकी मर्ज़ी।
 Carte SD, clé USB, Google Drive…	SD कार्ड, USB, Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart आपके पिछले 3,000 ईमेल पढ़ता है (कुछ नहीं हटाता)।
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart आपकी मंज़ूरी के बिना कुछ नहीं हटाता: सब कुछ कचरे से होकर जाता है, और जिसे आप सुरक्षित करते हैं उसे हटाने का सुझाव कभी नहीं आता।
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart इन्हें कभी नहीं हटाता, और सुरक्षित कॉपी में ये हमेशा शामिल रहते हैं। ⭐ वाली फ़ोटो भी सुरक्षित हैं।
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	Clean Smart इन्हें नहीं हटाता: इन्हें संपर्क ऐप में पूरा करना या हटाना आपका काम है।
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart आपका फ़ोन, फ़ोटो और मेलबॉक्स देखता है। इस चरण में कुछ नहीं हटता।
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart आपकी सभी फ़ोटो देखता है (कुछ नहीं हटाता)।
 Clean Smart trouve en un clic :	Clean Smart एक टैप में ढूँढता है:
@@ -222,6 +229,8 @@ Connexion impossible : 	जुड़ नहीं सका:
 Connexion à la messagerie	ईमेल सेवा से जुड़ रहा है
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	सुझाव: मैंने दूसरी कॉपी बना ली (दूसरी डिस्क या कंप्यूटर)
 Contacts en double	डुप्लिकेट संपर्क
+Contacts vides	खाली संपर्क
+Contacts à réunir	जोड़ने वाले संपर्क
 Continuer quand même	जारी रखें
 Copie automatique	स्वचालित कॉपी
 Copier les fichiers un par un	फ़ाइलें एक-एक करके कॉपी करें
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	डेमो…
 Déplacement vers la corbeille…	कूड़ेदान में भेज रहा है…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	डिफ़ॉल्ट रूप से बंद। चालू करने पर हर सफ़ाई से पहले फ़ोटो (और .vcf में संपर्क) इस फ़ोल्डर में कॉपी होती हैं, सुरक्षा के लिए।
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	पहले इन्हें आपके बैकअप फ़ोल्डर में .vcf फ़ाइल के रूप में निकाला जाता है।
 Elles sont déjà toutes en favori 👍	सभी फ़ोटो पहले से पसंदीदा हैं 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	डेमो मोड में कोई फ़ाइल प्रोसेस नहीं होती। असली काम के लिए डेमो मोड से बाहर निकलें (विकल्प)।
 En pleine forme	बहुत अच्छी हालत
@@ -345,6 +355,7 @@ Je libère la boîte	मैं मेलबॉक्स साफ़ करत�
 Je libère la place	मैं जगह बनाता हूँ
 Je lis le mail…	मेल पढ़ रहा हूँ…
 Je lis les mails…	मेल पढ़ रहा हूँ…
+Je mesure…	नाप रहा हूँ…
 Je mets l'important à l'abri	मैं ज़रूरी चीज़ें सुरक्षित करता हूँ
 Je mets à l'abri	मैं सुरक्षित रखता हूँ
 Je mets à l'abri les bonnes	मैं अच्छी फ़ोटो सुरक्षित करता हूँ
@@ -470,6 +481,7 @@ Mon historique	मेरा इतिहास
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	नकली फ़ोटो, ईमेल और संपर्कों के साथ ऐप दिखाता है। फ़ोन पर कुछ नहीं छूता: Clean Smart दिखाने के लिए बढ़िया।
 Mot de passe (vide = garder l'actuel)	पासवर्ड (खाली = वही रखें)
 Mot de passe d'application	ऐप पासवर्ड
+Musiques et audio	संगीत और ऑडियो
 Médias WhatsApp	WhatsApp मीडिया
 Ménage complet	पूरी सफ़ाई
 Ménage fait aujourd'hui	आज सफ़ाई हो गई
@@ -478,6 +490,7 @@ Ménage guidé	निर्देशित सफ़ाई
 Ménage guidé des mails	निर्देशित ईमेल सफ़ाई
 Ménage sûr de la boîte mail	सुरक्षित मेलबॉक्स सफ़ाई
 Ménage terminé !	सफ़ाई पूरी!
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	एक ही नंबर, नाम थोड़े अलग («Marie» और «Marie Dupont»)। जोड़ने से कुछ नहीं मिटता: एंड्रॉइड उन्हें एक ही संपर्क की तरह दिखाता है, सभी नंबर, मेल और फ़ोटो के साथ।
 NOUVEAU	नया
 Nettoyage de la boîte mail	मेलबॉक्स साफ़ हो रहा है
 Nettoyage des fichiers inutiles	बेकार फ़ाइलें साफ़ हो रही हैं
@@ -486,9 +499,11 @@ Nettoyer	साफ़ करें
 Nettoyer %1 ?	%1 साफ़ करें?
 Nettoyer le téléphone	फ़ोन साफ़ करें
 Nettoyer les fichiers inutiles ?	बेकार फ़ाइलें साफ़ करें?
+Nettoyer ›	साफ़ करें ›
 Newsletters et notifications…	न्यूज़लेटर और सूचनाएँ…
 Newsletters et pubs	न्यूज़लेटर और विज्ञापन
 Newsletters, pubs, notifications et mails en double.	न्यूज़लेटर, विज्ञापन, सूचनाएँ और डुप्लिकेट ईमेल
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	न नाम, न नंबर, न मेल: अंदर कुछ भी नहीं है।
 Nombre de fichiers dans le mail	ईमेल में फ़ाइलों की संख्या
 Normale	सामान्य
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 महीने से पुराने वॉइस नोट, ऑडियो और दस्तावेज़ जो WhatsApp या Telegram से मिले थे। फ़ोटो और वीडियो “WhatsApp मीडिया” में हैं। जाँचने लायक।
@@ -603,6 +618,7 @@ Rien n'a été vidé	कुछ भी साफ़ नहीं हुआ
 Rien n'est perdu	कुछ नहीं खोता।
 Rien n'est protégé pour l'instant.	अभी कुछ भी सुरक्षित नहीं है।
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	बिना सहमति के कुछ नहीं हटता: सब कुछ कूड़ेदान से होकर जाता है।
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	कुछ नहीं मिटाया जाता। फिर से अलग करने के लिए एंड्रॉइड के संपर्क ऐप में संपर्क खोलें, फिर «अलग करें» दबाएँ।
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	जगह बनाने को कुछ नहीं: बैकअप में अभी कोई पुरानी फ़ोटो नहीं। पहले «मेरी सभी फ़ोटो का बैकअप» चलाएँ।
 Rien à nettoyer	साफ़ करने को कुछ नहीं
 Rien à nettoyer · Suivant ›	साफ़ करने को कुछ नहीं · आगे ›
@@ -615,9 +631,12 @@ Réduire mes vidéos	मेरे वीडियो छोटे करें
 Réglages avancés	उन्नत सेटिंग
 Réglages de stockage Android	Android स्टोरेज सेटिंग
 Réponse du serveur : %1	सर्वर का जवाब: %1
+Réunir	जोड़ें
+Réunir %1 ?	%1 को जोड़ें?
 SAUVEGARDE	बैकअप
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	फ़ोटो तक पहुँच के बिना Clean Smart कुछ विश्लेषण नहीं कर सकता।
 Sans risque	बिना जोखिम
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	«उपयोग डेटा की पहुँच» के बिना मैं सिर्फ़ फ़ोटो और वीडियो गिन सकता हूँ। उसके साथ आप सब देखते हैं: ऐप्स, कैश, संगीत… कुछ भी कहीं नहीं भेजा जाता।
 Santé	स्वास्थ्य
 Sauvegarde %1 / %2	बैकअप %1 / %2
 Sauvegarde automatique chaque nuit	हर रात स्वचालित बैकअप
@@ -657,6 +676,7 @@ Supprimer %1 ?	%1 हटाएँ?
 Supprimer ce fichier du téléphone ?	यह फ़ाइल फ़ोन से हटाएँ?
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	कॉपी और जाँच के बाद हर फ़ाइल फ़ोन से हटाएँ (सुझाव: जगह खाली रहती है)।
 Supprimer les doublons	डुप्लिकेट हटाएँ
+Supprimer les fiches vides	खाली संपर्क हटाएँ
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	Gmail में ईमेल इनबॉक्स में रहते हैं और «सुरक्षित» लेबल पाते हैं। हर रात दोहराया जाता है।
 Sur Google Takeout, en 1 minute	Google Takeout पर, 1 मिनट में
 Sur account.apple.com → Mots de passe pour applications → en créer un.	account.apple.com पर → ऐप-विशिष्ट पासवर्ड → एक बनाएँ।
@@ -708,6 +728,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	फ़ाइल खो
 Touche un mail pour le garder.	रखने के लिए मेल पर टैप करें।
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	मेल को सुरक्षित (🛡️) करने या हटाने के लिए उस पर टैप करें।
 Touche une image pour la cocher · appui long pour la voir en grand	चुनने के लिए फ़ोटो पर टैप करें · बड़ा देखने के लिए दबाकर रखें
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	किसी पंक्ति को साफ़ करने के लिए उस पर टैप करें। यहाँ सिर्फ़ देखा जाता है: कुछ नहीं बदलता।
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	किसी तस्वीर को चुनने के लिए दबाएँ, फिर "साफ़ करें"। देर तक दबाने पर वह बड़ी दिखती है। सब कुछ कचरे में जाता है और वापस लाया जा सकता है।
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	फ़ोटो को सुरक्षित (🛡️) करने या हटाने के लिए उस पर टैप करें। देर तक दबाएँ: बड़ा करें।
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	“स्टोरेज” दबाएँ, फिर “कैश साफ़ करें” दबाएँ, फिर Clean Smart में लौट आएँ।
@@ -787,6 +808,7 @@ Vider la corbeille Clean Smart ?	Clean Smart कूड़ेदान खाल�
 Vider la corbeille maintenant	अभी कूड़ेदान खाली करें
 Vider les caches	कैश साफ़ करें
 Vider maintenant	अभी खाली करें
+Vidéos	वीडियो
 Vieux fichiers de messagerie (plus de 6 mois)	पुरानी मैसेजिंग फ़ाइलें (6 महीने से ज़्यादा)
 Vieux fichiers de messagerie…	पुरानी मैसेजिंग फ़ाइलें…
 Vieux mails vers la corbeille…	पुराने ईमेल कूड़ेदान में…
@@ -826,6 +848,12 @@ erreurs	त्रुटियाँ
 expéditeur	प्रेषक
 expéditeurs	प्रेषक
 fais le ménage de ta boîte mail	अपना मेलबॉक्स साफ़ करें
+fiche	फ़ाइल
+fiche vide	खाली संपर्क
+fiche à réunir	जोड़ने वाली फ़ाइल
+fiches	फ़ाइलें
+fiches vides	खाली संपर्क
+fiches à réunir	जोड़ने वाली फ़ाइलें
 fichier	फ़ाइल
 fichier copié	फ़ाइल कॉपी हुई
 fichier copié et vérifié	फ़ाइल कॉपी और जाँची गई
@@ -850,8 +878,12 @@ mails	ईमेल
 mails remis	ईमेल वापस लाए गए
 mails à la corbeille	मेल रीसायकल बिन में
 nettoie les fichiers inutiles du téléphone	फ़ोन की बेकार फ़ाइलें साफ़ करें
+nom sans numéro ni mail	बिना नंबर या मेल का नाम
+noms sans numéro ni mail	बिना नंबर या मेल के नाम
 nouveau fichier	नई फ़ाइल
 nouveaux fichiers	नई फ़ाइलें
+numéro sans nom	बिना नाम का नंबर
+numéros sans nom	बिना नाम के नंबर
 pas à pas	चरण दर चरण
 photo	फ़ोटो
 photo gardée	फ़ोटो रखी गई
@@ -951,6 +983,8 @@ vieux mails	पुराने ईमेल
 ✅ %1 : %2 récupérés	✅ %1: %2 वापस मिला
 ✅ %1 : terminé et vérifié.\n	✅ %1: पूरी और जाँची गई\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 डुप्लिकेट हटाए
+✅ %1 fiche(s) réunie(s)	✅ %1 संपर्क जोड़े गए
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ %1 खाली संपर्क हटाए गए
 ✅ %1 mail(s) mis à la corbeille	✅ %1 मेल कचरे में डाले गए
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 ईमेल सहेजे · %2 PDF · संग्रह CleanSmart/Mails/index.html अपडेट
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 ज़रूरी ईमेल सुरक्षित · %2 PDF इकट्ठा · संग्रह index.html अपडेट
@@ -965,6 +999,8 @@ vieux mails	पुराने ईमेल
 ✅ Boîte mail connectée	✅ मेलबॉक्स जुड़ा
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ डिस्क जाँची गई: %1 फिर पढ़ी गईं, कोई खराब फ़ाइल नहीं।
 ✅ Doublons supprimés (démonstration)	✅ डुप्लिकेट हटाए (डेमो)
+✅ Fiches réunies (démonstration)	✅ फ़ाइलें जोड़ी गईं (डेमो)
+✅ Fiches vides supprimées (démonstration)	✅ खाली संपर्क हटाए गए (डेमो)
 ✅ Fichier %1 terminé	✅ फ़ाइल %1 पूरी
 ✅ La copie sur le disque est complète et vérifiée.	✅ डिस्क पर कॉपी पूरी और जाँची गई
 ✅ Mails sauvegardés (démonstration)	✅ ईमेल सहेजे गए (डेमो)
@@ -1061,7 +1097,10 @@ vieux mails	पुराने ईमेल
 📂 Traiter un fichier ZIP	📂 ZIP फ़ाइल प्रोसेस करें
 📂 Traiter un fichier ZIP à la main	📂 ZIP फ़ाइल हाथ से प्रोसेस करें
 📅 Ton rapport du mois	📅 आपकी मासिक रिपोर्ट
+📇 Ouvrir mes contacts	📇 मेरे संपर्क खोलें
 📈 Mon historique	📈 मेरा इतिहास
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 नया: «मेरी जगह कहाँ जाती है?»। एक घेरा और पट्टियाँ: फ़ोटो, वीडियो, ऐप्स, कैश… किसी पंक्ति को साफ़ करने के लिए टैप करें।
+📊 Où part ma place ?	📊 मेरी जगह कहाँ जाती है?
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 बार के नीचे एक छोटा पैनल दिखाता है कि सब ठीक चल रहा है।
 📎 Gros mails	📎 बड़े ईमेल
 📕 Cocher les PDF	📕 PDF चुनें
@@ -1157,6 +1196,8 @@ vieux mails	पुराने ईमेल
 🧊 Vider les caches	🧊 कैश साफ़ करें
 🧊 Vider les caches pas à pas	🧊 कैश कदम-दर-कदम साफ़ करें
 🧊 Vider son cache	🧊 कैश साफ़ करें
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 और पूरे संपर्क: जोड़ने वाली फ़ाइलें (कुछ नहीं मिटता), खाली संपर्क, बिना नाम के नंबर।
+🧩 Réunir les fiches	🧩 फ़ाइलें जोड़ें
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 डुप्लिकेट और 🎞️ %2 बर्स्ट हटाए।\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 डुप्लिकेट   🎞️ खराब बर्स्ट\n📱 स्क्रीनशॉट   🎬 भारी वीडियो\n💬 WhatsApp मीडिया   👥 डुप्लिकेट संपर्क\n✉️ न्यूज़लेटर और बड़े ईमेल
 🧭 Ménage	🧭 सफ़ाई

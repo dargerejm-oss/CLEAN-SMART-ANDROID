@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	%1 dosya yedeklendi
 %1 gardés	%1 saklandı
 %1 jetés	%1 atıldı
+%1 libres	%1 boş
 %1 libres sur %2	%1 boş / %2
 %1 libérés sur le téléphone	Telefonda %1 açıldı
 %1 mails	%1 e-posta
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	%1 / %2 seçildi · %3
 %1 sur %2 fichiers faits	%1 / %2 dosya tamam
 %1 sur %2 · %3	%1 / %2 · %3
+%1 utilisés sur %2	%2 içinde %1 kullanımda
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	%1 Galeri çöp kutusuna gidecek (30 gün geri alınabilir).
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1 Galeri çöp kutusuna gider (30 gün geri alınabilir).
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: kopyalar, fazla seri çekimler, siyah veya beyaz fotoğraflar, bir aydan eski ekran görüntüleri. En iyileri korunur.
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · Veriler ve Gizlilik
 Appli %1 sur %2	Uygulama %1 / %2
 Appliquer « toujours jeter » maintenant	«Her zaman at»ı şimdi uygula
+Applis	Uygulamalar
 Appui long sur un mail : le lire.	Okumak için e-postaya uzun bas.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Kopyalamadan sonra güvenle kopyalananları telefondan kaldır (🛡️ öğeler, kişilerin ve önemli e-postalar asla)
 Arrêt après le fichier en cours…	Geçerli dosyadan sonra durduruluyor…
@@ -117,6 +120,7 @@ Arrêter	Durdur
 Arrêter le mode automatique ?	Otomatik mod durdurulsun mu?
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Durduruldu. Kopyalanmış dosyalar güvende; diğerleri bir dahaki sefere, kopyasız.
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	İpucu: Ayarlar › Uygulamalar'da bir uygulamaya dokun (Chrome, Facebook…) › Depolama › «Önbelleği temizle».
+Attention : la suppression est synchronisée avec ton compte (Google…).	Dikkat: silme işlemi hesabınla (Google…) eşitlenir.
 Aucun contact en double	Kopya kişi yok
 Aucun dossier choisi	Klasör seçilmedi
 Aucun dossier de sauvegarde	Yedekleme klasörü yok
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	Hiçbir video daha fazla küçültülemedi.
 Autoriser	İzin ver
 Autre	Diğer
+Autres (documents, système…)	Diğer (belgeler, sistem…)
 Autres fichiers d'installation (.apk)	Diğer kurulum dosyaları (.apk)
 Avant tout : analyser	Önce: incele
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	«Kullanım verilerine erişim» ile Clean Smart her uygulamanın gerçek boyutunu ve en son ne zaman açtığını görür. Hiçbir şey hiçbir yere gönderilmez.
@@ -155,6 +160,7 @@ CONSEILLÉ	ÖNERİLEN
 CONTACT	İLETİŞİM
 CONTACTS	KİŞİLER
 Cache : %1	Önbellek: %1
+Caches des applis	Uygulama önbellekleri
 Captures d'écran	Ekran görüntüleri
 Carte SD, clé USB, Drive… choisis où tu veux	SD kart, USB bellek, Drive… istediğin yeri seç
 Carte SD, clé USB, Google Drive…	SD kart, USB bellek, Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart son 3.000 e-postayı okur (hiçbir şey silinmez).
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart onayın olmadan hiçbir şeyi silmez: her şey bir çöp kutusundan geçer ve koruduğun şeyler asla silinmek üzere önerilmez.
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart bunları asla silmez ve güvenli kopyaya her zaman dahil eder. ⭐ işaretli fotoğraflar da korunur.
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	Clean Smart bunları silmez: Kişiler uygulamasında tamamlamak ya da kaldırmak sana kalmış.
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart telefonuna, fotoğraflarına ve posta kutuna bakar. Bu adımda hiçbir şey silinmez.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart tüm fotoğraflarına bakar (hiçbir şey silinmez).
 Clean Smart trouve en un clic :	Clean Smart tek dokunuşla bulur:
@@ -222,6 +229,8 @@ Connexion impossible : 	Bağlanılamıyor:
 Connexion à la messagerie	E-posta sağlayıcısına bağlanılıyor
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Önerilen: 2. bir kopya yaptım (başka disk veya bilgisayar).
 Contacts en double	Kopya kişiler
+Contacts vides	Boş kişiler
+Contacts à réunir	Birleştirilecek kişiler
 Continuer quand même	Yine de devam et
 Copie automatique	Otomatik kopya
 Copier les fichiers un par un	Dosyaları tek tek kopyala
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	Tanıtım…
 Déplacement vers la corbeille…	Çöp kutusuna taşınıyor…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	Varsayılan olarak kapalı. Açarsan, fotoğraflar (ve .vcf olarak kişiler) güvenlik için her temizlikten önce klasöre kopyalanır.
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	Önce yedek klasörüne .vcf dosyası olarak aktarılırlar.
 Elles sont déjà toutes en favori 👍	Hepsi zaten favori 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	Tanıtım modunda hiçbir dosya işlenmez. Gerçekten yapmak için tanıtımdan çık (Seçenekler).
 En pleine forme	Formunda
@@ -346,6 +356,7 @@ Je libère la boîte	Kutuyu boşaltıyorum
 Je libère la place	Yer açıyorum
 Je lis le mail…	E-posta okunuyor…
 Je lis les mails…	E-postalar okunuyor…
+Je mesure…	Ölçüyorum…
 Je mets l'important à l'abri	Önemlileri güvene alıyorum
 Je mets à l'abri	Güvene alıyorum
 Je mets à l'abri les bonnes	İyileri güvene alıyorum
@@ -471,6 +482,7 @@ Mon historique	Geçmişim
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Uygulamayı sahte fotoğraf, e-posta ve kişilerle gösterir. Telefonda hiçbir şeye dokunulmaz: Clean Smart'ı tanıtmak için ideal.
 Mot de passe (vide = garder l'actuel)	Şifre (boş = mevcut şifreyi koru)
 Mot de passe d'application	Uygulama şifresi
+Musiques et audio	Müzik ve ses
 Médias WhatsApp	WhatsApp medyası
 Ménage complet	Tam temizlik
 Ménage fait aujourd'hui	Bugün temizlendi
@@ -479,6 +491,7 @@ Ménage guidé	Rehberli temizlik
 Ménage guidé des mails	Rehberli e-posta temizliği
 Ménage sûr de la boîte mail	Güvenli posta kutusu temizliği
 Ménage terminé !	Temizlik bitti!
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	Aynı numara, biraz farklı isimler («Marie» ve «Marie Dupont»). Birleştirmek hiçbir şeyi silmez: Android bunları tüm numaralar, e-postalar ve fotoğraflarla tek bir kişi olarak gösterir.
 NOUVEAU	YENİ
 Nettoyage de la boîte mail	Posta kutusu temizleniyor
 Nettoyage des fichiers inutiles	Gereksiz dosyalar temizleniyor
@@ -487,9 +500,11 @@ Nettoyer	Temizle
 Nettoyer %1 ?	%1 temizlensin mi?
 Nettoyer le téléphone	Telefonu temizle
 Nettoyer les fichiers inutiles ?	Gereksiz dosyalar temizlensin mi?
+Nettoyer ›	Temizle ›
 Newsletters et notifications…	Bültenler ve bildirimler…
 Newsletters et pubs	Bültenler ve reklamlar
 Newsletters, pubs, notifications et mails en double.	Bültenler, reklamlar, bildirimler ve kopya e-postalar.
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	Ne isim, ne numara, ne e-posta: içinde hiçbir şey yok.
 Nombre de fichiers dans le mail	E-postadaki dosya sayısı
 Normale	Normal
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 aydan daha önce WhatsApp veya Telegram ile alınan sesli notlar, ses dosyaları ve belgeler. Fotoğraf ve videolar “WhatsApp medyaları”nda. Kontrol edilmeli.
@@ -604,6 +619,7 @@ Rien n'a été vidé	Hiçbir şey temizlenmedi
 Rien n'est perdu	Hiçbir şey kaybolmaz
 Rien n'est protégé pour l'instant.	Henüz korunan bir şey yok.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	İznin olmadan hiçbir şey silinmez: her şey çöp kutusundan geçer.
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	Hiçbir şey silinmez. Yeniden ayırmak için Android'in Kişiler uygulamasında kişiyi açıp «Ayır»a dokun.
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Açılacak yer yok: hiçbir eski fotoğraf henüz yedekte değil. Önce «Tüm fotoğraflarımı yedekle»yi çalıştır.
 Rien à nettoyer	Temizlenecek bir şey yok
 Rien à nettoyer · Suivant ›	Temizlenecek bir şey yok · İleri ›
@@ -616,9 +632,12 @@ Réduire mes vidéos	Videolarımı küçült
 Réglages avancés	Gelişmiş ayarlar
 Réglages de stockage Android	Android depolama ayarları
 Réponse du serveur : %1	Sunucu yanıtı: %1
+Réunir	Birleştir
+Réunir %1 ?	%1 birleştirilsin mi?
 SAUVEGARDE	YEDEKLEME
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	Fotoğraflara erişim olmadan Clean Smart hiçbir şeyi inceleyemez.
 Sans risque	Risksiz
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	«Kullanım verilerine erişim» olmadan yalnızca fotoğraf ve videoları sayabilirim. Onunla her şeyi görürsün: uygulamalar, önbellekler, müzikler… Hiçbir şey hiçbir yere gönderilmez.
 Santé	Sağlık
 Sauvegarde %1 / %2	Yedek %1 / %2
 Sauvegarde automatique chaque nuit	Her gece otomatik yedek
@@ -658,6 +677,7 @@ Supprimer %1 ?	%1 silinsin mi?
 Supprimer ce fichier du téléphone ?	Bu dosya telefondan silinsin mi?
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	Her dosyayı kopyalanıp doğrulandıktan sonra telefondan sil (önerilen: yer açık kalır)
 Supprimer les doublons	Kopyaları sil
+Supprimer les fiches vides	Boş kayıtları sil
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	Gmail'de gelen kutusunda kalırlar ve «Korunanlar» etiketi alırlar. Her gece yeniden.
 Sur Google Takeout, en 1 minute	Google Takeout'ta, 1 dakikada
 Sur account.apple.com → Mots de passe pour applications → en créer un.	account.apple.com → Uygulamaya özel parolalar → bir tane oluştur.
@@ -709,6 +729,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Açmak için bir dosya
 Touche un mail pour le garder.	Saklamak için bir e-postaya dokun.
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	Korumak (🛡️) veya korumayı kaldırmak için bir e-postaya dokun.
 Touche une image pour la cocher · appui long pour la voir en grand	İşaretlemek için bir resme dokun · büyük görmek için uzun bas
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	Temizlemek için bir satıra dokun. Burada yalnızca bakılır: hiçbir şey değişmez.
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Bir fotoğrafa dokunup işaretle, sonra "Temizle". Uzun basınca büyük görünür. Her şey çöpe gider ve geri alabilirsin.
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Korumak (🛡️) veya korumayı kaldırmak için bir fotoğrafa dokun. Uzun bas: büyüt.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	“Depolama”ya, sonra “Önbelleği temizle”ye dokun, sonra Clean Smart’a dön.
@@ -788,6 +809,7 @@ Vider la corbeille Clean Smart ?	Clean Smart çöp kutusu boşaltılsın mı?
 Vider la corbeille maintenant	Çöp kutusunu şimdi boşalt
 Vider les caches	Önbellekleri temizle
 Vider maintenant	Şimdi boşalt
+Vidéos	Videolar
 Vieux fichiers de messagerie (plus de 6 mois)	Eski mesajlaşma dosyaları (6 aydan eski)
 Vieux fichiers de messagerie…	Eski mesajlaşma dosyaları…
 Vieux mails vers la corbeille…	Eski e-postalar çöp kutusuna…
@@ -827,6 +849,12 @@ erreurs	hata
 expéditeur	gönderen
 expéditeurs	gönderen
 fais le ménage de ta boîte mail	posta kutunu temizle
+fiche	kayıt
+fiche vide	boş kayıt
+fiche à réunir	birleştirilecek kayıt
+fiches	kayıt
+fiches vides	boş kayıt
+fiches à réunir	birleştirilecek kayıt
 fichier	dosya
 fichier copié	dosya kopyalandı
 fichier copié et vérifié	dosya kopyalandı ve doğrulandı
@@ -851,8 +879,12 @@ mails	e-posta
 mails remis	e-posta geri alındı
 mails à la corbeille	e-posta çöpte
 nettoie les fichiers inutiles du téléphone	telefonun gereksiz dosyalarını temizle
+nom sans numéro ni mail	numarasız ve e-postasız isim
+noms sans numéro ni mail	numarasız ve e-postasız isimler
 nouveau fichier	yeni dosya
 nouveaux fichiers	yeni dosya
+numéro sans nom	isimsiz numara
+numéros sans nom	isimsiz numara
 pas à pas	adım adım
 photo	fotoğraf
 photo gardée	tutulan fotoğraf
@@ -952,6 +984,8 @@ vieux mails	eski e-posta
 ✅ %1 : %2 récupérés	✅ %1: %2 geri kazanıldı
 ✅ %1 : terminé et vérifié.\n	✅ %1: bitti ve doğrulandı.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 kopya silindi
+✅ %1 fiche(s) réunie(s)	✅ %1 kişi birleştirildi
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ %1 boş kişi silindi
 ✅ %1 mail(s) mis à la corbeille	✅ %1 e-posta çöp kutusuna taşındı
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 e-posta kaydedildi · %2 PDF · CleanSmart/Mails/index.html arşivi güncel
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 önemli e-posta güvende · %2 PDF toplandı · index.html arşivi güncel
@@ -966,6 +1000,8 @@ vieux mails	eski e-posta
 ✅ Boîte mail connectée	✅ Posta kutusu bağlandı
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Disk kontrol edildi: %1 yeniden okundu, hiçbiri bozuk değil.
 ✅ Doublons supprimés (démonstration)	✅ Kopyalar silindi (tanıtım)
+✅ Fiches réunies (démonstration)	✅ Kişiler birleştirildi (demo)
+✅ Fiches vides supprimées (démonstration)	✅ Boş kişiler silindi (demo)
 ✅ Fichier %1 terminé	✅ Dosya %1 bitti
 ✅ La copie sur le disque est complète et vérifiée.	✅ Diskteki kopya tam ve doğrulandı.
 ✅ Mails sauvegardés (démonstration)	✅ E-postalar kaydedildi (tanıtım)
@@ -1062,7 +1098,10 @@ vieux mails	eski e-posta
 📂 Traiter un fichier ZIP	📂 Bir ZIP dosyası işle
 📂 Traiter un fichier ZIP à la main	📂 Bir ZIP dosyasını elle işle
 📅 Ton rapport du mois	📅 Aylık raporun
+📇 Ouvrir mes contacts	📇 Kişilerimi aç
 📈 Mon historique	📈 Geçmişim
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Yeni: «Yerim nereye gidiyor?». Bir halka ve çubuklar: fotoğraflar, videolar, uygulamalar, önbellekler… Temizlemek için bir satıra dokun.
+📊 Où part ma place ?	📊 Yerim nereye gidiyor?
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Çubuğun altındaki küçük pano her şeyin iyi çalıştığını gösterir.
 📎 Gros mails	📎 Büyük e-postalar
 📕 Cocher les PDF	📕 PDF'leri işaretle
@@ -1158,6 +1197,8 @@ vieux mails	eski e-posta
 🧊 Vider les caches	🧊 Önbellekleri temizle
 🧊 Vider les caches pas à pas	🧊 Önbellekleri adım adım temizle
 🧊 Vider son cache	🧊 Önbelleğini temizle
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Daha eksiksiz kişiler: birleştirilecek kayıtlar (hiçbir şey silinmez), boş kayıtlar, isimsiz numaralar.
+🧩 Réunir les fiches	🧩 Kişileri birleştir
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 kopya ve 🎞️ %2 seri çekim fotoğrafı ayrıldı\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 kopyalar   🎞️ başarısız seri çekimler\n📱 ekran görüntüleri   🎬 büyük videolar\n💬 WhatsApp medyası   👥 kopya kişiler\n✉️ bültenler ve büyük e-postalar
 🧭 Ménage	🧭 Temizlik

@@ -606,6 +606,30 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         say(Tr.t("✅ %1 doublon(s) supprimé(s)", fmtNum(n)))
     }
 
+    /** 2.3.16 : REUNIR les fiches proches (meme numero, noms differents). Rien n'est efface : Android les montre comme un seul contact. */
+    fun reunirContacts() = run(Tr.t("Contacts à réunir")) {
+        val r = contacts ?: return@run
+        if (demo) { demoAttente(Tr.t("Contacts à réunir")); contacts = r.copy(proches = emptyList()); say(Tr.t("✅ Fiches réunies (démonstration)")); return@run }
+        val n = withContext(Dispatchers.IO) { contactsCleaner.reunir(r.proches) }
+        contacts = withContext(Dispatchers.IO) { contactsCleaner.scan() }
+        say(Tr.t("✅ %1 fiche(s) réunie(s)", fmtNum(n)))
+    }
+
+    /** 2.3.16 : supprimer les fiches totalement vides (ni nom, ni numero, ni mail). Le .vcf est fait d'abord si la sauvegarde est active. */
+    fun supprimerContactsVides() = run(Tr.t("Contacts vides")) {
+        val r = contacts ?: return@run
+        if (demo) { demoAttente(Tr.t("Contacts vides")); contacts = r.copy(vides = emptyList()); say(Tr.t("✅ Fiches vides supprimées (démonstration)")); return@run }
+        val ids = r.vides
+        if (ids.isEmpty()) return@run
+        val tree = settings.backupTree
+        if (settings.backupBeforeDelete && backup.isUsable(tree)) {
+            withContext(Dispatchers.IO) { backup.saveContacts(tree!!, contactsCleaner.lookupKeys(ids)) }
+        }
+        val n = withContext(Dispatchers.IO) { contactsCleaner.delete(ids) }
+        contacts = withContext(Dispatchers.IO) { contactsCleaner.scan() }
+        say(Tr.t("✅ %1 fiche(s) vide(s) supprimée(s)", fmtNum(n)))
+    }
+
     // ------------------------------------------------------------------ mails
 
     fun connectMail(p: Provider, host: String, email: String, password: String, onOk: () -> Unit) = run(Tr.t("Connexion à la messagerie")) {
@@ -745,6 +769,19 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     /** Relit la liste sans sablier (au retour de la desinstallation). */
+    // ------------------------------------------------------------------ « Où part ma place ? » (2.3.16)
+
+    private val placeMoteur = com.jmdargere.cleansmart.data.Place(app, applisMoteur)
+    var place by mutableStateOf<com.jmdargere.cleansmart.data.PlaceMesure?>(null); private set
+
+    /** Mesure la place prise par famille (lecture seule, rien n'est touche). */
+    fun chargerPlace() {
+        refreshStorage()
+        val st = storage
+        if (demo) { place = com.jmdargere.cleansmart.data.Place.demo(st.total, st.free); return }
+        viewModelScope.launch { place = withContext(Dispatchers.IO) { placeMoteur.mesurer(st.total, st.free) } }
+    }
+
     fun rafraichirApplis() { viewModelScope.launch { applis = withContext(Dispatchers.IO) { applisMoteur.lister() } } }
 
     // ------------------------------------------------------------------ vider les caches (2.3.14)

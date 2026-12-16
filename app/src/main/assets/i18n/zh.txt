@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	已备份 %1 个文件
 %1 gardés	已保留 %1
 %1 jetés	已删除 %1
+%1 libres	可用 %1
 %1 libres sur %2	%2 中剩余 %1
 %1 libérés sur le téléphone	手机上已释放 %1
 %1 mails	%1 封邮件
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	已选 %1 / %2 · %3
 %1 sur %2 fichiers faits	已完成 %1 / %2 个文件
 %1 sur %2 · %3	%1 / %2 · %3
+%1 utilisés sur %2	已用 %1，共 %2
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	%1 将进入相册回收站（30 天内可恢复）。
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1 进入相册回收站（30 天内可恢复）。
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2：重复、多余连拍、全黑或全白照片、超过一个月的截图。最好的会保留。
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · 数据与隐私
 Appli %1 sur %2	第 %1 个应用，共 %2 个
 Appliquer « toujours jeter » maintenant	立即执行「总是删除」
+Applis	应用
 Appui long sur un mail : le lire.	长按邮件即可阅读。
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	复制后，从手机中移除已安全复制的内容（绝不包括 🛡️ 项目、你的联系人和重要邮件）
 Arrêt après le fichier en cours…	当前文件完成后停止…
@@ -117,6 +120,7 @@ Arrêter	停止
 Arrêter le mode automatique ?	停止自动模式？
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	已停止。已复制的文件都安全；其余文件下次复制，不会重复。
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	提示：在设置 › 应用中，点一个应用（Chrome、Facebook…）› 存储 › 「清除缓存」。
+Attention : la suppression est synchronisée avec ton compte (Google…).	注意：删除会与你的账号（Google 等）同步。
 Aucun contact en double	没有重复联系人
 Aucun dossier choisi	未选择文件夹
 Aucun dossier de sauvegarde	没有备份文件夹
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	没有可以再压缩的视频。
 Autoriser	允许
 Autre	其他
+Autres (documents, système…)	其他（文档、系统…）
 Autres fichiers d'installation (.apk)	其他安装文件（.apk）
 Avant tout : analyser	首先：分析
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	开启「使用情况访问权限」后，Clean Smart 能看到每个应用的实际大小以及你多久没打开它。不会向任何地方发送任何内容。
@@ -155,6 +160,7 @@ CONSEILLÉ	推荐
 CONTACT	联系方式
 CONTACTS	联系人
 Cache : %1	缓存：%1
+Caches des applis	应用缓存
 Captures d'écran	截图
 Carte SD, clé USB, Drive… choisis où tu veux	SD 卡、U 盘、Drive… 随你选择
 Carte SD, clé USB, Google Drive…	SD 卡、U 盘、Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart 读取最近的 3,000 封邮件（不会删除任何内容）。
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart 未经你同意不会删除任何内容：一切先进回收站，你保护的内容绝不会被建议删除。
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart 绝不删除它们，安全存放时也总会包含。带 ⭐ 的照片同样受到保护。
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	Clean Smart 不会删除这些：请你在“通讯录”应用中补全或移除它们。
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart 会查看你的手机、照片和邮箱。这一步不会删除任何东西。
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart 查看你的所有照片（不会删除任何内容）。
 Clean Smart trouve en un clic :	Clean Smart 一键找出：
@@ -222,6 +229,8 @@ Connexion impossible : 	无法连接：
 Connexion à la messagerie	正在连接邮件服务
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	建议：我已做了第 2 份副本（另一块磁盘或电脑）。
 Contacts en double	重复联系人
+Contacts vides	空联系人
+Contacts à réunir	待合并的联系人
 Continuer quand même	仍然继续
 Copie automatique	自动复制
 Copier les fichiers un par un	逐个复制文件
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	演示…
 Déplacement vers la corbeille…	正在移至回收站…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	默认关闭。开启后，每次清理前都会把照片（和 .vcf 联系人）复制到文件夹，以防万一。
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	会先导出为 .vcf 文件，保存到你的备份文件夹。
 Elles sont déjà toutes en favori 👍	它们都已是收藏 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	演示模式下不会处理任何文件。退出演示（选项）后才能真正执行。
 En pleine forme	状态极佳
@@ -346,6 +356,7 @@ Je libère la boîte	我清空邮箱
 Je libère la place	我释放空间
 Je lis le mail…	正在读取邮件…
 Je lis les mails…	正在读取邮件…
+Je mesure…	正在测量…
 Je mets l'important à l'abri	我保护重要内容
 Je mets à l'abri	我做好备份
 Je mets à l'abri les bonnes	我保护好照片
@@ -471,6 +482,7 @@ Mon historique	我的历史
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	用虚构的照片、邮件和联系人展示应用。不会触碰手机上的任何内容：非常适合介绍 Clean Smart。
 Mot de passe (vide = garder l'actuel)	密码（留空 = 保留当前密码）
 Mot de passe d'application	应用专用密码
+Musiques et audio	音乐和音频
 Médias WhatsApp	WhatsApp 媒体
 Ménage complet	全面清理
 Ménage fait aujourd'hui	今天已清理
@@ -479,6 +491,7 @@ Ménage guidé	引导式清理
 Ménage guidé des mails	邮件引导式清理
 Ménage sûr de la boîte mail	邮箱安全清理
 Ménage terminé !	清理完成！
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	号码相同，名字略有不同（“Marie”和“Marie Dupont”）。合并不会删除任何东西：安卓会把它们显示为一个联系人，保留所有号码、邮箱和照片。
 NOUVEAU	新
 Nettoyage de la boîte mail	正在清理邮箱
 Nettoyage des fichiers inutiles	正在清理无用文件
@@ -487,9 +500,11 @@ Nettoyer	清理
 Nettoyer %1 ?	清理 %1？
 Nettoyer le téléphone	清理手机
 Nettoyer les fichiers inutiles ?	清理无用文件？
+Nettoyer ›	清理 ›
 Newsletters et notifications…	订阅邮件和通知…
 Newsletters et pubs	订阅邮件和广告
 Newsletters, pubs, notifications et mails en double.	订阅邮件、广告、通知和重复邮件。
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	没有姓名、号码和邮箱：里面什么都没有。
 Nombre de fichiers dans le mail	邮件中的文件数
 Normale	正常
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 个月前通过 WhatsApp 或 Telegram 收到的语音、音频和文档。照片和视频在“WhatsApp 媒体”中。需要确认。
@@ -604,6 +619,7 @@ Rien n'a été vidé	没有清除任何内容
 Rien n'est perdu	什么都不会丢失
 Rien n'est protégé pour l'instant.	目前还没有受保护的内容。
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	未经你同意不会删除任何内容：一切都会经过回收站。
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	不会删除任何内容。如需再次分开，请在安卓“通讯录”应用中打开该联系人，然后点“分开”。
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	没有可释放的：备份中还没有旧照片。请先运行「备份我的所有照片」。
 Rien à nettoyer	没有需要清理的
 Rien à nettoyer · Suivant ›	没有需要清理的 · 下一步 ›
@@ -616,9 +632,12 @@ Réduire mes vidéos	缩小我的视频
 Réglages avancés	高级设置
 Réglages de stockage Android	Android 存储设置
 Réponse du serveur : %1	服务器回复：%1
+Réunir	合并
+Réunir %1 ?	合并 %1？
 SAUVEGARDE	备份
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	没有照片访问权限，Clean Smart 无法分析任何内容。
 Sans risque	无风险
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	没有“使用情况数据访问权限”，我只能统计照片和视频。有了它，你就能看到全部：应用、缓存、音乐……不会向任何地方发送任何内容。
 Santé	医疗
 Sauvegarde %1 / %2	备份 %1 / %2
 Sauvegarde automatique chaque nuit	每晚自动备份
@@ -658,6 +677,7 @@ Supprimer %1 ?	删除 %1？
 Supprimer ce fichier du téléphone ?	从手机删除此文件？
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	复制并核对后从手机删除每个文件（推荐：保持空间）
 Supprimer les doublons	删除重复
+Supprimer les fiches vides	删除空联系人
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	在 Gmail 中，它们留在收件箱并加上「受保护」标签。每晚重复。
 Sur Google Takeout, en 1 minute	在 Google Takeout，1 分钟
 Sur account.apple.com → Mots de passe pour applications → en créer un.	在 account.apple.com → App 专用密码 → 创建一个。
@@ -709,6 +729,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	点一个文件即可�
 Touche un mail pour le garder.	点一封邮件即可保留。
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	点按邮件以保护（🛡️）或取消保护。
 Touche une image pour la cocher · appui long pour la voir en grand	点图片勾选 · 长按查看大图
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	点击一行即可清理。这里只是查看：不会修改任何内容。
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	点一张照片勾选，然后点“清理”。长按可放大查看。所有内容都进回收站，可以全部恢复。
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	点按照片以保护（🛡️）或取消保护。长按：放大。
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	点击“存储空间”，再点击“清除缓存”，然后回到 Clean Smart。
@@ -788,6 +809,7 @@ Vider la corbeille Clean Smart ?	清空 Clean Smart 回收站？
 Vider la corbeille maintenant	立即清空回收站
 Vider les caches	清除缓存
 Vider maintenant	立即清空
+Vidéos	视频
 Vieux fichiers de messagerie (plus de 6 mois)	旧的聊天文件（超过 6 个月）
 Vieux fichiers de messagerie…	旧的聊天文件…
 Vieux mails vers la corbeille…	旧邮件移至回收站…
@@ -827,6 +849,12 @@ erreurs	个错误
 expéditeur	个发件人
 expéditeurs	个发件人
 fais le ménage de ta boîte mail	清理你的邮箱
+fiche	个
+fiche vide	个空联系人
+fiche à réunir	条待合并
+fiches	个
+fiches vides	个空联系人
+fiches à réunir	条待合并
 fichier	个文件
 fichier copié	个文件已复制
 fichier copié et vérifié	个文件已复制并核对
@@ -851,8 +879,12 @@ mails	封邮件
 mails remis	封邮件已恢复
 mails à la corbeille	封邮件进了回收站
 nettoie les fichiers inutiles du téléphone	清理手机上的无用文件
+nom sans numéro ni mail	个无号码无邮箱的姓名
+noms sans numéro ni mail	个无号码无邮箱的姓名
 nouveau fichier	个新文件
 nouveaux fichiers	个新文件
+numéro sans nom	个无姓名的号码
+numéros sans nom	个无姓名的号码
 pas à pas	一步一步
 photo	张照片
 photo gardée	张照片已保留
@@ -952,6 +984,8 @@ vieux mails	封旧邮件
 ✅ %1 : %2 récupérés	✅ %1：已收回 %2
 ✅ %1 : terminé et vérifié.\n	✅ %1：已完成并核对。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 已删除 %1 个重复
+✅ %1 fiche(s) réunie(s)	✅ 已合并 %1 个联系人
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ 已删除 %1 个空联系人
 ✅ %1 mail(s) mis à la corbeille	✅ 已将 %1 封邮件移入回收站
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 已保存 %1 封邮件 · %2 个 PDF · CleanSmart/Mails/index.html 存档已更新
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 封重要邮件已安全 · 已汇总 %2 个 PDF · index.html 存档已更新
@@ -966,6 +1000,8 @@ vieux mails	封旧邮件
 ✅ Boîte mail connectée	✅ 邮箱已连接
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ 磁盘已检查：重新读取 %1，无损坏。
 ✅ Doublons supprimés (démonstration)	✅ 重复已删除（演示）
+✅ Fiches réunies (démonstration)	✅ 已合并联系人（演示）
+✅ Fiches vides supprimées (démonstration)	✅ 已删除空联系人（演示）
 ✅ Fichier %1 terminé	✅ 文件 %1 已完成
 ✅ La copie sur le disque est complète et vérifiée.	✅ 磁盘上的副本完整且已核对。
 ✅ Mails sauvegardés (démonstration)	✅ 邮件已保存（演示）
@@ -1062,7 +1098,10 @@ vieux mails	封旧邮件
 📂 Traiter un fichier ZIP	📂 处理 ZIP 文件
 📂 Traiter un fichier ZIP à la main	📂 手动处理 ZIP 文件
 📅 Ton rapport du mois	📅 你的月度报告
+📇 Ouvrir mes contacts	📇 打开我的通讯录
 📈 Mon historique	📈 我的历史
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 新功能：“我的空间去哪了？”一个圆环和几条横杠：照片、视频、应用、缓存……点击一行即可清理。
+📊 Où part ma place ?	📊 我的空间去哪了？
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 进度条下方的小面板显示一切运行正常。
 📎 Gros mails	📎 大邮件
 📕 Cocher les PDF	📕 勾选 PDF
@@ -1158,6 +1197,8 @@ vieux mails	封旧邮件
 🧊 Vider les caches	🧊 清除缓存
 🧊 Vider les caches pas à pas	🧊 逐步清除缓存
 🧊 Vider son cache	🧊 清除缓存
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 更完整的联系人功能：待合并的联系人（不会删除任何内容）、空联系人、无姓名的号码。
+🧩 Réunir les fiches	🧩 合并联系人
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 已排除 %1 张重复和 🎞️ %2 张连拍照片\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 重复   🎞️ 失败的连拍\n📱 截图   🎬 大视频\n💬 WhatsApp 媒体   👥 重复联系人\n✉️ 订阅邮件和大邮件
 🧭 Ménage	🧭 清理

@@ -50,7 +50,8 @@ object Demo {
         ContactDup("Marie Dupont", "06 12 34 56 78", 1L, listOf(2L)),
         ContactDup("Garage Martin", "01 23 45 67 89", 3L, listOf(4L, 5L)),
         ContactDup("Docteur Leroy", "04 98 76 54 32", 6L, listOf(7L)),
-    ))
+    ), proches = listOf(ContactProche(listOf("Paul", "Paul Martin"), "06 55 44 33 22", listOf(10L, 11L))),
+        vides = listOf(12L, 13L), sansNom = listOf("06 99 88 77 66"), sansCoordonnees = listOf("Plombier"))
 
     val compte = MailAccount("demo@exemple.fr", "imap.exemple.fr", "GMAIL", true)
 

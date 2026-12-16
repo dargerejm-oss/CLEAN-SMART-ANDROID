@@ -12,6 +12,12 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.16 : (1) « 📊 Où part ma place ? » : `data/Place.kt` (`Place.mesurer` : `StorageStatsManager.queryExternalStatsForUser` + `queryStatsForUser` avec l'accès aux données d'utilisation ;
+  sans lui, seulement photos et vidéos par MediaStore) + `ui/Place.kt` (`Ecran.PLACE` : anneau + une barre par famille, la plus grosse d'abord ; chaque ligne ouvre l'outil qui nettoie : photos, applis, caches, fichiers inutiles) ;
+  lien sous la note de santé de l'accueil (`MonTelephone(openPlace)`), lecture seule, `vm.chargerPlace()`. (2) Contacts (`data/ContactsCleaner.kt`) : en plus des doublons exacts, `proches` (même numéro, noms différents)
+  à RÉUNIR par `AggregationExceptions.TYPE_KEEP_TOGETHER` (rien n'est supprimé, « Séparer » dans Contacts d'Android), `vides` (ni nom, ni numéro, ni mail, aucune donnée : seules fiches supprimables, .vcf d'abord),
+  `sansNom` et `sansCoordonnees` seulement listés + bouton « Ouvrir mes contacts ». Carte dans la section CONTACTS de `ui/App.kt` ; `vm.reunirContacts()`, `vm.supprimerContactsVides()`.
+  Idée venue d'une appli concurrente (tableau de stockage) ; rien copié. 41 textes (`store/i18n/textes_2_3_16.py`, `_16b.py`). Non compilé en local : vérifier le build GitHub, puis sur un téléphone.
 - 2.3.14 (suite) : (1) « 👯 Doublons de fichiers » dans `data/Inutiles.kt` (documents, musiques, archives ≥ 20 Ko identiques : taille → MD5 des 64 premiers Ko → MD5 complet, un exemplaire gardé, `sur=false`, corbeille Clean Smart 7 jours, 90 s maximum) ;
   (2) sauvegarde vers un cloud : `Backup.cloud(tree)` reconnaît OneDrive/Dropbox/Google Drive/Nextcloud d'après l'autorité du dossier choisi (sélecteur Android) ; seulement un texte d'explication à l'étape 4 (`vm.backupCloud()`), PAS de code d'envoi propre ; Google Drive n'expose pas toujours un dossier inscriptible : à vérifier sur un téléphone ;
   (3) « 📈 Mon historique » : `data/Historique.kt` (totaux par mois, prefs « historique », alimenté par `addFreed` et `Night`) + `ui/Historique.kt` (`HistoriqueDialog`, 6 barres) ouvert depuis `MonTelephone`. 11 textes de plus (`store/i18n/textes_2_3_14b.py`), 5 de plus au mode d'emploi.

@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	%1 αρχείο(α) αποθηκεύτηκαν
 %1 gardés	%1 κρατήθηκαν
 %1 jetés	%1 πετάχτηκαν
+%1 libres	%1 ελεύθερα
 %1 libres sur %2	%1 ελεύθερα από %2
 %1 libérés sur le téléphone	%1 ελευθερώθηκαν στο τηλέφωνο
 %1 mails	%1 email
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	%1 από %2 επιλεγμένα · %3
 %1 sur %2 fichiers faits	%1 από %2 αρχεία έγιναν
 %1 sur %2 · %3	%1 από %2 · %3
+%1 utilisés sur %2	%1 από %2 σε χρήση
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	%1 θα πάνε στον κάδο της Συλλογής (επαναφορά για 30 ημέρες).
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1 πάνε στον κάδο της Συλλογής (επαναφορά για 30 ημέρες).
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: διπλότυπα, περιττές ριπές, μαύρες ή λευκές φωτογραφίες, στιγμιότυπα πάνω από έναν μήνα. Κρατιούνται οι καλύτερες.
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · Δεδομένα και απόρρητο
 Appli %1 sur %2	Εφαρμογή %1 από %2
 Appliquer « toujours jeter » maintenant	Εφαρμογή «πάντα πέταμα» τώρα
+Applis	Εφαρμογές
 Appui long sur un mail : le lire.	Παρατεταμένο πάτημα σε email για να το διαβάσεις.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Μετά την αντιγραφή, αφαίρεσε από το τηλέφωνο ό,τι αντιγράφηκε με ασφάλεια (ποτέ τα 🛡️, οι επαφές σου ή τα σημαντικά email)
 Arrêt après le fichier en cours…	Διακοπή μετά το τρέχον αρχείο…
@@ -117,6 +120,7 @@ Arrêter	Διακοπή
 Arrêter le mode automatique ?	Διακοπή της αυτόματης λειτουργίας;
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Διακόπηκε. Τα αρχεία που ήδη αντιγράφηκαν είναι ασφαλή· τα υπόλοιπα την επόμενη φορά, χωρίς διπλότυπα.
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	Συμβουλή: στις Ρυθμίσεις › Εφαρμογές, πάτησε μια εφαρμογή (Chrome, Facebook…) › Αποθηκευτικός χώρος › «Διαγραφή προσωρινής μνήμης».
+Attention : la suppression est synchronisée avec ton compte (Google…).	Προσοχή: η διαγραφή συγχρονίζεται με τον λογαριασμό σου (Google…).
 Aucun contact en double	Καμία διπλή επαφή
 Aucun dossier choisi	Δεν επιλέχθηκε φάκελος
 Aucun dossier de sauvegarde	Κανένας φάκελος αντιγράφων
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	Κανένα βίντεο δεν μπόρεσε να μικρύνει περισσότερο.
 Autoriser	Να επιτρέπεται
 Autre	Άλλο
+Autres (documents, système…)	Άλλα (έγγραφα, σύστημα…)
 Autres fichiers d'installation (.apk)	Άλλα αρχεία εγκατάστασης (.apk)
 Avant tout : analyser	Πρώτα απ' όλα: ανάλυση
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	Με την «Πρόσβαση σε δεδομένα χρήσης», το Clean Smart βλέπει τον πραγματικό χώρο κάθε εφαρμογής και πόσο καιρό δεν την έχεις ανοίξει. Τίποτα δεν στέλνεται πουθενά.
@@ -155,6 +160,7 @@ CONSEILLÉ	ΠΡΟΤΕΙΝΕΤΑΙ
 CONTACT	ΕΠΙΚΟΙΝΩΝΙΑ
 CONTACTS	ΕΠΑΦΕΣ
 Cache : %1	Προσωρινή μνήμη: %1
+Caches des applis	Προσωρινές μνήμες εφαρμογών
 Captures d'écran	Στιγμιότυπα οθόνης
 Carte SD, clé USB, Drive… choisis où tu veux	Κάρτα SD, στικάκι USB, Drive… διάλεξε όπου θέλεις
 Carte SD, clé USB, Google Drive…	Κάρτα SD, στικάκι USB, Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Το Clean Smart διαβάζει τα τελευταία 3.000 email (δεν διαγράφεται τίποτα).
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Το Clean Smart δεν διαγράφει τίποτα χωρίς την έγκρισή σου: όλα περνούν από κάδο και ό,τι προστατεύεις δεν προτείνεται ποτέ για διαγραφή.
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Το Clean Smart δεν τα διαγράφει ποτέ και το ασφαλές αντίγραφο τα περιλαμβάνει πάντα. Οι φωτογραφίες με ⭐ προστατεύονται επίσης.
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	Το Clean Smart δεν διαγράφει αυτές: εσύ τις συμπληρώνεις ή τις αφαιρείς στην εφαρμογή Επαφές.
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Το Clean Smart κοιτάζει το κινητό, τις φωτογραφίες και το email σου. Σε αυτό το βήμα δεν διαγράφεται τίποτα.
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Το Clean Smart κοιτάζει όλες τις φωτογραφίες σου (δεν διαγράφεται τίποτα).
 Clean Smart trouve en un clic :	Το Clean Smart βρίσκει με ένα πάτημα:
@@ -222,6 +229,8 @@ Connexion impossible : 	Αδύνατη η σύνδεση:
 Connexion à la messagerie	Σύνδεση στο email
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Προτείνεται: έκανα 2ο αντίγραφο (άλλος δίσκος ή υπολογιστής).
 Contacts en double	Διπλές επαφές
+Contacts vides	Κενές επαφές
+Contacts à réunir	Επαφές προς ένωση
 Continuer quand même	Συνέχεια ούτως ή άλλως
 Copie automatique	Αυτόματη αντιγραφή
 Copier les fichiers un par un	Αντιγραφή των αρχείων ένα ένα
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	Επίδειξη…
 Déplacement vers la corbeille…	Μεταφορά στον κάδο…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	Απενεργοποιημένο από προεπιλογή. Αν το ενεργοποιήσεις, οι φωτογραφίες (και οι επαφές σε .vcf) αντιγράφονται στον φάκελο πριν από κάθε καθαρισμό, για ασφάλεια.
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	Εξάγονται πρώτα σε αρχείο .vcf στον φάκελο αντιγράφων ασφαλείας σου.
 Elles sont déjà toutes en favori 👍	Είναι ήδη όλες αγαπημένες 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	Στην επίδειξη δεν επεξεργάζεται κανένα αρχείο. Βγες από την επίδειξη (Επιλογές) για να το κάνεις στ' αλήθεια.
 En pleine forme	Σε άριστη φόρμα
@@ -345,6 +355,7 @@ Je libère la boîte	Αδειάζω το γραμματοκιβώτιο
 Je libère la place	Ελευθερώνω χώρο
 Je lis le mail…	Διαβάζω το email…
 Je lis les mails…	Διαβάζω τα email…
+Je mesure…	Μετράω…
 Je mets l'important à l'abri	Βάζω τα σημαντικά σε ασφαλές μέρος
 Je mets à l'abri	Κρατάω ασφαλές αντίγραφο
 Je mets à l'abri les bonnes	Βάζω τις καλές σε ασφαλές μέρος
@@ -470,6 +481,7 @@ Mon historique	Το ιστορικό μου
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	Δείχνει την εφαρμογή με ψεύτικες φωτογραφίες, email και επαφές. Δεν αγγίζεται τίποτα στο τηλέφωνο: ιδανικό για παρουσίαση του Clean Smart.
 Mot de passe (vide = garder l'actuel)	Κωδικός (κενό = κρατάει τον τωρινό)
 Mot de passe d'application	Κωδικός εφαρμογής
+Musiques et audio	Μουσική και ήχος
 Médias WhatsApp	Πολυμέσα WhatsApp
 Ménage complet	Πλήρης καθαρισμός
 Ménage fait aujourd'hui	Καθαρίστηκε σήμερα
@@ -478,6 +490,7 @@ Ménage guidé	Καθοδηγούμενος καθαρισμός
 Ménage guidé des mails	Καθοδηγούμενος καθαρισμός των email
 Ménage sûr de la boîte mail	Ασφαλής καθαρισμός του γραμματοκιβωτίου
 Ménage terminé !	Ο καθαρισμός τελείωσε!
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	Ίδιος αριθμός, ελαφρώς διαφορετικά ονόματα («Marie» και «Marie Dupont»). Η ένωση δεν διαγράφει τίποτα: το Android τις εμφανίζει ως μία επαφή, με όλους τους αριθμούς, τα email και τις φωτογραφίες.
 NOUVEAU	ΝΕΟ
 Nettoyage de la boîte mail	Καθαρισμός του γραμματοκιβωτίου
 Nettoyage des fichiers inutiles	Καθαρισμός άχρηστων αρχείων
@@ -486,9 +499,11 @@ Nettoyer	Καθαρισμός
 Nettoyer %1 ?	Καθαρισμός %1;
 Nettoyer le téléphone	Καθαρισμός του τηλεφώνου
 Nettoyer les fichiers inutiles ?	Καθαρισμός των άχρηστων αρχείων;
+Nettoyer ›	Καθαρισμός ›
 Newsletters et notifications…	Ενημερωτικά και ειδοποιήσεις…
 Newsletters et pubs	Ενημερωτικά και διαφημίσεις
 Newsletters, pubs, notifications et mails en double.	Ενημερωτικά, διαφημίσεις, ειδοποιήσεις και διπλά email.
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	Ούτε όνομα, ούτε αριθμός, ούτε email: δεν υπάρχει τίποτα μέσα.
 Nombre de fichiers dans le mail	Αριθμός αρχείων στο email
 Normale	Κανονικά
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	Φωνητικές σημειώσεις, ήχοι και έγγραφα που λήφθηκαν μέσω WhatsApp ή Telegram πριν από πάνω από 6 μήνες. Οι φωτογραφίες και τα βίντεο είναι στα «Πολυμέσα WhatsApp». Προς έλεγχο.
@@ -603,6 +618,7 @@ Rien n'a été vidé	Δεν καθαρίστηκε τίποτα
 Rien n'est perdu	Δεν χάνεται τίποτα
 Rien n'est protégé pour l'instant.	Δεν υπάρχει ακόμη τίποτα προστατευμένο.
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	Τίποτα δεν διαγράφεται χωρίς τη συγκατάθεσή σου: όλα περνούν από τον κάδο.
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	Δεν διαγράφεται τίποτα. Για να τις διαχωρίσεις ξανά, άνοιξε την επαφή στην εφαρμογή Επαφές του Android και πάτησε «Διαχωρισμός».
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	Τίποτα για ελευθέρωση: καμία παλιά φωτογραφία δεν είναι ακόμα στο αντίγραφο. Τρέξε πρώτα «Αντίγραφο όλων των φωτογραφιών μου».
 Rien à nettoyer	Τίποτα για καθάρισμα
 Rien à nettoyer · Suivant ›	Τίποτα για καθάρισμα · Επόμενο ›
@@ -615,9 +631,12 @@ Réduire mes vidéos	Μείωση των βίντεό μου
 Réglages avancés	Ρυθμίσεις για προχωρημένους
 Réglages de stockage Android	Ρυθμίσεις αποθηκευτικού χώρου Android
 Réponse du serveur : %1	Απάντηση διακομιστή: %1
+Réunir	Ένωση
+Réunir %1 ?	Ένωση %1;
 SAUVEGARDE	ΑΝΤΙΓΡΑΦΟ ΑΣΦΑΛΕΙΑΣ
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	Χωρίς πρόσβαση στις φωτογραφίες, το Clean Smart δεν μπορεί να αναλύσει τίποτα.
 Sans risque	Χωρίς κίνδυνο
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	Χωρίς «Πρόσβαση σε δεδομένα χρήσης» μπορώ να μετρήσω μόνο φωτογραφίες και βίντεο. Με αυτήν βλέπεις τα πάντα: εφαρμογές, προσωρινές μνήμες, μουσική… Τίποτα δεν στέλνεται πουθενά.
 Santé	Υγεία
 Sauvegarde %1 / %2	Αντίγραφο %1 / %2
 Sauvegarde automatique chaque nuit	Αυτόματο αντίγραφο κάθε νύχτα
@@ -657,6 +676,7 @@ Supprimer %1 ?	Διαγραφή %1;
 Supprimer ce fichier du téléphone ?	Διαγραφή αυτού του αρχείου από το τηλέφωνο;
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	Διαγραφή κάθε αρχείου από το τηλέφωνο αφού αντιγραφεί και ελεγχθεί (προτείνεται: κρατά ελεύθερο χώρο)
 Supprimer les doublons	Διαγραφή των διπλοτύπων
+Supprimer les fiches vides	Διαγραφή κενών επαφών
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	Στο Gmail μένουν στα εισερχόμενα και παίρνουν ετικέτα «Προστατευμένα». Επαναλαμβάνεται κάθε νύχτα.
 Sur Google Takeout, en 1 minute	Στο Google Takeout, σε 1 λεπτό
 Sur account.apple.com → Mots de passe pour applications → en créer un.	Στο account.apple.com → Κωδικοί για εφαρμογές → φτιάξε έναν.
@@ -708,6 +728,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	Πάτα ένα αρχ
 Touche un mail pour le garder.	Πάτα ένα email για να το κρατήσεις.
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	Άγγιξε ένα email για να το προστατεύσεις (🛡️) ή να αφαιρέσεις την προστασία.
 Touche une image pour la cocher · appui long pour la voir en grand	Πάτα μια εικόνα για να την επιλέξεις · παρατεταμένο πάτημα για μεγάλη προβολή
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	Άγγιξε μια γραμμή για να την καθαρίσεις. Εδώ απλώς κοιτάμε: τίποτα δεν αλλάζει.
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	Πάτα μια φωτογραφία για να την επιλέξεις, μετά «Καθάρισμα». Παρατεταμένο πάτημα τη δείχνει μεγάλη. Όλα πάνε στον κάδο και μπορείς να τα επαναφέρεις.
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	Άγγιξε μια φωτογραφία για να την προστατεύσεις (🛡️) ή να αφαιρέσεις την προστασία. Παρατεταμένο πάτημα: μεγέθυνση.
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	Πάτα «Αποθηκευτικός χώρος», μετά «Εκκαθάριση προσωρινής μνήμης» και γύρνα στο Clean Smart.
@@ -787,6 +808,7 @@ Vider la corbeille Clean Smart ?	Να αδειάσει ο κάδος του Clea
 Vider la corbeille maintenant	Άδειασμα του κάδου τώρα
 Vider les caches	Καθάρισμα προσωρινών μνημών
 Vider maintenant	Άδειασμα τώρα
+Vidéos	Βίντεο
 Vieux fichiers de messagerie (plus de 6 mois)	Παλιά αρχεία μηνυμάτων (πάνω από 6 μήνες)
 Vieux fichiers de messagerie…	Παλιά αρχεία μηνυμάτων…
 Vieux mails vers la corbeille…	Παλιά email στον κάδο…
@@ -826,6 +848,12 @@ erreurs	σφάλματα
 expéditeur	αποστολέας
 expéditeurs	αποστολείς
 fais le ménage de ta boîte mail	καθάρισε το γραμματοκιβώτιό σου
+fiche	επαφή
+fiche vide	κενή επαφή
+fiche à réunir	επαφή προς ένωση
+fiches	επαφές
+fiches vides	κενές επαφές
+fiches à réunir	επαφές προς ένωση
 fichier	αρχείο
 fichier copié	αρχείο αντιγράφηκε
 fichier copié et vérifié	αρχείο αντιγράφηκε και ελέγχθηκε
@@ -850,8 +878,12 @@ mails	email
 mails remis	email επανήλθαν
 mails à la corbeille	email στον κάδο
 nettoie les fichiers inutiles du téléphone	καθάρισε τα άχρηστα αρχεία του τηλεφώνου
+nom sans numéro ni mail	όνομα χωρίς αριθμό ή email
+noms sans numéro ni mail	ονόματα χωρίς αριθμό ή email
 nouveau fichier	νέο αρχείο
 nouveaux fichiers	νέα αρχεία
+numéro sans nom	αριθμός χωρίς όνομα
+numéros sans nom	αριθμοί χωρίς όνομα
 pas à pas	βήμα βήμα
 photo	φωτογραφία
 photo gardée	φωτογραφία κρατήθηκε
@@ -951,6 +983,8 @@ vieux mails	παλιά email
 ✅ %1 : %2 récupérés	✅ %1: ανακτήθηκαν %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: ολοκληρώθηκε και ελέγχθηκε.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 διπλότυπο(α) διαγράφηκαν
+✅ %1 fiche(s) réunie(s)	✅ Ενώθηκαν %1 επαφές
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ Διαγράφηκαν %1 κενές επαφές
 ✅ %1 mail(s) mis à la corbeille	✅ %1 email μετακινήθηκαν στον κάδο
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 email αποθηκεύτηκαν · %2 PDF · αρχείο CleanSmart/Mails/index.html ενημερωμένο
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ %1 σημαντικά email ασφαλή · %2 PDF μαζεμένα · αρχείο index.html ενημερωμένο
@@ -965,6 +999,8 @@ vieux mails	παλιά email
 ✅ Boîte mail connectée	✅ Το γραμματοκιβώτιο συνδέθηκε
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Ο δίσκος ελέγχθηκε: %1 ξαναδιαβάστηκαν, καμία κατεστραμμένη.
 ✅ Doublons supprimés (démonstration)	✅ Τα διπλότυπα διαγράφηκαν (επίδειξη)
+✅ Fiches réunies (démonstration)	✅ Οι επαφές ενώθηκαν (επίδειξη)
+✅ Fiches vides supprimées (démonstration)	✅ Οι κενές επαφές διαγράφηκαν (επίδειξη)
 ✅ Fichier %1 terminé	✅ Το αρχείο %1 ολοκληρώθηκε
 ✅ La copie sur le disque est complète et vérifiée.	✅ Το αντίγραφο στον δίσκο είναι πλήρες και ελεγμένο.
 ✅ Mails sauvegardés (démonstration)	✅ Τα email αποθηκεύτηκαν (επίδειξη)
@@ -1061,7 +1097,10 @@ vieux mails	παλιά email
 📂 Traiter un fichier ZIP	📂 Επεξεργασία αρχείου ZIP
 📂 Traiter un fichier ZIP à la main	📂 Επεξεργασία αρχείου ZIP με το χέρι
 📅 Ton rapport du mois	📅 Η μηνιαία αναφορά σου
+📇 Ouvrir mes contacts	📇 Άνοιγμα των επαφών μου
 📈 Mon historique	📈 Το ιστορικό μου
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Νέο: «Πού πάει ο χώρος μου;». Ένας δακτύλιος και μπάρες: φωτογραφίες, βίντεο, εφαρμογές, προσωρινές μνήμες… Άγγιξε μια γραμμή για να την καθαρίσεις.
+📊 Où part ma place ?	📊 Πού πάει ο χώρος μου;
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 Ένας μικρός πίνακας κάτω από τη μπάρα δείχνει ότι όλα πάνε καλά.
 📎 Gros mails	📎 Μεγάλα email
 📕 Cocher les PDF	📕 Επιλογή των PDF
@@ -1157,6 +1196,8 @@ vieux mails	παλιά email
 🧊 Vider les caches	🧊 Καθάρισμα προσωρινών μνημών
 🧊 Vider les caches pas à pas	🧊 Καθάρισε τις προσωρινές μνήμες βήμα βήμα
 🧊 Vider son cache	🧊 Άδειασμα προσωρινής μνήμης
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Πιο πλήρεις επαφές: επαφές προς ένωση (δεν διαγράφεται τίποτα), κενές επαφές, αριθμοί χωρίς όνομα.
+🧩 Réunir les fiches	🧩 Ένωση επαφών
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 %1 διπλότυπα και 🎞️ %2 φωτογραφίες ριπής παραμερίστηκαν\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 τα διπλότυπα   🎞️ οι αποτυχημένες φωτογραφίες σε ριπή\n📱 τα στιγμιότυπα οθόνης   🎬 τα μεγάλα βίντεο\n💬 τα πολυμέσα WhatsApp   👥 οι διπλές επαφές\n✉️ τα ενημερωτικά και τα μεγάλα email
 🧭 Ménage	🧭 Καθαρισμός

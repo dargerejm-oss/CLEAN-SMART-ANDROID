@@ -39,6 +39,7 @@
 %1 fichier(s) sauvegardé(s)	สำรองแล้ว %1 ไฟล์
 %1 gardés	เก็บไว้ %1
 %1 jetés	ทิ้งแล้ว %1
+%1 libres	ว่าง %1
 %1 libres sur %2	ว่าง %1 จาก %2
 %1 libérés sur le téléphone	ได้พื้นที่บนโทรศัพท์ %1
 %1 mails	%1 อีเมล
@@ -58,6 +59,7 @@
 %1 sur %2 choisis · %3	เลือก %1 จาก %2 · %3
 %1 sur %2 fichiers faits	เสร็จ %1 จาก %2 ไฟล์
 %1 sur %2 · %3	%1 จาก %2 · %3
+%1 utilisés sur %2	ใช้ไป %1 จาก %2
 %1 vont aller dans la corbeille de la Galerie (récupérables 30 jours).	%1 จะไปที่ถังขยะของแกลเลอรี (กู้คืนได้ 30 วัน)
 %1 vont dans la corbeille de la Galerie (récupérables 30 jours).	%1 ไปที่ถังขยะของแกลเลอรี (กู้คืนได้ 30 วัน)
 %1 · %2 : doublons, rafales en trop, photos noires ou blanches, captures de plus d'un mois. Les meilleures sont gardées.	%1 · %2: รูปซ้ำ รูปถ่ายต่อเนื่องเกิน รูปดำหรือขาว ภาพหน้าจอเก่ากว่าหนึ่งเดือน รูปที่ดีที่สุดจะถูกเก็บไว้
@@ -110,6 +112,7 @@ Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. L
 Apple · Données et confidentialité	Apple · ข้อมูลและความเป็นส่วนตัว
 Appli %1 sur %2	แอปที่ %1 จาก %2
 Appliquer « toujours jeter » maintenant	ใช้ «ทิ้งเสมอ» ตอนนี้
+Applis	แอป
 Appui long sur un mail : le lire.	กดค้างที่อีเมลเพื่ออ่าน
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	หลังคัดลอก ให้เอาสิ่งที่คัดลอกเรียบร้อยออกจากโทรศัพท์ (ไม่แตะรายการ 🛡️ ผู้ติดต่อ และอีเมลสำคัญ)
 Arrêt après le fichier en cours…	จะหยุดหลังไฟล์ปัจจุบัน…
@@ -117,6 +120,7 @@ Arrêter	หยุด
 Arrêter le mode automatique ?	หยุดโหมดอัตโนมัติไหม?
 Arrêté. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	หยุดแล้ว ไฟล์ที่คัดลอกแล้วปลอดภัย ที่เหลือจะคัดลอกครั้งหน้าโดยไม่ซ้ำ
 Astuce : dans Paramètres › Applications, touche une appli (Chrome, Facebook…) › Stockage › « Vider le cache ».	เคล็ดลับ: ใน การตั้งค่า › แอป แตะแอป (Chrome, Facebook…) › พื้นที่เก็บข้อมูล › «ล้างแคช»
+Attention : la suppression est synchronisée avec ton compte (Google…).	โปรดทราบ: การลบจะซิงก์กับบัญชีของคุณ (Google…)
 Aucun contact en double	ไม่มีรายชื่อติดต่อซ้ำ
 Aucun dossier choisi	ยังไม่ได้เลือกโฟลเดอร์
 Aucun dossier de sauvegarde	ไม่มีโฟลเดอร์สำรองข้อมูล
@@ -127,6 +131,7 @@ Aucune clé ni disque détecté. Branche-le (adaptateur USB-C), puis rouvre cett
 Aucune vidéo n'a pu être réduite davantage.	ไม่มีวิดีโอที่ย่อเล็กลงได้อีก
 Autoriser	อนุญาต
 Autre	อื่นๆ
+Autres (documents, système…)	อื่น ๆ (เอกสาร ระบบ…)
 Autres fichiers d'installation (.apk)	ไฟล์ติดตั้งอื่นๆ (.apk)
 Avant tout : analyser	ก่อนอื่น: วิเคราะห์
 Avec « Accès aux données d'utilisation », Clean Smart voit la vraie place de chaque appli et depuis quand tu ne l'as pas ouverte. Rien n'est envoyé nulle part.	เมื่อเปิด «การเข้าถึงข้อมูลการใช้งาน» Clean Smart จะเห็นขนาดจริงของแต่ละแอปและเวลาที่คุณเปิดครั้งล่าสุด ไม่มีการส่งข้อมูลไปที่ใด
@@ -155,6 +160,7 @@ CONSEILLÉ	แนะนำ
 CONTACT	ติดต่อ
 CONTACTS	รายชื่อติดต่อ
 Cache : %1	แคช: %1
+Caches des applis	แคชของแอป
 Captures d'écran	ภาพหน้าจอ
 Carte SD, clé USB, Drive… choisis où tu veux	การ์ด SD, แฟลชไดรฟ์ USB, Drive… เลือกได้ตามใจ
 Carte SD, clé USB, Google Drive…	การ์ด SD, แฟลชไดรฟ์ USB, Google Drive…
@@ -196,6 +202,7 @@ Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart อ่านอีเมลล่าสุด 3,000 ฉบับ (ไม่ลบอะไร)
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart ไม่ลบอะไรโดยไม่ได้รับอนุญาต: ทุกอย่างผ่านถังขยะก่อน และสิ่งที่คุณปกป้องจะไม่ถูกเสนอให้ลบ
 Clean Smart ne les efface jamais, et la mise à l'abri les copie toujours. Les photos en favori ⭐ sont protégées aussi.	Clean Smart ไม่ลบรายการเหล่านี้ และการเก็บสำรองจะรวมไว้เสมอ รูปที่มี ⭐ ก็ได้รับการปกป้องด้วย
+Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts.	Clean Smart ไม่ลบรายการเหล่านี้ คุณเติมข้อมูลหรือลบเองได้ในแอปรายชื่อ
 Clean Smart regarde ton téléphone, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.	Clean Smart ตรวจดูโทรศัพท์ รูป และกล่องอีเมลของคุณ ขั้นนี้ไม่มีอะไรถูกลบ
 Clean Smart regarde toutes tes photos (rien n'est supprimé).	Clean Smart ดูรูปทั้งหมดของคุณ (ไม่ลบอะไร)
 Clean Smart trouve en un clic :	Clean Smart หาเจอในแตะเดียว:
@@ -222,6 +229,8 @@ Connexion impossible : 	เชื่อมต่อไม่ได้:
 Connexion à la messagerie	กำลังเชื่อมต่อบริการอีเมล
 Conseillé : j'ai fait une 2e copie (autre disque ou PC).	แนะนำ: ฉันทำสำเนาชุดที่ 2 แล้ว (ดิสก์หรือคอมพิวเตอร์อื่น)
 Contacts en double	รายชื่อติดต่อซ้ำ
+Contacts vides	รายชื่อว่างเปล่า
+Contacts à réunir	รายชื่อที่ต้องรวม
 Continuer quand même	ดำเนินการต่อ
 Copie automatique	คัดลอกอัตโนมัติ
 Copier les fichiers un par un	คัดลอกไฟล์ทีละไฟล์
@@ -273,6 +282,7 @@ Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de s
 Démonstration…	สาธิต…
 Déplacement vers la corbeille…	กำลังย้ายไปถังขยะ…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	ปิดเป็นค่าเริ่มต้น ถ้าเปิด รูป (และรายชื่อติดต่อแบบ .vcf) จะถูกคัดลอกไปที่โฟลเดอร์ก่อนการล้างทุกครั้ง เพื่อความปลอดภัย
+Elles sont d'abord exportées en fichier .vcf dans ton dossier de sauvegarde.	ระบบจะส่งออกเป็นไฟล์ .vcf ไปยังโฟลเดอร์สำรองของคุณก่อน
 Elles sont déjà toutes en favori 👍	ทุกรูปเป็นรายการโปรดอยู่แล้ว 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	ในโหมดสาธิตจะไม่มีการประมวลผลไฟล์ ออกจากโหมดสาธิต (ตัวเลือก) เพื่อทำจริง
 En pleine forme	สภาพดีเยี่ยม
@@ -345,6 +355,7 @@ Je libère la boîte	ฉันล้างกล่องจดหมาย
 Je libère la place	ฉันเพิ่มพื้นที่ว่าง
 Je lis le mail…	กำลังอ่านอีเมล…
 Je lis les mails…	กำลังอ่านอีเมล…
+Je mesure…	กำลังวัด…
 Je mets l'important à l'abri	ฉันเก็บของสำคัญให้ปลอดภัย
 Je mets à l'abri	ฉันสำรองไว้
 Je mets à l'abri les bonnes	ฉันเก็บรูปดีให้ปลอดภัย
@@ -470,6 +481,7 @@ Mon historique	ประวัติของฉัน
 Montre l'appli avec de fausses photos, de faux mails et de faux contacts. Rien n'est touché sur le téléphone : idéal pour présenter Clean Smart.	แสดงแอปด้วยรูป อีเมล และรายชื่อติดต่อปลอม ไม่แตะอะไรในโทรศัพท์: เหมาะสำหรับแนะนำ Clean Smart
 Mot de passe (vide = garder l'actuel)	รหัสผ่าน (เว้นว่าง = ใช้รหัสเดิม)
 Mot de passe d'application	รหัสผ่านสำหรับแอป
+Musiques et audio	เพลงและเสียง
 Médias WhatsApp	สื่อ WhatsApp
 Ménage complet	ล้างทั้งหมด
 Ménage fait aujourd'hui	ล้างแล้ววันนี้
@@ -478,6 +490,7 @@ Ménage guidé	ล้างแบบมีคำแนะนำ
 Ménage guidé des mails	ล้างอีเมลแบบมีคำแนะนำ
 Ménage sûr de la boîte mail	ล้างกล่องจดหมายแบบปลอดภัย
 Ménage terminé !	ล้างเสร็จแล้ว!
+Même numéro, noms un peu différents (« Marie » et « Marie Dupont »). Réunir ne supprime rien : Android les montre comme un seul contact, avec tous les numéros, mails et photos.	หมายเลขเดียวกัน ชื่อต่างกันเล็กน้อย («Marie» กับ «Marie Dupont») การรวมไม่ลบอะไรเลย: Android จะแสดงเป็นรายชื่อเดียว พร้อมเบอร์ อีเมล และรูปทั้งหมด
 NOUVEAU	ใหม่
 Nettoyage de la boîte mail	กำลังล้างกล่องจดหมาย
 Nettoyage des fichiers inutiles	กำลังล้างไฟล์ไม่จำเป็น
@@ -486,9 +499,11 @@ Nettoyer	ล้าง
 Nettoyer %1 ?	ล้าง %1 ไหม?
 Nettoyer le téléphone	ล้างโทรศัพท์
 Nettoyer les fichiers inutiles ?	ล้างไฟล์ไม่จำเป็นไหม?
+Nettoyer ›	ล้าง ›
 Newsletters et notifications…	จดหมายข่าวและการแจ้งเตือน…
 Newsletters et pubs	จดหมายข่าวและโฆษณา
 Newsletters, pubs, notifications et mails en double.	จดหมายข่าว โฆษณา การแจ้งเตือน และอีเมลซ้ำ
+Ni nom, ni numéro, ni mail : il n'y a rien dedans.	ไม่มีชื่อ ไม่มีเบอร์ ไม่มีอีเมล: ข้างในว่างเปล่า
 Nombre de fichiers dans le mail	จำนวนไฟล์ในอีเมล
 Normale	ปกติ
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	โน้ตเสียง ไฟล์เสียง และเอกสารที่ได้รับทาง WhatsApp หรือ Telegram เมื่อเกิน 6 เดือนก่อน รูปและวิดีโออยู่ใน “สื่อ WhatsApp” ควรตรวจสอบ
@@ -603,6 +618,7 @@ Rien n'a été vidé	ยังไม่ได้ล้างอะไร
 Rien n'est perdu	ไม่มีอะไรหาย
 Rien n'est protégé pour l'instant.	ยังไม่มีอะไรที่ปกป้อง
 Rien n'est supprimé sans ton accord : tout passe par la corbeille.	ไม่มีอะไรถูกลบโดยไม่ได้รับความยินยอม: ทุกอย่างผ่านถังขยะ
+Rien n'est supprimé. Pour séparer à nouveau, ouvre le contact dans l'appli Contacts d'Android, puis « Séparer ».	ไม่มีอะไรถูกลบ ถ้าต้องการแยกอีกครั้ง ให้เปิดรายชื่อในแอปรายชื่อของ Android แล้วแตะ «แยก»
 Rien à libérer : aucune photo ancienne n'est encore dans la sauvegarde. Lance d'abord « Sauvegarder toutes mes photos ».	ไม่มีอะไรให้เพิ่มพื้นที่: ยังไม่มีรูปเก่าในสำรองข้อมูล เรียกใช้ «สำรองรูปทั้งหมดของฉัน» ก่อน
 Rien à nettoyer	ไม่มีอะไรต้องล้าง
 Rien à nettoyer · Suivant ›	ไม่มีอะไรต้องล้าง · ถัดไป ›
@@ -615,9 +631,12 @@ Réduire mes vidéos	ย่อวิดีโอของฉัน
 Réglages avancés	การตั้งค่าขั้นสูง
 Réglages de stockage Android	การตั้งค่าพื้นที่เก็บข้อมูล Android
 Réponse du serveur : %1	คำตอบจากเซิร์ฟเวอร์: %1
+Réunir	รวม
+Réunir %1 ?	รวม %1 หรือไม่?
 SAUVEGARDE	สำรองข้อมูล
 Sans l'accès aux photos, Clean Smart ne peut rien analyser.	ถ้าไม่มีสิทธิ์เข้าถึงรูป Clean Smart วิเคราะห์อะไรไม่ได้
 Sans risque	ไม่มีความเสี่ยง
+Sans « Accès aux données d'utilisation », je ne peux compter que les photos et les vidéos. Avec, tu vois tout : applis, caches, musiques… Rien n'est envoyé nulle part.	ถ้าไม่มี «สิทธิ์เข้าถึงข้อมูลการใช้งาน» จะนับได้เฉพาะรูปและวิดีโอ ถ้ามี คุณจะเห็นทุกอย่าง: แอป แคช เพลง… ไม่มีอะไรถูกส่งไปที่ไหนเลย
 Santé	สุขภาพ
 Sauvegarde %1 / %2	สำรองข้อมูล %1 / %2
 Sauvegarde automatique chaque nuit	สำรองข้อมูลอัตโนมัติทุกคืน
@@ -657,6 +676,7 @@ Supprimer %1 ?	ลบ %1 ไหม?
 Supprimer ce fichier du téléphone ?	ลบไฟล์นี้ออกจากโทรศัพท์ไหม?
 Supprimer chaque fichier du téléphone une fois copié et vérifié (conseillé : garde de la place)	ลบแต่ละไฟล์ออกจากโทรศัพท์หลังคัดลอกและตรวจแล้ว (แนะนำ: รักษาพื้นที่ว่าง)
 Supprimer les doublons	ลบรูปซ้ำ
+Supprimer les fiches vides	ลบรายชื่อว่างเปล่า
 Sur Gmail, ils gardent leur place dans la boîte et reçoivent un libellé « Protégés ». Refait chaque nuit.	ใน Gmail อีเมลจะยังอยู่ในกล่องจดหมายเข้าและติดป้ายกำกับ «ได้รับการปกป้อง» ทำซ้ำทุกคืน
 Sur Google Takeout, en 1 minute	ที่ Google Takeout ใน 1 นาที
 Sur account.apple.com → Mots de passe pour applications → en créer un.	ที่ account.apple.com → รหัสผ่านเฉพาะแอป → สร้างหนึ่งรหัส
@@ -708,6 +728,7 @@ Touche un fichier pour l'ouvrir. Décoche ceux à garder.	แตะไฟล์�
 Touche un mail pour le garder.	แตะอีเมลเพื่อเก็บไว้
 Touche un mail pour le protéger (🛡️) ou retirer la protection.	แตะอีเมลเพื่อปกป้อง (🛡️) หรือเอาออก
 Touche une image pour la cocher · appui long pour la voir en grand	แตะรูปเพื่อเลือก · กดค้างเพื่อดูขนาดใหญ่
+Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié.	แตะแถวเพื่อล้าง ที่นี่ดูได้อย่างเดียว ไม่มีอะไรถูกเปลี่ยนแปลง
 Touche une photo pour la cocher, puis « Nettoyer ». Un appui long l'affiche en grand. Tout part à la corbeille, tu peux tout remettre.	แตะรูปเพื่อเลือก แล้วแตะ "ล้าง" กดค้างเพื่อดูรูปใหญ่ ทุกอย่างไปที่ถังขยะ และกู้คืนได้ทั้งหมด
 Touche une photo pour la protéger (🛡️) ou la retirer. Appui long : en grand.	แตะรูปเพื่อปกป้อง (🛡️) หรือเอาออก กดค้าง: ขยาย
 Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart.	แตะ “พื้นที่เก็บข้อมูล” แล้วแตะ “ล้างแคช” จากนั้นกลับมาที่ Clean Smart
@@ -787,6 +808,7 @@ Vider la corbeille Clean Smart ?	ล้างถังขยะของ Clean S
 Vider la corbeille maintenant	ล้างถังขยะตอนนี้
 Vider les caches	ล้างแคช
 Vider maintenant	ล้างตอนนี้
+Vidéos	วิดีโอ
 Vieux fichiers de messagerie (plus de 6 mois)	ไฟล์แชตเก่า (เกิน 6 เดือน)
 Vieux fichiers de messagerie…	ไฟล์แชตเก่า…
 Vieux mails vers la corbeille…	ย้ายอีเมลเก่าไปถังขยะ…
@@ -826,6 +848,12 @@ erreurs	ข้อผิดพลาด
 expéditeur	ผู้ส่ง
 expéditeurs	ผู้ส่ง
 fais le ménage de ta boîte mail	ล้างกล่องจดหมายของคุณ
+fiche	รายการ
+fiche vide	รายชื่อว่างเปล่า
+fiche à réunir	รายการที่ต้องรวม
+fiches	รายการ
+fiches vides	รายชื่อว่างเปล่า
+fiches à réunir	รายการที่ต้องรวม
 fichier	ไฟล์
 fichier copié	ไฟล์ที่คัดลอกแล้ว
 fichier copié et vérifié	ไฟล์ที่คัดลอกและตรวจแล้ว
@@ -850,8 +878,12 @@ mails	อีเมล
 mails remis	อีเมลที่นำกลับ
 mails à la corbeille	อีเมลในถังขยะ
 nettoie les fichiers inutiles du téléphone	ล้างไฟล์ไม่จำเป็นในโทรศัพท์
+nom sans numéro ni mail	ชื่อที่ไม่มีเบอร์และอีเมล
+noms sans numéro ni mail	ชื่อที่ไม่มีเบอร์และอีเมล
 nouveau fichier	ไฟล์ใหม่
 nouveaux fichiers	ไฟล์ใหม่
+numéro sans nom	เบอร์ที่ไม่มีชื่อ
+numéros sans nom	เบอร์ที่ไม่มีชื่อ
 pas à pas	ทีละขั้นตอน
 photo	รูป
 photo gardée	รูปที่เก็บไว้
@@ -951,6 +983,8 @@ vieux mails	อีเมลเก่า
 ✅ %1 : %2 récupérés	✅ %1: ได้คืน %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: เสร็จและตรวจแล้ว\n
 ✅ %1 doublon(s) supprimé(s)	✅ ลบรูปซ้ำ %1 แล้ว
+✅ %1 fiche(s) réunie(s)	✅ รวมรายชื่อแล้ว %1 รายการ
+✅ %1 fiche(s) vide(s) supprimée(s)	✅ ลบรายชื่อว่างเปล่า %1 รายการแล้ว
 ✅ %1 mail(s) mis à la corbeille	✅ ย้ายอีเมล %1 ฉบับไปถังขยะแล้ว
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ บันทึกอีเมล %1 ฉบับ · PDF %2 · อัปเดตไฟล์เก็บ CleanSmart/Mails/index.html แล้ว
 ✅ %1 mails importants à l'abri · %2 PDF réunis · archive index.html à jour	✅ อีเมลสำคัญ %1 ฉบับปลอดภัย · รวม PDF %2 ไฟล์ · อัปเดตไฟล์เก็บ index.html แล้ว
@@ -965,6 +999,8 @@ vieux mails	อีเมลเก่า
 ✅ Boîte mail connectée	✅ เชื่อมต่อกล่องจดหมายแล้ว
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ ตรวจดิสก์แล้ว: อ่าน %1 ใหม่ ไม่มีไฟล์เสีย
 ✅ Doublons supprimés (démonstration)	✅ ลบรูปซ้ำแล้ว (สาธิต)
+✅ Fiches réunies (démonstration)	✅ รวมรายชื่อแล้ว (สาธิต)
+✅ Fiches vides supprimées (démonstration)	✅ ลบรายชื่อว่างเปล่าแล้ว (สาธิต)
 ✅ Fichier %1 terminé	✅ ไฟล์ %1 เสร็จแล้ว
 ✅ La copie sur le disque est complète et vérifiée.	✅ สำเนาบนดิสก์ครบและตรวจแล้ว
 ✅ Mails sauvegardés (démonstration)	✅ บันทึกอีเมลแล้ว (สาธิต)
@@ -1061,7 +1097,10 @@ vieux mails	อีเมลเก่า
 📂 Traiter un fichier ZIP	📂 จัดการไฟล์ ZIP
 📂 Traiter un fichier ZIP à la main	📂 จัดการไฟล์ ZIP ด้วยตนเอง
 📅 Ton rapport du mois	📅 รายงานประจำเดือนของคุณ
+📇 Ouvrir mes contacts	📇 เปิดรายชื่อของฉัน
 📈 Mon historique	📈 ประวัติของฉัน
+📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 ใหม่: «พื้นที่ของฉันไปอยู่ที่ไหน?» วงแหวนและแท่งกราฟ: รูป วิดีโอ แอป แคช… แตะแถวเพื่อล้าง
+📊 Où part ma place ?	📊 พื้นที่ของฉันไปอยู่ที่ไหน?
 📊 Un petit tableau sous la barre montre que ça travaille bien.	📊 แผงเล็ก ๆ ใต้แถบแสดงว่าทำงานปกติดี
 📎 Gros mails	📎 อีเมลขนาดใหญ่
 📕 Cocher les PDF	📕 เลือก PDF
@@ -1157,6 +1196,8 @@ vieux mails	อีเมลเก่า
 🧊 Vider les caches	🧊 ล้างแคช
 🧊 Vider les caches pas à pas	🧊 ล้างแคชทีละขั้น
 🧊 Vider son cache	🧊 ล้างแคช
+🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 รายชื่อสมบูรณ์ขึ้น: รายการที่ต้องรวม (ไม่ลบอะไร) รายชื่อว่างเปล่า เบอร์ที่ไม่มีชื่อ
+🧩 Réunir les fiches	🧩 รวมรายชื่อ
 🧬 %1 doublons et 🎞️ %2 photos de rafale écartés\n	🧬 คัดรูปซ้ำ %1 และ 🎞️ รูปถ่ายต่อเนื่อง %2 ออก\n
 🧬 les doublons   🎞️ les photos ratées en rafale\n📱 les captures d'écran   🎬 les grosses vidéos\n💬 les médias WhatsApp   👥 les contacts en double\n✉️ les newsletters et gros mails	🧬 รูปซ้ำ   🎞️ รูปถ่ายต่อเนื่องที่เสีย\n📱 ภาพหน้าจอ   🎬 วิดีโอขนาดใหญ่\n💬 สื่อ WhatsApp   👥 รายชื่อติดต่อซ้ำ\n✉️ จดหมายข่าวและอีเมลขนาดใหญ่
 🧭 Ménage	🧭 ล้าง
