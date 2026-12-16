@@ -834,6 +834,7 @@ Yeux fermés	आँखें बंद
 appli	ऐप
 applis	ऐप्स
 calcul…	गणना हो रही है…
+choisis un dossier de sauvegarde	बैकअप फ़ोल्डर चुनें
 compression impossible	कंप्रेस नहीं हो सका
 contact en double	डुप्लिकेट संपर्क
 contacts en double	डुप्लिकेट संपर्क
@@ -848,6 +849,7 @@ erreurs	त्रुटियाँ
 expéditeur	प्रेषक
 expéditeurs	प्रेषक
 fais le ménage de ta boîte mail	अपना मेलबॉक्स साफ़ करें
+fais une sauvegarde de tes photos	अपनी फ़ोटो का बैकअप लें
 fiche	फ़ाइल
 fiche vide	खाली संपर्क
 fiche à réunir	जोड़ने वाली फ़ाइल
@@ -898,6 +900,7 @@ photos protégées	फ़ोटो सुरक्षित
 puis « Étape suivante » :	फिर «अगला चरण»:
 rafale	बर्स्ट सीरीज़
 rafales	बर्स्ट सीरीज़
+relie ta boîte mail	अपना मेलबॉक्स जोड़ें
 récupérés dans %1	%1 से वापस मिला
 sauvegarde tes photos sur une clé ou une carte SD	फ़ोटो का USB या SD कार्ड पर बैकअप
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	पहले से बैकअप में सुरक्षित (वही नाम, वही आकार)।\n\nये गैलरी के कूड़ेदान में जाएँगी (30 दिन तक वापस)। हाल की फ़ोटो फ़ोन पर रहती हैं।
@@ -1005,6 +1008,7 @@ vieux mails	पुराने ईमेल
 ✅ La copie sur le disque est complète et vérifiée.	✅ डिस्क पर कॉपी पूरी और जाँची गई
 ✅ Mails sauvegardés (démonstration)	✅ ईमेल सहेजे गए (डेमो)
 ✅ Mise à l'abri terminée (démonstration)	✅ सुरक्षित करना पूरा (डेमो)
+✅ Tout est parfait	✅ सब कुछ बिल्कुल सही है
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ कॉपी पूरी और जाँची गई\n✅ फ़ोन बैकअप बंद\n✅ डिस्क पर फ़ोटो देख लीं\n\n%1 खोलें? क्या हटाना है आप तय करते हैं।
 ✅ copié et vérifié	✅ कॉपी और जाँच हुई
 ✅ copié, vérifié, supprimé du téléphone	✅ कॉपी, जाँच और फ़ोन से हटाई गई
@@ -1071,8 +1075,10 @@ vieux mails	पुराने ईमेल
 👆 Les expéditeurs que tu as jetés	👆 आपने जो प्रेषक फेंके
 👆 Tri des expéditeurs	👆 प्रेषक छाँटे जा रहे हैं
 👆 Tri rapide	👆 झटपट छँटाई
+👉 +%1 points : %2	👉 +%1 अंक: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 अभी: Google के ईमेल में फ़ाइल %1 डाउनलोड करें (वाई-फ़ाई पर), फिर हरे बटन पर टैप करके Download में उसे चुनें।
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 अभी: privacy.apple.com पर «Part %1» डाउनलोड करें (वाई-फ़ाई पर), फिर हरे बटन पर टैप करके Download में उसे चुनें।
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 सेहत के घेरे के नीचे एक टैप करने वाली सलाह: उसे छुएँ, मैं अंक पाने के लिए सही स्क्रीन पर ले जाऊँगा।
 👉 À faire maintenant	👉 अभी क्या करें
 👉 à télécharger puis traiter	👉 डाउनलोड करें फिर प्रोसेस करें
 👍 Tu as déjà la dernière version (%1)	👍 आपके पास नवीनतम संस्करण है (%1)

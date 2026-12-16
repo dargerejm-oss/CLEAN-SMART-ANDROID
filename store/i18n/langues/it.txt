@@ -835,384 +835,390 @@
 853	app
 854	app
 855	calcolo…
-856	compressione impossibile
-857	contatto doppio
-858	contatti doppi
-859	copia
-860	copie
-861	della tua fototeca è al sicuro
-862	ultimi file
-863	doppione
-864	doppioni
-865	errore
-866	errori
-867	mittente
-868	mittenti
-869	pulisci la tua casella email
-870	scheda
-871	scheda vuota
-872	scheda da unire
-873	schede
-874	schede vuote
-875	schede da unire
-876	file
-877	file copiato
-878	file copiato e verificato
-879	file non è stato
-880	file
-881	file copiati
-882	file copiati e verificati
-883	file non sono stati
-884	Foto di iCloud
-885	%1 s fa
-886	giorno
-887	giorno rimasto
-888	giorni
-889	giorni rimasti
-890	il più semplice
-891	liberi · %1 % usato
-892	libera spazio con la Pulizia completa
-893	liberati
-894	email
-895	email recuperata
+856	scegli una cartella di backup
+857	compressione impossibile
+858	contatto doppio
+859	contatti doppi
+860	copia
+861	copie
+862	della tua fototeca è al sicuro
+863	ultimi file
+864	doppione
+865	doppioni
+866	errore
+867	errori
+868	mittente
+869	mittenti
+870	pulisci la tua casella email
+871	fai il backup delle tue foto
+872	scheda
+873	scheda vuota
+874	scheda da unire
+875	schede
+876	schede vuote
+877	schede da unire
+878	file
+879	file copiato
+880	file copiato e verificato
+881	file non è stato
+882	file
+883	file copiati
+884	file copiati e verificati
+885	file non sono stati
+886	Foto di iCloud
+887	%1 s fa
+888	giorno
+889	giorno rimasto
+890	giorni
+891	giorni rimasti
+892	il più semplice
+893	liberi · %1 % usato
+894	libera spazio con la Pulizia completa
+895	liberati
 896	email
-897	email recuperate
-898	email nel cestino
-899	pulisci i file inutili del telefono
-900	nome senza numero né mail
-901	nomi senza numero né mail
-902	nuovo file
-903	nuovi file
-904	numero senza nome
-905	numeri senza nome
-906	passo dopo passo
-907	foto
-908	foto tenuta
-909	foto o video
-910	foto o video scattato
-911	foto protetta
-912	foto
-913	foto tenute
-914	foto o video
-915	foto o video scattati
-916	foto protette
-917	poi «Passaggio successivo»:
-918	raffica
-919	raffiche
-920	recuperati da %1
-921	salva le tue foto su una chiavetta o una scheda SD
-922	sono già al sicuro nel tuo backup (stesso nome, stessa dimensione).\n\nVanno nel cestino della Galleria (recuperabili 30 giorni). Le più recenti restano sul telefono.
-925	su %1 contatti
-926	ordina le tue foto (doppioni, raffiche, sfocate)
-927	download
-928	download
-929	usato
-930	video
-931	video compresso
-932	video
-933	video compressi
-934	email vecchia
-935	email vecchie
-936	«File danneggiato»: il download si è interrotto. Scarica di nuovo questo ZIP dall'email di Google e rilancialo: quanto già copiato non verrà ricopiato.
-937	«Libera spazio»: tieni sul telefono le foto degli ultimi…
-938	DA TENERE
-939	DA BUTTARE
-940	DA TROVARE IN FRETTA
-941	Al sicuro
-942	Da pulire
-943	Decidi tu
-944	Decidi tu
-945	Da usare se hai cancellato la tua copia sul disco: Clean Smart dimentica ciò che ha già copiato e il prossimo file ZIP sarà ricopiato per intero.\n\nIl disco scelto e le tue impostazioni vengono mantenuti. Non viene cancellato niente sul disco né su %1.
-946	Sta lavorando bene: puoi aspettare
-947	Scrittura impossibile
-948	Elettricità
-949	Passo %1 di %2
-950	da buttare
-951	proprio ora
-952	da recuperare in %1
-953	elemento
-954	elementi
-955	… e altre %1 email dello stesso tipo (spuntate).
-956	‹ Indietro
-957	ℹ️ %1 lette senza errori. Le impronte della copia non sono più su questo telefono: impossibile confrontare.
-958	↩️ %1 nella posta in arrivo
-959	↩️ %1 mail già salvate prima dell'interruzione: ripreso da dove si era fermato.
-960	↩️ %1 rimessi nella galleria
-961	↩️ %1 rimessi al loro posto
-962	↩️ Annulla
-963	↩️ Annulla la pulizia di oggi
-964	↩️ Ho fatto un pasticcio: rimetti i %1
-965	↩️ Rimetterle nella galleria
-966	↩️ Email recuperate (demo)
-967	↩️ Pulizia annullata (dimostrazione)
-968	↩️ Rimetti %1 nella mia casella
-969	↩️ Recupera email
-970	↩️ Riprova quelle
-971	↩️ Rimetti tutto al suo posto
-972	↩️ Un backup di mail interrotto riprende da dove si era fermato.
-973	⏳ In attesa del prossimo file in Download. Tocca i link «Scarica» dell'email.
-974	⏳ In attesa del prossimo file in Download…
-975	⏳ copia in corso…
-976	⏳ più tardi
-977	⏹ Ferma
-978	☁️ Cartella nel cloud (%1): la copia viene inviata dall’app %1. Tieni il Wi-Fi attivo e lasciala finire: è più lento di una chiavetta USB.
-979	☁️ Va bene anche un cloud: nella finestra che si apre scegli una cartella di OneDrive, Dropbox, Google Drive o Nextcloud (se proposta).
-980	☑️ Spunta tutto
-981	⚙️ Cache delle app e file di sistema
-982	⚙️ Opzioni
-983	⚠️ %1: da rilanciare.\n
-984	⚠️ %1 in errore: rilancia gli ZIP segnati «da rilanciare» prima di andare avanti.
-985	⚠️ %1 mail non sono state salvate
-986	⚠️ %1 mail saltate (troppo lente da scaricare o illeggibili): ripeti questo passaggio più tardi.
-987	⚠️ %1 non sono state messe al sicuro: restano sul telefono.
-988	⚠️ %1 sul disco non è più identico o non si legge più:\n
-989	⚠️ Nessun backup stanotte
-990	⚠️ File %1 da riprendere
-991	⚠️ Servono circa %1, restano %2. Puoi iniziare: quando sarà pieno, collegherai un altro disco e continueremo senza doppioni.
-992	⚠️ La copia si è fermata: %1\n\nNon si perde niente: rilancia la modalità automatica, riprenderemo senza doppioni.
-993	⚠️ La cartella di backup non è raggiungibile (chiavetta o scheda rimossa?): non è stato eliminato nulla.
-994	⚠️ Non si comincia
-995	⚠️ Backup della notte
-996	⚠️ danneggiato: scaricalo di nuovo dall'email, verrà copiato da solo
-997	⚠️ disco pieno
-998	⚠️ non iniziato
-999	⚠️ da rilanciare
-1000	⚠️ da rilanciare (%1)
-1001	⚡ Fai tutto tu
-1002	⚡ Le mail si salvano più in fretta e la clessidra si muove davvero.
-1003	⛔ La copia non è completa (file danneggiato, da rilanciare o non ancora copiato). Finisci prima la copia: non cancellare niente su %1.
-1004	✅ %1: %2 recuperati
-1005	✅ %1: finito e verificato.\n
-1006	✅ %1 doppione/i eliminato/i
-1007	✅ %1 scheda/e unita/e
-1008	✅ %1 scheda/e vuota/e eliminata/e
-1009	✅ %1 mail spostate nel cestino
-1010	✅ %1 email salvata/e · %2 PDF · archivio CleanSmart/Mails/index.html aggiornato
-1011	✅ %1 email importanti al sicuro · %2 PDF riuniti · archivio index.html aggiornato
-1012	✅ %1 mail al sicuro · %2 PDF raccolti · archivio index.html aggiornato
-1013	✅ %1 nuova/e foto salvata/e
-1014	✅ %1 foto copiate al sicuro
-1015	✅ %1 · da %2
-1016	✅ %1 al sicuro
-1017	✅ 312 email importanti al sicuro (demo)
-1018	✅ 7.958 foto buone salvate (demo)
-1019	✅ Spazio sufficiente su «%1».
-1020	✅ Casella collegata
-1021	✅ Disco verificato: %1 rilette, nessuna danneggiata.
-1022	✅ Doppioni eliminati (demo)
-1023	✅ Schede unite (dimostrazione)
-1024	✅ Schede vuote eliminate (dimostrazione)
-1025	✅ File %1 finito
-1026	✅ La copia sul disco è completa e verificata.
-1027	✅ Email salvate (demo)
-1028	✅ Messa al sicuro completata (demo)
-1029	✅ copia completa e verificata\n✅ backup del telefono disattivato\n✅ foto controllate sul disco\n\nAprire %1? Sarai tu a scegliere cosa cancellare.
-1030	✅ copiato e verificato
-1031	✅ copiato, verificato, eliminato dal telefono
-1032	✉️ %1 buttate · %2 liberati nella tua casella
-1033	✉️ %1 email
-1034	✉️ %1 email (cartella «Mails Gmail», apri index.html)\n
-1035	✉️ Casella email
-1036	✉️ MAIL: QUALI MITTENTI
-1037	✉️ Email
-1038	✉️ Email di %1
-1039	✉️ Email senza rischi
-1040	✋ Tenere tutto, non ordinare (%1)
-1041	✋ Tenere tutto, non ordinare ›
-1042	✓ %1 scelto
-1043	✓ Va bene
-1044	✨ %1 liberati (recuperabili 30 giorni nel cestino della Galleria)
-1045	✨ %1 email messe nel cestino
-1046	✨ %1 messe nel cestino (demo)
-1047	✨ %1 messe nel cestino della tua posta (recuperabili con «Recupera email»)
-1048	✨ %1 puliti · %2 liberati
-1049	✨ %1 email vecchie nel cestino (le importanti sono tenute)
-1050	✨ 1.249 email nel cestino (demo)
-1051	✨ 1,1 GB liberati (demo)
-1052	✨ 6,4 GB liberati (demo)
-1053	✨ Fatto: ogni domenica la pulizia senza rischi si farà da sola.
-1054	✨ E ogni domenica lo faccio da solo?
-1055	✨ Email nel cestino (demo)
-1056	✨ Pulizia automatica della domenica
-1057	✨ Pulizia completa
-1058	✨ Pulizia completa guidata
-1059	✨ Pulizia della domenica
-1060	✨ Novità: %1
-1061	✨ Email vecchie nel cestino (demo)
-1062	❓ Un piccolo "?" in alto in ogni schermata spiega a cosa serve.
-1063	❤️ Salute del telefono: %1 / 100
-1064	⬅ Scorri a sinistra: tutte le sue email nel cestino   ·   Scorri a destra: si tiene ➡
-1065	⬅ Scorri a sinistra per buttare   ·   Scorri a destra per tenere ➡
-1066	⬇️ %1 in corso: la copia inizierà appena finito.
-1067	⬜ Togli tutte le spunte
-1068	⭐ Proteggi le mie %1
-1071	🍏 Le mie foto iCloud
-1072	🍏 Pensa a una nuova copia iCloud
-1073	🍏 Lasciare Foto di iCloud
-1074	🎁 Un bonus alla fine della Pulizia completa: «Fai tutto tu» resta automatico al 100 %.
-1075	🎁 Versione di prova · %1
-1076	🎉 %1 liberati in totale
-1077	🎉 Nessuna cache supera i 50 MB: non c’è niente da svuotare.
-1078	🎉 Nessun file inutile: il telefono è pulito!
-1079	🎉 Nessuna email da buttare qui.
-1080	🎉 Nessuna app dimenticata: le usi tutte!
-1081	🎉 Qui non c'è più niente.
-1082	🎉 Niente da pulire, è tutto in ordine!
-1083	🎉 Fatto!
-1084	🎉 Finito: %1 copiati e verificati. In totale sul disco: %2 e %3.
-1085	🎉 Tutti i file sono fatti
-1086	🎬 Demo
-1087	🎬 MODALITÀ DEMO: sul telefono non si tocca niente
-1088	🎬 Modalità demo: sul telefono non si tocca niente
-1089	👀 Ogni pulsante mostra prima l'elenco delle email: togli la spunta a quelle da tenere, poi confermi.
-1090	👀 Vedi e butta le sue email ora
-1091	👁️ Prima di svuotare un cestino, puoi vedere cosa c'è dentro.
-1092	👁️ Vedi
-1093	👁️ Vedi cosa c'è dentro
-1094	👆 I mittenti che hai buttato
-1095	👆 Ordinamento dei mittenti
-1096	👆 Ordinamento rapido
-1097	👉 Adesso: nell'email di Google, scarica il file %1 (in Wi-Fi). Poi tocca il pulsante verde e sceglilo in Download.
-1098	👉 Adesso: su privacy.apple.com, scarica «Part %1» (in Wi-Fi). Poi tocca il pulsante verde e sceglilo in Download.
-1099	👉 Da fare ora
-1100	👉 da scaricare poi elaborare
-1101	👍 Hai già l'ultima versione (%1)
-1102	👯 I file duplicati (documenti, musica…), «📈 La mia cronologia» dello spazio guadagnato e il backup su un cloud.
-1103	👯 Email doppie
-1104	💡 Aiuto
-1105	💡 Suggerimento: annulla l'iscrizione per non riceverle più (pulsante nell'elenco «Chi ti scrive di più»).
-1106	💡 Se si blocca
-1107	💡 Se si blocca: tutti i consigli
-1108	💬 I vecchi file dei messaggi (WhatsApp, Telegram) ora compaiono in «Telefono».
-1109	💬 Un problema? Scrivimi
-1110	💾 %1 su «%2»
-1111	💾 Backup della notte
-1112	💾 Salva %1
-1113	💾 Salva tutte le mie foto
-1114	💾 Salva email
-1115	📁 Scegli prima la cartella
-1116	📁 Scegli la cartella di backup
-1117	📁 Scegli una cartella
-1118	📁 CleanSmart / Mails: l'email completa (.eml)\n📕 CleanSmart / PDF: tutti i PDF riuniti\n📎 CleanSmart / Pieces jointes: gli altri file
-1119	📁 Cartella di backup salvata
-1120	📂 Elabora un file ZIP
-1121	📂 Elabora un file ZIP a mano
-1122	📅 Il tuo resoconto del mese
-1123	📇 Apri i miei contatti
-1124	📈 La mia cronologia
-1125	📊 Novità: «Dove va il mio spazio?». Un anello e delle barre: foto, video, app, cache… Tocca una riga per pulirla.
-1126	📊 Dove va il mio spazio?
-1127	📊 Un piccolo pannello sotto la barra mostra che tutto funziona.
-1128	📎 Email grandi
-1129	📕 Spunta i PDF
-1130	📕 PDF salvato in Download / Clean Smart
-1131	📕 PDF ricordo creato (demo)
-1132	📖 Istruzioni
-1133	📖 Vedi il manuale
-1134	📤 Invia (%1)
-1135	📦 Le più grandi
-1136	📦 Lasciare Google Foto
-1137	📦 La tua nuova copia Google forse è pronta
-1138	📧 Apri l'email di Google
-1139	📰 Newsletter e pubblicità
-1140	📱 Le mie app
-1141	📱 Apri l'app Google Foto
-1142	📱 Telefono
-1143	📱 Telefono quasi pieno
-1144	📸 %1 foto e %2 video copiati e verificati, ordinati per anno\n
-1145	📸 FOTO: QUALI CARTELLE
-1146	📸 Foto
-1147	🔄 %1 e %2 saranno riproposti alla prossima pulizia.
-1148	🔄 Analizza di nuovo
-1149	🔄 Cerca di nuovo
-1150	🔄 Ricomincia tutto (ho cancellato la mia copia)
-1151	🔍 Analizza la mia casella
-1152	🔍 Analizza il mio telefono
-1153	🔍 Cerca le email con allegati
-1154	🔍 Inizia
-1155	🔎 Verifica il disco (rilegge ogni foto)
-1156	🔑 Cambia la password
-1157	🔑 La tua posta rifiuta la password salvata
-1158	🔒 La tua password resta cifrata sul telefono. Viene inviata solo al server della tua posta.
-1159	🔓 Consenti
-1160	🔓 Consenti l'accesso ai file
-1161	🔓 Un'autorizzazione per saperne di più
-1162	🔓 Un'autorizzazione, una sola volta
-1163	🔓 Una sola volta: consenti «Accesso a tutti i file» perché Clean Smart veda la cartella Download. Legge solo i file di %1.
-1164	🔔 Dall'ultima messa al sicuro hai protetto %1 elemento/i in più: avviala per copiarli.
-1165	🔔 Email di %1
-1166	🔔 Sarai avvisato quando ti scrive
-1167	🔔 Un promemoria al mese se le cache superano 1 GB e un pulsante «🧊 Cache» nel widget.
-1168	🕰️ Email vecchie
-1169	🕰️ Email vecchie (le importanti sono tenute)
-1170	🗑️ Presto eliminate per sempre
-1171	🗑️ Cestino svuotato: %1 recuperati per sempre
-1172	🗑️ Nel cestino
-1173	🗑️ Disinstalla
-1174	🗑️ Elimina
-1175	🗑️ Elimina %1 foto
-1176	🗑️ File eliminato dal telefono: spazio libero per il successivo
-1177	🗑️ I miei mittenti «butta sempre»
-1178	🗑️ Sposta %1 mail nel cestino
-1179	🗑️ Metti %1 nel cestino
-1180	🗑️ Apri %1 per cancellare
-1181	🗑️ Foto presto eliminate per sempre
-1182	🗑️ Le sue email andranno nel cestino ogni notte
-1183	🗑️ Elimina questo ZIP dal telefono (consigliato)
-1184	🗑️ Butta sempre: %1   🛡️ Tieni sempre: %2   🔔 Avvisami: %3
-1185	🗑️ Svuota definitivamente
-1186	🗑️ Svuota il cestino (%1)
-1187	🗜️ Comprimi (%1)
-1188	😴 Non aperte da 3 mesi
-1189	🚨 %1 mail importante/i NON sono al sicuro
-1190	🚨 Attenzione: %1 mail importante/i NON sono state salvate.
-1191	🚨 Se una mail importante non è stata salvata, vieni avvisato e puoi riprovare.
-1192	🚫 Annulla l'iscrizione
-1194	🛟 Metti al sicuro
-1195	🛟 Metti al sicuro ciò che conta
-1196	🛟 Novità: «Metti al sicuro». Scegli foto e mail da proteggere, anche dalle altre app, con uno scudo 🛡️ per non eliminarle mai.
-1197	🛟 Non si perde niente
-1198	🛟 Al sicuro: protetto anche dalle altre app
-1199	🛡️ %1 (messe tra le preferite)
-1200	🛡️ %1 messe nella cartella «Protette» della tua posta
-1201	🛡️ Già protetto da Clean Smart
-1202	🛡️ Mittente importante (banca, amministrazione, salute…): le sue email non vengono mai buttate.
-1203	🛡️ Il pulsante per cancellare appare quando la copia è completa e le caselle 1 e 2 sono spuntate.
-1204	🛡️ Le email della tua banca, dell'amministrazione o della salute non vanno mai nel cestino.
-1205	🛡️ I miei protetti
-1206	🛡️ Non si libera mai %1 prima di aver verificato la copia: spunta prima la prima casella.
-1207	🛡️ Proteggi
-1208	🛡️ Proteggi (%1)
-1209	🛡️ Metti da parte le mie email importanti
-1210	🛡️ Le sue email non verranno mai buttate
-1211	🛡️ Vedi i miei protetti
-1212	🤖 Copia automatica delle tue foto
-1213	🤖 Avvia la modalità automatica
-1214	🤖 Tutto automatico (il più semplice)
-1215	🧊 Bonus: le cache delle tue app
-1216	🧊 Cache
-1217	🧊 Le cache delle tue app
-1218	🧊 Novità: «Svuota le cache» (Facebook, WhatsApp, Chrome…). Ti guido app per app per liberare spazio.
-1219	🧊 Le tue cache pesano %1
-1220	🧊 Svuota le cache
-1221	🧊 Svuota le cache passo dopo passo
-1222	🧊 Svuota la cache
-1223	🧩 Contatti più completi: schede da unire (non viene eliminato nulla), schede vuote, numeri senza nome.
-1224	🧩 Unisci le schede
-1225	🧬 %1 doppioni e 🎞️ %2 foto di raffica scartati\n
-1226	🧬 i doppioni   🎞️ le foto venute male in raffica\n📱 gli screenshot   🎬 i video grandi\n💬 i media di WhatsApp   👥 i contatti doppi\n✉️ le newsletter e le email grandi
-1227	🧭 Pulizia
-1228	🧭 Pulizia delle email
-1229	🧭 Pulizia guidata
-1230	🧹 File inutili
-1231	🧹 Buttare %1, tenere le altre
-1232	🧹 Butta le email di %1
-1233	🧹 La pulizia sicura
-1234	🧹 Email ordinate stanotte
-1235	🧹 Metti %1 nel cestino
-1236	🧹 Pulizia sicura
-1237	🧹 Pulizia sicura: newsletter, notifiche, doppioni
-1238	🧹 Pulisci tutto questo
-1239	🧹 Pulisci · %1
-1240	🧹 Pulisci · %1 · %2
-1241	🧹 Telefono
+897	email recuperata
+898	email
+899	email recuperate
+900	email nel cestino
+901	pulisci i file inutili del telefono
+902	nome senza numero né mail
+903	nomi senza numero né mail
+904	nuovo file
+905	nuovi file
+906	numero senza nome
+907	numeri senza nome
+908	passo dopo passo
+909	foto
+910	foto tenuta
+911	foto o video
+912	foto o video scattato
+913	foto protetta
+914	foto
+915	foto tenute
+916	foto o video
+917	foto o video scattati
+918	foto protette
+919	poi «Passaggio successivo»:
+920	raffica
+921	raffiche
+922	collega la tua casella mail
+923	recuperati da %1
+924	salva le tue foto su una chiavetta o una scheda SD
+925	sono già al sicuro nel tuo backup (stesso nome, stessa dimensione).\n\nVanno nel cestino della Galleria (recuperabili 30 giorni). Le più recenti restano sul telefono.
+928	su %1 contatti
+929	ordina le tue foto (doppioni, raffiche, sfocate)
+930	download
+931	download
+932	usato
+933	video
+934	video compresso
+935	video
+936	video compressi
+937	email vecchia
+938	email vecchie
+939	«File danneggiato»: il download si è interrotto. Scarica di nuovo questo ZIP dall'email di Google e rilancialo: quanto già copiato non verrà ricopiato.
+940	«Libera spazio»: tieni sul telefono le foto degli ultimi…
+941	DA TENERE
+942	DA BUTTARE
+943	DA TROVARE IN FRETTA
+944	Al sicuro
+945	Da pulire
+946	Decidi tu
+947	Decidi tu
+948	Da usare se hai cancellato la tua copia sul disco: Clean Smart dimentica ciò che ha già copiato e il prossimo file ZIP sarà ricopiato per intero.\n\nIl disco scelto e le tue impostazioni vengono mantenuti. Non viene cancellato niente sul disco né su %1.
+949	Sta lavorando bene: puoi aspettare
+950	Scrittura impossibile
+951	Elettricità
+952	Passo %1 di %2
+953	da buttare
+954	proprio ora
+955	da recuperare in %1
+956	elemento
+957	elementi
+958	… e altre %1 email dello stesso tipo (spuntate).
+959	‹ Indietro
+960	ℹ️ %1 lette senza errori. Le impronte della copia non sono più su questo telefono: impossibile confrontare.
+961	↩️ %1 nella posta in arrivo
+962	↩️ %1 mail già salvate prima dell'interruzione: ripreso da dove si era fermato.
+963	↩️ %1 rimessi nella galleria
+964	↩️ %1 rimessi al loro posto
+965	↩️ Annulla
+966	↩️ Annulla la pulizia di oggi
+967	↩️ Ho fatto un pasticcio: rimetti i %1
+968	↩️ Rimetterle nella galleria
+969	↩️ Email recuperate (demo)
+970	↩️ Pulizia annullata (dimostrazione)
+971	↩️ Rimetti %1 nella mia casella
+972	↩️ Recupera email
+973	↩️ Riprova quelle
+974	↩️ Rimetti tutto al suo posto
+975	↩️ Un backup di mail interrotto riprende da dove si era fermato.
+976	⏳ In attesa del prossimo file in Download. Tocca i link «Scarica» dell'email.
+977	⏳ In attesa del prossimo file in Download…
+978	⏳ copia in corso…
+979	⏳ più tardi
+980	⏹ Ferma
+981	☁️ Cartella nel cloud (%1): la copia viene inviata dall’app %1. Tieni il Wi-Fi attivo e lasciala finire: è più lento di una chiavetta USB.
+982	☁️ Va bene anche un cloud: nella finestra che si apre scegli una cartella di OneDrive, Dropbox, Google Drive o Nextcloud (se proposta).
+983	☑️ Spunta tutto
+984	⚙️ Cache delle app e file di sistema
+985	⚙️ Opzioni
+986	⚠️ %1: da rilanciare.\n
+987	⚠️ %1 in errore: rilancia gli ZIP segnati «da rilanciare» prima di andare avanti.
+988	⚠️ %1 mail non sono state salvate
+989	⚠️ %1 mail saltate (troppo lente da scaricare o illeggibili): ripeti questo passaggio più tardi.
+990	⚠️ %1 non sono state messe al sicuro: restano sul telefono.
+991	⚠️ %1 sul disco non è più identico o non si legge più:\n
+992	⚠️ Nessun backup stanotte
+993	⚠️ File %1 da riprendere
+994	⚠️ Servono circa %1, restano %2. Puoi iniziare: quando sarà pieno, collegherai un altro disco e continueremo senza doppioni.
+995	⚠️ La copia si è fermata: %1\n\nNon si perde niente: rilancia la modalità automatica, riprenderemo senza doppioni.
+996	⚠️ La cartella di backup non è raggiungibile (chiavetta o scheda rimossa?): non è stato eliminato nulla.
+997	⚠️ Non si comincia
+998	⚠️ Backup della notte
+999	⚠️ danneggiato: scaricalo di nuovo dall'email, verrà copiato da solo
+1000	⚠️ disco pieno
+1001	⚠️ non iniziato
+1002	⚠️ da rilanciare
+1003	⚠️ da rilanciare (%1)
+1004	⚡ Fai tutto tu
+1005	⚡ Le mail si salvano più in fretta e la clessidra si muove davvero.
+1006	⛔ La copia non è completa (file danneggiato, da rilanciare o non ancora copiato). Finisci prima la copia: non cancellare niente su %1.
+1007	✅ %1: %2 recuperati
+1008	✅ %1: finito e verificato.\n
+1009	✅ %1 doppione/i eliminato/i
+1010	✅ %1 scheda/e unita/e
+1011	✅ %1 scheda/e vuota/e eliminata/e
+1012	✅ %1 mail spostate nel cestino
+1013	✅ %1 email salvata/e · %2 PDF · archivio CleanSmart/Mails/index.html aggiornato
+1014	✅ %1 email importanti al sicuro · %2 PDF riuniti · archivio index.html aggiornato
+1015	✅ %1 mail al sicuro · %2 PDF raccolti · archivio index.html aggiornato
+1016	✅ %1 nuova/e foto salvata/e
+1017	✅ %1 foto copiate al sicuro
+1018	✅ %1 · da %2
+1019	✅ %1 al sicuro
+1020	✅ 312 email importanti al sicuro (demo)
+1021	✅ 7.958 foto buone salvate (demo)
+1022	✅ Spazio sufficiente su «%1».
+1023	✅ Casella collegata
+1024	✅ Disco verificato: %1 rilette, nessuna danneggiata.
+1025	✅ Doppioni eliminati (demo)
+1026	✅ Schede unite (dimostrazione)
+1027	✅ Schede vuote eliminate (dimostrazione)
+1028	✅ File %1 finito
+1029	✅ La copia sul disco è completa e verificata.
+1030	✅ Email salvate (demo)
+1031	✅ Messa al sicuro completata (demo)
+1032	✅ Tutto è perfetto
+1033	✅ copia completa e verificata\n✅ backup del telefono disattivato\n✅ foto controllate sul disco\n\nAprire %1? Sarai tu a scegliere cosa cancellare.
+1034	✅ copiato e verificato
+1035	✅ copiato, verificato, eliminato dal telefono
+1036	✉️ %1 buttate · %2 liberati nella tua casella
+1037	✉️ %1 email
+1038	✉️ %1 email (cartella «Mails Gmail», apri index.html)\n
+1039	✉️ Casella email
+1040	✉️ MAIL: QUALI MITTENTI
+1041	✉️ Email
+1042	✉️ Email di %1
+1043	✉️ Email senza rischi
+1044	✋ Tenere tutto, non ordinare (%1)
+1045	✋ Tenere tutto, non ordinare ›
+1046	✓ %1 scelto
+1047	✓ Va bene
+1048	✨ %1 liberati (recuperabili 30 giorni nel cestino della Galleria)
+1049	✨ %1 email messe nel cestino
+1050	✨ %1 messe nel cestino (demo)
+1051	✨ %1 messe nel cestino della tua posta (recuperabili con «Recupera email»)
+1052	✨ %1 puliti · %2 liberati
+1053	✨ %1 email vecchie nel cestino (le importanti sono tenute)
+1054	✨ 1.249 email nel cestino (demo)
+1055	✨ 1,1 GB liberati (demo)
+1056	✨ 6,4 GB liberati (demo)
+1057	✨ Fatto: ogni domenica la pulizia senza rischi si farà da sola.
+1058	✨ E ogni domenica lo faccio da solo?
+1059	✨ Email nel cestino (demo)
+1060	✨ Pulizia automatica della domenica
+1061	✨ Pulizia completa
+1062	✨ Pulizia completa guidata
+1063	✨ Pulizia della domenica
+1064	✨ Novità: %1
+1065	✨ Email vecchie nel cestino (demo)
+1066	❓ Un piccolo "?" in alto in ogni schermata spiega a cosa serve.
+1067	❤️ Salute del telefono: %1 / 100
+1068	⬅ Scorri a sinistra: tutte le sue email nel cestino   ·   Scorri a destra: si tiene ➡
+1069	⬅ Scorri a sinistra per buttare   ·   Scorri a destra per tenere ➡
+1070	⬇️ %1 in corso: la copia inizierà appena finito.
+1071	⬜ Togli tutte le spunte
+1072	⭐ Proteggi le mie %1
+1075	🍏 Le mie foto iCloud
+1076	🍏 Pensa a una nuova copia iCloud
+1077	🍏 Lasciare Foto di iCloud
+1078	🎁 Un bonus alla fine della Pulizia completa: «Fai tutto tu» resta automatico al 100 %.
+1079	🎁 Versione di prova · %1
+1080	🎉 %1 liberati in totale
+1081	🎉 Nessuna cache supera i 50 MB: non c’è niente da svuotare.
+1082	🎉 Nessun file inutile: il telefono è pulito!
+1083	🎉 Nessuna email da buttare qui.
+1084	🎉 Nessuna app dimenticata: le usi tutte!
+1085	🎉 Qui non c'è più niente.
+1086	🎉 Niente da pulire, è tutto in ordine!
+1087	🎉 Fatto!
+1088	🎉 Finito: %1 copiati e verificati. In totale sul disco: %2 e %3.
+1089	🎉 Tutti i file sono fatti
+1090	🎬 Demo
+1091	🎬 MODALITÀ DEMO: sul telefono non si tocca niente
+1092	🎬 Modalità demo: sul telefono non si tocca niente
+1093	👀 Ogni pulsante mostra prima l'elenco delle email: togli la spunta a quelle da tenere, poi confermi.
+1094	👀 Vedi e butta le sue email ora
+1095	👁️ Prima di svuotare un cestino, puoi vedere cosa c'è dentro.
+1096	👁️ Vedi
+1097	👁️ Vedi cosa c'è dentro
+1098	👆 I mittenti che hai buttato
+1099	👆 Ordinamento dei mittenti
+1100	👆 Ordinamento rapido
+1101	👉 +%1 punti: %2
+1102	👉 Adesso: nell'email di Google, scarica il file %1 (in Wi-Fi). Poi tocca il pulsante verde e sceglilo in Download.
+1103	👉 Adesso: su privacy.apple.com, scarica «Part %1» (in Wi-Fi). Poi tocca il pulsante verde e sceglilo in Download.
+1104	👉 Un consiglio da toccare sotto l'anello della salute: toccalo e ti porto alla schermata giusta per guadagnare punti.
+1105	👉 Da fare ora
+1106	👉 da scaricare poi elaborare
+1107	👍 Hai già l'ultima versione (%1)
+1108	👯 I file duplicati (documenti, musica…), «📈 La mia cronologia» dello spazio guadagnato e il backup su un cloud.
+1109	👯 Email doppie
+1110	💡 Aiuto
+1111	💡 Suggerimento: annulla l'iscrizione per non riceverle più (pulsante nell'elenco «Chi ti scrive di più»).
+1112	💡 Se si blocca
+1113	💡 Se si blocca: tutti i consigli
+1114	💬 I vecchi file dei messaggi (WhatsApp, Telegram) ora compaiono in «Telefono».
+1115	💬 Un problema? Scrivimi
+1116	💾 %1 su «%2»
+1117	💾 Backup della notte
+1118	💾 Salva %1
+1119	💾 Salva tutte le mie foto
+1120	💾 Salva email
+1121	📁 Scegli prima la cartella
+1122	📁 Scegli la cartella di backup
+1123	📁 Scegli una cartella
+1124	📁 CleanSmart / Mails: l'email completa (.eml)\n📕 CleanSmart / PDF: tutti i PDF riuniti\n📎 CleanSmart / Pieces jointes: gli altri file
+1125	📁 Cartella di backup salvata
+1126	📂 Elabora un file ZIP
+1127	📂 Elabora un file ZIP a mano
+1128	📅 Il tuo resoconto del mese
+1129	📇 Apri i miei contatti
+1130	📈 La mia cronologia
+1131	📊 Novità: «Dove va il mio spazio?». Un anello e delle barre: foto, video, app, cache… Tocca una riga per pulirla.
+1132	📊 Dove va il mio spazio?
+1133	📊 Un piccolo pannello sotto la barra mostra che tutto funziona.
+1134	📎 Email grandi
+1135	📕 Spunta i PDF
+1136	📕 PDF salvato in Download / Clean Smart
+1137	📕 PDF ricordo creato (demo)
+1138	📖 Istruzioni
+1139	📖 Vedi il manuale
+1140	📤 Invia (%1)
+1141	📦 Le più grandi
+1142	📦 Lasciare Google Foto
+1143	📦 La tua nuova copia Google forse è pronta
+1144	📧 Apri l'email di Google
+1145	📰 Newsletter e pubblicità
+1146	📱 Le mie app
+1147	📱 Apri l'app Google Foto
+1148	📱 Telefono
+1149	📱 Telefono quasi pieno
+1150	📸 %1 foto e %2 video copiati e verificati, ordinati per anno\n
+1151	📸 FOTO: QUALI CARTELLE
+1152	📸 Foto
+1153	🔄 %1 e %2 saranno riproposti alla prossima pulizia.
+1154	🔄 Analizza di nuovo
+1155	🔄 Cerca di nuovo
+1156	🔄 Ricomincia tutto (ho cancellato la mia copia)
+1157	🔍 Analizza la mia casella
+1158	🔍 Analizza il mio telefono
+1159	🔍 Cerca le email con allegati
+1160	🔍 Inizia
+1161	🔎 Verifica il disco (rilegge ogni foto)
+1162	🔑 Cambia la password
+1163	🔑 La tua posta rifiuta la password salvata
+1164	🔒 La tua password resta cifrata sul telefono. Viene inviata solo al server della tua posta.
+1165	🔓 Consenti
+1166	🔓 Consenti l'accesso ai file
+1167	🔓 Un'autorizzazione per saperne di più
+1168	🔓 Un'autorizzazione, una sola volta
+1169	🔓 Una sola volta: consenti «Accesso a tutti i file» perché Clean Smart veda la cartella Download. Legge solo i file di %1.
+1170	🔔 Dall'ultima messa al sicuro hai protetto %1 elemento/i in più: avviala per copiarli.
+1171	🔔 Email di %1
+1172	🔔 Sarai avvisato quando ti scrive
+1173	🔔 Un promemoria al mese se le cache superano 1 GB e un pulsante «🧊 Cache» nel widget.
+1174	🕰️ Email vecchie
+1175	🕰️ Email vecchie (le importanti sono tenute)
+1176	🗑️ Presto eliminate per sempre
+1177	🗑️ Cestino svuotato: %1 recuperati per sempre
+1178	🗑️ Nel cestino
+1179	🗑️ Disinstalla
+1180	🗑️ Elimina
+1181	🗑️ Elimina %1 foto
+1182	🗑️ File eliminato dal telefono: spazio libero per il successivo
+1183	🗑️ I miei mittenti «butta sempre»
+1184	🗑️ Sposta %1 mail nel cestino
+1185	🗑️ Metti %1 nel cestino
+1186	🗑️ Apri %1 per cancellare
+1187	🗑️ Foto presto eliminate per sempre
+1188	🗑️ Le sue email andranno nel cestino ogni notte
+1189	🗑️ Elimina questo ZIP dal telefono (consigliato)
+1190	🗑️ Butta sempre: %1   🛡️ Tieni sempre: %2   🔔 Avvisami: %3
+1191	🗑️ Svuota definitivamente
+1192	🗑️ Svuota il cestino (%1)
+1193	🗜️ Comprimi (%1)
+1194	😴 Non aperte da 3 mesi
+1195	🚨 %1 mail importante/i NON sono al sicuro
+1196	🚨 Attenzione: %1 mail importante/i NON sono state salvate.
+1197	🚨 Se una mail importante non è stata salvata, vieni avvisato e puoi riprovare.
+1198	🚫 Annulla l'iscrizione
+1200	🛟 Metti al sicuro
+1201	🛟 Metti al sicuro ciò che conta
+1202	🛟 Novità: «Metti al sicuro». Scegli foto e mail da proteggere, anche dalle altre app, con uno scudo 🛡️ per non eliminarle mai.
+1203	🛟 Non si perde niente
+1204	🛟 Al sicuro: protetto anche dalle altre app
+1205	🛡️ %1 (messe tra le preferite)
+1206	🛡️ %1 messe nella cartella «Protette» della tua posta
+1207	🛡️ Già protetto da Clean Smart
+1208	🛡️ Mittente importante (banca, amministrazione, salute…): le sue email non vengono mai buttate.
+1209	🛡️ Il pulsante per cancellare appare quando la copia è completa e le caselle 1 e 2 sono spuntate.
+1210	🛡️ Le email della tua banca, dell'amministrazione o della salute non vanno mai nel cestino.
+1211	🛡️ I miei protetti
+1212	🛡️ Non si libera mai %1 prima di aver verificato la copia: spunta prima la prima casella.
+1213	🛡️ Proteggi
+1214	🛡️ Proteggi (%1)
+1215	🛡️ Metti da parte le mie email importanti
+1216	🛡️ Le sue email non verranno mai buttate
+1217	🛡️ Vedi i miei protetti
+1218	🤖 Copia automatica delle tue foto
+1219	🤖 Avvia la modalità automatica
+1220	🤖 Tutto automatico (il più semplice)
+1221	🧊 Bonus: le cache delle tue app
+1222	🧊 Cache
+1223	🧊 Le cache delle tue app
+1224	🧊 Novità: «Svuota le cache» (Facebook, WhatsApp, Chrome…). Ti guido app per app per liberare spazio.
+1225	🧊 Le tue cache pesano %1
+1226	🧊 Svuota le cache
+1227	🧊 Svuota le cache passo dopo passo
+1228	🧊 Svuota la cache
+1229	🧩 Contatti più completi: schede da unire (non viene eliminato nulla), schede vuote, numeri senza nome.
+1230	🧩 Unisci le schede
+1231	🧬 %1 doppioni e 🎞️ %2 foto di raffica scartati\n
+1232	🧬 i doppioni   🎞️ le foto venute male in raffica\n📱 gli screenshot   🎬 i video grandi\n💬 i media di WhatsApp   👥 i contatti doppi\n✉️ le newsletter e le email grandi
+1233	🧭 Pulizia
+1234	🧭 Pulizia delle email
+1235	🧭 Pulizia guidata
+1236	🧹 File inutili
+1237	🧹 Buttare %1, tenere le altre
+1238	🧹 Butta le email di %1
+1239	🧹 La pulizia sicura
+1240	🧹 Email ordinate stanotte
+1241	🧹 Metti %1 nel cestino
+1242	🧹 Pulizia sicura
+1243	🧹 Pulizia sicura: newsletter, notifiche, doppioni
+1244	🧹 Pulisci tutto questo
+1245	🧹 Pulisci · %1
+1246	🧹 Pulisci · %1 · %2
+1247	🧹 Telefono

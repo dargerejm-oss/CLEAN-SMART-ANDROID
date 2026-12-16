@@ -835,6 +835,7 @@ Yeux fermés	Augen geschlossen
 appli	App
 applis	Apps
 calcul…	wird berechnet…
+choisis un dossier de sauvegarde	wähle einen Sicherungsordner
 compression impossible	Komprimieren nicht möglich
 contact en double	doppelter Kontakt
 contacts en double	doppelte Kontakte
@@ -849,6 +850,7 @@ erreurs	Fehler
 expéditeur	Absender
 expéditeurs	Absender
 fais le ménage de ta boîte mail	räume dein Postfach auf
+fais une sauvegarde de tes photos	sichere deine Fotos
 fiche	Eintrag
 fiche vide	leerer Eintrag
 fiche à réunir	Eintrag zusammenzuführen
@@ -899,6 +901,7 @@ photos protégées	geschützte Fotos
 puis « Étape suivante » :	dann „Nächster Schritt“:
 rafale	Serie
 rafales	Serien
+relie ta boîte mail	verbinde dein Postfach
 récupérés dans %1	zurückgewonnen aus %1
 sauvegarde tes photos sur une clé ou une carte SD	sichere deine Fotos auf einem Stick oder einer SD-Karte
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	sind schon in deiner Sicherung (gleicher Name, gleiche Größe).\n\nSie kommen in den Papierkorb der Galerie (30 Tage wiederherstellbar). Die neuesten bleiben auf dem Handy.
@@ -1006,6 +1009,7 @@ vieux mails	alte Mails
 ✅ La copie sur le disque est complète et vérifiée.	✅ Die Kopie auf dem Datenträger ist vollständig und geprüft.
 ✅ Mails sauvegardés (démonstration)	✅ Mails gesichert (Demo)
 ✅ Mise à l'abri terminée (démonstration)	✅ In Sicherheit gebracht (Demo)
+✅ Tout est parfait	✅ Alles perfekt
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ Kopie vollständig und geprüft\n✅ Sicherung am Handy ausgeschaltet\n✅ Fotos auf dem Datenträger angesehen\n\n%1 öffnen? Du entscheidest selbst, was du löschst.
 ✅ copié et vérifié	✅ kopiert und geprüft
 ✅ copié, vérifié, supprimé du téléphone	✅ kopiert, geprüft, vom Handy gelöscht
@@ -1072,8 +1076,10 @@ vieux mails	alte Mails
 👆 Les expéditeurs que tu as jetés	👆 Die Absender, die du weggeworfen hast
 👆 Tri des expéditeurs	👆 Absender sortieren
 👆 Tri rapide	👆 Schnell sortieren
+👉 +%1 points : %2	👉 +%1 Punkte: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Jetzt: In der Google-Mail die Datei %1 herunterladen (im WLAN). Dann auf die grüne Taste tippen und sie in Downloads wählen.
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Jetzt: Auf privacy.apple.com „Part %1“ herunterladen (im WLAN). Dann auf die grüne Taste tippen und sie in Downloads wählen.
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 Ein antippbarer Tipp unter dem Gesundheitsring: Tippe darauf, und ich bringe dich zum richtigen Bildschirm, um Punkte zu gewinnen.
 👉 À faire maintenant	👉 Jetzt zu tun
 👉 à télécharger puis traiter	👉 herunterladen, dann verarbeiten
 👍 Tu as déjà la dernière version (%1)	👍 Du hast schon die neueste Version (%1)

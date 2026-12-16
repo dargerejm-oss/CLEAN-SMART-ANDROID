@@ -834,6 +834,7 @@ Yeux fermés	Κλειστά μάτια
 appli	εφαρμογή
 applis	εφαρμογές
 calcul…	υπολογισμός…
+choisis un dossier de sauvegarde	διάλεξε φάκελο αντιγράφων
 compression impossible	αδύνατη η συμπίεση
 contact en double	διπλή επαφή
 contacts en double	διπλές επαφές
@@ -848,6 +849,7 @@ erreurs	σφάλματα
 expéditeur	αποστολέας
 expéditeurs	αποστολείς
 fais le ménage de ta boîte mail	καθάρισε το γραμματοκιβώτιό σου
+fais une sauvegarde de tes photos	κάνε αντίγραφο των φωτογραφιών σου
 fiche	επαφή
 fiche vide	κενή επαφή
 fiche à réunir	επαφή προς ένωση
@@ -898,6 +900,7 @@ photos protégées	προστατευμένες φωτογραφίες
 puis « Étape suivante » :	μετά «Επόμενο βήμα»:
 rafale	ριπή
 rafales	ριπές
+relie ta boîte mail	σύνδεσε το γραμματοκιβώτιό σου
 récupérés dans %1	ανακτήθηκαν από %1
 sauvegarde tes photos sur une clé ou une carte SD	κάνε αντίγραφο των φωτογραφιών σου σε στικάκι ή κάρτα SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	είναι ήδη ασφαλείς στο αντίγραφό σου (ίδιο όνομα, ίδιο μέγεθος).\n\nΠάνε στον κάδο της Συλλογής (επαναφορά για 30 ημέρες). Οι πιο πρόσφατες μένουν στο τηλέφωνο.
@@ -1005,6 +1008,7 @@ vieux mails	παλιά email
 ✅ La copie sur le disque est complète et vérifiée.	✅ Το αντίγραφο στον δίσκο είναι πλήρες και ελεγμένο.
 ✅ Mails sauvegardés (démonstration)	✅ Τα email αποθηκεύτηκαν (επίδειξη)
 ✅ Mise à l'abri terminée (démonstration)	✅ Η θέση σε ασφάλεια ολοκληρώθηκε (επίδειξη)
+✅ Tout est parfait	✅ Όλα είναι τέλεια
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ αντίγραφο πλήρες και ελεγμένο\n✅ το αντίγραφο του τηλεφώνου απενεργοποιήθηκε\n✅ οι φωτογραφίες ελέγχθηκαν στον δίσκο\n\nΆνοιγμα του %1; Εσύ διαλέγεις τι θα σβήσεις.
 ✅ copié et vérifié	✅ αντιγράφηκε και ελέγχθηκε
 ✅ copié, vérifié, supprimé du téléphone	✅ αντιγράφηκε, ελέγχθηκε, διαγράφηκε από το τηλέφωνο
@@ -1071,8 +1075,10 @@ vieux mails	παλιά email
 👆 Les expéditeurs que tu as jetés	👆 Οι αποστολείς που πέταξες
 👆 Tri des expéditeurs	👆 Ταξινόμηση αποστολέων
 👆 Tri rapide	👆 Γρήγορη ταξινόμηση
+👉 +%1 points : %2	👉 +%1 βαθμοί: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Τώρα: στο email της Google, κατέβασε το αρχείο %1 (σε Wi-Fi). Μετά πάτα το πράσινο κουμπί και διάλεξέ το στις Λήψεις.
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Τώρα: στο privacy.apple.com, κατέβασε το «Part %1» (σε Wi-Fi). Μετά πάτα το πράσινο κουμπί και διάλεξέ το στις Λήψεις.
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 Μια συμβουλή που αγγίζεις κάτω από τον δακτύλιο υγείας: άγγιξέ την και σε πηγαίνω στη σωστή οθόνη για να κερδίσεις βαθμούς.
 👉 À faire maintenant	👉 Για να γίνει τώρα
 👉 à télécharger puis traiter	👉 για λήψη και μετά επεξεργασία
 👍 Tu as déjà la dernière version (%1)	👍 Έχεις ήδη την τελευταία έκδοση (%1)

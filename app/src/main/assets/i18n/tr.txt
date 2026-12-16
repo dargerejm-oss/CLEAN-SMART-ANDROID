@@ -835,6 +835,7 @@ Yeux fermés	Gözler kapalı
 appli	uygulama
 applis	uygulama
 calcul…	hesaplanıyor…
+choisis un dossier de sauvegarde	bir yedek klasörü seç
 compression impossible	sıkıştırma başarısız
 contact en double	kopya kişi
 contacts en double	kopya kişi
@@ -849,6 +850,7 @@ erreurs	hata
 expéditeur	gönderen
 expéditeurs	gönderen
 fais le ménage de ta boîte mail	posta kutunu temizle
+fais une sauvegarde de tes photos	fotoğraflarını yedekle
 fiche	kayıt
 fiche vide	boş kayıt
 fiche à réunir	birleştirilecek kayıt
@@ -899,6 +901,7 @@ photos protégées	korunan fotoğraf
 puis « Étape suivante » :	sonra «Sonraki adım»:
 rafale	seri çekim
 rafales	seri çekim
+relie ta boîte mail	posta kutunu bağla
 récupérés dans %1	%1 içinden geri kazanıldı
 sauvegarde tes photos sur une clé ou une carte SD	fotoğraflarını USB belleğe veya SD karta yedekle
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	zaten yedeğinde güvende (aynı ad, aynı boyut).\n\nGaleri çöp kutusuna giderler (30 gün geri alınabilir). En yeniler telefonda kalır.
@@ -1006,6 +1009,7 @@ vieux mails	eski e-posta
 ✅ La copie sur le disque est complète et vérifiée.	✅ Diskteki kopya tam ve doğrulandı.
 ✅ Mails sauvegardés (démonstration)	✅ E-postalar kaydedildi (tanıtım)
 ✅ Mise à l'abri terminée (démonstration)	✅ Güvene alma tamamlandı (demo)
+✅ Tout est parfait	✅ Her şey mükemmel
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ kopya tam ve doğrulandı\n✅ telefon yedeklemesi kapatıldı\n✅ fotoğraflar diskte kontrol edildi\n\n%1 açılsın mı? Neyi sileceğini sen seçersin.
 ✅ copié et vérifié	✅ kopyalandı ve doğrulandı
 ✅ copié, vérifié, supprimé du téléphone	✅ kopyalandı, doğrulandı, telefondan silindi
@@ -1072,8 +1076,10 @@ vieux mails	eski e-posta
 👆 Les expéditeurs que tu as jetés	👆 Attığın gönderenler
 👆 Tri des expéditeurs	👆 Gönderenler ayıklanıyor
 👆 Tri rapide	👆 Hızlı ayıklama
+👉 +%1 points : %2	👉 +%1 puan: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Şimdi: Google e-postasında %1 dosyasını indir (Wi-Fi'de). Sonra yeşil düğmeye dokun ve İndirilenler'den seç.
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Şimdi: privacy.apple.com'da «Part %1» dosyasını indir (Wi-Fi'de). Sonra yeşil düğmeye dokun ve İndirilenler'den seç.
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 Sağlık halkasının altında dokunulabilir bir öneri: dokun, puan kazanman için seni doğru ekrana götüreyim.
 👉 À faire maintenant	👉 Şimdi yapılacak
 👉 à télécharger puis traiter	👉 indirilip işlenecek
 👍 Tu as déjà la dernière version (%1)	👍 Zaten en son sürüm sende (%1)

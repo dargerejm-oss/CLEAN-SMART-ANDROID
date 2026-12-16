@@ -1245,5 +1245,11 @@ object TrEn {
         put("fiches", "contacts")
         put("📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.", "📊 New: “Where is my space going?”. A ring and bars: photos, videos, apps, caches… Tap a line to clean it.")
         put("🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.", "🧩 More complete contacts: contacts to merge (nothing is deleted), empty contacts, numbers without a name.")
+        put("👉 +%1 points : %2", "👉 +%1 points: %2")
+        put("choisis un dossier de sauvegarde", "choose a backup folder")
+        put("fais une sauvegarde de tes photos", "back up your photos")
+        put("relie ta boîte mail", "connect your mailbox")
+        put("✅ Tout est parfait", "✅ Everything is perfect")
+        put("👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.", "👉 A tappable tip under the health ring: tap it and I take you to the right screen to gain points.")
     } }
 }

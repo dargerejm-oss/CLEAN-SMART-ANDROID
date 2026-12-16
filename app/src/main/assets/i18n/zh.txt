@@ -835,6 +835,7 @@ Yeux fermés	闭眼
 appli	个应用
 applis	个应用
 calcul…	计算中…
+choisis un dossier de sauvegarde	选择备份文件夹
 compression impossible	压缩失败
 contact en double	个重复联系人
 contacts en double	个重复联系人
@@ -849,6 +850,7 @@ erreurs	个错误
 expéditeur	个发件人
 expéditeurs	个发件人
 fais le ménage de ta boîte mail	清理你的邮箱
+fais une sauvegarde de tes photos	备份你的照片
 fiche	个
 fiche vide	个空联系人
 fiche à réunir	条待合并
@@ -899,6 +901,7 @@ photos protégées	张受保护照片
 puis « Étape suivante » :	然后「下一步」：
 rafale	组连拍
 rafales	组连拍
+relie ta boîte mail	连接你的邮箱
 récupérés dans %1	从 %1 中收回
 sauvegarde tes photos sur une clé ou une carte SD	把照片备份到 U 盘或 SD 卡
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	已在你的备份中（同名、同大小）。\n\n它们进入相册回收站（30 天内可恢复）。最近的照片留在手机上。
@@ -1006,6 +1009,7 @@ vieux mails	封旧邮件
 ✅ La copie sur le disque est complète et vérifiée.	✅ 磁盘上的副本完整且已核对。
 ✅ Mails sauvegardés (démonstration)	✅ 邮件已保存（演示）
 ✅ Mise à l'abri terminée (démonstration)	✅ 已转入安全存放（演示）
+✅ Tout est parfait	✅ 一切完美
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ 副本完整且已核对\n✅ 手机备份已关闭\n✅ 已在磁盘上查看照片\n\n打开 %1？删除什么由你自己选择。
 ✅ copié et vérifié	✅ 已复制并核对
 ✅ copié, vérifié, supprimé du téléphone	✅ 已复制、核对，并从手机删除
@@ -1072,8 +1076,10 @@ vieux mails	封旧邮件
 👆 Les expéditeurs que tu as jetés	👆 你删除的发件人
 👆 Tri des expéditeurs	👆 正在整理发件人
 👆 Tri rapide	👆 快速整理
+👉 +%1 points : %2	👉 +%1 分：%2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 现在：在 Google 邮件中下载文件 %1（用 Wi-Fi）。然后点绿色按钮，在「下载」中选择它。
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 现在：在 privacy.apple.com 下载「Part %1」（用 Wi-Fi）。然后点绿色按钮，在「下载」中选择它。
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 健康圆环下方有一条可点击的建议：点一下，我带你去正确的页面赚取分数。
 👉 À faire maintenant	👉 现在要做的
 👉 à télécharger puis traiter	👉 先下载再处理
 👍 Tu as déjà la dernière version (%1)	👍 你已经是最新版本（%1）

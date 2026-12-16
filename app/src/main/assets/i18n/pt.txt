@@ -835,6 +835,7 @@ Yeux fermés	Olhos fechados
 appli	app
 applis	apps
 calcul…	a calcular…
+choisis un dossier de sauvegarde	escolhe uma pasta de cópia
 compression impossible	compressão impossível
 contact en double	contacto duplicado
 contacts en double	contactos duplicados
@@ -849,6 +850,7 @@ erreurs	erros
 expéditeur	remetente
 expéditeurs	remetentes
 fais le ménage de ta boîte mail	limpe a sua caixa de correio
+fais une sauvegarde de tes photos	faz uma cópia das tuas fotos
 fiche	ficha
 fiche vide	ficha vazia
 fiche à réunir	ficha a reunir
@@ -899,6 +901,7 @@ photos protégées	fotos protegidas
 puis « Étape suivante » :	depois «Passo seguinte»:
 rafale	rajada
 rafales	rajadas
+relie ta boîte mail	liga a tua caixa de correio
 récupérés dans %1	recuperados em %1
 sauvegarde tes photos sur une clé ou une carte SD	guarde as suas fotos numa pen ou num cartão SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	já estão em segurança na sua cópia (mesmo nome, mesmo tamanho).\n\nVão para a lixeira da Galeria (recuperáveis 30 dias). As mais recentes ficam no telemóvel.
@@ -1006,6 +1009,7 @@ vieux mails	e-mails antigos
 ✅ La copie sur le disque est complète et vérifiée.	✅ A cópia no disco está completa e verificada.
 ✅ Mails sauvegardés (démonstration)	✅ E-mails guardados (demonstração)
 ✅ Mise à l'abri terminée (démonstration)	✅ Colocação em segurança concluída (demonstração)
+✅ Tout est parfait	✅ Está tudo perfeito
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ cópia completa e verificada\n✅ cópia do telemóvel desligada\n✅ fotos vistas no disco\n\nAbrir %1? É você que escolhe o que apagar.
 ✅ copié et vérifié	✅ copiado e verificado
 ✅ copié, vérifié, supprimé du téléphone	✅ copiado, verificado, apagado do telemóvel
@@ -1072,8 +1076,10 @@ vieux mails	e-mails antigos
 👆 Les expéditeurs que tu as jetés	👆 Os remetentes que deitou fora
 👆 Tri des expéditeurs	👆 Ordenação dos remetentes
 👆 Tri rapide	👆 Ordenação rápida
+👉 +%1 points : %2	👉 +%1 pontos: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Agora: no e-mail da Google, transfira o ficheiro %1 (em Wi-Fi). Depois toque no botão verde e escolha-o em Transferências.
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Agora: em privacy.apple.com, transfira «Part %1» (em Wi-Fi). Depois toque no botão verde e escolha-o em Transferências.
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 Um conselho em que podes tocar, por baixo do anel de saúde: toca e levo-te ao ecrã certo para ganhares pontos.
 👉 À faire maintenant	👉 A fazer agora
 👉 à télécharger puis traiter	👉 a transferir e depois tratar
 👍 Tu as déjà la dernière version (%1)	👍 Já tem a última versão (%1)

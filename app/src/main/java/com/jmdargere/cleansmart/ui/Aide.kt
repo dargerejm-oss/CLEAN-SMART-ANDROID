@@ -75,6 +75,7 @@ fun NouveautesDialog(onClose: () -> Unit) {
                     color = Bleu, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(12.dp))
                 listOf(
+                    Tr.t("👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points."),
                     Tr.t("📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer."),
                     Tr.t("🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom."),
                     Tr.t("🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer."),

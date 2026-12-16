@@ -835,6 +835,7 @@ Yeux fermés	Nhắm mắt
 appli	ứng dụng
 applis	ứng dụng
 calcul…	đang tính…
+choisis un dossier de sauvegarde	chọn thư mục sao lưu
 compression impossible	không nén được
 contact en double	danh bạ trùng
 contacts en double	danh bạ trùng
@@ -849,6 +850,7 @@ erreurs	lỗi
 expéditeur	người gửi
 expéditeurs	người gửi
 fais le ménage de ta boîte mail	dọn hộp thư của bạn
+fais une sauvegarde de tes photos	sao lưu ảnh của bạn
 fiche	mục
 fiche vide	mục trống
 fiche à réunir	mục cần gộp
@@ -899,6 +901,7 @@ photos protégées	ảnh được bảo vệ
 puis « Étape suivante » :	rồi «Bước tiếp theo»:
 rafale	chụp liên tiếp
 rafales	chụp liên tiếp
+relie ta boîte mail	kết nối hộp thư của bạn
 récupérés dans %1	thu hồi từ %1
 sauvegarde tes photos sur une clé ou une carte SD	sao lưu ảnh vào USB hoặc thẻ SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	đã an toàn trong bản sao lưu (cùng tên, cùng kích thước).\n\nChúng vào thùng rác của Thư viện (khôi phục được trong 30 ngày). Những ảnh mới nhất ở lại trên điện thoại.
@@ -1006,6 +1009,7 @@ vieux mails	email cũ
 ✅ La copie sur le disque est complète et vérifiée.	✅ Bản sao trên ổ đĩa đầy đủ và đã kiểm tra.
 ✅ Mails sauvegardés (démonstration)	✅ Đã lưu email (minh họa)
 ✅ Mise à l'abri terminée (démonstration)	✅ Đã đưa vào nơi an toàn (demo)
+✅ Tout est parfait	✅ Mọi thứ đều hoàn hảo
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ bản sao đầy đủ và đã kiểm tra\n✅ đã tắt sao lưu trên điện thoại\n✅ đã xem ảnh trên ổ đĩa\n\nMở %1? Bạn tự chọn cần xóa gì.
 ✅ copié et vérifié	✅ đã sao chép và kiểm tra
 ✅ copié, vérifié, supprimé du téléphone	✅ đã sao chép, kiểm tra, xóa khỏi điện thoại
@@ -1072,8 +1076,10 @@ vieux mails	email cũ
 👆 Les expéditeurs que tu as jetés	👆 Những người gửi bạn đã bỏ
 👆 Tri des expéditeurs	👆 Sắp xếp người gửi
 👆 Tri rapide	👆 Sắp xếp nhanh
+👉 +%1 points : %2	👉 +%1 điểm: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Bây giờ: trong email của Google, tải tệp %1 (qua Wi-Fi). Rồi chạm nút xanh và chọn nó trong Tải xuống.
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 Bây giờ: trên privacy.apple.com, tải «Part %1» (qua Wi-Fi). Rồi chạm nút xanh và chọn nó trong Tải xuống.
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 Một lời khuyên có thể chạm dưới vòng sức khỏe: chạm vào, tôi sẽ đưa bạn đến đúng màn hình để lấy điểm.
 👉 À faire maintenant	👉 Việc cần làm ngay
 👉 à télécharger puis traiter	👉 cần tải rồi xử lý
 👍 Tu as déjà la dernière version (%1)	👍 Bạn đã có phiên bản mới nhất (%1)

@@ -835,6 +835,7 @@ Yeux fermés	目つぶり
 appli	アプリ
 applis	アプリ
 calcul…	計算中…
+choisis un dossier de sauvegarde	バックアップフォルダを選ぶ
 compression impossible	圧縮できません
 contact en double	重複した連絡先
 contacts en double	重複した連絡先
@@ -849,6 +850,7 @@ erreurs	エラー
 expéditeur	送信者
 expéditeurs	送信者
 fais le ménage de ta boîte mail	メールボックスを整理する
+fais une sauvegarde de tes photos	写真をバックアップする
 fiche	件
 fiche vide	件の空の連絡先
 fiche à réunir	件をまとめる
@@ -899,6 +901,7 @@ photos protégées	枚を保護
 puis « Étape suivante » :	次に「次のステップ」：
 rafale	件の連写
 rafales	件の連写
+relie ta boîte mail	メールボックスを接続する
 récupérés dans %1	%1 から取り戻しました
 sauvegarde tes photos sur une clé ou une carte SD	写真を USB メモリか SD カードにバックアップする
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	はすでにバックアップ済みです（同じ名前、同じサイズ）。\n\nギャラリーのごみ箱に入ります（30 日間復元可）。最近のものはスマホに残ります。
@@ -1006,6 +1009,7 @@ vieux mails	通の古いメール
 ✅ La copie sur le disque est complète et vérifiée.	✅ ディスク上のコピーは完全で確認済みです。
 ✅ Mails sauvegardés (démonstration)	✅ メールを保存しました（デモ）
 ✅ Mise à l'abri terminée (démonstration)	✅ 安全な場所への保存が完了（デモ）
+✅ Tout est parfait	✅ すべて完璧です
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ コピーは完全で確認済み\n✅ スマホのバックアップをオフ\n✅ ディスクで写真を確認\n\n%1 を開きますか？ 何を削除するかはご自身で選びます。
 ✅ copié et vérifié	✅ コピー・確認済み
 ✅ copié, vérifié, supprimé du téléphone	✅ コピー・確認済み、スマホから削除
@@ -1072,8 +1076,10 @@ vieux mails	通の古いメール
 👆 Les expéditeurs que tu as jetés	👆 削除した送信者
 👆 Tri des expéditeurs	👆 送信者を整理
 👆 Tri rapide	👆 クイック整理
+👉 +%1 points : %2	👉 +%1 ポイント：%2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 今すぐ：Google のメールでファイル %1 をダウンロード（Wi-Fi で）。次に緑のボタンをタップしてダウンロードから選んでください。
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 今すぐ：privacy.apple.com で「Part %1」をダウンロード（Wi-Fi で）。次に緑のボタンをタップしてダウンロードから選んでください。
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 健康リングの下にタップできるアドバイスが出ます。タップすると、ポイントが増える画面へご案内します。
 👉 À faire maintenant	👉 今やること
 👉 à télécharger puis traiter	👉 ダウンロードしてから処理
 👍 Tu as déjà la dernière version (%1)	👍 すでに最新バージョンです（%1）

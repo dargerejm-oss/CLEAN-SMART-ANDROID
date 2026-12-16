@@ -858,16 +858,19 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     // ------------------------------------------------------------------ note de sante (2.0)
 
     /** Note de sante du telephone (0 a 100) et le conseil pour gagner le plus de points. */
-    data class Sante(val note: Int, val conseil: String)
+    data class Sante(val note: Int, val conseil: String, val gain: Int = 0, val action: ActionSante? = null, val libelle: String = "")
+
+    /** 2.3.17 : la prochaine chose a faire pour gagner des points (la partie ou on en perd le plus). */
+    enum class ActionSante { MENAGE, DOSSIER_SAUVEGARDE, PHOTOS, INUTILES, MAILS }
 
     val sante: Sante
         get() {
-            val pts = ArrayList<Pair<Int, String>>()        // (points perdus, conseil)
+            val pts = ArrayList<Triple<Int, String, Pair<ActionSante, String>>>()        // (points perdus, conseil, (action, libelle))
             var note = 0
             // 1. place libre : 40 points (pleine note a partir de 25 % libres)
             val libre = if (storage.total > 0) storage.free.toFloat() / storage.total else 0.25f
             val pPlace = (40 * (libre / 0.25f).coerceIn(0f, 1f)).toInt()
-            note += pPlace; pts += (40 - pPlace) to Tr.t("libère de la place avec le Ménage complet")
+            note += pPlace; pts += Triple(40 - pPlace, Tr.t("libère de la place avec le Ménage complet"), ActionSante.MENAGE to Tr.t("libère de la place avec le Ménage complet"))
             // 2. sauvegarde : 20 points (moins de 8 jours)
             val derniere = maxOf(prefs.getLong("lastBackup", 0), ctx.getSharedPreferences("nuit", Context.MODE_PRIVATE).getLong("lastBackup", 0))
             val pSauv = when {
@@ -875,7 +878,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 System.currentTimeMillis() - derniere < 8L * 86_400_000 -> 20
                 else -> 10
             }
-            note += pSauv; pts += (20 - pSauv) to Tr.t("sauvegarde tes photos sur une clé ou une carte SD")
+            note += pSauv; pts += Triple(20 - pSauv, Tr.t("sauvegarde tes photos sur une clé ou une carte SD"),
+                if (!backupReady()) ActionSante.DOSSIER_SAUVEGARDE to Tr.t("choisis un dossier de sauvegarde") else ActionSante.MENAGE to Tr.t("fais une sauvegarde de tes photos"))
             // 3. photos a trier : 15 points
             val m = media
             val pPhotos = if (m == null) 10 else {
@@ -883,14 +887,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 val ratio = if (m.photoBytes + m.videoBytes > 0) aJeter.toFloat() / (m.photoBytes + m.videoBytes) else 0f
                 when { ratio < 0.02f -> 15; ratio < 0.10f -> 8; else -> 0 }
             }
-            note += pPhotos; pts += (15 - pPhotos) to Tr.t("trie tes photos (doublons, rafales, floues)")
+            note += pPhotos; pts += Triple(15 - pPhotos, Tr.t("trie tes photos (doublons, rafales, floues)"), ActionSante.PHOTOS to Tr.t("trie tes photos (doublons, rafales, floues)"))
             // 4. fichiers inutiles : 15 points
             val j = junk
             val pJunk = if (j == null) 8 else {
                 val surs = j.filter { it.sur }.sumOf { it.taille }
                 when { surs < 100L shl 20 -> 15; surs < 1L shl 30 -> 8; else -> 0 }
             }
-            note += pJunk; pts += (15 - pJunk) to Tr.t("nettoie les fichiers inutiles du téléphone")
+            note += pJunk; pts += Triple(15 - pJunk, Tr.t("nettoie les fichiers inutiles du téléphone"), ActionSante.INUTILES to Tr.t("nettoie les fichiers inutiles du téléphone"))
             // 5. boite mail : 10 points
             val r = mailResult
             val pMail = when {
@@ -899,9 +903,11 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
                 r.quotaUsed.toFloat() / r.quotaMax < 0.9f -> 5
                 else -> 0
             }
-            note += pMail; pts += (10 - pMail) to Tr.t("fais le ménage de ta boîte mail")
+            note += pMail; pts += Triple(10 - pMail, Tr.t("fais le ménage de ta boîte mail"), ActionSante.MAILS to (if (!mailAccount.ready) Tr.t("relie ta boîte mail") else Tr.t("fais le ménage de ta boîte mail")))
             val pire = pts.maxBy { it.first }
-            return Sante(note.coerceIn(0, 100), if (pire.first <= 2) Tr.t("Tout va bien, continue comme ça !") else Tr.t("Pour gagner des points : %1.", pire.second))
+            val bon = pire.first <= 2
+            return Sante(note.coerceIn(0, 100), if (bon) Tr.t("Tout va bien, continue comme ça !") else Tr.t("Pour gagner des points : %1.", pire.second),
+                if (bon) 0 else pire.first, if (bon) null else pire.third.first, if (bon) "" else pire.third.second)
         }
 
     // ------------------------------------------------------------------ fichiers inutiles (2.0, repris de Nettoyage Pro)

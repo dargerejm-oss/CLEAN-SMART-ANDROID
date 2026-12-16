@@ -835,6 +835,7 @@ Yeux fermés	눈 감음
 appli	앱
 applis	앱
 calcul…	계산 중…
+choisis un dossier de sauvegarde	백업 폴더를 고르세요
 compression impossible	압축 실패
 contact en double	중복 연락처
 contacts en double	중복 연락처
@@ -849,6 +850,7 @@ erreurs	오류
 expéditeur	보낸 사람
 expéditeurs	보낸 사람
 fais le ménage de ta boîte mail	메일함을 정리하세요
+fais une sauvegarde de tes photos	사진을 백업하세요
 fiche	개
 fiche vide	개 빈 연락처
 fiche à réunir	개 합칠 연락처
@@ -899,6 +901,7 @@ photos protégées	장 보호
 puis « Étape suivante » :	그다음 「다음 단계」:
 rafale	개 연속 촬영
 rafales	개 연속 촬영
+relie ta boîte mail	메일함을 연결하세요
 récupérés dans %1	%1에서 확보
 sauvegarde tes photos sur une clé ou une carte SD	사진을 USB 메모리나 SD 카드에 백업하세요
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	이(가) 이미 백업에 안전하게 있습니다(같은 이름, 같은 크기).\n\n갤러리 휴지통으로 갑니다(30일 동안 복원 가능). 최근 사진은 휴대폰에 남습니다.
@@ -1006,6 +1009,7 @@ vieux mails	통 오래된 메일
 ✅ La copie sur le disque est complète et vérifiée.	✅ 디스크의 사본이 완전하며 확인되었습니다.
 ✅ Mails sauvegardés (démonstration)	✅ 메일 저장(데모)
 ✅ Mise à l'abri terminée (démonstration)	✅ 안전 보관 완료 (데모)
+✅ Tout est parfait	✅ 모든 게 완벽해요
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ 사본 완전 및 확인됨\n✅ 휴대폰 백업 꺼짐\n✅ 디스크에서 사진 확인함\n\n%1을(를) 열까요? 무엇을 지울지는 직접 선택합니다.
 ✅ copié et vérifié	✅ 복사 및 확인됨
 ✅ copié, vérifié, supprimé du téléphone	✅ 복사, 확인, 휴대폰에서 삭제됨
@@ -1072,8 +1076,10 @@ vieux mails	통 오래된 메일
 👆 Les expéditeurs que tu as jetés	👆 버린 보낸 사람
 👆 Tri des expéditeurs	👆 보낸 사람 정리
 👆 Tri rapide	👆 빠른 정리
+👉 +%1 points : %2	👉 +%1점: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 지금: Google 메일에서 파일 %1을(를) 받으세요(Wi-Fi). 그다음 녹색 버튼을 탭하고 다운로드에서 선택하세요.
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 지금: privacy.apple.com에서 「Part %1」을(를) 받으세요(Wi-Fi). 그다음 녹색 버튼을 탭하고 다운로드에서 선택하세요.
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 건강 링 아래에 누를 수 있는 조언이 나와요. 누르면 점수를 얻을 수 있는 화면으로 안내해 드려요.
 👉 À faire maintenant	👉 지금 할 일
 👉 à télécharger puis traiter	👉 다운로드 후 처리
 👍 Tu as déjà la dernière version (%1)	👍 이미 최신 버전입니다(%1)

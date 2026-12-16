@@ -834,6 +834,7 @@ Yeux fermés	หลับตา
 appli	แอป
 applis	แอป
 calcul…	กำลังคำนวณ…
+choisis un dossier de sauvegarde	เลือกโฟลเดอร์สำรอง
 compression impossible	บีบอัดไม่ได้
 contact en double	รายชื่อติดต่อซ้ำ
 contacts en double	รายชื่อติดต่อซ้ำ
@@ -848,6 +849,7 @@ erreurs	ข้อผิดพลาด
 expéditeur	ผู้ส่ง
 expéditeurs	ผู้ส่ง
 fais le ménage de ta boîte mail	ล้างกล่องจดหมายของคุณ
+fais une sauvegarde de tes photos	สำรองรูปของคุณ
 fiche	รายการ
 fiche vide	รายชื่อว่างเปล่า
 fiche à réunir	รายการที่ต้องรวม
@@ -898,6 +900,7 @@ photos protégées	รูปที่ปกป้อง
 puis « Étape suivante » :	แล้ว «ขั้นตอนถัดไป»:
 rafale	ชุดถ่ายต่อเนื่อง
 rafales	ชุดถ่ายต่อเนื่อง
+relie ta boîte mail	เชื่อมต่อกล่องอีเมลของคุณ
 récupérés dans %1	ที่ได้คืนจาก %1
 sauvegarde tes photos sur une clé ou une carte SD	สำรองรูปไปที่แฟลชไดรฟ์หรือการ์ด SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	ปลอดภัยอยู่ในสำรองข้อมูลแล้ว (ชื่อเดียวกัน ขนาดเท่ากัน)\n\nจะไปที่ถังขยะของแกลเลอรี (กู้คืนได้ 30 วัน) รูปล่าสุดยังอยู่ในโทรศัพท์
@@ -1005,6 +1008,7 @@ vieux mails	อีเมลเก่า
 ✅ La copie sur le disque est complète et vérifiée.	✅ สำเนาบนดิสก์ครบและตรวจแล้ว
 ✅ Mails sauvegardés (démonstration)	✅ บันทึกอีเมลแล้ว (สาธิต)
 ✅ Mise à l'abri terminée (démonstration)	✅ เก็บให้ปลอดภัยเสร็จแล้ว (สาธิต)
+✅ Tout est parfait	✅ สมบูรณ์แบบ
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ สำเนาครบและตรวจแล้ว\n✅ ปิดการสำรองข้อมูลในโทรศัพท์แล้ว\n✅ ดูรูปบนดิสก์แล้ว\n\nเปิด %1 ไหม? คุณเลือกเองว่าจะลบอะไร
 ✅ copié et vérifié	✅ คัดลอกและตรวจแล้ว
 ✅ copié, vérifié, supprimé du téléphone	✅ คัดลอก ตรวจ และลบออกจากโทรศัพท์แล้ว
@@ -1071,8 +1075,10 @@ vieux mails	อีเมลเก่า
 👆 Les expéditeurs que tu as jetés	👆 ผู้ส่งที่คุณทิ้ง
 👆 Tri des expéditeurs	👆 กำลังจัดผู้ส่ง
 👆 Tri rapide	👆 จัดอย่างรวดเร็ว
+👉 +%1 points : %2	👉 +%1 คะแนน: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 ตอนนี้: ในอีเมลของ Google ดาวน์โหลดไฟล์ %1 (ผ่าน Wi-Fi) แล้วแตะปุ่มสีเขียวและเลือกไฟล์ในดาวน์โหลด
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 ตอนนี้: ที่ privacy.apple.com ดาวน์โหลด «Part %1» (ผ่าน Wi-Fi) แล้วแตะปุ่มสีเขียวและเลือกไฟล์ในดาวน์โหลด
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 คำแนะนำที่แตะได้ใต้วงแหวนสุขภาพ: แตะแล้วฉันจะพาไปหน้าที่ใช่เพื่อรับคะแนน
 👉 À faire maintenant	👉 สิ่งที่ต้องทำตอนนี้
 👉 à télécharger puis traiter	👉 ดาวน์โหลดแล้วจัดการ
 👍 Tu as déjà la dernière version (%1)	👍 คุณมีเวอร์ชันล่าสุดแล้ว (%1)

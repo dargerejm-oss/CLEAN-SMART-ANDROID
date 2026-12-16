@@ -835,384 +835,390 @@
 853	app
 854	apps
 855	a calcular…
-856	compressão impossível
-857	contacto duplicado
-858	contactos duplicados
-859	cópia
-860	cópias
-861	da sua fototeca está em segurança
-862	últimos ficheiros
-863	duplicado
-864	duplicados
-865	erro
-866	erros
-867	remetente
-868	remetentes
-869	limpe a sua caixa de correio
-870	ficha
-871	ficha vazia
-872	ficha a reunir
-873	fichas
-874	fichas vazias
-875	fichas a reunir
-876	ficheiro
-877	ficheiro copiado
-878	ficheiro copiado e verificado
-879	ficheiro não foi
-880	ficheiros
-881	ficheiros copiados
-882	ficheiros copiados e verificados
-883	ficheiros não foram
-884	Fotografias em iCloud
-885	há %1 s
-886	dia
-887	dia restante
-888	dias
-889	dias restantes
-890	o mais simples
-891	livres · %1 % usado
-892	liberte espaço com a Limpeza completa
-893	libertados
-894	e-mail
-895	e-mail recuperado
-896	e-mails
-897	e-mails recuperados
-898	e-mails no lixo
-899	limpe os ficheiros inúteis do telemóvel
-900	nome sem número nem e-mail
-901	nomes sem número nem e-mail
-902	ficheiro novo
-903	ficheiros novos
-904	número sem nome
-905	números sem nome
-906	passo a passo
-907	foto
-908	foto mantida
-909	foto ou vídeo
-910	foto ou vídeo tirado
-911	foto protegida
-912	fotos
-913	fotos mantidas
-914	fotos ou vídeos
-915	fotos ou vídeos tirados
-916	fotos protegidas
-917	depois «Passo seguinte»:
-918	rajada
-919	rajadas
-920	recuperados em %1
-921	guarde as suas fotos numa pen ou num cartão SD
-922	já estão em segurança na sua cópia (mesmo nome, mesmo tamanho).\n\nVão para a lixeira da Galeria (recuperáveis 30 dias). As mais recentes ficam no telemóvel.
-925	de %1 contactos
-926	ordene as suas fotos (duplicados, rajadas, desfocadas)
-927	transferência
-928	transferências
-929	usado
-930	vídeo
-931	vídeo comprimido
-932	vídeos
-933	vídeos comprimidos
-934	e-mail antigo
-935	e-mails antigos
-936	«Ficheiro danificado»: a transferência foi cortada. Transfira de novo este ZIP a partir do e-mail da Google e execute-o outra vez: o que já foi copiado não será copiado de novo.
-937	«Libertar espaço»: manter no telemóvel as fotos dos últimos…
-938	MANTER
-939	DEITAR FORA
-940	PARA ENCONTRAR DEPRESSA
-941	A salvo
-942	Para limpar
-943	Tu decides
-944	Tu decides
-945	Use isto se apagou a sua cópia do disco: o Clean Smart esquece o que já copiou e o próximo ficheiro ZIP será copiado de novo por inteiro.\n\nO disco escolhido e as suas definições são mantidos. Nada é apagado no disco nem em %1.
-946	Está a trabalhar bem: podes esperar
-947	Escrita impossível
-948	Eletricidade
-949	Passo %1 de %2
-950	para deitar fora
-951	agora mesmo
-952	a recuperar em %1
-953	elemento
-954	elementos
-955	… e mais %1 e-mails do mesmo tipo (marcados).
-956	‹ Voltar
-957	ℹ️ %1 lidas sem erro. As impressões digitais da cópia já não estão neste telemóvel: impossível comparar.
-958	↩️ %1 na caixa de entrada
-959	↩️ %1 e-mail(s) já guardados antes da interrupção: continuou onde parou.
-960	↩️ %1 devolvidos à galeria
-961	↩️ %1 devolvidos ao seu lugar
-962	↩️ Desfazer
-963	↩️ Desfazer a limpeza de hoje
-964	↩️ Enganei-me: devolver os %1
-965	↩️ Repô-las na galeria
-966	↩️ E-mails recuperados (demonstração)
-967	↩️ Limpeza desfeita (demonstração)
-968	↩️ Devolver %1 à minha caixa
-969	↩️ Recuperar e-mails
-970	↩️ Tentar de novo esses
-971	↩️ Devolver tudo ao seu lugar
-972	↩️ Uma cópia de e-mails interrompida continua onde parou.
-973	⏳ À espera do próximo ficheiro em Download. Toque nos links «Transferir» do e-mail.
-974	⏳ À espera do próximo ficheiro em Download…
-975	⏳ a copiar…
-976	⏳ mais tarde
-977	⏹ Parar
-978	☁️ Pasta na nuvem (%1): a cópia é enviada pela app %1. Mantém o Wi-Fi e deixa terminar: é mais lento do que uma pen USB.
-979	☁️ Uma nuvem também serve: na janela que abre, escolhe uma pasta do OneDrive, Dropbox, Google Drive ou Nextcloud (se for oferecida).
-980	☑️ Marcar tudo
-981	⚙️ Cache das apps e ficheiros do sistema
-982	⚙️ Opções
-983	⚠️ %1: executar de novo.\n
-984	⚠️ %1 com erro: execute de novo os ZIP marcados «executar de novo» antes de continuar.
-985	⚠️ %1 e-mail(s) não foram guardados
-986	⚠️ %1 e-mail(s) ignorados (demasiado lentos a descarregar ou ilegíveis): repete este passo mais tarde.
-987	⚠️ %1 não puderam ser guardadas: ficam no telemóvel.
-988	⚠️ %1 no disco já não é idêntico ou já não se lê:\n
-989	⚠️ Nenhuma cópia esta noite
-990	⚠️ Ficheiro %1 a repetir
-991	⚠️ São precisos cerca de %1, restam %2. Pode começar: quando estiver cheio, liga outro disco e continuamos sem duplicados.
-992	⚠️ A cópia parou: %1\n\nNada se perde: execute de novo o modo automático, continuamos sem duplicados.
-993	⚠️ A pasta de cópia não está acessível (pen ou cartão retirado?): nada foi apagado.
-994	⚠️ Não começamos
-995	⚠️ Cópia da noite
-996	⚠️ danificado: transfira-o de novo a partir do e-mail, será copiado sozinho
-997	⚠️ disco cheio
-998	⚠️ não começado
-999	⚠️ executar de novo
-1000	⚠️ executar de novo (%1)
-1001	⚡ Faz tudo por mim
-1002	⚡ Os e-mails guardam-se mais depressa e a ampulheta mexe-se mesmo.
-1003	⛔ A cópia não está completa (ficheiro danificado, a repetir ou ainda não copiado). Termine primeiro a cópia: não apague nada em %1.
-1004	✅ %1: %2 recuperados
-1005	✅ %1: terminado e verificado.\n
-1006	✅ %1 duplicado(s) apagado(s)
-1007	✅ %1 ficha(s) reunida(s)
-1008	✅ %1 ficha(s) vazia(s) eliminada(s)
-1009	✅ %1 e-mail(s) movidos para o lixo
-1010	✅ %1 e-mail(s) guardado(s) · %2 PDF · arquivo CleanSmart/Mails/index.html atualizado
-1011	✅ %1 e-mails importantes em segurança · %2 PDF reunidos · arquivo index.html atualizado
-1012	✅ %1 e-mails em segurança · %2 PDF reunidos · arquivo index.html atualizado
-1013	✅ %1 foto(s) nova(s) guardada(s)
-1014	✅ %1 fotos copiadas para segurança
-1015	✅ %1 · há %2
-1016	✅ %1 em segurança
-1017	✅ 312 e-mails importantes em segurança (demonstração)
-1018	✅ 7 958 boas fotos guardadas (demonstração)
-1019	✅ Espaço suficiente em «%1».
-1020	✅ Caixa de correio ligada
-1021	✅ Disco verificado: %1 relidas, nenhuma danificada.
-1022	✅ Duplicados apagados (demonstração)
-1023	✅ Fichas reunidas (demonstração)
-1024	✅ Fichas vazias eliminadas (demonstração)
-1025	✅ Ficheiro %1 terminado
-1026	✅ A cópia no disco está completa e verificada.
-1027	✅ E-mails guardados (demonstração)
-1028	✅ Colocação em segurança concluída (demonstração)
-1029	✅ cópia completa e verificada\n✅ cópia do telemóvel desligada\n✅ fotos vistas no disco\n\nAbrir %1? É você que escolhe o que apagar.
-1030	✅ copiado e verificado
-1031	✅ copiado, verificado, apagado do telemóvel
-1032	✉️ %1 deitados fora · %2 libertados na sua caixa de correio
-1033	✉️ %1 e-mails
-1034	✉️ %1 e-mails (pasta «Mails Gmail», abra index.html)\n
-1035	✉️ Caixa de correio
-1036	✉️ E-MAILS: QUAIS REMETENTES
-1037	✉️ E-mails
-1038	✉️ E-mails de %1
-1039	✉️ E-mails sem risco
-1040	✋ Manter tudo, não ordenar (%1)
-1041	✋ Manter tudo, não ordenar ›
-1042	✓ %1 escolhido
-1043	✓ Está bem
-1044	✨ %1 libertados (recuperáveis 30 dias na lixeira da Galeria)
-1045	✨ %1 e-mails enviados para a lixeira
-1046	✨ %1 enviados para a lixeira (demonstração)
-1047	✨ %1 enviados para a lixeira do seu correio (recuperáveis com «Recuperar e-mails»)
-1048	✨ %1 limpos · %2 libertados
-1049	✨ %1 e-mails antigos para a lixeira (os importantes são mantidos)
-1050	✨ 1 249 e-mails para a lixeira (demonstração)
-1051	✨ 1,1 GB libertados (demonstração)
-1052	✨ 6,4 GB libertados (demonstração)
-1053	✨ Combinado: todos os domingos, a limpeza sem risco faz-se sozinha.
-1054	✨ E todos os domingos faço-o sozinho?
-1055	✨ E-mails para a lixeira (demonstração)
-1056	✨ Limpeza automática ao domingo
-1057	✨ Limpeza completa
-1058	✨ Limpeza completa guiada
-1059	✨ Limpeza de domingo
-1060	✨ Novidades: %1
-1061	✨ E-mails antigos para a lixeira (demonstração)
-1062	❓ Um pequeno "?" no topo de cada ecrã explica para que serve.
-1063	❤️ Saúde do telemóvel: %1 / 100
-1064	⬅ Deslize para a esquerda: todos os e-mails dele para a lixeira   ·   Deslize para a direita: mantém-se ➡
-1065	⬅ Deslize para a esquerda para deitar fora   ·   Deslize para a direita para manter ➡
-1066	⬇️ %1 em curso: a cópia começa assim que terminar.
-1067	⬜ Desmarcar tudo
-1068	⭐ Proteger as minhas %1
-1071	🍏 As minhas fotos do iCloud
-1072	🍏 Pense numa nova cópia do iCloud
-1073	🍏 Deixar Fotografias em iCloud
-1074	🎁 Um bónus no fim da Limpeza completa: «Faz tudo por mim» continua 100 % automático.
-1075	🎁 Versão de teste · %1
-1076	🎉 %1 libertados no total
-1077	🎉 Nenhum cache ultrapassa 50 MB: não há nada para limpar.
-1078	🎉 Nenhum ficheiro inútil: o telemóvel está limpo!
-1079	🎉 Nenhum e-mail para deitar fora aqui.
-1080	🎉 Nenhuma app esquecida: usa-as todas!
-1081	🎉 Já não há nada aqui.
-1082	🎉 Nada para limpar, está tudo limpo!
-1083	🎉 Pronto!
-1084	🎉 Terminado: %1 copiados e verificados. No total no disco: %2 e %3.
-1085	🎉 Todos os ficheiros estão feitos
-1086	🎬 Demonstração
-1087	🎬 MODO DE DEMONSTRAÇÃO: nada é tocado no telemóvel
-1088	🎬 Modo de demonstração: nada é tocado no telemóvel
-1089	👀 Cada botão mostra primeiro a lista dos e-mails: desmarca os que quer manter e valida.
-1090	👀 Ver e deitar fora os e-mails dele agora
-1091	👁️ Antes de esvaziar um lixo, podes ver o que lá está.
-1092	👁️ Ver
-1093	👁️ Ver o que está lá dentro
-1094	👆 Os remetentes que deitou fora
-1095	👆 Ordenação dos remetentes
-1096	👆 Ordenação rápida
-1097	👉 Agora: no e-mail da Google, transfira o ficheiro %1 (em Wi-Fi). Depois toque no botão verde e escolha-o em Transferências.
-1098	👉 Agora: em privacy.apple.com, transfira «Part %1» (em Wi-Fi). Depois toque no botão verde e escolha-o em Transferências.
-1099	👉 A fazer agora
-1100	👉 a transferir e depois tratar
-1101	👍 Já tem a última versão (%1)
-1102	👯 Os ficheiros duplicados (documentos, música…), «📈 O meu histórico» do espaço ganho e a cópia de segurança numa nuvem.
-1103	👯 E-mails duplicados
-1104	💡 Ajuda
-1105	💡 Dica: cancele a subscrição para deixar de os receber (botão na lista «Quem lhe escreve mais»).
-1106	💡 Se bloquear
-1107	💡 Se bloquear: todos os conselhos
-1108	💬 Os ficheiros antigos de mensagens (WhatsApp, Telegram) aparecem agora em «Telemóvel».
-1109	💬 Algum problema? Escreve-me
-1110	💾 %1 em «%2»
-1111	💾 Cópia da noite
-1112	💾 Guardar %1
-1113	💾 Guardar todas as minhas fotos
-1114	💾 Guardar e-mails
-1115	📁 Escolhe primeiro a pasta
-1116	📁 Escolher a pasta de cópia
-1117	📁 Escolher uma pasta
-1118	📁 CleanSmart / Mails: o e-mail completo (.eml)\n📕 CleanSmart / PDF: todos os PDF reunidos\n📎 CleanSmart / Pieces jointes: os outros ficheiros
-1119	📁 Pasta de cópia guardada
-1120	📂 Tratar um ficheiro ZIP
-1121	📂 Tratar um ficheiro ZIP à mão
-1122	📅 O seu relatório do mês
-1123	📇 Abrir os meus contactos
-1124	📈 O meu histórico
-1125	📊 Novo: «Para onde vai o meu espaço?». Um anel e barras: fotos, vídeos, aplicações, caches… Toca numa linha para a limpar.
-1126	📊 Para onde vai o meu espaço?
-1127	📊 Um pequeno painel por baixo da barra mostra que está tudo a funcionar.
-1128	📎 E-mails grandes
-1129	📕 Marcar os PDF
-1130	📕 PDF guardado em Transferências / Clean Smart
-1131	📕 PDF de recordação criado (demonstração)
-1132	📖 Manual de utilização
-1133	📖 Ver o manual
-1134	📤 Enviar (%1)
-1135	📦 As maiores
-1136	📦 Deixar o Google Fotos
-1137	📦 A sua nova cópia Google pode estar pronta
-1138	📧 Abrir o e-mail da Google
-1139	📰 Newsletters e publicidade
-1140	📱 As minhas apps
-1141	📱 Abrir a app Google Fotos
-1142	📱 Telemóvel
-1143	📱 Telemóvel quase cheio
-1144	📸 %1 fotos e %2 vídeos copiados e verificados, arrumados por ano\n
-1145	📸 FOTOS: QUAIS PASTAS
-1146	📸 Fotos
-1147	🔄 %1 e %2 voltarão a ser propostos na próxima limpeza.
-1148	🔄 Analisar de novo
-1149	🔄 Procurar de novo
-1150	🔄 Recomeçar tudo (apaguei a minha cópia)
-1151	🔍 Analisar a minha caixa de correio
-1152	🔍 Analisar o meu telemóvel
-1153	🔍 Procurar e-mails com anexos
-1154	🔍 Começar
-1155	🔎 Verificar o disco (relê cada foto)
-1156	🔑 Mudar a palavra-passe
-1157	🔑 O teu e-mail recusa a palavra-passe guardada
-1158	🔒 A sua palavra-passe fica cifrada no telemóvel. Só é enviada ao servidor do seu correio.
-1159	🔓 Autorizar
-1160	🔓 Autorizar o acesso aos ficheiros
-1161	🔓 Uma autorização para saber mais
-1162	🔓 Uma autorização, uma só vez
-1163	🔓 Uma só vez: autorize «Acesso a todos os ficheiros» para que o Clean Smart veja a pasta Download. Só lê os ficheiros de %1.
-1164	🔔 Desde a tua última colocação em segurança, protegeste mais %1 elemento(s): lança-a para os copiar.
-1165	🔔 E-mail de %1
-1166	🔔 Será avisado quando ele lhe escrever
-1167	🔔 Um lembrete por mês se os caches pesarem mais de 1 GB e um botão «🧊 Caches» no widget.
-1168	🕰️ E-mails antigos
-1169	🕰️ E-mails antigos (os importantes são mantidos)
-1170	🗑️ Em breve apagadas de vez
-1171	🗑️ Lixeira esvaziada: %1 recuperados de vez
-1172	🗑️ No lixo
-1173	🗑️ Desinstalar
-1174	🗑️ Apagar
-1175	🗑️ Apagar %1 foto(s)
-1176	🗑️ Ficheiro apagado do telemóvel: espaço livre para o seguinte
-1177	🗑️ Os meus remetentes «deitar sempre fora»
-1178	🗑️ Mover %1 e-mail(s) para o lixo
-1179	🗑️ Enviar %1 para a lixeira
-1180	🗑️ Abrir %1 para apagar
-1181	🗑️ Fotos em breve apagadas de vez
-1182	🗑️ Os e-mails dele irão para a lixeira todas as noites
-1183	🗑️ Apagar este ZIP do telemóvel (recomendado)
-1184	🗑️ Deitar sempre fora: %1   🛡️ Manter sempre: %2   🔔 Avisar-me: %3
-1185	🗑️ Esvaziar definitivamente
-1186	🗑️ Esvaziar o lixo (%1)
-1187	🗜️ Comprimir (%1)
-1188	😴 Não abertas há 3 meses
-1189	🚨 %1 e-mail(s) importante(s) NÃO estão a salvo
-1190	🚨 Atenção: %1 e-mail(s) importante(s) NÃO foram guardados.
-1191	🚨 Se um e-mail importante não foi guardado, és avisado e podes tentar de novo.
-1192	🚫 Cancelar subscrição
-1194	🛟 Pôr em segurança
-1195	🛟 Pôr em segurança o que importa
-1196	🛟 Novo: «Pôr em segurança». Escolhes as fotos e e-mails a proteger, até de outras apps, com um escudo 🛡️ para nunca os apagar.
-1197	🛟 Nada se perde
-1198	🛟 Em segurança: protegido até de outras apps
-1199	🛡️ %1 (marcadas como favoritas)
-1200	🛡️ %1 arrumados na pasta «Protegidos» do seu correio
-1201	🛡️ Já protegido pelo Clean Smart
-1202	🛡️ Remetente importante (banco, administração, saúde…): os e-mails dele nunca são deitados fora.
-1203	🛡️ O botão para apagar aparece quando a cópia está completa e as opções 1 e 2 estão marcadas.
-1204	🛡️ Os e-mails do seu banco, da administração ou da saúde nunca vão para a lixeira.
-1205	🛡️ Os meus protegidos
-1206	🛡️ Nunca se liberta %1 antes de verificar a cópia: marque primeiro a primeira opção.
-1207	🛡️ Proteger
-1208	🛡️ Proteger (%1)
-1209	🛡️ Arrumar os meus e-mails importantes
-1210	🛡️ Os e-mails dele nunca serão deitados fora
-1211	🛡️ Ver os meus protegidos
-1212	🤖 Cópia automática das suas fotos
-1213	🤖 Iniciar o modo automático
-1214	🤖 Tudo automático (o mais simples)
-1215	🧊 Bónus: os caches das tuas apps
-1216	🧊 Caches
-1217	🧊 Os caches das tuas apps
-1218	🧊 Novidade: «Limpar caches» (Facebook, WhatsApp, Chrome…). Guio-te app a app para libertar espaço.
-1219	🧊 Os teus caches pesam %1
-1220	🧊 Limpar caches
-1221	🧊 Limpar caches passo a passo
-1222	🧊 Limpar a cache
-1223	🧩 Contactos mais completos: fichas a reunir (nada é apagado), fichas vazias, números sem nome.
-1224	🧩 Reunir as fichas
-1225	🧬 %1 duplicados e 🎞️ %2 fotos de rajada afastados\n
-1226	🧬 os duplicados   🎞️ as fotos falhadas em rajada\n📱 as capturas de ecrã   🎬 os vídeos grandes\n💬 os ficheiros do WhatsApp   👥 os contactos duplicados\n✉️ as newsletters e e-mails grandes
-1227	🧭 Limpeza
-1228	🧭 Limpeza dos e-mails
-1229	🧭 Limpeza guiada
-1230	🧹 Ficheiros inúteis
-1231	🧹 Deitar fora %1, manter as outras
-1232	🧹 Deitar fora os e-mails de %1
-1233	🧹 A limpeza segura
-1234	🧹 E-mails ordenados esta noite
-1235	🧹 Enviar %1 para a lixeira
-1236	🧹 Limpeza segura
-1237	🧹 Limpeza segura: newsletters, notificações, duplicados
-1238	🧹 Limpar tudo isto
-1239	🧹 Limpar · %1
-1240	🧹 Limpar · %1 · %2
-1241	🧹 Telefone
+856	escolhe uma pasta de cópia
+857	compressão impossível
+858	contacto duplicado
+859	contactos duplicados
+860	cópia
+861	cópias
+862	da sua fototeca está em segurança
+863	últimos ficheiros
+864	duplicado
+865	duplicados
+866	erro
+867	erros
+868	remetente
+869	remetentes
+870	limpe a sua caixa de correio
+871	faz uma cópia das tuas fotos
+872	ficha
+873	ficha vazia
+874	ficha a reunir
+875	fichas
+876	fichas vazias
+877	fichas a reunir
+878	ficheiro
+879	ficheiro copiado
+880	ficheiro copiado e verificado
+881	ficheiro não foi
+882	ficheiros
+883	ficheiros copiados
+884	ficheiros copiados e verificados
+885	ficheiros não foram
+886	Fotografias em iCloud
+887	há %1 s
+888	dia
+889	dia restante
+890	dias
+891	dias restantes
+892	o mais simples
+893	livres · %1 % usado
+894	liberte espaço com a Limpeza completa
+895	libertados
+896	e-mail
+897	e-mail recuperado
+898	e-mails
+899	e-mails recuperados
+900	e-mails no lixo
+901	limpe os ficheiros inúteis do telemóvel
+902	nome sem número nem e-mail
+903	nomes sem número nem e-mail
+904	ficheiro novo
+905	ficheiros novos
+906	número sem nome
+907	números sem nome
+908	passo a passo
+909	foto
+910	foto mantida
+911	foto ou vídeo
+912	foto ou vídeo tirado
+913	foto protegida
+914	fotos
+915	fotos mantidas
+916	fotos ou vídeos
+917	fotos ou vídeos tirados
+918	fotos protegidas
+919	depois «Passo seguinte»:
+920	rajada
+921	rajadas
+922	liga a tua caixa de correio
+923	recuperados em %1
+924	guarde as suas fotos numa pen ou num cartão SD
+925	já estão em segurança na sua cópia (mesmo nome, mesmo tamanho).\n\nVão para a lixeira da Galeria (recuperáveis 30 dias). As mais recentes ficam no telemóvel.
+928	de %1 contactos
+929	ordene as suas fotos (duplicados, rajadas, desfocadas)
+930	transferência
+931	transferências
+932	usado
+933	vídeo
+934	vídeo comprimido
+935	vídeos
+936	vídeos comprimidos
+937	e-mail antigo
+938	e-mails antigos
+939	«Ficheiro danificado»: a transferência foi cortada. Transfira de novo este ZIP a partir do e-mail da Google e execute-o outra vez: o que já foi copiado não será copiado de novo.
+940	«Libertar espaço»: manter no telemóvel as fotos dos últimos…
+941	MANTER
+942	DEITAR FORA
+943	PARA ENCONTRAR DEPRESSA
+944	A salvo
+945	Para limpar
+946	Tu decides
+947	Tu decides
+948	Use isto se apagou a sua cópia do disco: o Clean Smart esquece o que já copiou e o próximo ficheiro ZIP será copiado de novo por inteiro.\n\nO disco escolhido e as suas definições são mantidos. Nada é apagado no disco nem em %1.
+949	Está a trabalhar bem: podes esperar
+950	Escrita impossível
+951	Eletricidade
+952	Passo %1 de %2
+953	para deitar fora
+954	agora mesmo
+955	a recuperar em %1
+956	elemento
+957	elementos
+958	… e mais %1 e-mails do mesmo tipo (marcados).
+959	‹ Voltar
+960	ℹ️ %1 lidas sem erro. As impressões digitais da cópia já não estão neste telemóvel: impossível comparar.
+961	↩️ %1 na caixa de entrada
+962	↩️ %1 e-mail(s) já guardados antes da interrupção: continuou onde parou.
+963	↩️ %1 devolvidos à galeria
+964	↩️ %1 devolvidos ao seu lugar
+965	↩️ Desfazer
+966	↩️ Desfazer a limpeza de hoje
+967	↩️ Enganei-me: devolver os %1
+968	↩️ Repô-las na galeria
+969	↩️ E-mails recuperados (demonstração)
+970	↩️ Limpeza desfeita (demonstração)
+971	↩️ Devolver %1 à minha caixa
+972	↩️ Recuperar e-mails
+973	↩️ Tentar de novo esses
+974	↩️ Devolver tudo ao seu lugar
+975	↩️ Uma cópia de e-mails interrompida continua onde parou.
+976	⏳ À espera do próximo ficheiro em Download. Toque nos links «Transferir» do e-mail.
+977	⏳ À espera do próximo ficheiro em Download…
+978	⏳ a copiar…
+979	⏳ mais tarde
+980	⏹ Parar
+981	☁️ Pasta na nuvem (%1): a cópia é enviada pela app %1. Mantém o Wi-Fi e deixa terminar: é mais lento do que uma pen USB.
+982	☁️ Uma nuvem também serve: na janela que abre, escolhe uma pasta do OneDrive, Dropbox, Google Drive ou Nextcloud (se for oferecida).
+983	☑️ Marcar tudo
+984	⚙️ Cache das apps e ficheiros do sistema
+985	⚙️ Opções
+986	⚠️ %1: executar de novo.\n
+987	⚠️ %1 com erro: execute de novo os ZIP marcados «executar de novo» antes de continuar.
+988	⚠️ %1 e-mail(s) não foram guardados
+989	⚠️ %1 e-mail(s) ignorados (demasiado lentos a descarregar ou ilegíveis): repete este passo mais tarde.
+990	⚠️ %1 não puderam ser guardadas: ficam no telemóvel.
+991	⚠️ %1 no disco já não é idêntico ou já não se lê:\n
+992	⚠️ Nenhuma cópia esta noite
+993	⚠️ Ficheiro %1 a repetir
+994	⚠️ São precisos cerca de %1, restam %2. Pode começar: quando estiver cheio, liga outro disco e continuamos sem duplicados.
+995	⚠️ A cópia parou: %1\n\nNada se perde: execute de novo o modo automático, continuamos sem duplicados.
+996	⚠️ A pasta de cópia não está acessível (pen ou cartão retirado?): nada foi apagado.
+997	⚠️ Não começamos
+998	⚠️ Cópia da noite
+999	⚠️ danificado: transfira-o de novo a partir do e-mail, será copiado sozinho
+1000	⚠️ disco cheio
+1001	⚠️ não começado
+1002	⚠️ executar de novo
+1003	⚠️ executar de novo (%1)
+1004	⚡ Faz tudo por mim
+1005	⚡ Os e-mails guardam-se mais depressa e a ampulheta mexe-se mesmo.
+1006	⛔ A cópia não está completa (ficheiro danificado, a repetir ou ainda não copiado). Termine primeiro a cópia: não apague nada em %1.
+1007	✅ %1: %2 recuperados
+1008	✅ %1: terminado e verificado.\n
+1009	✅ %1 duplicado(s) apagado(s)
+1010	✅ %1 ficha(s) reunida(s)
+1011	✅ %1 ficha(s) vazia(s) eliminada(s)
+1012	✅ %1 e-mail(s) movidos para o lixo
+1013	✅ %1 e-mail(s) guardado(s) · %2 PDF · arquivo CleanSmart/Mails/index.html atualizado
+1014	✅ %1 e-mails importantes em segurança · %2 PDF reunidos · arquivo index.html atualizado
+1015	✅ %1 e-mails em segurança · %2 PDF reunidos · arquivo index.html atualizado
+1016	✅ %1 foto(s) nova(s) guardada(s)
+1017	✅ %1 fotos copiadas para segurança
+1018	✅ %1 · há %2
+1019	✅ %1 em segurança
+1020	✅ 312 e-mails importantes em segurança (demonstração)
+1021	✅ 7 958 boas fotos guardadas (demonstração)
+1022	✅ Espaço suficiente em «%1».
+1023	✅ Caixa de correio ligada
+1024	✅ Disco verificado: %1 relidas, nenhuma danificada.
+1025	✅ Duplicados apagados (demonstração)
+1026	✅ Fichas reunidas (demonstração)
+1027	✅ Fichas vazias eliminadas (demonstração)
+1028	✅ Ficheiro %1 terminado
+1029	✅ A cópia no disco está completa e verificada.
+1030	✅ E-mails guardados (demonstração)
+1031	✅ Colocação em segurança concluída (demonstração)
+1032	✅ Está tudo perfeito
+1033	✅ cópia completa e verificada\n✅ cópia do telemóvel desligada\n✅ fotos vistas no disco\n\nAbrir %1? É você que escolhe o que apagar.
+1034	✅ copiado e verificado
+1035	✅ copiado, verificado, apagado do telemóvel
+1036	✉️ %1 deitados fora · %2 libertados na sua caixa de correio
+1037	✉️ %1 e-mails
+1038	✉️ %1 e-mails (pasta «Mails Gmail», abra index.html)\n
+1039	✉️ Caixa de correio
+1040	✉️ E-MAILS: QUAIS REMETENTES
+1041	✉️ E-mails
+1042	✉️ E-mails de %1
+1043	✉️ E-mails sem risco
+1044	✋ Manter tudo, não ordenar (%1)
+1045	✋ Manter tudo, não ordenar ›
+1046	✓ %1 escolhido
+1047	✓ Está bem
+1048	✨ %1 libertados (recuperáveis 30 dias na lixeira da Galeria)
+1049	✨ %1 e-mails enviados para a lixeira
+1050	✨ %1 enviados para a lixeira (demonstração)
+1051	✨ %1 enviados para a lixeira do seu correio (recuperáveis com «Recuperar e-mails»)
+1052	✨ %1 limpos · %2 libertados
+1053	✨ %1 e-mails antigos para a lixeira (os importantes são mantidos)
+1054	✨ 1 249 e-mails para a lixeira (demonstração)
+1055	✨ 1,1 GB libertados (demonstração)
+1056	✨ 6,4 GB libertados (demonstração)
+1057	✨ Combinado: todos os domingos, a limpeza sem risco faz-se sozinha.
+1058	✨ E todos os domingos faço-o sozinho?
+1059	✨ E-mails para a lixeira (demonstração)
+1060	✨ Limpeza automática ao domingo
+1061	✨ Limpeza completa
+1062	✨ Limpeza completa guiada
+1063	✨ Limpeza de domingo
+1064	✨ Novidades: %1
+1065	✨ E-mails antigos para a lixeira (demonstração)
+1066	❓ Um pequeno "?" no topo de cada ecrã explica para que serve.
+1067	❤️ Saúde do telemóvel: %1 / 100
+1068	⬅ Deslize para a esquerda: todos os e-mails dele para a lixeira   ·   Deslize para a direita: mantém-se ➡
+1069	⬅ Deslize para a esquerda para deitar fora   ·   Deslize para a direita para manter ➡
+1070	⬇️ %1 em curso: a cópia começa assim que terminar.
+1071	⬜ Desmarcar tudo
+1072	⭐ Proteger as minhas %1
+1075	🍏 As minhas fotos do iCloud
+1076	🍏 Pense numa nova cópia do iCloud
+1077	🍏 Deixar Fotografias em iCloud
+1078	🎁 Um bónus no fim da Limpeza completa: «Faz tudo por mim» continua 100 % automático.
+1079	🎁 Versão de teste · %1
+1080	🎉 %1 libertados no total
+1081	🎉 Nenhum cache ultrapassa 50 MB: não há nada para limpar.
+1082	🎉 Nenhum ficheiro inútil: o telemóvel está limpo!
+1083	🎉 Nenhum e-mail para deitar fora aqui.
+1084	🎉 Nenhuma app esquecida: usa-as todas!
+1085	🎉 Já não há nada aqui.
+1086	🎉 Nada para limpar, está tudo limpo!
+1087	🎉 Pronto!
+1088	🎉 Terminado: %1 copiados e verificados. No total no disco: %2 e %3.
+1089	🎉 Todos os ficheiros estão feitos
+1090	🎬 Demonstração
+1091	🎬 MODO DE DEMONSTRAÇÃO: nada é tocado no telemóvel
+1092	🎬 Modo de demonstração: nada é tocado no telemóvel
+1093	👀 Cada botão mostra primeiro a lista dos e-mails: desmarca os que quer manter e valida.
+1094	👀 Ver e deitar fora os e-mails dele agora
+1095	👁️ Antes de esvaziar um lixo, podes ver o que lá está.
+1096	👁️ Ver
+1097	👁️ Ver o que está lá dentro
+1098	👆 Os remetentes que deitou fora
+1099	👆 Ordenação dos remetentes
+1100	👆 Ordenação rápida
+1101	👉 +%1 pontos: %2
+1102	👉 Agora: no e-mail da Google, transfira o ficheiro %1 (em Wi-Fi). Depois toque no botão verde e escolha-o em Transferências.
+1103	👉 Agora: em privacy.apple.com, transfira «Part %1» (em Wi-Fi). Depois toque no botão verde e escolha-o em Transferências.
+1104	👉 Um conselho em que podes tocar, por baixo do anel de saúde: toca e levo-te ao ecrã certo para ganhares pontos.
+1105	👉 A fazer agora
+1106	👉 a transferir e depois tratar
+1107	👍 Já tem a última versão (%1)
+1108	👯 Os ficheiros duplicados (documentos, música…), «📈 O meu histórico» do espaço ganho e a cópia de segurança numa nuvem.
+1109	👯 E-mails duplicados
+1110	💡 Ajuda
+1111	💡 Dica: cancele a subscrição para deixar de os receber (botão na lista «Quem lhe escreve mais»).
+1112	💡 Se bloquear
+1113	💡 Se bloquear: todos os conselhos
+1114	💬 Os ficheiros antigos de mensagens (WhatsApp, Telegram) aparecem agora em «Telemóvel».
+1115	💬 Algum problema? Escreve-me
+1116	💾 %1 em «%2»
+1117	💾 Cópia da noite
+1118	💾 Guardar %1
+1119	💾 Guardar todas as minhas fotos
+1120	💾 Guardar e-mails
+1121	📁 Escolhe primeiro a pasta
+1122	📁 Escolher a pasta de cópia
+1123	📁 Escolher uma pasta
+1124	📁 CleanSmart / Mails: o e-mail completo (.eml)\n📕 CleanSmart / PDF: todos os PDF reunidos\n📎 CleanSmart / Pieces jointes: os outros ficheiros
+1125	📁 Pasta de cópia guardada
+1126	📂 Tratar um ficheiro ZIP
+1127	📂 Tratar um ficheiro ZIP à mão
+1128	📅 O seu relatório do mês
+1129	📇 Abrir os meus contactos
+1130	📈 O meu histórico
+1131	📊 Novo: «Para onde vai o meu espaço?». Um anel e barras: fotos, vídeos, aplicações, caches… Toca numa linha para a limpar.
+1132	📊 Para onde vai o meu espaço?
+1133	📊 Um pequeno painel por baixo da barra mostra que está tudo a funcionar.
+1134	📎 E-mails grandes
+1135	📕 Marcar os PDF
+1136	📕 PDF guardado em Transferências / Clean Smart
+1137	📕 PDF de recordação criado (demonstração)
+1138	📖 Manual de utilização
+1139	📖 Ver o manual
+1140	📤 Enviar (%1)
+1141	📦 As maiores
+1142	📦 Deixar o Google Fotos
+1143	📦 A sua nova cópia Google pode estar pronta
+1144	📧 Abrir o e-mail da Google
+1145	📰 Newsletters e publicidade
+1146	📱 As minhas apps
+1147	📱 Abrir a app Google Fotos
+1148	📱 Telemóvel
+1149	📱 Telemóvel quase cheio
+1150	📸 %1 fotos e %2 vídeos copiados e verificados, arrumados por ano\n
+1151	📸 FOTOS: QUAIS PASTAS
+1152	📸 Fotos
+1153	🔄 %1 e %2 voltarão a ser propostos na próxima limpeza.
+1154	🔄 Analisar de novo
+1155	🔄 Procurar de novo
+1156	🔄 Recomeçar tudo (apaguei a minha cópia)
+1157	🔍 Analisar a minha caixa de correio
+1158	🔍 Analisar o meu telemóvel
+1159	🔍 Procurar e-mails com anexos
+1160	🔍 Começar
+1161	🔎 Verificar o disco (relê cada foto)
+1162	🔑 Mudar a palavra-passe
+1163	🔑 O teu e-mail recusa a palavra-passe guardada
+1164	🔒 A sua palavra-passe fica cifrada no telemóvel. Só é enviada ao servidor do seu correio.
+1165	🔓 Autorizar
+1166	🔓 Autorizar o acesso aos ficheiros
+1167	🔓 Uma autorização para saber mais
+1168	🔓 Uma autorização, uma só vez
+1169	🔓 Uma só vez: autorize «Acesso a todos os ficheiros» para que o Clean Smart veja a pasta Download. Só lê os ficheiros de %1.
+1170	🔔 Desde a tua última colocação em segurança, protegeste mais %1 elemento(s): lança-a para os copiar.
+1171	🔔 E-mail de %1
+1172	🔔 Será avisado quando ele lhe escrever
+1173	🔔 Um lembrete por mês se os caches pesarem mais de 1 GB e um botão «🧊 Caches» no widget.
+1174	🕰️ E-mails antigos
+1175	🕰️ E-mails antigos (os importantes são mantidos)
+1176	🗑️ Em breve apagadas de vez
+1177	🗑️ Lixeira esvaziada: %1 recuperados de vez
+1178	🗑️ No lixo
+1179	🗑️ Desinstalar
+1180	🗑️ Apagar
+1181	🗑️ Apagar %1 foto(s)
+1182	🗑️ Ficheiro apagado do telemóvel: espaço livre para o seguinte
+1183	🗑️ Os meus remetentes «deitar sempre fora»
+1184	🗑️ Mover %1 e-mail(s) para o lixo
+1185	🗑️ Enviar %1 para a lixeira
+1186	🗑️ Abrir %1 para apagar
+1187	🗑️ Fotos em breve apagadas de vez
+1188	🗑️ Os e-mails dele irão para a lixeira todas as noites
+1189	🗑️ Apagar este ZIP do telemóvel (recomendado)
+1190	🗑️ Deitar sempre fora: %1   🛡️ Manter sempre: %2   🔔 Avisar-me: %3
+1191	🗑️ Esvaziar definitivamente
+1192	🗑️ Esvaziar o lixo (%1)
+1193	🗜️ Comprimir (%1)
+1194	😴 Não abertas há 3 meses
+1195	🚨 %1 e-mail(s) importante(s) NÃO estão a salvo
+1196	🚨 Atenção: %1 e-mail(s) importante(s) NÃO foram guardados.
+1197	🚨 Se um e-mail importante não foi guardado, és avisado e podes tentar de novo.
+1198	🚫 Cancelar subscrição
+1200	🛟 Pôr em segurança
+1201	🛟 Pôr em segurança o que importa
+1202	🛟 Novo: «Pôr em segurança». Escolhes as fotos e e-mails a proteger, até de outras apps, com um escudo 🛡️ para nunca os apagar.
+1203	🛟 Nada se perde
+1204	🛟 Em segurança: protegido até de outras apps
+1205	🛡️ %1 (marcadas como favoritas)
+1206	🛡️ %1 arrumados na pasta «Protegidos» do seu correio
+1207	🛡️ Já protegido pelo Clean Smart
+1208	🛡️ Remetente importante (banco, administração, saúde…): os e-mails dele nunca são deitados fora.
+1209	🛡️ O botão para apagar aparece quando a cópia está completa e as opções 1 e 2 estão marcadas.
+1210	🛡️ Os e-mails do seu banco, da administração ou da saúde nunca vão para a lixeira.
+1211	🛡️ Os meus protegidos
+1212	🛡️ Nunca se liberta %1 antes de verificar a cópia: marque primeiro a primeira opção.
+1213	🛡️ Proteger
+1214	🛡️ Proteger (%1)
+1215	🛡️ Arrumar os meus e-mails importantes
+1216	🛡️ Os e-mails dele nunca serão deitados fora
+1217	🛡️ Ver os meus protegidos
+1218	🤖 Cópia automática das suas fotos
+1219	🤖 Iniciar o modo automático
+1220	🤖 Tudo automático (o mais simples)
+1221	🧊 Bónus: os caches das tuas apps
+1222	🧊 Caches
+1223	🧊 Os caches das tuas apps
+1224	🧊 Novidade: «Limpar caches» (Facebook, WhatsApp, Chrome…). Guio-te app a app para libertar espaço.
+1225	🧊 Os teus caches pesam %1
+1226	🧊 Limpar caches
+1227	🧊 Limpar caches passo a passo
+1228	🧊 Limpar a cache
+1229	🧩 Contactos mais completos: fichas a reunir (nada é apagado), fichas vazias, números sem nome.
+1230	🧩 Reunir as fichas
+1231	🧬 %1 duplicados e 🎞️ %2 fotos de rajada afastados\n
+1232	🧬 os duplicados   🎞️ as fotos falhadas em rajada\n📱 as capturas de ecrã   🎬 os vídeos grandes\n💬 os ficheiros do WhatsApp   👥 os contactos duplicados\n✉️ as newsletters e e-mails grandes
+1233	🧭 Limpeza
+1234	🧭 Limpeza dos e-mails
+1235	🧭 Limpeza guiada
+1236	🧹 Ficheiros inúteis
+1237	🧹 Deitar fora %1, manter as outras
+1238	🧹 Deitar fora os e-mails de %1
+1239	🧹 A limpeza segura
+1240	🧹 E-mails ordenados esta noite
+1241	🧹 Enviar %1 para a lixeira
+1242	🧹 Limpeza segura
+1243	🧹 Limpeza segura: newsletters, notificações, duplicados
+1244	🧹 Limpar tudo isto
+1245	🧹 Limpar · %1
+1246	🧹 Limpar · %1 · %2
+1247	🧹 Telefone

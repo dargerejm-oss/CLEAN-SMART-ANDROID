@@ -365,6 +365,13 @@ fun CleanSmartApp(vm: AppViewModel) {
                     openPhotos = { ecran = Ecran.PHOTOS },
                     openAbri = { ecran = Ecran.ABRI },
                     openPlace = { ecran = Ecran.PLACE },
+                    ouvrirSante = { a -> when (a) {
+                        AppViewModel.ActionSante.MENAGE -> ouvrirParcours()
+                        AppViewModel.ActionSante.DOSSIER_SAUVEGARDE -> ecran = Ecran.OPTIONS
+                        AppViewModel.ActionSante.PHOTOS -> ecran = Ecran.PHOTOS
+                        AppViewModel.ActionSante.INUTILES -> ecran = Ecran.INUTILES
+                        AppViewModel.ActionSante.MAILS -> ecran = Ecran.MAILS
+                    } },
                     chooseFolder = { folderLauncher.launch(null) },
                     ask = { confirm = it })
                 Ecran.CATEGORIE -> Categorie(vm, cat, envoyer = ::envoyer, proteger = ::proteger, compresser = ::compresser)
@@ -498,6 +505,7 @@ private fun Accueil(
     openPhotos: () -> Unit,
     openAbri: () -> Unit,
     openPlace: () -> Unit,
+    ouvrirSante: (AppViewModel.ActionSante) -> Unit,
     chooseFolder: () -> Unit,
     ask: (Confirm) -> Unit,
 ) {
@@ -555,7 +563,7 @@ private fun Accueil(
         }
         // 2.3 : l'accueil = 3 choses seulement (mon telephone, le gros bouton, plus d'outils)
         item {
-            MonTelephone(vm, toutFaire, openPlace)
+            MonTelephone(vm, toutFaire, openPlace, ouvrirSante)
             Gap(10)
             GrosBouton(vm, toutFaire)
             Gap(8)
@@ -611,7 +619,7 @@ private fun Accueil(
 
 /** La carte « mon telephone » : la note de sante dans le cercle, la place libre, ce qui a deja ete libere. */
 @Composable
-private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit, openPlace: () -> Unit) {
+private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit, openPlace: () -> Unit, ouvrirSante: (AppViewModel.ActionSante) -> Unit) {
     var histo by remember { mutableStateOf(false) }
     if (histo) HistoriqueDialog(vm.freed) { histo = false }
     val s = vm.sante
@@ -646,6 +654,17 @@ private fun MonTelephone(vm: AppViewModel, onClick: () -> Unit, openPlace: () ->
                 Text(Tr.t("📈 Mon historique"), color = Bleu, fontSize = 13.sp, fontWeight = FontWeight.Bold,
                     modifier = Modifier.clickable { histo = true }.padding(vertical = 4.dp))
             }
+        }
+        // 2.3.17 : la prochaine chose a faire pour gagner des points (un seul conseil, touchable)
+        val a = s.action
+        if (a != null) {
+            Gap(8)
+            Text(Tr.t("👉 +%1 points : %2", s.gain, s.libelle), color = Color.White, fontWeight = FontWeight.Bold, fontSize = 14.sp,
+                textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().background(Orange, RoundedCornerShape(14.dp)).clickable { ouvrirSante(a) }.padding(12.dp))
+        } else if (s.note >= 95) {
+            Gap(6)
+            Text(Tr.t("✅ Tout est parfait"), color = Vert, fontWeight = FontWeight.Bold, fontSize = 14.sp, modifier = Modifier.fillMaxWidth(), textAlign = TextAlign.Center)
         }
     }
 }

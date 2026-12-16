@@ -834,6 +834,7 @@ Yeux fermés	عيون مغمضة
 appli	تطبيق
 applis	تطبيقات
 calcul…	جارٍ الحساب…
+choisis un dossier de sauvegarde	اختر مجلد النسخ الاحتياطي
 compression impossible	تعذّر الضغط
 contact en double	جهة اتصال مكررة
 contacts en double	جهات اتصال مكررة
@@ -848,6 +849,7 @@ erreurs	أخطاء
 expéditeur	مرسل
 expéditeurs	مرسلون
 fais le ménage de ta boîte mail	نظّف صندوق بريدك
+fais une sauvegarde de tes photos	انسخ صورك احتياطيًا
 fiche	جهة
 fiche vide	جهة اتصال فارغة
 fiche à réunir	جهة اتصال للدمج
@@ -898,6 +900,7 @@ photos protégées	صور محمية
 puis « Étape suivante » :	ثم «الخطوة التالية»:
 rafale	سلسلة متتابعة
 rafales	سلاسل متتابعة
+relie ta boîte mail	اربط صندوق بريدك
 récupérés dans %1	تم استرجاعها من %1
 sauvegarde tes photos sur une clé ou une carte SD	نسخ الصور احتياطيًا إلى ذاكرة USB أو بطاقة SD
 sont déjà à l'abri dans ta sauvegarde (même nom, même taille).\n\nElles vont dans la corbeille de la Galerie (récupérables 30 jours). Les plus récentes restent sur le téléphone.	موجودة بأمان في النسخة الاحتياطية (نفس الاسم، نفس الحجم).\n\nستذهب إلى سلة المعرض (يمكن استرجاعها 30 يومًا). الصور الحديثة تبقى على الهاتف.
@@ -1005,6 +1008,7 @@ vieux mails	رسائل قديمة
 ✅ La copie sur le disque est complète et vérifiée.	✅ النسخة على القرص مكتملة وتم التحقق منها
 ✅ Mails sauvegardés (démonstration)	✅ حُفظت الرسائل (عرض)
 ✅ Mise à l'abri terminée (démonstration)	✅ اكتمل الحفظ في مكان آمن (عرض تجريبي)
+✅ Tout est parfait	✅ كل شيء مثالي
 ✅ copie complète et vérifiée\n✅ sauvegarde du téléphone coupée\n✅ photos regardées sur le disque\n\nOuvrir %1 ? C'est toi qui choisiras quoi effacer.	✅ النسخة مكتملة وتم التحقق منها\n✅ النسخ الاحتياطي في الهاتف متوقف\n✅ الصور شوهدت على القرص\n\nفتح %1؟ أنت من يختار ما يُحذف.
 ✅ copié et vérifié	✅ نُسخت وتم التحقق منها
 ✅ copié, vérifié, supprimé du téléphone	✅ نُسخت وتم التحقق منها وحُذفت من الهاتف
@@ -1071,8 +1075,10 @@ vieux mails	رسائل قديمة
 👆 Les expéditeurs que tu as jetés	👆 المرسلون الذين حذفتهم
 👆 Tri des expéditeurs	👆 فرز المرسلين
 👆 Tri rapide	👆 فرز سريع
+👉 +%1 points : %2	👉 +%1 نقاط: %2
 👉 Maintenant : dans le mail de Google, télécharge le fichier %1 (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 الآن: في رسالة Google نزّل الملف %1 (عبر Wi-Fi)، ثم المس الزر الأخضر واختره في Download.
 👉 Maintenant : sur privacy.apple.com, télécharge « Part %1 » (en Wi-Fi). Puis touche le bouton vert et choisis-le dans Téléchargements.	👉 الآن: على privacy.apple.com نزّل «Part %1» (عبر Wi-Fi)، ثم المس الزر الأخضر واختره في Download.
+👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.	👉 نصيحة قابلة للمس تحت حلقة الصحة: المسها وسآخذك إلى الشاشة المناسبة لكسب النقاط.
 👉 À faire maintenant	👉 ما يجب فعله الآن
 👉 à télécharger puis traiter	👉 نزّل ثم عالج
 👍 Tu as déjà la dernière version (%1)	👍 لديك أحدث إصدار (%1)
