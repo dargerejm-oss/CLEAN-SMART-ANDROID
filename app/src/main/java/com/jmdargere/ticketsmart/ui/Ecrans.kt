@@ -244,7 +244,7 @@ private fun Resultat(vm: AppViewModel) {
             }
         }
         if (v.enMoins > 0.01) Text("Bonne surprise : ${Format.montant(v.enMoins, d)} de moins que l'affichage sur certains articles.", fontSize = 15.sp, color = Vert)
-        if (!v.coherent) Bloc(OrangeClair) {
+        if (!v.totalCoherent) Bloc(OrangeClair) {
             Text("⚠ Le total ne tombe pas juste", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Orange)
             Text("Les lignes lues font ${Format.montant(v.totalCalcule, d)} alors que le ticket indique ${Format.montant(v.totalLu ?: 0.0, d)}. Une ligne est peut-être mal lue ou manquante : touche les lignes pour les corriger, ou refais la photo du ticket.", fontSize = 14.sp)
         }
