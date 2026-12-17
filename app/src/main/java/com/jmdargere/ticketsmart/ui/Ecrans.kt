@@ -50,6 +50,7 @@ fun App(vm: AppViewModel) {
             Ecran.HISTORIQUE -> HistoriqueEcran(vm)
             Ecran.LISTE -> ListeEcran(vm)
             Ecran.MOIS -> MoisEcran(vm)
+            Ecran.COMPARE -> CompareEcran(vm)
         }
     }
     vm.occupe?.let { Occupe(it) }

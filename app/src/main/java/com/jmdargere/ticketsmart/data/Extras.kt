@@ -72,4 +72,30 @@ object Extras {
         f.writeText(sb.toString())
         return f
     }
+
+    /** Produit de l'historique qui correspond au texte tapé (tous les mots du texte se retrouvent dans le nom). */
+    fun trouver(produits: List<ProduitSuivi>, texte: String): ProduitSuivi? {
+        val mots = Rapprocher.normaliser(texte).split(' ').filter { it.length >= 2 }
+        if (mots.isEmpty()) return null
+        return produits.filter { p -> val n = Rapprocher.normaliser(p.nom); mots.all { n.contains(it) } }
+            .maxByOrNull { it.obs.size }
+    }
+
+    class LigneComparee(val magasin: String, val total: Double, val trouves: Int, val devise: String)
+
+    /** Pour chaque magasin : combien coûte la liste (dernier prix payé de chaque article connu là-bas). */
+    fun comparer(produits: List<ProduitSuivi>, textes: List<String>): Pair<List<LigneComparee>, Int> {
+        val cibles = textes.mapNotNull { trouver(produits, it) }.distinctBy { it.nom + it.devise }
+        val res = mutableListOf<LigneComparee>()
+        for (devise in cibles.map { it.devise }.distinct()) {
+            val dev = cibles.filter { it.devise == devise }
+            val magasins = dev.flatMap { it.magasins }.distinct()
+            for (m in magasins) {
+                var total = 0.0; var n = 0
+                for (p in dev) { val o = p.parMagasin().firstOrNull { it.first == m } ?: continue; total += o.second.prixPaye; n++ }
+                res += LigneComparee(m, Math.round(total * 100.0) / 100.0, n, devise)
+            }
+        }
+        return res.sortedWith(compareByDescending<LigneComparee> { it.trouves }.thenBy { it.total }) to cibles.size
+    }
 }

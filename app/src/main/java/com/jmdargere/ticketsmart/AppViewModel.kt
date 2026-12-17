@@ -13,7 +13,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.util.UUID
 
-enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES, CAISSE, HISTORIQUE, LISTE, MOIS }
+enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES, CAISSE, HISTORIQUE, LISTE, MOIS, COMPARE }
 
 class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val ctx get() = getApplication<Application>()
