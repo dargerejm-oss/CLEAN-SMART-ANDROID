@@ -33,7 +33,7 @@ Associe chaque ligne du ticket à l'étiquette du même article (les noms peuven
 Réponds UNIQUEMENT par un JSON : {"paires":[{"ligne":"id de la ligne","etiquette":"id de l'étiquette"}]}
 Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même article ; chaque ligne et chaque étiquette au plus une fois ; ne compare pas les prix pour décider (un prix différent est justement ce qu'on cherche)."""
 
-    private suspend fun appeler(cle: String, modele: String, consigne: String, images: List<ByteArray>, donnees: String? = null): JSONObject =
+    private suspend fun appeler(cle: String, modele: String, consigne: String, images: List<ByteArray>, donnees: String? = null, rapide: Boolean = false): JSONObject =
         withContext(Dispatchers.IO) {
             if (cle.isBlank()) throw GeminiErreur("Il manque ta clé Gemini : ouvre les réglages (⚙) pour la coller.")
             val parts = JSONArray()
@@ -54,8 +54,8 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
                 val cx = URL("https://generativelanguage.googleapis.com/v1beta/models/$modele:generateContent").openConnection() as HttpURLConnection
                 try {
                     cx.requestMethod = "POST"
-                    cx.connectTimeout = 20000
-                    cx.readTimeout = 90000
+                    cx.connectTimeout = if (rapide) 10000 else 20000
+                    cx.readTimeout = if (rapide) 25000 else 90000
                     cx.doOutput = true
                     cx.setRequestProperty("Content-Type", "application/json")
                     cx.setRequestProperty("x-goog-api-key", cle.trim())
@@ -68,7 +68,7 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
                         return@withContext JSONObject(nettoyer(texte))
                     }
                     val err = cx.errorStream?.bufferedReader()?.readText().orEmpty()
-                    if ((code == 429 || code == 503) && essai < 3) {
+                    if (!rapide && (code == 429 || code == 503) && essai < 3) {
                         delay(3000L * essai)
                         continue
                     }
@@ -81,6 +81,8 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
                     })
                 } catch (e: GeminiErreur) {
                     throw e
+                } catch (e: java.net.SocketTimeoutException) {
+                    throw GeminiErreur("Gemini met trop de temps à répondre. Vérifie ta connexion Internet, puis réessaie dans un instant.")
                 } catch (e: java.io.IOException) {
                     throw GeminiErreur("Pas de connexion à Internet : je ne peux pas lire la photo.")
                 } catch (e: org.json.JSONException) {
@@ -110,7 +112,7 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
     }
 
     suspend fun tester(cle: String, modele: String): String {
-        val r = appeler(cle, modele, "Réponds par le JSON {\"ok\":true}.", emptyList())
+        val r = appeler(cle, modele, "Réponds par le JSON {\"ok\":true}.", emptyList(), rapide = true)
         return if (r.optBoolean("ok", true)) "ok" else "ok"
     }
 

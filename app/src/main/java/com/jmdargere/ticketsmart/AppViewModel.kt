@@ -74,7 +74,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun testerCle() {
         viewModelScope.launch {
             occupe = "Je teste ta clé…"
-            cleTestee = try { Gemini.tester(cle, modele); "ok" } catch (e: GeminiErreur) { e.message } finally { occupe = null }
+            cleTestee = try { Gemini.tester(cle, modele); "ok" } catch (e: GeminiErreur) { e.message } catch (e: Exception) { "Le test a échoué (" + (e.message ?: "erreur inconnue") + "). Réessaie." } finally { occupe = null }
         }
     }
 
