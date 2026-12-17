@@ -34,7 +34,7 @@ class App(tk.Tk):
         super().__init__()
         self.reglages = C.Reglages()
         TXT.choisir(self.reglages.get("langue", "auto"))
-        self.title("CLEAN SMART")
+        self.title("CLEAN SMART PC " + C.VERSION)
         self.configure(bg=U.FOND)
         sw, sh = self.winfo_screenwidth(), self.winfo_screenheight()
         largeur = min(1100, int(sw * 0.96))
@@ -833,6 +833,12 @@ def main():
     app = App()
     if "--test" in sys.argv:   # essai automatique : la fenêtre s'ouvre, s'affiche, puis se ferme
         app.update()
+        sab = U.Sablier(app.zone, taille=170)       # le dessin du sablier doit marcher (sans filet de sécurité)
+        sab.dessiner(0.4)
+        sab._actif = False
+        sab._rendre()
+        ic = U.icone("📸", 40)
+        print("sablier OK ; icônes en couleur :", "oui" if ic is not None else "non (texte gardé)")
         app.after(500, app.destroy)
     app.mainloop()
 

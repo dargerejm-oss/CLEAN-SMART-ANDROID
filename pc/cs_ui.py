@@ -146,6 +146,12 @@ def icone(emoji, px):
             box = im.getbbox()
             if box:
                 im = im.crop(box)
+                # si la police a dessiné l'émoji d'une seule couleur (pas de couleurs disponibles), on garde le texte
+                couleurs = im.resize((24, 24)).getcolors(10000) or []
+                teintes = {(r // 24, g // 24, b // 24) for _, (r, g, b, a) in couleurs if a > 128}
+                if len(teintes) < 3:
+                    _CACHE_ICONES[cle] = None
+                    return None
                 k = px / max(im.size)
                 im = im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.LANCZOS)
                 res = ImageTk.PhotoImage(im)
@@ -314,7 +320,13 @@ class Sablier(tk.Label):
         try:
             self._rendre()
         except Exception:
-            pass
+            try:
+                import traceback
+                from cs_core import dossier_donnees
+                with open(os.path.join(dossier_donnees(), "erreurs.txt"), "a", encoding="utf-8") as f:
+                    f.write(time.strftime("%Y-%m-%d %H:%M:%S ") + traceback.format_exc() + "\n")
+            except Exception:
+                pass
         self.after(40, self._boucle)
 
     # ---------------------------------------------------------------- dessin
