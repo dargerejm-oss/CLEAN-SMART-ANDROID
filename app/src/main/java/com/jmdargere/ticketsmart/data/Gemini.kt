@@ -21,8 +21,8 @@ object Gemini {
 
     private const val CONSIGNE_ETIQUETTE = """Tu lis la photo d'une ou plusieurs étiquettes de prix de rayon de supermarché (Thaïlande ou France).
 Réponds UNIQUEMENT par un JSON de la forme :
-{"articles":[{"nom":"nom de l'article tel qu'écrit","nom_fr":"nom court en français (traduit ou translittéré si thaï)","prix":12.5,"unite":"piece"}]}
-Règles : une entrée par étiquette lisible. "prix" = le prix que le client doit payer (le prix promotionnel s'il y en a un), nombre avec un point décimal, sans monnaie. "unite" vaut "piece", "kg", "100g", "litre" ou "autre" (prix au kilo, au litre…). Si un prix ou un nom est illisible, ignore cette étiquette : ne devine jamais un chiffre."""
+{"articles":[{"nom":"nom de l'article tel qu'écrit","nom_fr":"nom court en français (traduit ou translittéré si thaï)","prix":12.5,"unite":"piece","lot":1,"condition":"","boite":[ymin,xmin,ymax,xmax]}]}
+Règles : une entrée par étiquette lisible. "prix" = le prix que le client doit payer (le prix promotionnel s'il y en a un), nombre avec un point décimal, sans monnaie. "unite" vaut "piece", "kg", "100g", "litre" ou "autre" (prix au kilo, au litre…). "lot" = nombre d'articles auxquels ce prix s'applique : pour « 2 pour 100 บาท » ou « 2 for 100 », lot vaut 2 et prix vaut 100 ; sinon 1. "condition" = texte court de la promotion s'il y en a une (« 2 pour 100 », « -20 % »), sinon une chaîne vide. "boite" = le cadre de cette étiquette sur la photo, [ymin, xmin, ymax, xmax] en millièmes de la hauteur et de la largeur (0 à 1000). Si un prix ou un nom est illisible, ignore cette étiquette : ne devine jamais un chiffre."""
 
     private const val CONSIGNE_TICKET = """Tu lis un ticket de caisse (Thaïlande ou France), éventuellement en plusieurs photos qui se suivent.
 Réponds UNIQUEMENT par un JSON de la forme :
@@ -168,7 +168,10 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
             val prix = o.nombre("prix") ?: continue
             val nom = o.optString("nom").ifBlank { o.optString("nom_fr") }
             if (nom.isBlank() || prix <= 0) continue
-            res += Etiquette(UUID.randomUUID().toString(), nom, o.optString("nom_fr"), prix, o.optString("unite", "piece").ifBlank { "piece" })
+            val boite = o.optJSONArray("boite")?.let { b -> if (b.length() == 4) (0 until 4).map { k -> b.optDouble(k, -1.0).toInt().coerceIn(0, 1000) } else null }
+            val lot = (o.nombre("lot") ?: 1.0).let { if (it < 1.0) 1.0 else it }
+            res += Etiquette(UUID.randomUUID().toString(), nom, o.optString("nom_fr"), prix, o.optString("unite", "piece").ifBlank { "piece" },
+                boite = boite, lot = lot, condition = o.optString("condition").trim())
         }
         return res
     }

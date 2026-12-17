@@ -11,7 +11,7 @@ import com.jmdargere.ticketsmart.data.*
 import kotlinx.coroutines.launch
 import java.util.UUID
 
-enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES }
+enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES, CAISSE, HISTORIQUE }
 
 class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val ctx get() = getApplication<Application>()
@@ -60,6 +60,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         when (ecran) {
             Ecran.ACCUEIL -> {}
             Ecran.TICKET -> ecran = Ecran.ETIQUETTES
+            Ecran.CAISSE -> ecran = Ecran.RESULTAT
             else -> { ecran = Ecran.ACCUEIL }
         }
     }
@@ -83,16 +84,25 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val c0 = course ?: return
         viewModelScope.launch {
             var ajoutees = 0
+            val refusees = mutableListOf<String>()
             try {
                 uris.forEachIndexed { i, u ->
                     occupe = if (uris.size > 1) "Je lis l'étiquette ${i + 1} sur ${uris.size}…" else "Je lis l'étiquette…"
                     val img = Photos.preparer(ctx, u) ?: throw GeminiErreur("Je n'ai pas pu ouvrir cette photo.")
-                    val lues = Gemini.lireEtiquettes(cle, modele, img)
+                    val q = Photos.qualite(img)
+                    if (q.refaire) { refusees += "la photo ${i + 1} (${q.raison()})"; return@forEachIndexed }
+                    val brutes = Gemini.lireEtiquettes(cle, modele, img)
+                    val nomPhoto = "${c0.id}_${UUID.randomUUID()}.jpg"
+                    if (brutes.isNotEmpty()) Photos.garder(ctx, nomPhoto, img)
+                    val lues = brutes.map { it.copy(photo = nomPhoto) }
                     ajoutees += lues.size
                     val actuelle = course ?: c0
                     sauver(actuelle.copy(etiquettes = actuelle.etiquettes + lues, ticket = null, paires = emptyMap()))
                 }
-                if (ajoutees == 0) message = "Je n'ai pas réussi à lire de prix sur cette photo. Rapproche-toi de l'étiquette, bien droit, avec de la lumière."
+                val avis = mutableListOf<String>()
+                if (refusees.isNotEmpty()) avis += "Je n'ai pas lu ${refusees.joinToString(", ")}. Refais-la : rapproche-toi de l'étiquette, bien droit, avec de la lumière."
+                if (ajoutees == 0 && refusees.isEmpty()) avis += "Je n'ai pas réussi à lire de prix sur cette photo. Rapproche-toi de l'étiquette, bien droit, avec de la lumière."
+                if (avis.isNotEmpty()) message = avis.joinToString("\n\n")
             } catch (e: GeminiErreur) {
                 message = e.message
             } finally {
@@ -117,10 +127,20 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         viewModelScope.launch {
             occupe = "Je prépare la photo…"
             var echec = 0
-            for (u in uris) { Photos.preparer(ctx, u)?.let { photosTicket += it } ?: run { echec++ } }
+            val refusees = mutableListOf<String>()
+            for (u in uris) {
+                val img = Photos.preparer(ctx, u)
+                if (img == null) { echec++; continue }
+                val q = Photos.qualite(img)
+                if (q.refaire) { refusees += q.raison(); continue }
+                photosTicket += img
+            }
             nbPhotosTicket = photosTicket.size
             occupe = null
-            if (echec > 0) message = "Une photo n'a pas pu être ouverte."
+            val avis = mutableListOf<String>()
+            if (refusees.isNotEmpty()) avis += "${refusees.size} photo${if (refusees.size > 1) "s" else ""} du ticket ${if (refusees.size > 1) "sont" else "est"} ${refusees.first()} : je ne l'ai pas gardée. Refais-la bien à plat, avec de la lumière, sans reflet."
+            if (echec > 0) avis += "Une photo n'a pas pu être ouverte."
+            if (avis.isNotEmpty()) message = avis.joinToString("\n\n")
         }
     }
 

@@ -26,12 +26,17 @@ object Stockage {
 
     fun sauver(ctx: Context, c: Course) { File(dossier(ctx), "${c.id}.json").writeText(ecrire(c).toString()) }
 
-    fun supprimer(ctx: Context, id: String) { File(dossier(ctx), "$id.json").delete() }
+    fun supprimer(ctx: Context, id: String) {
+        File(dossier(ctx), "$id.json").delete()
+        File(ctx.filesDir, "photos").listFiles { f -> f.name.startsWith(id) }?.forEach { it.delete() }
+    }
 
     private fun ecrire(c: Course): JSONObject {
         val o = JSONObject().put("id", c.id).put("date", c.date).put("nbPhotosTicket", c.nbPhotosTicket)
         val e = JSONArray()
-        for (x in c.etiquettes) e.put(JSONObject().put("id", x.id).put("nom", x.nom).put("nomFr", x.nomFr).put("prix", x.prix).put("unite", x.unite))
+        for (x in c.etiquettes) e.put(JSONObject().put("id", x.id).put("nom", x.nom).put("nomFr", x.nomFr).put("prix", x.prix).put("unite", x.unite)
+            .put("photo", x.photo).put("lot", x.lot).put("condition", x.condition)
+            .put("boite", x.boite?.let { b -> JSONArray().also { a -> b.forEach { v -> a.put(v) } } } ?: JSONObject.NULL))
         o.put("etiquettes", e)
         val p = JSONObject(); for ((k, v) in c.paires) p.put(k, v)
         o.put("paires", p)
@@ -48,7 +53,8 @@ object Stockage {
     private fun JSONObject.dbl(k: String): Double? = if (has(k) && !isNull(k)) getDouble(k) else null
 
     private fun lire(o: JSONObject): Course {
-        val et = o.getJSONArray("etiquettes").let { a -> (0 until a.length()).map { i -> a.getJSONObject(i).let { Etiquette(it.getString("id"), it.getString("nom"), it.optString("nomFr"), it.getDouble("prix"), it.optString("unite", "piece")) } } }
+        val et = o.getJSONArray("etiquettes").let { a -> (0 until a.length()).map { i -> a.getJSONObject(i).let { Etiquette(it.getString("id"), it.getString("nom"), it.optString("nomFr"), it.getDouble("prix"), it.optString("unite", "piece"),
+            it.optString("photo"), it.optJSONArray("boite")?.let { b -> if (b.length() == 4) (0 until 4).map { k -> b.optInt(k) } else null }, it.optDouble("lot", 1.0).let { v -> if (v < 1.0) 1.0 else v }, it.optString("condition")) } } }
         val pa = o.optJSONObject("paires")?.let { p -> p.keys().asSequence().associateWith { p.getString(it) } } ?: emptyMap()
         val t = o.optJSONObject("ticket")?.let { t ->
             val l = t.getJSONArray("lignes").let { a -> (0 until a.length()).map { i -> a.getJSONObject(i).let {

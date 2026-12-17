@@ -11,6 +11,7 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
@@ -44,6 +45,8 @@ fun App(vm: AppViewModel) {
             Ecran.TICKET -> TicketEcran(vm)
             Ecran.RESULTAT -> Resultat(vm)
             Ecran.REGLAGES -> EcranReglages(vm)
+            Ecran.CAISSE -> Caisse(vm)
+            Ecran.HISTORIQUE -> HistoriqueEcran(vm)
         }
     }
     vm.occupe?.let { Occupe(it) }
@@ -76,15 +79,24 @@ private fun BoutonsPhoto(multiple: Boolean, onPhotos: (List<Uri>) -> Unit) {
 }
 
 @Composable
-private fun Corps(contenu: @Composable ColumnScope.() -> Unit) {
+fun Corps(contenu: @Composable ColumnScope.() -> Unit) {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).navigationBarsPadding().padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp), content = contenu)
 }
 
 @Composable
 private fun Etape(n: Int, titre: String, texte: String) {
     Bloc(Carte2) {
-        Text("Étape $n sur 3 · $titre", fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Bleu)
-        Spacer(Modifier.height(4.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            (1..3).forEach { i ->
+                Box(Modifier.size(34.dp).clip(CircleShape).background(if (i <= n) Bleu else Color(0xFFB8BED0)), contentAlignment = Alignment.Center) {
+                    Text("$i", color = Color.White, fontWeight = FontWeight.Bold, fontSize = 17.sp)
+                }
+                if (i < 3) Box(Modifier.width(16.dp).height(3.dp).background(Color(0xFFB8BED0)))
+            }
+            Spacer(Modifier.width(12.dp))
+            Text(titre, fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Bleu)
+        }
+        Spacer(Modifier.height(8.dp))
         Text(texte, fontSize = 15.sp, color = Gris)
     }
 }
@@ -108,6 +120,9 @@ private fun Accueil(vm: AppViewModel) {
         }
         Text("Je compare ce que le magasin affiche avec ce qu'il t'a fait payer.", fontSize = 16.sp, color = Gris)
         GrosBouton("🛒  Nouvelle course", Vert, hauteur = 76.dp) { vm.nouvelleCourse() }
+        if (vm.courses.any { it.ticket != null }) {
+            GrosBouton("📈  Historique des prix", Turquoise, hauteur = 56.dp) { vm.ecran = Ecran.HISTORIQUE }
+        }
         if (vm.courses.isNotEmpty()) {
             Text("Mes dernières courses", fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Texte, modifier = Modifier.padding(top = 8.dp))
             vm.courses.forEach { c -> LigneCourse(vm, c) }
@@ -161,6 +176,7 @@ private fun Etiquettes(vm: AppViewModel) {
                     Column(Modifier.weight(1f)) {
                         Text(e.nom, fontSize = 16.sp, fontWeight = FontWeight.Bold)
                         if (e.nomFr.isNotBlank() && e.nomFr != e.nom) Text(e.nomFr, fontSize = 13.sp, color = Gris)
+                        if (e.condition.isNotBlank()) Text("🏷 Promo : ${e.condition}", fontSize = 13.sp, color = Orange, fontWeight = FontWeight.Bold)
                     }
                     Text(Format.montant(e.prix, "") + if (e.unite != "piece" && e.unite != "autre") " /${e.unite}" else "", fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Bleu)
                 }
@@ -236,6 +252,8 @@ private fun Resultat(vm: AppViewModel) {
             Bloc(RougeClair) {
                 Text("⚠ Tu as payé ${Format.montant(v.enPlus, d)} de trop", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Rouge)
                 Text("sur ${v.nbPlusCher} article${if (v.nbPlusCher > 1) "s" else ""} par rapport au prix affiché. Montre ce détail à la caisse ou au service client.", fontSize = 15.sp, color = Texte)
+                Spacer(Modifier.height(10.dp))
+                GrosBouton("🧾  Mode caisse : à montrer à la caissière", Rouge, hauteur = 64.dp) { vm.ecran = Ecran.CAISSE }
             }
         } else {
             Bloc(VertClair) {
@@ -264,7 +282,9 @@ private fun Resultat(vm: AppViewModel) {
                 }
             }
         }
+        Section("Promo à vérifier", Orange, v.controles.filter { it.statut == Statut.A_VERIFIER }, d, v) { edition = it }
         Section("Sans étiquette photographiée", Gris, se, d, v) { edition = it }
+        if (se.isNotEmpty()) Text("Pour la prochaine fois : photographie aussi ces articles en rayon pour que je puisse les vérifier.", fontSize = 14.sp, color = Gris)
         Section("Prix justes", Vert, ok, d, v) { edition = it }
 
         Spacer(Modifier.height(4.dp))
@@ -287,16 +307,24 @@ private fun Section(titre: String, couleur: Color, liste: List<Controle>, devise
     if (liste.isEmpty()) return
     Titre("$titre (${liste.size})", couleur)
     liste.forEach { ct ->
-        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Carte).clickable { onTouche(ct) }.padding(14.dp)) {
-            Text(ct.ligne.nom.ifBlank { ct.ligne.nomFr }, fontSize = 16.sp, fontWeight = FontWeight.Bold)
-            val q = if (ct.ligne.quantite != 1.0) " × ${Format.montant(ct.ligne.quantite, "")}" else ""
-            val paye = ct.ligne.total - ct.ligne.remise
-            if (ct.etiquette != null) {
-                Text("Affiché : ${Format.montant(ct.etiquette.prix, devise)}$q", fontSize = 14.sp, color = Gris)
-                Text("Payé : ${Format.montant(paye, devise)}" + if (ct.ligne.remise > 0) " (après remise de ${Format.montant(ct.ligne.remise, devise)})" else "", fontSize = 14.sp, color = Gris)
-                if (ct.statut != Statut.OK) Text("Écart : ${Format.ecart(ct.ecart, devise)}", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = if (ct.ecart > 0) Rouge else Vert)
-            } else {
-                Text("Payé : ${Format.montant(paye, devise)}$q", fontSize = 14.sp, color = Gris)
+        Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Carte).clickable { onTouche(ct) }.padding(14.dp), verticalAlignment = Alignment.Top) {
+            if (ct.etiquette != null && ct.etiquette.photo.isNotBlank() && ct.statut != Statut.OK && ct.statut != Statut.MOINS_CHER) {
+                Vignette(ct.etiquette, Modifier.width(96.dp).heightIn(max = 110.dp), 300)
+                Spacer(Modifier.width(12.dp))
+            }
+            Column(Modifier.weight(1f)) {
+                Text(ct.ligne.nom.ifBlank { ct.ligne.nomFr }, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                val q = if (ct.ligne.quantite != 1.0) " × ${Format.montant(ct.ligne.quantite, "")}" else ""
+                val paye = ct.ligne.total - ct.ligne.remise
+                if (ct.etiquette != null) {
+                    val lot = if (ct.etiquette.lot > 1.0) " (pour ${Format.montant(ct.etiquette.lot, "")} articles)" else ""
+                    Text("Affiché : ${Format.montant(ct.etiquette.prix, devise)}$lot$q", fontSize = 14.sp, color = Gris)
+                    Text("Payé : ${Format.montant(paye, devise)}" + if (ct.ligne.remise > 0) " (après remise de ${Format.montant(ct.ligne.remise, devise)})" else "", fontSize = 14.sp, color = Gris)
+                    if (ct.statut == Statut.A_VERIFIER) Text("Promo ${ct.etiquette.condition}: il faut ${Format.montant(ct.etiquette.lot, "")} articles pour qu'elle joue. Vérifie sur le ticket.", fontSize = 14.sp, color = Orange)
+                    else if (ct.statut != Statut.OK) Text("Écart : ${Format.ecart(ct.ecart, devise)}", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = if (ct.ecart > 0) Rouge else Vert)
+                } else {
+                    Text("Payé : ${Format.montant(paye, devise)}$q", fontSize = 14.sp, color = Gris)
+                }
             }
         }
     }

@@ -12,6 +12,14 @@ data class Etiquette(
     val prix: Double,
     /** "piece", "kg", "100g", "litre"… */
     val unite: String,
+    /** Fichier de la photo d'où vient l'étiquette (dans files/photos), vide si saisie à la main. */
+    val photo: String = "",
+    /** Cadre de l'étiquette sur la photo : ymin, xmin, ymax, xmax en millièmes (0 à 1000). */
+    val boite: List<Int>? = null,
+    /** Nombre d'articles auxquels le prix s'applique (« 2 pour 100 » : lot 2, prix 100). */
+    val lot: Double = 1.0,
+    /** Texte de la promotion, vide s'il n'y en a pas. */
+    val condition: String = "",
 )
 
 /** Une ligne du ticket de caisse. */
@@ -36,7 +44,7 @@ data class Ticket(
     val lignes: List<LigneTicket>,
 )
 
-enum class Statut { OK, PLUS_CHER, MOINS_CHER, SANS_ETIQUETTE }
+enum class Statut { OK, PLUS_CHER, MOINS_CHER, SANS_ETIQUETTE, A_VERIFIER }
 
 /** Résultat du contrôle d'une ligne du ticket. [ecart] = payé moins affiché, pour toute la ligne. */
 data class Controle(val ligne: LigneTicket, val etiquette: Etiquette?, val statut: Statut, val ecart: Double)

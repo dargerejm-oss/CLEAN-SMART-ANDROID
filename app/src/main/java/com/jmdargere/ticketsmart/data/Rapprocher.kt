@@ -21,17 +21,24 @@ object Rapprocher {
             } else {
                 utilisees += e.id
                 val q = if (l.quantite > 0) l.quantite else 1.0
-                val ecart = if (e.unite.lowercase() in POIDS && l.prixUnitaire != null) {
-                    arrondi((l.prixUnitaire - e.prix) * q)
+                val poids = e.unite.lowercase() in POIDS && l.prixUnitaire != null
+                val lot = if (e.lot > 1.0) e.lot else 1.0
+                if (!poids && lot > 1.0 && (q % lot) > 0.001) {
+                    // promotion « N pour X » : pas assez d'articles pour qu'elle joue, on ne conclut pas
+                    Controle(l, e, Statut.A_VERIFIER, 0.0)
                 } else {
-                    arrondi((l.total - l.remise) - e.prix * q)
+                    val ecart = if (poids) {
+                        arrondi((l.prixUnitaire!! - e.prix) * q)
+                    } else {
+                        arrondi((l.total - l.remise) - e.prix / lot * q)
+                    }
+                    val st = when {
+                        abs(ecart) < 0.02 -> Statut.OK
+                        ecart > 0 -> Statut.PLUS_CHER
+                        else -> Statut.MOINS_CHER
+                    }
+                    Controle(l, e, st, ecart)
                 }
-                val st = when {
-                    abs(ecart) < 0.02 -> Statut.OK
-                    ecart > 0 -> Statut.PLUS_CHER
-                    else -> Statut.MOINS_CHER
-                }
-                Controle(l, e, st, ecart)
             }
         }
         val calcule = arrondi(t.lignes.sumOf { it.total - it.remise } - t.remisesGlobales)
@@ -41,7 +48,7 @@ object Rapprocher {
 
     // ---- repli sans Internet : ressemblance des noms + prix identique ----
 
-    private fun normaliser(s: String): String =
+    fun normaliser(s: String): String =
         Normalizer.normalize(s.lowercase(), Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "").replace(Regex("[^\\p{L}\\p{N}]+"), " ").trim()
 
     private fun trigrammes(s: String): Set<String> {
