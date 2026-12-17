@@ -71,7 +71,7 @@ class MediaScanner(ctx: Context) {
 
         val screens = candidates.filter { !it.video && isScreenshot(it) }.sortedBy { it.date }
         val whatsapp = if (s.includeWhatsapp)
-            candidates.filter { it.path.contains("whatsapp", true) }.sortedByDescending { it.size } else emptyList()
+            candidates.filter { messagerie(it.path) }.sortedByDescending { it.size } else emptyList()
         val bigLimit = s.bigVideoMb.toLong() * 1024 * 1024
         val bigVideos = candidates.filter { it.video && it.size >= bigLimit }.sortedByDescending { it.size }
 
@@ -261,6 +261,16 @@ class MediaScanner(ctx: Context) {
         load(MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL), false, all)
         load(MediaStore.Video.Media.getContentUri(MediaStore.VOLUME_EXTERNAL), true, all)
         return all
+    }
+
+    /**
+     * 2.4.0 : photos et videos recues ou enregistrees par les messageries et reseaux sociaux (en plus de WhatsApp) :
+     * LINE, Telegram, Instagram, TikTok, Facebook, Messenger, Snapchat, Viber, WeChat. On compare des noms de dossiers entiers.
+     */
+    private val MESSAGERIES = setOf("line", "telegram", "instagram", "tiktok", "facebook", "messenger", "snapchat", "viber", "wechat", "weixin")
+    private fun messagerie(path: String): Boolean {
+        val p = path.lowercase()
+        return p.contains("whatsapp") || p.split('/').any { it.trim() in MESSAGERIES }
     }
 
     private fun isScreenshot(it: MediaItem): Boolean {

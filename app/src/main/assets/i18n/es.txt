@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	Aplicar «tirar siempre» ahora
 Applis	Apps
 Appui long sur un mail : le lire.	Pulsación larga en un correo para leerlo.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Tras copiar, quitar del teléfono lo que está bien copiado (nunca los 🛡️, tus contactos ni los correos importantes)
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	Archivos comprimidos, PDF, instaladores… de más de 100 MB, los más pesados primero. Mira antes de marcar.
 Arrêt après le fichier en cours…	Parada tras el archivo en curso…
 Arrêter	Detener
 Arrêter le mode automatique ?	¿Detener el modo automático?
@@ -179,6 +180,8 @@ Changer de dossier	Cambiar de carpeta
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	Cada domingo, los archivos inútiles seguros y el spam se van solos. Una notificación te dice cuánto espacio se ha liberado y si hay fotos que ordenar.
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	Cada domingo, los archivos inútiles seguros, el spam, la publicidad y los boletines se van solos (recuperables 30 días). Una notificación te dice cuánto espacio se liberó y si hay fotos por ordenar.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	Cada correo elegido se guarda en tu carpeta de copia:
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	Cada foto existe en RAW y en JPEG. Marca esto para conservar solo el JPEG (papelera de Clean Smart, 7 días). Marca solo una de las dos listas.
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	Cada foto existe en RAW y en JPEG. Marca esto para conservar solo el RAW (papelera de Clean Smart, 7 días). Marca solo una de las dos listas.
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	Cada vídeo se rehace en 720p, a menudo de 3 a 5 veces más ligero, y se guarda en Películas / Clean Smart.
 Chercher un expéditeur	Buscar un remitente
 Choisir	Elegir
@@ -241,6 +244,7 @@ Copies identiques — l'original est gardé	Copias idénticas — se conserva el
 Corbeille	Papelera
 Corbeille : %1	Papelera: %1
 Corbeille Clean Smart	Papelera de Clean Smart
+Corbeille de la Galerie Xiaomi	Papelera de la Galería de Xiaomi
 Corbeille de la messagerie	Papelera del correo
 Correct, mais peut mieux faire	Correcto, pero puede mejorar
 Créer une exportation	Crear exportación
@@ -257,6 +261,7 @@ Dernier ménage il y a %1	Última limpieza hace %1
 Dernière : %1 (%2)	Última: %1 (%2)
 Dernière nouvelle	Última novedad
 Dernière vérification	Última comprobación
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	Apps que vinieron con el teléfono y nunca has abierto. Toca una y luego « Desactivar » en la página de Android: desaparece y ya no ocupa espacio ni batería. Podrás reactivarla.
 Des applis téléchargées mais pas installées. À vérifier.	Apps descargadas pero no instaladas. Por revisar.
 Disque	Disco
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disco no reconocido: usa un adaptador USB-C (OTG). Una memoria en exFAT funciona en todas partes (FAT32 rechaza archivos de más de 4 GB).
@@ -291,6 +296,7 @@ Elles sont déjà toutes en favori 👍	Ya son todas favoritas 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	En modo demostración no se trata ningún archivo. Sal de la demostración (Opciones) para hacerlo de verdad.
 En pleine forme	En plena forma
 Enlever du téléphone ?	¿Quitar del teléfono?
+Enregistrements d'écran	Grabaciones de pantalla
 Envoyer %1	Enviar %1
 Envoyer le PDF souvenir	Enviar el PDF recuerdo
 Envoyer le lien par e-mail · Exporter une fois	Enviar enlace de descarga por correo · Exportar una vez
@@ -314,6 +320,7 @@ Fichier %1	Archivo %1
 Fichier %1 déjà fait	Archivo %1 ya hecho
 Fichier illisible	Archivo ilegible
 Fichiers d'installation déjà installés	Archivos de instalación ya instalados
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	Archivos de diagnóstico que MIUI escribe solo. No sirven para nada.
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	Archivos de trabajo de las apps, en el almacenamiento del teléfono. Se vuelven a crear si hace falta.
 Fichiers inutiles	Archivos inútiles
 Fichiers mis de côté, vidée toute seule après 7 jours	Archivos apartados, se vacía sola a los 7 días
@@ -381,6 +388,7 @@ Jeter les newsletters ?	¿Tirar los boletines?
 Jeter les originaux ?	¿Tirar los originales?
 Jeter les vieux mails ?	¿Tirar los correos antiguos?
 Journal	Registro
+Journaux du système Xiaomi	Registros del sistema Xiaomi
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	Registros, copias temporales, descargas abandonadas. Ya no sirven.
 L'adresse et le mot de passe seront effacés du téléphone.	La dirección y la contraseña se borrarán del teléfono.
 L'important est à l'abri, le reste est parti	Lo importante está a salvo, el resto se ha ido
@@ -444,6 +452,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	Las mejor
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	Las más grandes y las que ya no abres: desinstálalas en un gesto
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	Los ajustes siguen siendo simples. Los poco usados están en "Ajustes avanzados". ¿Un problema? "Enviar el informe" me escribe un correo ya rellenado.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	El spam va a la papelera de tu correo. Desmarca un correo si no es spam.
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	Los vídeos de tu pantalla, a menudo olvidados y pesados. Mira antes de marcar: van a la papelera de Clean Smart (7 días).
 Libérer	Liberar
 Libérer %1 ?	¿Liberar %1?
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	Liberar %1 es opcional. %2 no permite a ninguna app borrar tus fotos: lo haces tú, cuando estés seguro.
@@ -469,6 +478,7 @@ Mes applis	Mis apps
 Mes bonnes photos	Mis buenas fotos
 Mes mails importants	Mis correos importantes
 Mes plus gros fichiers	Mis archivos más grandes
+Mes plus gros fichiers (hors photos et vidéos)	Mis archivos más grandes (sin fotos ni vídeos)
 Mes règles	Mis reglas
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	Manda a la papelera las fotos de más de %1 meses ya guardadas
 Mettre à l'abri	Poner a salvo
@@ -488,6 +498,7 @@ Mot de passe (vide = garder l'actuel)	Contraseña (vacía = conservar la actual)
 Mot de passe d'application	Contraseña de aplicación
 Musiques et audio	Música y audio
 Médias WhatsApp	Archivos de WhatsApp
+Médias des messageries	Medios de mensajería
 Ménage complet	Limpieza completa
 Ménage fait aujourd'hui	Limpieza hecha hoy
 Ménage fait il y a %1	Limpieza hecha hace %1
@@ -512,6 +523,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	Ni nombre, ni número, ni co
 Nombre de fichiers dans le mail	Número de archivos en el correo
 Normale	Normal
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	Notas de voz, audios y documentos recibidos por WhatsApp o Telegram hace más de 6 meses. Las fotos y los vídeos están en «Archivos de WhatsApp». A revisar.
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	Notas de voz, audios y documentos recibidos por WhatsApp o Telegram hace más de 6 meses. Las fotos y vídeos están en « Medios de mensajería ». A revisar.
 Nouveautés de la version %1	Novedades de la versión %1
 Nouvelle version %1 disponible	Nueva versión %1 disponible
 Oublier	Olvidar
@@ -552,7 +564,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	Pe
 Photos	Fotos
 Photos : %1 · vidéos : %2 · doublons écartés : %3	Fotos: %1 · vídeos: %2 · duplicados descartados: %3
 Photos du week-end	Fotos del fin de semana
+Photos en double : garder le JPEG, jeter le RAW	Fotos dobles: conservar el JPEG, tirar el RAW
+Photos en double : garder le RAW, jeter le JPEG	Fotos dobles: conservar el RAW, tirar el JPEG
+Photos en double RAW + JPEG…	Fotos dobles RAW + JPEG…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	Fotos duplicadas, ráfagas, fotos fallidas, vídeos grandes, correos inútiles… todo ocupa espacio.
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	Fotos y vídeos que ya habías tirado en la Galería. Van a la papelera de Clean Smart (7 días): puedes recuperarlos.
 Photos et vidéos reçues ou envoyées	Fotos y vídeos recibidos o enviados
 Photos floues ou ratées	Fotos borrosas o fallidas
 Photos iCloud	Fotos de iCloud
@@ -835,6 +851,7 @@ Vérification de la sauvegarde	Comprobación de la copia
 Vérification du disque	Comprobación del disco
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	Comprueba en el correo de Google que cada archivo (001, 002, 003…) se ha tratado.
 Vérifier, puis libérer %1 (si tu veux)	Comprobar y luego liberar %1 (si quieres)
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp, LINE, Instagram, TikTok…: fotos y vídeos recibidos o enviados
 Yeux fermés	Ojos cerrados
 appli	app
 applis	apps
@@ -961,6 +978,7 @@ vieux mails	correos antiguos
 ⏳ En attente du prochain fichier dans Download…	⏳ Esperando el siguiente archivo en Download…
 ⏳ copie en cours…	⏳ copiando…
 ⏳ plus tard	⏳ más tarde
+⏸️ Désactiver (page d'Android)	⏸️ Desactivar (página de Android)
 ⏹ Arrêter	⏹ Detener
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Carpeta en la nube (%1): la copia la envía la aplicación de %1. Mantén el Wi-Fi y déjala terminar: es más lento que una memoria USB.
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Una nube también sirve: en la ventana que se abre, elige una carpeta de OneDrive, Dropbox, Google Drive o Nextcloud (si se ofrece).
@@ -1076,6 +1094,7 @@ vieux mails	correos antiguos
 🎬 Démonstration	🎬 Demostración
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 MODO DEMOSTRACIÓN: no se toca nada en el teléfono
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Modo demostración: no se toca nada en el teléfono
+🏭 Livrées avec le téléphone	🏭 Venían con el teléfono
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Cada botón muestra primero la lista de correos: desmarcas los que quieras conservar y validas.
 👀 Voir et jeter ses mails maintenant	👀 Ver y tirar sus correos ahora
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ Antes de vaciar una papelera, puedes ver lo que contiene.

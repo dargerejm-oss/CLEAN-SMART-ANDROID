@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	«Her zaman at»ı şimdi uygula
 Applis	Uygulamalar
 Appui long sur un mail : le lire.	Okumak için e-postaya uzun bas.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Kopyalamadan sonra güvenle kopyalananları telefondan kaldır (🛡️ öğeler, kişilerin ve önemli e-postalar asla)
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	100 MB'ın üzerindeki arşivler, PDF'ler, kurulum dosyaları… en büyükler önce. İşaretlemeden önce bak.
 Arrêt après le fichier en cours…	Geçerli dosyadan sonra durduruluyor…
 Arrêter	Durdur
 Arrêter le mode automatique ?	Otomatik mod durdurulsun mu?
@@ -179,6 +180,8 @@ Changer de dossier	Klasör değiştir
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	Her pazar güvenli gereksiz dosyalar ve spam kendiliğinden gider. Bir bildirim ne kadar yer açıldığını ve ayıklanacak fotoğraf olup olmadığını söyler.
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	Her pazar güvenli gereksiz dosyalar, spam, reklamlar ve bültenler kendiliğinden gider (30 gün geri alınabilir). Bir bildirim ne kadar yer açıldığını ve ayıklanacak fotoğraf olup olmadığını söyler.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	Seçilen her e-posta yedekleme klasörüne kaydedilir:
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	Her fotoğraf hem RAW hem JPEG olarak var. Yalnızca JPEG'i tutmak için işaretle (Clean Smart çöp kutusu, 7 gün). İki listeden yalnızca birini işaretle.
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	Her fotoğraf hem RAW hem JPEG olarak var. Yalnızca RAW'ı tutmak için işaretle (Clean Smart çöp kutusu, 7 gün). İki listeden yalnızca birini işaretle.
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	Her video 720p olarak yeniden yapılır, çoğu zaman 3-5 kat daha hafif, ve Filmler / Clean Smart'a kaydedilir.
 Chercher un expéditeur	Gönderen ara
 Choisir	Seç
@@ -241,6 +244,7 @@ Copies identiques — l'original est gardé	Aynı kopyalar — orijinal korunur
 Corbeille	Çöp kutusu
 Corbeille : %1	Çöp kutusu: %1
 Corbeille Clean Smart	Clean Smart çöp kutusu
+Corbeille de la Galerie Xiaomi	Xiaomi Galeri çöp kutusu
 Corbeille de la messagerie	E-posta çöp kutusu
 Correct, mais peut mieux faire	İdare eder, daha iyi olabilir
 Créer une exportation	Dışa aktarma oluştur
@@ -257,6 +261,7 @@ Dernier ménage il y a %1	Son temizlik %1 önce
 Dernière : %1 (%2)	Sonuncusu: %1 (%2)
 Dernière nouvelle	Son haber
 Dernière vérification	Son kontrol
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	Telefonla gelen ve hiç açmadığın uygulamalar. Birine dokun, sonra Android sayfasında « Devre dışı bırak »a bas: kaybolur, yer ve pil harcamaz. Tekrar etkinleştirebilirsin.
 Des applis téléchargées mais pas installées. À vérifier.	İndirilmiş ama kurulmamış uygulamalar. Kontrol edilecek.
 Disque	Disk
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Disk tanınmadı: USB-C (OTG) adaptör kullan. exFAT biçimli bir bellek her yerde çalışır (FAT32 4 GB üzeri dosyaları reddeder).
@@ -291,6 +296,7 @@ Elles sont déjà toutes en favori 👍	Hepsi zaten favori 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	Tanıtım modunda hiçbir dosya işlenmez. Gerçekten yapmak için tanıtımdan çık (Seçenekler).
 En pleine forme	Formunda
 Enlever du téléphone ?	Telefondan kaldırılsın mı?
+Enregistrements d'écran	Ekran kayıtları
 Envoyer %1	%1 gönder
 Envoyer le PDF souvenir	Anı PDF'ini gönder
 Envoyer le lien par e-mail · Exporter une fois	İndirme bağlantısını e-postayla gönder · Bir kez dışa aktar
@@ -314,6 +320,7 @@ Fichier %1	Dosya %1
 Fichier %1 déjà fait	Dosya %1 zaten yapıldı
 Fichier illisible	Okunamayan dosya
 Fichiers d'installation déjà installés	Zaten kurulu uygulamaların kurulum dosyaları
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	MIUI'nin kendiliğinden yazdığı tanılama dosyaları. Hiçbir işe yaramaz.
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	Uygulamaların telefon deposundaki çalışma dosyaları. Gerekirse yeniden oluşurlar.
 Fichiers inutiles	Gereksiz dosyalar
 Fichiers mis de côté, vidée toute seule après 7 jours	Kenara ayrılan dosyalar, 7 gün sonra kendiliğinden boşalır
@@ -381,6 +388,7 @@ Jeter les newsletters ?	Bültenler atılsın mı?
 Jeter les originaux ?	Orijinaller atılsın mı?
 Jeter les vieux mails ?	Eski e-postalar atılsın mı?
 Journal	Günlük
+Journaux du système Xiaomi	Xiaomi sistem günlükleri
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	Günlükler, geçici yedekler, yarım kalan indirmeler. Artık gerekmiyor.
 L'adresse et le mot de passe seront effacés du téléphone.	Adres ve şifre telefondan silinecek.
 L'important est à l'abri, le reste est parti	Önemliler güvende, gerisi gitti
@@ -444,6 +452,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	Ayın vey
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	En büyükleri ve artık açmadıkların: tek hareketle kaldır
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	Ayarlar basit kalır. Nadir kullanılanlar "Gelişmiş ayarlar" içindedir. Bir sorun mu var? "Raporu gönder" bana önceden doldurulmuş bir posta yazar.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	Spam e-posta çöp kutuna gider. Spam değilse e-postanın işaretini kaldır.
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	Ekranının videoları; çoğu unutulur ve büyüktür. İşaretlemeden önce bak: Clean Smart çöp kutusuna gider (7 gün).
 Libérer	Yer aç
 Libérer %1 ?	%1 açılsın mı?
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	%1 boşaltmak isteğe bağlı. %2 hiçbir uygulamanın fotoğraflarını silmesine izin vermez: emin olduğunda bunu sen yaparsın.
@@ -469,6 +478,7 @@ Mes applis	Uygulamalarım
 Mes bonnes photos	İyi fotoğraflarım
 Mes mails importants	Önemli e-postalarım
 Mes plus gros fichiers	En büyük dosyalarım
+Mes plus gros fichiers (hors photos et vidéos)	En büyük dosyalarım (fotoğraf ve video hariç)
 Mes règles	Kurallarım
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	Yedeklenmiş %1 aydan eski fotoğrafları çöp kutusuna atar
 Mettre à l'abri	Güvene al
@@ -488,6 +498,7 @@ Mot de passe (vide = garder l'actuel)	Şifre (boş = mevcut şifreyi koru)
 Mot de passe d'application	Uygulama şifresi
 Musiques et audio	Müzik ve ses
 Médias WhatsApp	WhatsApp medyası
+Médias des messageries	Mesajlaşma medyası
 Ménage complet	Tam temizlik
 Ménage fait aujourd'hui	Bugün temizlendi
 Ménage fait il y a %1	%1 önce temizlendi
@@ -512,6 +523,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	Ne isim, ne numara, ne e-pos
 Nombre de fichiers dans le mail	E-postadaki dosya sayısı
 Normale	Normal
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 aydan daha önce WhatsApp veya Telegram ile alınan sesli notlar, ses dosyaları ve belgeler. Fotoğraf ve videolar “WhatsApp medyaları”nda. Kontrol edilmeli.
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	6 aydan uzun süre önce WhatsApp veya Telegram'dan gelen sesli notlar, ses dosyaları ve belgeler. Fotoğraflar ve videolar « Mesajlaşma medyası » içinde. Kontrol et.
 Nouveautés de la version %1	%1 sürümünün yenilikleri
 Nouvelle version %1 disponible	Yeni sürüm %1 hazır
 Oublier	Unut
@@ -552,7 +564,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	G�
 Photos	Fotoğraflar
 Photos : %1 · vidéos : %2 · doublons écartés : %3	Fotoğraflar: %1 · videolar: %2 · ayrılan kopyalar: %3
 Photos du week-end	Hafta sonu fotoğrafları
+Photos en double : garder le JPEG, jeter le RAW	Çift fotoğraflar: JPEG'i tut, RAW'ı at
+Photos en double : garder le RAW, jeter le JPEG	Çift fotoğraflar: RAW'ı tut, JPEG'i at
+Photos en double RAW + JPEG…	Çift RAW + JPEG fotoğraflar…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	Kopya fotoğraflar, seri çekimler, başarısız kareler, büyük videolar, gereksiz e-postalar… hepsi yer kaplar.
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	Galeri'de zaten attığın fotoğraf ve videolar. Clean Smart çöp kutusuna gider (7 gün): geri koyabilirsin.
 Photos et vidéos reçues ou envoyées	Alınan veya gönderilen fotoğraf ve videolar
 Photos floues ou ratées	Bulanık veya başarısız fotoğraflar
 Photos iCloud	iCloud Fotoğrafları
@@ -835,6 +851,7 @@ Vérification de la sauvegarde	Yedek kontrol ediliyor
 Vérification du disque	Disk kontrol ediliyor
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	Google e-postasında her dosyanın (001, 002, 003…) işlendiğini kontrol et.
 Vérifier, puis libérer %1 (si tu veux)	Kontrol et, sonra %1 alanını boşalt (istersen)
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp, LINE, Instagram, TikTok…: alınan veya gönderilen fotoğraf ve videolar
 Yeux fermés	Gözler kapalı
 appli	uygulama
 applis	uygulama
@@ -961,6 +978,7 @@ vieux mails	eski e-posta
 ⏳ En attente du prochain fichier dans Download…	⏳ Download'da sonraki dosya bekleniyor…
 ⏳ copie en cours…	⏳ kopyalanıyor…
 ⏳ plus tard	⏳ sonra
+⏸️ Désactiver (page d'Android)	⏸️ Devre dışı bırak (Android sayfası)
 ⏹ Arrêter	⏹ Durdur
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Bulut klasörü (%1): kopya %1 uygulaması tarafından gönderilir. Wi-Fi’yi açık tut ve bitmesini bekle: USB belleğe göre daha yavaştır.
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Bulut da olur: açılan pencerede OneDrive, Dropbox, Google Drive veya Nextcloud klasörü seç (sunuluyorsa).
@@ -1076,6 +1094,7 @@ vieux mails	eski e-posta
 🎬 Démonstration	🎬 Tanıtım
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 TANITIM MODU: telefonda hiçbir şeye dokunulmaz
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Tanıtım modu: telefonda hiçbir şeye dokunulmaz
+🏭 Livrées avec le téléphone	🏭 Telefonla gelenler
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Her düğme önce e-posta listesini gösterir: tutmak istediklerinin işaretini kaldırır, sonra onaylarsın.
 👀 Voir et jeter ses mails maintenant	👀 E-postalarını şimdi gör ve at
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ Bir çöpü boşaltmadan önce içinde ne olduğunu görebilirsin.

@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	अभी «हमेशा फें�
 Applis	ऐप्स
 Appui long sur un mail : le lire.	पढ़ने के लिए मेल को देर तक दबाएँ।
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	कॉपी के बाद, जो ठीक से कॉपी हो गया उसे फ़ोन से हटाएँ (🛡️ वाले, आपके संपर्क और ज़रूरी मेल कभी नहीं)
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	100 MB से बड़ी आर्काइव, PDF, इंस्टॉलर… सबसे भारी पहले। टिक करने से पहले देख लें।
 Arrêt après le fichier en cours…	मौजूदा फ़ाइल के बाद रुकेगा…
 Arrêter	रोकें
 Arrêter le mode automatique ?	स्वचालित मोड रोकें?
@@ -179,6 +180,8 @@ Changer de dossier	फ़ोल्डर बदलें
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	हर रविवार सुरक्षित बेकार फ़ाइलें और स्पैम अपने आप साफ़ होते हैं। एक सूचना बताती है कितनी जगह बनी और क्या कोई फ़ोटो छाँटनी है।
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	हर रविवार सुरक्षित बेकार फ़ाइलें, स्पैम, विज्ञापन और न्यूज़लेटर अपने आप हट जाते हैं (30 दिन तक वापस ला सकते हैं)। एक सूचना बताती है कितनी जगह खाली हुई और क्या फ़ोटो छाँटनी हैं।
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	हर चुना गया ईमेल बैकअप फ़ोल्डर में सहेजा जाता है:
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	हर फ़ोटो RAW और JPEG दोनों में है। केवल JPEG रखने के लिए इसे टिक करें (Clean Smart का ट्रैश, 7 दिन)। दोनों सूचियों में से सिर्फ़ एक टिक करें।
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	हर फ़ोटो RAW और JPEG दोनों में है। केवल RAW रखने के लिए इसे टिक करें (Clean Smart का ट्रैश, 7 दिन)। दोनों सूचियों में से सिर्फ़ एक टिक करें।
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	हर वीडियो 720p में फिर से बनाया जाता है, अक्सर 3 से 5 गुना छोटा, और Movies / Clean Smart में सहेजा जाता है।
 Chercher un expéditeur	भेजने वाला खोजें
 Choisir	चुनें
@@ -241,6 +244,7 @@ Copies identiques — l'original est gardé	एक जैसी कॉपिय�
 Corbeille	कूड़ेदान
 Corbeille : %1	कूड़ेदान: %1
 Corbeille Clean Smart	Clean Smart कूड़ेदान
+Corbeille de la Galerie Xiaomi	Xiaomi गैलरी का ट्रैश
 Corbeille de la messagerie	ईमेल कूड़ेदान
 Correct, mais peut mieux faire	ठीक है, पर बेहतर हो सकता है
 Créer une exportation	एक्सपोर्ट बनाएँ
@@ -257,6 +261,7 @@ Dernier ménage il y a %1	आख़िरी सफ़ाई %1 पहले
 Dernière : %1 (%2)	आख़िरी: %1 (%2)
 Dernière nouvelle	आख़िरी अपडेट
 Dernière vérification	आखिरी जाँच
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	फ़ोन के साथ आए ऐप जिन्हें आपने कभी नहीं खोला। किसी पर टैप करें, फिर Android के पेज पर « अक्षम करें » दबाएँ: वह गायब हो जाता है और जगह या बैटरी नहीं लेता। आप उसे दोबारा चालू कर सकते हैं।
 Des applis téléchargées mais pas installées. À vérifier.	डाउनलोड किए गए पर इंस्टॉल न हुए ऐप्स, जाँचने योग्य।
 Disque	डिस्क
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	डिस्क पहचानी नहीं गई: USB-C (OTG) एडेप्टर इस्तेमाल करें। exFAT में फ़ॉर्मेट की USB हर जगह काम करती है (FAT32 में 4 GB से बड़ी फ़ाइलें नहीं जातीं)।
@@ -291,6 +296,7 @@ Elles sont déjà toutes en favori 👍	सभी फ़ोटो पहले �
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	डेमो मोड में कोई फ़ाइल प्रोसेस नहीं होती। असली काम के लिए डेमो मोड से बाहर निकलें (विकल्प)।
 En pleine forme	बहुत अच्छी हालत
 Enlever du téléphone ?	फ़ोन से हटाएँ?
+Enregistrements d'écran	स्क्रीन रिकॉर्डिंग
 Envoyer %1	%1 भेजें
 Envoyer le PDF souvenir	यादों की PDF भेजें
 Envoyer le lien par e-mail · Exporter une fois	ईमेल से डाउनलोड लिंक भेजता है · एक बार का एक्सपोर्ट
@@ -314,6 +320,7 @@ Fichier %1	फ़ाइल %1
 Fichier %1 déjà fait	फ़ाइल %1 पूरी
 Fichier illisible	फ़ाइल पढ़ी नहीं जा सकती
 Fichiers d'installation déjà installés	पहले से इंस्टॉल ऐप्स की इंस्टॉलेशन फ़ाइलें।
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	MIUI अपने आप जो डायग्नोस्टिक फ़ाइलें लिखता है। ये किसी काम की नहीं।
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	फ़ोन स्टोरेज में ऐप्स की काम की फ़ाइलें, ज़रूरत पर फिर बन जाती हैं।
 Fichiers inutiles	बेकार फ़ाइलें
 Fichiers mis de côté, vidée toute seule après 7 jours	अलग रखी फ़ाइलें, 7 दिन बाद अपने आप साफ़।
@@ -380,6 +387,7 @@ Jeter les newsletters ?	न्यूज़लेटर फेंकें?
 Jeter les originaux ?	मूल फेंकें?
 Jeter les vieux mails ?	पुराने ईमेल फेंकें?
 Journal	लॉग
+Journaux du système Xiaomi	Xiaomi सिस्टम लॉग
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	लॉग, अस्थायी बैकअप, अधूरे डाउनलोड। अब बेकार।
 L'adresse et le mot de passe seront effacés du téléphone.	पता और पासवर्ड फ़ोन से हटा दिए जाएँगे।
 L'important est à l'abri, le reste est parti	ज़रूरी चीज़ें सुरक्षित हैं, बाकी व्यवस्थित।
@@ -443,6 +451,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	मही
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	सबसे बड़े ऐप्स और वे जिन्हें अब नहीं खोलते: एक टैप में अनइंस्टॉल।
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	सेटिंग्स सरल रहती हैं। कम काम की सेटिंग्स "उन्नत सेटिंग्स" में हैं। कोई समस्या? "रिपोर्ट भेजें" मुझे भरा हुआ मेल लिख देता है।
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	स्पैम ईमेल कूड़ेदान में जाते हैं। अगर ईमेल स्पैम नहीं है तो निशान हटाएँ।
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	आपकी स्क्रीन के वीडियो, जो अक्सर भुला दिए जाते हैं और भारी होते हैं। टिक करने से पहले देखें: वे Clean Smart के ट्रैश (7 दिन) में जाते हैं।
 Libérer	जगह बनाएँ
 Libérer %1 ?	%1 जगह बनाएँ?
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	%1 की सफ़ाई वैकल्पिक है। %2 किसी ऐप को आपकी फ़ोटो हटाने नहीं देता: पक्का होने पर आप खुद हटाते हैं।
@@ -468,6 +477,7 @@ Mes applis	मेरे ऐप्स
 Mes bonnes photos	मेरी अच्छी फ़ोटो
 Mes mails importants	मेरे ज़रूरी मेल
 Mes plus gros fichiers	मेरी सबसे बड़ी फ़ाइलें
+Mes plus gros fichiers (hors photos et vidéos)	मेरी सबसे बड़ी फ़ाइलें (फ़ोटो और वीडियो के अलावा)
 Mes règles	मेरे नियम
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	बैकअप हो चुकी %1 महीने से पुरानी फ़ोटो कूड़ेदान में डालें
 Mettre à l'abri	सुरक्षित करें
@@ -487,6 +497,7 @@ Mot de passe (vide = garder l'actuel)	पासवर्ड (खाली = व�
 Mot de passe d'application	ऐप पासवर्ड
 Musiques et audio	संगीत और ऑडियो
 Médias WhatsApp	WhatsApp मीडिया
+Médias des messageries	मैसेजिंग मीडिया
 Ménage complet	पूरी सफ़ाई
 Ménage fait aujourd'hui	आज सफ़ाई हो गई
 Ménage fait il y a %1	%1 पहले सफ़ाई हुई
@@ -511,6 +522,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	न नाम, न नंब
 Nombre de fichiers dans le mail	ईमेल में फ़ाइलों की संख्या
 Normale	सामान्य
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 महीने से पुराने वॉइस नोट, ऑडियो और दस्तावेज़ जो WhatsApp या Telegram से मिले थे। फ़ोटो और वीडियो “WhatsApp मीडिया” में हैं। जाँचने लायक।
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	6 महीने से पहले WhatsApp या Telegram से मिले वॉइस नोट, ऑडियो और दस्तावेज़। फ़ोटो और वीडियो « मैसेजिंग मीडिया » में हैं। जाँच लें।
 Nouveautés de la version %1	संस्करण %1 में नया क्या है
 Nouvelle version %1 disponible	नया संस्करण %1 उपलब्ध
 Oublier	खाता हटाएँ
@@ -551,7 +563,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	�
 Photos	फ़ोटो
 Photos : %1 · vidéos : %2 · doublons écartés : %3	फ़ोटो: %1 · वीडियो: %2 · डुप्लिकेट हटाए: %3
 Photos du week-end	वीकेंड की फ़ोटो
+Photos en double : garder le JPEG, jeter le RAW	दोहरी फ़ोटो: JPEG रखें, RAW हटाएँ
+Photos en double : garder le RAW, jeter le JPEG	दोहरी फ़ोटो: RAW रखें, JPEG हटाएँ
+Photos en double RAW + JPEG…	दोहरी फ़ोटो RAW + JPEG…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	डुप्लिकेट, बर्स्ट, खराब फ़ोटो, भारी वीडियो, बेकार ईमेल… सब जगह खाता है।
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	गैलरी में पहले ही फेंकी गई फ़ोटो और वीडियो। वे Clean Smart के ट्रैश (7 दिन) में जाती हैं: आप उन्हें वापस रख सकते हैं।
 Photos et vidéos reçues ou envoyées	मिली या भेजी गई फ़ोटो और वीडियो।
 Photos floues ou ratées	धुंधली या खराब फ़ोटो
 Photos iCloud	iCloud फ़ोटो
@@ -834,6 +850,7 @@ Vérification de la sauvegarde	बैकअप की जाँच
 Vérification du disque	डिस्क की जाँच
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	Google के ईमेल में जाँचें कि हर फ़ाइल (001, 002, 003…) प्रोसेस हो चुकी है।
 Vérifier, puis libérer %1 (si tu veux)	जाँचें, फिर %1 साफ़ करें (चाहें तो)
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp, LINE, Instagram, TikTok…: मिली या भेजी गई फ़ोटो और वीडियो
 Yeux fermés	आँखें बंद
 appli	ऐप
 applis	ऐप्स
@@ -960,6 +977,7 @@ vieux mails	पुराने ईमेल
 ⏳ En attente du prochain fichier dans Download…	⏳ Download में अगली फ़ाइल का इंतज़ार…
 ⏳ copie en cours…	⏳ कॉपी हो रही है…
 ⏳ plus tard	⏳ बाद में
+⏸️ Désactiver (page d'Android)	⏸️ अक्षम करें (Android का पेज)
 ⏹ Arrêter	⏹ रोकें
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ क्लाउड फ़ोल्डर (%1): कॉपी %1 ऐप के ज़रिए भेजी जाती है। Wi-Fi चालू रखें और उसे पूरा होने दें: यह USB ड्राइव से धीमा है।
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ क्लाउड भी चलेगा: खुलने वाली विंडो में OneDrive, Dropbox, Google Drive या Nextcloud का फ़ोल्डर चुनें (अगर दिखे)।
@@ -1075,6 +1093,7 @@ vieux mails	पुराने ईमेल
 🎬 Démonstration	🎬 डेमो
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 डेमो मोड: फ़ोन पर कुछ नहीं छुआ जाता
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 डेमो मोड: फ़ोन पर कुछ नहीं छुआ जाता।
+🏭 Livrées avec le téléphone	🏭 फ़ोन के साथ आए
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 हर बटन पहले ईमेल की सूची दिखाता है: रखने वालों का निशान हटाएँ, फिर पुष्टि करें।
 👀 Voir et jeter ses mails maintenant	👀 उसके ईमेल अभी देखें और फेंकें
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ कचरा खाली करने से पहले आप देख सकते हैं कि उसमें क्या है।

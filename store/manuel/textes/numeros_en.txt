@@ -62,8 +62,8 @@
 61	Often useless afterwards.
 62	Large videos
 63	Over 100 MB. "Compress" makes them 3 to 5 times lighter.
-64	WhatsApp media
-65	Photos and videos received or sent.
+64	Messaging media
+65	WhatsApp, LINE, Instagram, TikTok…: photos and videos received or sent.
 66	Quick sort
 67	One photo at a time: swipe left to throw away, right to keep.
 68	Protect or send
@@ -72,70 +72,71 @@
 71	Temporary files, thumbnails, empty folders, app leftovers. Photos, videos and music are never touched.
 72	Just once: allow "All files access". The search starts on its own.
 73	Safe files go right away. Those "to check" stay 7 days in the Clean Smart bin.
-74	My apps: the biggest ones, and those you have not opened for 3 months.
+74	My apps: the biggest ones, those you have not opened for 3 months, and those that came with the phone and that you have never opened (“Disable” button on Android's page).
 75	Clear caches: Clean Smart measures the cache of Facebook, WhatsApp, Chrome… then guides you app by app (2 taps: Storage, then Clear cache). At the end you see the free space before and after.
 76	A reminder once a month if caches weigh over 1 GB, and a Caches button on the widget.
 77	Old messaging files: voice notes, audio and documents from WhatsApp or Telegram older than 6 months. To check, then 7 days in the Clean Smart bin.
 78	Duplicate files: documents, music and archives that are identical bit for bit. One copy is kept, the others go to the Clean Smart bin for 7 days. Photos and videos stay in "Duplicates".
-79	Contacts
-80	In More tools › Photos, Contacts section. Nothing is deleted without your approval, and a .vcf copy is written first if backup is on.
-81	Exact duplicates: identical entries. Only one is kept.
-82	Close entries: same number, different names. Clean Smart MERGES them without deleting anything. To separate them, open the entry in Android Contacts, then "Separate".
-83	Empty entries: no name, no number, no email. These are the only ones that can be deleted at once.
-84	Numbers without a name and names without a number or email: tap "See and choose", then tick only the entries to delete. They may be useful: nothing leaves without your approval.
-85	The "Open my contacts" button takes you to Android's Contacts app to fix an entry by hand.
-86	Emails
-87	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
-88	Connect: Gmail, Yahoo and iCloud require an APP PASSWORD (16 letters). Clean Smart opens the right page.
-89	Ads, newsletters, notifications and spam go without review, into your mailbox bin (30 days).
-90	Emails from your bank, tax office or health services are NEVER touched.
-91	Tap a sender: always delete, always keep, or notify me when they write.
-92	"Restore emails" gets back those in the bin. "Save emails" keeps emails and their PDFs.
-93	If the backup is interrupted, it picks up where it stopped. If an important email could not be backed up, a red alert appears with a "Try those again" button.
-94	Leave Google Photos or iCloud
-95	All your photos on a USB drive or disk, sorted by year, without duplicates.
-96	Plug in the USB drive or disk (USB-C adapter) and choose a folder on it.
-97	Ask Google (Takeout) or Apple (privacy.apple.com) for a copy: the model shows what to tick.
-98	Tap the files you receive: each one is copied, checked and sorted by year.
-99	"Free up Google" only appears when everything is copied and checked. You do the deleting.
-100	Backup and automatic
-101	Clean Smart can also work on its own.
-102	Choose a backup folder: SD card, USB drive or Google Drive.
-103	Backup every night: around 2 am, new photos are copied.
-104	Sunday clean-up: safe junk files, spam and ads go on their own; a notification sums it up.
-105	Update: an orange banner appears. Tap it: the new version downloads and installs.
-106	Options explained
-107	Text size
-108	Normal, large or very large.
-109	Good to know: a bit more scrolling.
-110	Language
-111	Same as the phone, or one of 16 languages.
-112	Good to know: the change applies right away.
-113	Protect my favourites
-114	Favourite photos are never suggested.
-115	Good to know: on by default.
-116	Severity
-117	Careful: fewer photos suggested. Strict: more.
-118	Good to know: scan again after a change.
-119	Back up before deleting
-120	Copies photos to your folder before each clean-up.
-121	Good to know: off by default.
-122	Demo mode
-123	Shows the app with fake photos and fake emails.
-124	Good to know: nothing is touched on the phone.
-125	A question, or the full version? Write to me: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
-126	Frequently asked questions
-127	Are my photos deleted right away?
-128	No. They go to the bin for 30 days. "Undo" puts them back.
-129	Do my photos go on the Internet?
-130	No. Everything happens on the phone. Only the backup goes where you chose.
-131	My app password is refused?
-132	Type the 16 letters without spaces, created on the right Google account. Changing your Google password cancels old codes.
-133	The space does not come back after cleaning?
-134	The bin keeps photos for 30 days. Tap "Empty the bin" on the home screen.
-135	How do I get the latest version?
-136	An orange banner appears on the home screen: tap it. Or Options › "Check for updates".
-137	The hourglass is slow: is it stuck?
-138	Look at the small panel under the bar. As long as the green dot blinks and the data grows, it is working. An email backup can take several minutes.
-139	A problem: how do I tell you?
-140	Options › Advanced settings › "Send the report to the author": a pre-filled email, without your photos or the content of your emails.
+79	Xiaomi logs: deleted right away. Screen recordings, Xiaomi Gallery trash, duplicate RAW + JPEG photos and biggest files: never ticked, you decide; 7 days in the Clean Smart trash.
+80	Contacts
+81	In More tools › Photos, Contacts section. Nothing is deleted without your approval, and a .vcf copy is written first if backup is on.
+82	Exact duplicates: identical entries. Only one is kept.
+83	Close entries: same number, different names. Clean Smart MERGES them without deleting anything. To separate them, open the entry in Android Contacts, then "Separate".
+84	Empty entries: no name, no number, no email. These are the only ones that can be deleted at once.
+85	Numbers without a name and names without a number or email: tap "See and choose", then tick only the entries to delete. They may be useful: nothing leaves without your approval.
+86	The "Open my contacts" button takes you to Android's Contacts app to fix an entry by hand.
+87	Emails
+88	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
+89	Connect: Gmail, Yahoo and iCloud require an APP PASSWORD (16 letters). Clean Smart opens the right page.
+90	Ads, newsletters, notifications and spam go without review, into your mailbox bin (30 days).
+91	Emails from your bank, tax office or health services are NEVER touched.
+92	Tap a sender: always delete, always keep, or notify me when they write.
+93	"Restore emails" gets back those in the bin. "Save emails" keeps emails and their PDFs.
+94	If the backup is interrupted, it picks up where it stopped. If an important email could not be backed up, a red alert appears with a "Try those again" button.
+95	Leave Google Photos or iCloud
+96	All your photos on a USB drive or disk, sorted by year, without duplicates.
+97	Plug in the USB drive or disk (USB-C adapter) and choose a folder on it.
+98	Ask Google (Takeout) or Apple (privacy.apple.com) for a copy: the model shows what to tick.
+99	Tap the files you receive: each one is copied, checked and sorted by year.
+100	"Free up Google" only appears when everything is copied and checked. You do the deleting.
+101	Backup and automatic
+102	Clean Smart can also work on its own.
+103	Choose a backup folder: SD card, USB drive or Google Drive.
+104	Backup every night: around 2 am, new photos are copied.
+105	Sunday clean-up: safe junk files, spam and ads go on their own; a notification sums it up.
+106	Update: an orange banner appears. Tap it: the new version downloads and installs.
+107	Options explained
+108	Text size
+109	Normal, large or very large.
+110	Good to know: a bit more scrolling.
+111	Language
+112	Same as the phone, or one of 16 languages.
+113	Good to know: the change applies right away.
+114	Protect my favourites
+115	Favourite photos are never suggested.
+116	Good to know: on by default.
+117	Severity
+118	Careful: fewer photos suggested. Strict: more.
+119	Good to know: scan again after a change.
+120	Back up before deleting
+121	Copies photos to your folder before each clean-up.
+122	Good to know: off by default.
+123	Demo mode
+124	Shows the app with fake photos and fake emails.
+125	Good to know: nothing is touched on the phone.
+126	A question, or the full version? Write to me: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
+127	Frequently asked questions
+128	Are my photos deleted right away?
+129	No. They go to the bin for 30 days. "Undo" puts them back.
+130	Do my photos go on the Internet?
+131	No. Everything happens on the phone. Only the backup goes where you chose.
+132	My app password is refused?
+133	Type the 16 letters without spaces, created on the right Google account. Changing your Google password cancels old codes.
+134	The space does not come back after cleaning?
+135	The bin keeps photos for 30 days. Tap "Empty the bin" on the home screen.
+136	How do I get the latest version?
+137	An orange banner appears on the home screen: tap it. Or Options › "Check for updates".
+138	The hourglass is slow: is it stuck?
+139	Look at the small panel under the bar. As long as the green dot blinks and the data grows, it is working. An email backup can take several minutes.
+140	A problem: how do I tell you?
+141	Options › Advanced settings › "Send the report to the author": a pre-filled email, without your photos or the content of your emails.

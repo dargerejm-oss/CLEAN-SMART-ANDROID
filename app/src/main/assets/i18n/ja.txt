@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	「常に削除」を今すぐ適用
 Applis	アプリ
 Appui long sur un mail : le lire.	メールを長押しすると読めます。
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	コピー後、きちんとコピーできたものをスマホから外す（🛡️、連絡先、重要なメールは対象外）
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	100 MB を超えるアーカイブ、PDF、インストーラーなど。大きい順です。チェックする前に確認してください。
 Arrêt après le fichier en cours…	現在のファイルの後で停止します…
 Arrêter	停止
 Arrêter le mode automatique ?	自動モードを停止しますか？
@@ -179,6 +180,8 @@ Changer de dossier	フォルダを変更
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	毎週日曜日、安全な不要ファイルと迷惑メールが自動で消えます。空いた容量と、整理する写真があるかを通知でお知らせします。
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	毎週日曜日、安全な不要ファイル・迷惑メール・広告・メルマガが自動で消えます（30日間は復元可能）。空いた容量と、整理する写真があるかを通知でお知らせします。
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	選んだメールはバックアップフォルダに保存されます：
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	各写真は RAW と JPEG の両方があります。JPEG だけ残すにはチェックしてください(Clean Smart のゴミ箱、7日間)。2つのリストのうち片方だけにチェックしてください。
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	各写真は RAW と JPEG の両方があります。RAW だけ残すにはチェックしてください(Clean Smart のゴミ箱、7日間)。2つのリストのうち片方だけにチェックしてください。
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	各動画を 720p で作り直し（多くは 3〜5 倍軽く）、ムービー / Clean Smart に保存します。
 Chercher un expéditeur	送信者を検索
 Choisir	選ぶ
@@ -241,6 +244,7 @@ Copies identiques — l'original est gardé	同一のコピー — オリジナ�
 Corbeille	ごみ箱
 Corbeille : %1	ごみ箱：%1
 Corbeille Clean Smart	Clean Smart のごみ箱
+Corbeille de la Galerie Xiaomi	Xiaomi ギャラリーのゴミ箱
 Corbeille de la messagerie	メールのごみ箱
 Correct, mais peut mieux faire	まずまず、改善の余地あり
 Créer une exportation	エクスポートを作成
@@ -257,6 +261,7 @@ Dernier ménage il y a %1	最後のお掃除は%1前
 Dernière : %1 (%2)	直前：%1（%2）
 Dernière nouvelle	最後の更新
 Dernière vérification	最終確認
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	購入時から入っていて、一度も開いていないアプリです。1つタップし、Android のページで「無効にする」を押すと、消えて容量もバッテリーも使わなくなります。あとで有効に戻せます。
 Des applis téléchargées mais pas installées. À vérifier.	ダウンロードしたが未インストールのアプリ。要確認。
 Disque	ディスク
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	ディスクが認識されません：USB-C（OTG）アダプタを使ってください。exFAT でフォーマットしたメモリはどこでも使えます（FAT32 は 4 GB を超えるファイル不可）。
@@ -291,6 +296,7 @@ Elles sont déjà toutes en favori 👍	すべてお気に入り済みです �
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	デモモードではファイルは処理されません。実際に行うにはデモを終了してください（オプション）。
 En pleine forme	絶好調
 Enlever du téléphone ?	スマホから外しますか？
+Enregistrements d'écran	画面収録
 Envoyer %1	%1 を送る
 Envoyer le PDF souvenir	思い出 PDF を送る
 Envoyer le lien par e-mail · Exporter une fois	ダウンロード リンクをメールで送信 · 1 回エクスポート
@@ -314,6 +320,7 @@ Fichier %1	ファイル %1
 Fichier %1 déjà fait	ファイル %1 は処理済み
 Fichier illisible	読み取れないファイル
 Fichiers d'installation déjà installés	インストール済みアプリのインストールファイル
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	MIUI が自動で書き込む診断ファイル。不要です。
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	スマホ内のアプリの作業ファイル。必要なら作り直されます。
 Fichiers inutiles	不要なファイル
 Fichiers mis de côté, vidée toute seule après 7 jours	保留中のファイル、7 日後に自動で空になります
@@ -381,6 +388,7 @@ Jeter les newsletters ?	メルマガを削除しますか？
 Jeter les originaux ?	元ファイルを削除しますか？
 Jeter les vieux mails ?	古いメールを削除しますか？
 Journal	履歴
+Journaux du système Xiaomi	Xiaomi システムログ
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	ログ、一時バックアップ、中断したダウンロード。もう不要です。
 L'adresse et le mot de passe seront effacés du téléphone.	アドレスとパスワードはスマホから消去されます。
 L'important est à l'abri, le reste est parti	大事なものは守られ、残りは片付きました
@@ -444,6 +452,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	今月や
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	いちばん大きいアプリと、もう開かないアプリ：ワンタップでアンインストール
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	設定はシンプルなままです。あまり使わないものは「詳細設定」に。困ったら「レポートを送る」で入力済みのメールが作られます。
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	迷惑メールはメールのごみ箱へ。迷惑メールでなければチェックを外してください。
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	画面を録画した動画で、忘れられがちで容量も大きめです。チェックする前に確認してください。Clean Smart のゴミ箱(7日間)に入ります。
 Libérer	空ける
 Libérer %1 ?	%1 空けますか？
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	%1 を空けるのは任意です。%2 はどのアプリにも写真の削除を許可していません：確信できたら、ご自身で行ってください。
@@ -469,6 +478,7 @@ Mes applis	マイアプリ
 Mes bonnes photos	良い写真
 Mes mails importants	大切なメール
 Mes plus gros fichiers	いちばん大きなファイル
+Mes plus gros fichiers (hors photos et vidéos)	大きいファイル(写真・動画を除く)
 Mes règles	マイルール
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	バックアップ済みの %1 か月以上前の写真をごみ箱へ
 Mettre à l'abri	守る
@@ -488,6 +498,7 @@ Mot de passe (vide = garder l'actuel)	パスワード（空欄 = 今のものを
 Mot de passe d'application	アプリ パスワード
 Musiques et audio	音楽とオーディオ
 Médias WhatsApp	WhatsApp のメディア
+Médias des messageries	メッセージアプリのメディア
 Ménage complet	まるごと整理
 Ménage fait aujourd'hui	今日お掃除済み
 Ménage fait il y a %1	%1前にお掃除済み
@@ -512,6 +523,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	名前も番号もメール�
 Nombre de fichiers dans le mail	メール内のファイル数
 Normale	標準
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 か月以上前に WhatsApp や Telegram で受け取ったボイスメッセージ、音声、書類です。写真と動画は「WhatsApp のメディア」にあります。要確認。
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	6 か月以上前に WhatsApp や Telegram で受け取ったボイスメモ、音声、書類です。写真と動画は「メッセージアプリのメディア」にあります。要確認。
 Nouveautés de la version %1	バージョン %1 の新機能
 Nouvelle version %1 disponible	新しいバージョン %1 があります
 Oublier	削除する
@@ -552,7 +564,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	�
 Photos	写真
 Photos : %1 · vidéos : %2 · doublons écartés : %3	写真：%1 · 動画：%2 · 除外した重複：%3
 Photos du week-end	週末の写真
+Photos en double : garder le JPEG, jeter le RAW	重複写真:JPEG を残して RAW を捨てる
+Photos en double : garder le RAW, jeter le JPEG	重複写真:RAW を残して JPEG を捨てる
+Photos en double RAW + JPEG…	RAW + JPEG の重複写真…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	重複写真、連写、失敗写真、大きな動画、不要なメール… すべて容量を使います。
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	ギャラリーで既に捨てた写真と動画です。Clean Smart のゴミ箱(7日間)に入り、元に戻せます。
 Photos et vidéos reçues ou envoyées	受信・送信した写真と動画
 Photos floues ou ratées	ピンぼけ・失敗写真
 Photos iCloud	iCloud 写真
@@ -835,6 +851,7 @@ Vérification de la sauvegarde	バックアップを確認中
 Vérification du disque	ディスクを確認中
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	Google のメールで、各ファイル（001、002、003…）が処理済みか確認してください。
 Vérifier, puis libérer %1 (si tu veux)	確認してから %1 を空ける（必要なら）
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp、LINE、Instagram、TikTok など:受信・送信した写真と動画
 Yeux fermés	目つぶり
 appli	アプリ
 applis	アプリ
@@ -961,6 +978,7 @@ vieux mails	通の古いメール
 ⏳ En attente du prochain fichier dans Download…	⏳ Download で次のファイルを待っています…
 ⏳ copie en cours…	⏳ コピー中…
 ⏳ plus tard	⏳ あとで
+⏸️ Désactiver (page d'Android)	⏸️ 無効にする(Android のページ)
 ⏹ Arrêter	⏹ 停止
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ クラウドのフォルダ（%1）：コピーは %1 アプリが送信します。Wi-Fi をつないだまま、終わるまでお待ちください。USB メモリより遅くなります。
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ クラウドも使えます。開いた画面で OneDrive、Dropbox、Google Drive、Nextcloud のフォルダを選んでください（表示される場合）。
@@ -1076,6 +1094,7 @@ vieux mails	通の古いメール
 🎬 Démonstration	🎬 デモ
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 デモモード：スマホには何も触れません
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 デモモード：スマホには何も触れません
+🏭 Livrées avec le téléphone	🏭 購入時から入っている
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 どのボタンもまずメールの一覧を表示：残したいもののチェックを外してから確定します。
 👀 Voir et jeter ses mails maintenant	👀 この送信者のメールを今すぐ見て削除
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ ゴミ箱を空にする前に、中身を見られます。

@@ -45,7 +45,7 @@ enum class Cat(val emoji: String, private val titreFr: String, private val aideF
     BLURRY("🌫️", "Photos floues ou ratées", "Floues, trop sombres ou trop claires — vérifie avant de cocher", false),
     SCREENS("📱", "Captures d'écran", "Souvent inutiles après coup", false),
     BIG_VIDEOS("🎬", "Grosses vidéos", "Plus de 100 Mo chacune", false),
-    WHATSAPP("💬", "Médias WhatsApp", "Photos et vidéos reçues ou envoyées", false),
+    WHATSAPP("💬", "Médias des messageries", "WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées", false),
     BIGGEST("🐘", "Mes plus gros fichiers", "Les 30 photos et vidéos qui prennent le plus de place", false);
 
     /** Traduits a chaque affichage (le changement de langue s'applique tout de suite). */

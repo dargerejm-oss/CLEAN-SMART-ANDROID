@@ -46,6 +46,9 @@ class Inutiles(private val ctx: Context) {
     private val PHOTO_VIDEO = Regex("\\.(jpe?g|png|heic|heif|webp|gif|bmp|dng|raw|raf|cr2|nef|arw|mp4|mov|3gp|mkv|webm|avi)$", RegexOption.IGNORE_CASE)
     private val TEMP = Regex("\\.(tmp|temp|log|bak|dmp|chk|old)$", RegexOption.IGNORE_CASE)
     private val TELECH_INACHEVE = Regex("\\.(crdownload|part|partial)$", RegexOption.IGNORE_CASE)
+    private val VIDEO = Regex("\\.(mp4|mkv|webm|3gp|mov)$", RegexOption.IGNORE_CASE)
+    private val RAW = Regex("\\.(raf|dng|cr2|cr3|nef|arw|orf|rw2)$", RegexOption.IGNORE_CASE)
+    private val JPG = Regex("\\.jpe?g$", RegexOption.IGNORE_CASE)
     private val DOCS = Regex("\\.(pdf|docx?|xlsx?|pptx?|odt|ods|txt|epub|zip|rar|7z|csv)$", RegexOption.IGNORE_CASE)
 
     fun acces(): Boolean = Environment.isExternalStorageManager()
@@ -57,6 +60,9 @@ class Inutiles(private val ctx: Context) {
         val miniatures = ArrayList<File>(); val caches = ArrayList<File>(); val temp = ArrayList<File>()
         val apk = ArrayList<File>(); val vieux = ArrayList<File>(); val vides = ArrayList<File>()
         val candidatsDoublons = ArrayList<File>()   // 2.3.14 : doublons de fichiers hors photos et videos
+        val enregistrements = ArrayList<File>()     // 2.4.0 : enregistrements d'ecran
+        val grosFichiers = ArrayList<File>()        // 2.4.0 : gros fichiers qui ne sont ni photos ni videos
+        val raws = ArrayList<File>(); val jpgs = ArrayList<File>()   // 2.4.0 : paires RAW + JPEG
 
         // 1. tout le stockage partage (sauf Android/, la corbeille Clean Smart et les fichiers caches de la Galerie)
         progress(Tr.t("Recherche des fichiers inutiles…"), 5)
@@ -78,6 +84,13 @@ class Inutiles(private val ctx: Context) {
                     if (n.startsWith(".trashed-") || n.startsWith(".pending-")) continue   // corbeille Galerie / en cours
                     if (!n.startsWith(".") && !PHOTO_VIDEO.containsMatchIn(n) && !bas.endsWith(".apk") && !TEMP.containsMatchIn(n) &&
                         f.length() in 20_000L..1_500_000_000L) candidatsDoublons += f
+                    if (VIDEO.containsMatchIn(n)) {
+                        val dos = d.name.lowercase()
+                        if (dos.contains("screenrecord") || dos.contains("screen record") || dos.contains("enregistrements d") ||
+                            bas.startsWith("screenrecord") || bas.startsWith("screen_recording") || bas.startsWith("screen recording")) enregistrements += f
+                    }
+                    if (RAW.containsMatchIn(n)) raws += f else if (JPG.containsMatchIn(n)) jpgs += f
+                    if (!PHOTO_VIDEO.containsMatchIn(n) && !n.startsWith(".") && f.length() >= 100_000_000L) grosFichiers += f
                     val age = maintenant - f.lastModified()
                     when {
                         TEMP.containsMatchIn(n) && age > JOUR -> temp += f
@@ -144,6 +157,21 @@ class Inutiles(private val ctx: Context) {
             }
         }
 
+        // 2.4.0 : paires RAW + JPEG (meme dossier, meme nom) : on propose de ne garder qu'un des deux
+        progress(Tr.t("Photos en double RAW + JPEG…"), 92)
+        val cleRaw = raws.associateBy { it.parent + "/" + it.nameWithoutExtension.lowercase() }
+        val pairesJpg = ArrayList<File>(); val pairesRaw = ArrayList<File>()
+        for (j in jpgs) {
+            val r = cleRaw[j.parent + "/" + j.nameWithoutExtension.lowercase()] ?: continue
+            pairesJpg += j; pairesRaw += r
+        }
+        // 2.4.0 : Xiaomi / Redmi / POCO : journaux (sans risque) et corbeille de la Galerie (a decider). Rien n'est cree : seulement ce qui existe.
+        val xiaomiJournaux = ArrayList<File>(); val xiaomiCorbeille = ArrayList<File>()
+        for (rel in listOf("MIUI/debug_log", "MIUI/.debug_log")) File(racine, rel).takeIf { it.isDirectory }?.let { xiaomiJournaux += fichiersDe(it) }
+        for (rel in listOf("MIUI/Gallery/cloud/.trashBin", "MIUI/Gallery/.trashBin"))
+            File(racine, rel).takeIf { it.isDirectory }?.let { xiaomiCorbeille += fichiersDe(it).filter { f -> f.name != ".nomedia" } }
+        val gros = grosFichiers.sortedByDescending { it.length() }.take(30)
+
         // 4. fichiers .apk : ceux deja installes d'abord dans le groupe « sur »
         val (apkInstalles, apkAutres) = apk.partition { f ->
             val pkg = runCatching { pm.getPackageArchiveInfo(f.path, 0)?.packageName }.getOrNull()
@@ -154,13 +182,19 @@ class Inutiles(private val ctx: Context) {
         return listOfNotNull(
             groupe("temp", "🗒️", Tr.t("Fichiers temporaires"), Tr.t("Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus."), temp, true),
             groupe("mini", "🖼️", Tr.t("Miniatures"), Tr.t("Petites copies des photos pour l'affichage. Elles se recréent toutes seules."), miniatures, true),
+            groupe("xjournaux", "🧾", Tr.t("Journaux du système Xiaomi"), Tr.t("Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien."), xiaomiJournaux, true),
             groupe("cache", "🧊", Tr.t("Dossiers cache"), Tr.t("Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin."), caches, true),
             groupe("apkok", "📦", Tr.t("Fichiers d'installation déjà installés"), Tr.t("Les .apk d'applis déjà installées : ils ne servent plus."), apkInstalles, true),
             groupe("vides", "📂", Tr.t("Dossiers vides"), Tr.t("Ils ne contiennent rien."), videsHaut, true),
             groupe("apk", "📦", Tr.t("Autres fichiers d'installation (.apk)"), Tr.t("Des applis téléchargées mais pas installées. À vérifier."), apkAutres, false),
             groupe("restes", "👻", Tr.t("Restes d'applis désinstallées"), Tr.t("Dossiers laissés par des applis qui ne sont plus sur le téléphone. À vérifier."), restes, false),
             groupe("doublons", "👯", Tr.t("Doublons de fichiers"), Tr.t("Documents, musiques et autres fichiers présents en deux exemplaires ou plus (identiques au bit près). Un exemplaire est gardé, les copies vont dans la corbeille Clean Smart (7 jours). Les photos et vidéos sont dans « Doublons »."), copies, false),
-            groupe("messagerie", "💬", Tr.t("Vieux fichiers de messagerie (plus de 6 mois)"), Tr.t("Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier."), messagerie, false),
+            groupe("xcorbeille", "🗑️", Tr.t("Corbeille de la Galerie Xiaomi"), Tr.t("Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre."), xiaomiCorbeille, false),
+            groupe("enreg", "🎥", Tr.t("Enregistrements d'écran"), Tr.t("Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours)."), enregistrements, false),
+            groupe("jpgraw", "🧩", Tr.t("Photos en double : garder le RAW, jeter le JPEG"), Tr.t("Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes."), pairesJpg, false),
+            groupe("rawjpg", "🧩", Tr.t("Photos en double : garder le JPEG, jeter le RAW"), Tr.t("Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes."), pairesRaw, false),
+            groupe("gros", "🐘", Tr.t("Mes plus gros fichiers (hors photos et vidéos)"), Tr.t("Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher."), gros, false),
+            groupe("messagerie", "💬", Tr.t("Vieux fichiers de messagerie (plus de 6 mois)"), Tr.t("Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier."), messagerie, false),
             groupe("vieux", "📥", Tr.t("Vieux téléchargements (plus de 6 mois)"), Tr.t("Documents de Téléchargements jamais retouchés depuis 6 mois. À vérifier."), vieux, false),
         )
     }
@@ -218,6 +252,7 @@ class Inutiles(private val ctx: Context) {
         tous.forEachIndexed { i, (f, sur) ->
             if (i % 50 == 0) progress(f.name, 100 * i / tous.size.coerceAtLeast(1))
             if (!f.exists() || !dansRacine(f)) return@forEachIndexed
+            if (!sur && sansPartenaire(f, groupes)) return@forEachIndexed
             val t = taille(f)
             val ok = if (sur) f.deleteRecursively() else {
                 val cible = File(lot, f.path.removePrefix(racine.path).trimStart('/'))
@@ -226,6 +261,16 @@ class Inutiles(private val ctx: Context) {
             if (ok) { n++; octets += t }
         }
         return n to octets
+    }
+
+    /** 2.4.0 : un JPEG (ou un RAW) d'une paire n'est jamais jete si son partenaire a deja ete mis de cote : on garde toujours une des deux. */
+    private fun sansPartenaire(f: File, groupes: List<GroupeInutile>): Boolean {
+        val paire = groupes.any { (it.cle == "jpgraw" || it.cle == "rawjpg") && f in it.fichiers }
+        if (!paire) return false
+        val base = f.nameWithoutExtension
+        val autres = f.parentFile?.listFiles()?.filter { it != f && it.nameWithoutExtension.equals(base, true) &&
+                (RAW.containsMatchIn(it.name) || JPG.containsMatchIn(it.name)) } ?: emptyList()
+        return autres.isEmpty()
     }
 
     /** Taille de la corbeille Clean Smart (fichiers mis de cote). */
