@@ -35,96 +35,107 @@
 34	Sebelum mengosongkan tempat sampah, ketuk "Lihat": kamu melihat setiap file dan bisa menyimpan semuanya.
 35	Riwayatku
 36	Ketuk “Riwayatku” di bawah nilai kesehatan: ruang yang dibebaskan tiap bulan selama 6 bulan.
-37	Pencadangan ke cloud
-38	Saat memilih folder cadangan, pilih folder OneDrive, Dropbox, Google Drive, atau Nextcloud jika tersedia. Salinan dikirim oleh aplikasi cloud: biarkan Wi-Fi menyala.
-39	Aman: terlindungi bahkan dari aplikasi lain
-40	Clean Smart tidak menghapus apa pun tanpa persetujuanmu. “Amankan” melangkah lebih jauh: sebuah salinan disimpan di luar ponsel, sehingga terlindungi jika aplikasi lain menghapus file atau ponsel hilang.
-41	Ketuk tombol ungu “Amankan yang penting” di layar utama, lalu pilih kartu SD, flash disk USB, atau folder cloud.
-42	Foto: centang folder yang disalin. Email: kontak, bank, instansi, dan kesehatan sudah dicentang; centang atau batalkan yang lain, atau pilih “Simpan semua”.
-43	Perisai melindungi folder atau pengirim selamanya: tidak pernah diusulkan untuk dihapus dan selalu disalin. Untuk satu foto, ketuk ikon mata di samping folder, lalu ketuk fotonya.
-44	Untuk email, ketuk ikon mata di samping pengirim: kamu melihat email-nya. Tekan lama sebuah email untuk membacanya tanpa menandainya sudah dibaca. Satu ketukan melindunginya.
-45	Di dalam ikon mata sebuah folder atau pengirim, tombol “Hapus” membiarkanmu memilih apa yang dihapus: foto masuk ke tempat sampah Android, email ke tempat sampah akun, bisa dipulihkan sekitar 30 hari. Yang dilindungi tidak bisa dihapus.
-46	Di bagian bawah layar, kotak “Setelah disalin, hapus dari ponsel” membebaskan ruang: hanya yang sudah aman disalin yang keluar, tidak pernah item terlindungi, kontakmu, atau email penting. Sebuah konfirmasi memberi tahu jumlahnya.
-47	Pengingat memberi tahu saat kamu melindungi sesuatu yang baru dan belum disalin. “Lihat yang kulindungi” menampilkan daftar beserta catatannya.
-48	Foto
-49	Di Alat lainnya › Foto, untuk memilih sendiri:
-50	Duplikat
-51	Salinan identik. Aslinya disimpan.
-52	Foto mirip
-53	Foto beruntun berjarak beberapa detik. Yang terbaik disimpan (mata terbuka, paling tajam).
-54	Foto gagal
-55	Buram, terlalu gelap, terlalu terang, atau terlalu kecil.
-56	Tangkapan layar
-57	Sering tidak berguna setelahnya.
-58	Video besar
-59	Lebih dari 100 MB. «Kompres» membuatnya 3 sampai 5 kali lebih ringan.
-60	Media WhatsApp
-61	Foto dan video yang diterima atau dikirim.
-62	Sortir cepat
-63	Satu foto setiap kali: geser ke kiri untuk buang, ke kanan untuk simpan.
-64	Lindungi atau kirim
-65	Centang foto dalam satu kategori: lindungi (favorit, tidak pernah diusulkan lagi) atau kirim.
-66	Ponsel: file sampah
-67	File sementara, miniatur, folder kosong, sisa aplikasi. Foto, video, dan musik tidak pernah disentuh.
-68	Sekali saja: izinkan «Akses ke semua file». Pencarian mulai sendiri.
-69	File aman langsung dihapus. Yang «perlu dicek» tetap 7 hari di tempat sampah Clean Smart.
-70	Aplikasiku: yang paling besar dan yang tidak kamu buka selama 3 bulan.
-71	Hapus cache: Clean Smart mengukur cache Facebook, WhatsApp, Chrome… lalu memandumu aplikasi demi aplikasi (2 ketukan: Penyimpanan, lalu Hapus cache). Di akhir kamu melihat ruang kosong sebelum dan sesudah.
-72	Pengingat sebulan sekali jika cache lebih dari 1 GB, dan tombol Cache di widget.
-73	File lama aplikasi pesan: pesan suara, audio, dan dokumen WhatsApp atau Telegram yang lebih dari 6 bulan. Perlu diperiksa, lalu 7 hari di tempat sampah Clean Smart.
-74	File duplikat: dokumen, musik, dan arsip yang identik bit demi bit. Satu disimpan, salinannya masuk tempat sampah Clean Smart 7 hari. Foto dan video tetap di “Duplikat”.
-75	Email
-76	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
-77	Hubungkan: Gmail, Yahoo, dan iCloud meminta KATA SANDI APLIKASI (16 huruf). Clean Smart membuka halaman yang tepat.
-78	Iklan, buletin, notifikasi, dan spam dihapus tanpa ditinjau, ke tempat sampah kotak suratmu (30 hari).
-79	Email dari bankmu, kantor pajak, atau layanan kesehatan TIDAK PERNAH disentuh.
-80	Sentuh pengirim: selalu buang, selalu simpan, atau beri tahu saya saat ia menulis.
-81	«Kembalikan email» mengambil yang ada di sampah. «Simpan email» menyimpan email beserta PDF-nya.
-82	Jika pencadangan terputus, ia dilanjutkan dari tempat berhenti. Jika email penting gagal dicadangkan, muncul peringatan merah dengan tombol "Coba lagi yang itu".
-83	Tinggalkan Google Foto atau iCloud
-84	Semua fotomu di flashdisk atau hard disk, diurutkan per tahun, tanpa duplikat.
-85	Colokkan flashdisk atau disk (adaptor USB-C) dan pilih folder di dalamnya.
-86	Minta salinan ke Google (Takeout) atau Apple (privacy.apple.com): contoh menunjukkan apa yang dicentang.
-87	Sentuh file yang diterima: masing-masing disalin, diperiksa, dan diurutkan per tahun.
-88	«Bebaskan Google» hanya muncul saat semua sudah disalin dan diperiksa. Kamu sendiri yang menghapus.
-89	Cadangan dan otomatis
-90	Clean Smart juga bisa bekerja sendiri.
-91	Pilih folder cadangan: kartu SD, flashdisk, atau Google Drive.
-92	Cadangan setiap malam: sekitar pukul 2, foto baru disalin.
-93	Pembersihan hari Minggu: file sampah aman, spam, dan iklan dihapus sendiri; notifikasi memberi ringkasan.
-94	Pembaruan: muncul spanduk oranye. Sentuh: versi baru diunduh dan dipasang.
-95	Penjelasan opsi
-96	Ukuran teks
-97	Normal, besar, atau sangat besar.
-98	Perlu diketahui: perlu menggulir sedikit lebih banyak.
-99	Bahasa
-100	Sama dengan ponsel, atau salah satu dari 16 bahasa.
-101	Perlu diketahui: perubahan langsung berlaku.
-102	Lindungi favoritku
-103	Foto favorit tidak pernah diusulkan.
-104	Perlu diketahui: aktif secara bawaan.
-105	Tingkat ketelitian
-106	Hati-hati: lebih sedikit foto diusulkan. Ketat: lebih banyak.
-107	Perlu diketahui: periksa ulang setelah perubahan.
-108	Cadangkan sebelum menghapus
-109	Menyalin foto ke foldermu sebelum setiap pembersihan.
-110	Perlu diketahui: nonaktif secara bawaan.
-111	Mode demo
-112	Menampilkan aplikasi dengan foto dan email palsu.
-113	Perlu diketahui: tidak ada yang disentuh di ponsel.
-114	Ada pertanyaan, atau ingin versi lengkap? Tulis ke saya: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
-115	Pertanyaan umum
-116	Apakah fotoku langsung dihapus?
-117	Tidak. Foto masuk ke tempat sampah selama 30 hari. «Batalkan» mengembalikannya.
-118	Apakah fotoku dikirim ke Internet?
-119	Tidak. Semua terjadi di ponsel. Hanya cadangan yang pergi ke tempat yang kamu pilih.
-120	Kata sandi aplikasiku ditolak?
-121	Ketik 16 huruf tanpa spasi, dibuat di akun Google yang benar. Mengganti kata sandi Google membatalkan kode lama.
-122	Ruang tidak kembali setelah dibersihkan?
-123	Tempat sampah menyimpan foto selama 30 hari. Sentuh «Kosongkan sampah» di layar utama.
-124	Bagaimana mendapatkan versi terbaru?
-125	Spanduk oranye muncul di layar utama: sentuh. Atau Opsi › «Cari pembaruan».
-126	Jam pasir lambat: apakah macet?
-127	Lihat panel kecil di bawah bilah. Selama titik hijau berkedip dan data bertambah, berarti masih bekerja. Pencadangan email bisa memakan beberapa menit.
-128	Ada masalah: bagaimana memberi tahu?
-129	Opsi › Pengaturan lanjutan › "Kirim laporan ke pembuat": email yang sudah terisi, tanpa fotomu atau isi emailmu.
+37	Ke mana ruang saya pergi?
+38	Ketuk «Ke mana ruang saya pergi?» di bawah skor kesehatan: sebuah cincin lalu satu batang per kelompok (foto, video, aplikasi, cache, file tak berguna), yang terbesar lebih dulu. Ketuk satu baris untuk membuka alat yang membersihkannya. Izinkan «Akses data penggunaan» agar semuanya terlihat; tanpa itu hanya foto dan video yang dihitung.
+39	Saran di bawah cincin
+40	Di bawah skor kesehatan ada saran yang bisa diketuk, misalnya «+10 poin: pilih folder cadangan». Ketuk: Clean Smart membuka layar yang tepat, lalu menyarankan yang berikutnya.
+41	Pencadangan ke cloud
+42	Saat memilih folder cadangan, pilih folder OneDrive, Dropbox, Google Drive, atau Nextcloud jika tersedia. Salinan dikirim oleh aplikasi cloud: biarkan Wi-Fi menyala.
+43	Aman: terlindungi bahkan dari aplikasi lain
+44	Clean Smart tidak menghapus apa pun tanpa persetujuanmu. “Amankan” melangkah lebih jauh: sebuah salinan disimpan di luar ponsel, sehingga terlindungi jika aplikasi lain menghapus file atau ponsel hilang.
+45	Ketuk tombol ungu “Amankan yang penting” di layar utama, lalu pilih kartu SD, flash disk USB, atau folder cloud.
+46	Foto: centang folder yang disalin. Email: kontak, bank, instansi, dan kesehatan sudah dicentang; centang atau batalkan yang lain, atau pilih “Simpan semua”.
+47	Perisai melindungi folder atau pengirim selamanya: tidak pernah diusulkan untuk dihapus dan selalu disalin. Untuk satu foto, ketuk ikon mata di samping folder, lalu ketuk fotonya.
+48	Untuk email, ketuk ikon mata di samping pengirim: kamu melihat email-nya. Tekan lama sebuah email untuk membacanya tanpa menandainya sudah dibaca. Satu ketukan melindunginya.
+49	Di dalam ikon mata sebuah folder atau pengirim, tombol “Hapus” membiarkanmu memilih apa yang dihapus: foto masuk ke tempat sampah Android, email ke tempat sampah akun, bisa dipulihkan sekitar 30 hari. Yang dilindungi tidak bisa dihapus.
+50	Di bagian bawah layar, kotak “Setelah disalin, hapus dari ponsel” membebaskan ruang: hanya yang sudah aman disalin yang keluar, tidak pernah item terlindungi, kontakmu, atau email penting. Sebuah konfirmasi memberi tahu jumlahnya.
+51	Pengingat memberi tahu saat kamu melindungi sesuatu yang baru dan belum disalin. “Lihat yang kulindungi” menampilkan daftar beserta catatannya.
+52	Foto
+53	Di Alat lainnya › Foto, untuk memilih sendiri:
+54	Duplikat
+55	Salinan identik. Aslinya disimpan.
+56	Foto mirip
+57	Foto beruntun berjarak beberapa detik. Yang terbaik disimpan (mata terbuka, paling tajam).
+58	Foto gagal
+59	Buram, terlalu gelap, terlalu terang, atau terlalu kecil.
+60	Tangkapan layar
+61	Sering tidak berguna setelahnya.
+62	Video besar
+63	Lebih dari 100 MB. «Kompres» membuatnya 3 sampai 5 kali lebih ringan.
+64	Media WhatsApp
+65	Foto dan video yang diterima atau dikirim.
+66	Sortir cepat
+67	Satu foto setiap kali: geser ke kiri untuk buang, ke kanan untuk simpan.
+68	Lindungi atau kirim
+69	Centang foto dalam satu kategori: lindungi (favorit, tidak pernah diusulkan lagi) atau kirim.
+70	Ponsel: file sampah
+71	File sementara, miniatur, folder kosong, sisa aplikasi. Foto, video, dan musik tidak pernah disentuh.
+72	Sekali saja: izinkan «Akses ke semua file». Pencarian mulai sendiri.
+73	File aman langsung dihapus. Yang «perlu dicek» tetap 7 hari di tempat sampah Clean Smart.
+74	Aplikasiku: yang paling besar dan yang tidak kamu buka selama 3 bulan.
+75	Hapus cache: Clean Smart mengukur cache Facebook, WhatsApp, Chrome… lalu memandumu aplikasi demi aplikasi (2 ketukan: Penyimpanan, lalu Hapus cache). Di akhir kamu melihat ruang kosong sebelum dan sesudah.
+76	Pengingat sebulan sekali jika cache lebih dari 1 GB, dan tombol Cache di widget.
+77	File lama aplikasi pesan: pesan suara, audio, dan dokumen WhatsApp atau Telegram yang lebih dari 6 bulan. Perlu diperiksa, lalu 7 hari di tempat sampah Clean Smart.
+78	File duplikat: dokumen, musik, dan arsip yang identik bit demi bit. Satu disimpan, salinannya masuk tempat sampah Clean Smart 7 hari. Foto dan video tetap di “Duplikat”.
+79	Kontak
+80	Di Alat lainnya › Foto, bagian Kontak. Tidak ada yang dihapus tanpa persetujuanmu, dan salinan .vcf ditulis lebih dulu jika pencadangan aktif.
+81	Duplikat persis: entri yang identik. Hanya satu yang disimpan.
+82	Entri mirip: nomor sama, nama berbeda. Clean Smart MENGGABUNGKANNYA tanpa menghapus apa pun. Untuk memisahkan, buka entri di Kontak Android lalu ketuk «Pisahkan».
+83	Entri kosong: tanpa nama, nomor, dan email. Hanya entri ini yang bisa dihapus sekaligus.
+84	Nomor tanpa nama dan nama tanpa nomor atau email: ketuk «Lihat dan pilih», lalu centang hanya entri yang mau dihapus. Entri ini mungkin berguna: tidak ada yang hilang tanpa persetujuanmu.
+85	Tombol «Buka kontak saya» membawamu ke aplikasi Kontak Android untuk memperbaiki entri secara manual.
+86	Email
+87	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
+88	Hubungkan: Gmail, Yahoo, dan iCloud meminta KATA SANDI APLIKASI (16 huruf). Clean Smart membuka halaman yang tepat.
+89	Iklan, buletin, notifikasi, dan spam dihapus tanpa ditinjau, ke tempat sampah kotak suratmu (30 hari).
+90	Email dari bankmu, kantor pajak, atau layanan kesehatan TIDAK PERNAH disentuh.
+91	Sentuh pengirim: selalu buang, selalu simpan, atau beri tahu saya saat ia menulis.
+92	«Kembalikan email» mengambil yang ada di sampah. «Simpan email» menyimpan email beserta PDF-nya.
+93	Jika pencadangan terputus, ia dilanjutkan dari tempat berhenti. Jika email penting gagal dicadangkan, muncul peringatan merah dengan tombol "Coba lagi yang itu".
+94	Tinggalkan Google Foto atau iCloud
+95	Semua fotomu di flashdisk atau hard disk, diurutkan per tahun, tanpa duplikat.
+96	Colokkan flashdisk atau disk (adaptor USB-C) dan pilih folder di dalamnya.
+97	Minta salinan ke Google (Takeout) atau Apple (privacy.apple.com): contoh menunjukkan apa yang dicentang.
+98	Sentuh file yang diterima: masing-masing disalin, diperiksa, dan diurutkan per tahun.
+99	«Bebaskan Google» hanya muncul saat semua sudah disalin dan diperiksa. Kamu sendiri yang menghapus.
+100	Cadangan dan otomatis
+101	Clean Smart juga bisa bekerja sendiri.
+102	Pilih folder cadangan: kartu SD, flashdisk, atau Google Drive.
+103	Cadangan setiap malam: sekitar pukul 2, foto baru disalin.
+104	Pembersihan hari Minggu: file sampah aman, spam, dan iklan dihapus sendiri; notifikasi memberi ringkasan.
+105	Pembaruan: muncul spanduk oranye. Sentuh: versi baru diunduh dan dipasang.
+106	Penjelasan opsi
+107	Ukuran teks
+108	Normal, besar, atau sangat besar.
+109	Perlu diketahui: perlu menggulir sedikit lebih banyak.
+110	Bahasa
+111	Sama dengan ponsel, atau salah satu dari 16 bahasa.
+112	Perlu diketahui: perubahan langsung berlaku.
+113	Lindungi favoritku
+114	Foto favorit tidak pernah diusulkan.
+115	Perlu diketahui: aktif secara bawaan.
+116	Tingkat ketelitian
+117	Hati-hati: lebih sedikit foto diusulkan. Ketat: lebih banyak.
+118	Perlu diketahui: periksa ulang setelah perubahan.
+119	Cadangkan sebelum menghapus
+120	Menyalin foto ke foldermu sebelum setiap pembersihan.
+121	Perlu diketahui: nonaktif secara bawaan.
+122	Mode demo
+123	Menampilkan aplikasi dengan foto dan email palsu.
+124	Perlu diketahui: tidak ada yang disentuh di ponsel.
+125	Ada pertanyaan, atau ingin versi lengkap? Tulis ke saya: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
+126	Pertanyaan umum
+127	Apakah fotoku langsung dihapus?
+128	Tidak. Foto masuk ke tempat sampah selama 30 hari. «Batalkan» mengembalikannya.
+129	Apakah fotoku dikirim ke Internet?
+130	Tidak. Semua terjadi di ponsel. Hanya cadangan yang pergi ke tempat yang kamu pilih.
+131	Kata sandi aplikasiku ditolak?
+132	Ketik 16 huruf tanpa spasi, dibuat di akun Google yang benar. Mengganti kata sandi Google membatalkan kode lama.
+133	Ruang tidak kembali setelah dibersihkan?
+134	Tempat sampah menyimpan foto selama 30 hari. Sentuh «Kosongkan sampah» di layar utama.
+135	Bagaimana mendapatkan versi terbaru?
+136	Spanduk oranye muncul di layar utama: sentuh. Atau Opsi › «Cari pembaruan».
+137	Jam pasir lambat: apakah macet?
+138	Lihat panel kecil di bawah bilah. Selama titik hijau berkedip dan data bertambah, berarti masih bekerja. Pencadangan email bisa memakan beberapa menit.
+139	Ada masalah: bagaimana memberi tahu?
+140	Opsi › Pengaturan lanjutan › "Kirim laporan ke pembuat": email yang sudah terisi, tanpa fotomu atau isi emailmu.

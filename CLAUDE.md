@@ -12,6 +12,11 @@
 - Code : `data/` (moteur : MediaScanner, MailCleaner, ContactsCleaner, Backup, Settings), `AppViewModel.kt`, `ui/` (écrans).
 
 ## Version 2.3 : accueil en 3 blocs, analyse plus rapide
+- 2.3.20 : mode d'emploi à jour dans les 16 langues (PDF) : « Où part ma place ? », « Le conseil sous l'anneau » (accueil) et section « Contacts » (Plus d'outils › Photos) ; 11 textes de plus (`store/manuel/textes/<code>.txt`, numéros décalés : 141 textes).
+  Fabrication sous Linux possible : `CS_FONTS=<dossier avec segoeui.ttf, segoeuib.ttf, seguisb.ttf, seguiemj.ttf ou équivalents (Liberation Sans, Noto Color Emoji)> python store/manuel/make_manual.py` (FR/EN), puis `python store/manuel/manuel_langues.py` (14 autres, `google-chrome` sans fenêtre ; sous Windows : Edge). Les traductions des 11 nouveaux textes sont de Claude : à faire relire par un locuteur si possible.
+- 2.3.19 : contacts « Voir et choisir » (`ui/ContactsChoix.kt`) : numéros sans nom et noms sans numéro ni mail, choisis fiche par fiche, supprimés seulement après accord (.vcf d'abord) ; 37 textes (`store/i18n/textes_2_3_19.py`).
+- 2.3.18 : le bouton du bas des écrans plein écran ne passe plus sous les boutons de navigation d'Android.
+- 2.3.17 : conseil touchable sous l'anneau de santé (`MonTelephone(ouvrirSante)`, `vm.ActionSante`) : « +10 points : choisis un dossier de sauvegarde » ouvre le bon écran puis propose le suivant.
 - 2.3.16 : (1) « 📊 Où part ma place ? » : `data/Place.kt` (`Place.mesurer` : `StorageStatsManager.queryExternalStatsForUser` + `queryStatsForUser` avec l'accès aux données d'utilisation ;
   sans lui, seulement photos et vidéos par MediaStore) + `ui/Place.kt` (`Ecran.PLACE` : anneau + une barre par famille, la plus grosse d'abord ; chaque ligne ouvre l'outil qui nettoie : photos, applis, caches, fichiers inutiles) ;
   lien sous la note de santé de l'accueil (`MonTelephone(openPlace)`), lecture seule, `vm.chargerPlace()`. (2) Contacts (`data/ContactsCleaner.kt`) : en plus des doublons exacts, `proches` (même numéro, noms différents)

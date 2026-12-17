@@ -35,96 +35,107 @@
 34	Trước khi dọn thùng rác, chạm "Xem": bạn thấy từng tệp và có thể giữ tất cả.
 35	Lịch sử của tôi
 36	Chạm “Lịch sử của tôi” dưới điểm sức khỏe: dung lượng giải phóng mỗi tháng trong 6 tháng.
-37	Sao lưu lên đám mây
-38	Khi chọn thư mục sao lưu, hãy chọn thư mục OneDrive, Dropbox, Google Drive hoặc Nextcloud nếu có. Bản sao do ứng dụng đám mây gửi đi: hãy bật Wi-Fi.
-39	An toàn: được bảo vệ cả khỏi ứng dụng khác
-40	Clean Smart không xóa gì khi chưa có sự đồng ý của bạn. “Đưa vào nơi an toàn” đi xa hơn: một bản sao được đặt ngoài điện thoại, nên vẫn an toàn nếu ứng dụng khác xóa tệp hoặc điện thoại bị mất.
-41	Chạm nút màu tím “Đưa điều quan trọng vào nơi an toàn” ở màn hình chính, rồi chọn thẻ SD, USB hoặc thư mục đám mây.
-42	Ảnh: đánh dấu các thư mục cần sao chép. Thư: danh bạ, ngân hàng, cơ quan hành chính và y tế đã được chọn sẵn; chọn hoặc bỏ chọn những người khác, hoặc chọn “Lưu tất cả”.
-43	Khiên bảo vệ một thư mục hoặc người gửi mãi mãi: không bao giờ được đề xuất xóa và luôn được sao chép. Với một ảnh lẻ, chạm biểu tượng con mắt cạnh thư mục, rồi chạm vào ảnh.
-44	Với thư, chạm biểu tượng con mắt cạnh người gửi: bạn thấy thư của họ. Nhấn giữ một thư để đọc mà không đánh dấu đã đọc. Chạm một lần để bảo vệ.
-45	Bên trong biểu tượng con mắt của thư mục hoặc người gửi, nút “Xóa” cho bạn chọn thứ cần gỡ: ảnh vào thùng rác Android, thư vào thùng rác tài khoản, khôi phục được khoảng 30 ngày. Mục đã bảo vệ không thể xóa.
-46	Ở cuối màn hình, ô “Sau khi sao chép, gỡ khỏi điện thoại” giúp giải phóng dung lượng: chỉ những gì đã sao chép an toàn mới bị gỡ, không bao giờ mục đã bảo vệ, danh bạ hay thư quan trọng. Một hộp xác nhận cho biết số lượng.
-47	Một lời nhắc cho bạn biết khi có thứ mới được bảo vệ nhưng chưa sao chép. “Xem mục đã bảo vệ” hiển thị danh sách cùng nhật ký.
-48	Ảnh
-49	Trong Công cụ khác › Ảnh, để tự chọn:
-50	Ảnh trùng
-51	Bản sao giống hệt. Bản gốc được giữ.
-52	Ảnh giống nhau
-53	Ảnh chụp liên tiếp cách nhau vài giây. Ảnh đẹp nhất được giữ (mắt mở, nét nhất).
-54	Ảnh hỏng
-55	Mờ, quá tối, quá sáng hoặc quá nhỏ.
-56	Ảnh chụp màn hình
-57	Thường vô dụng sau đó.
-58	Video lớn
-59	Trên 100 MB. «Nén» làm chúng nhẹ hơn 3 đến 5 lần.
-60	Tệp WhatsApp
-61	Ảnh và video đã nhận hoặc đã gửi.
-62	Sắp xếp nhanh
-63	Từng ảnh một: vuốt trái để bỏ, vuốt phải để giữ.
-64	Bảo vệ hoặc gửi
-65	Đánh dấu ảnh trong một mục: bảo vệ (yêu thích, không bao giờ đề xuất nữa) hoặc gửi.
-66	Điện thoại: tệp rác
-67	Tệp tạm, ảnh thu nhỏ, thư mục trống, phần còn lại của ứng dụng. Ảnh, video và nhạc không bao giờ bị động đến.
-68	Chỉ một lần: cho phép «Truy cập mọi tệp». Việc tìm kiếm tự bắt đầu.
-69	Tệp an toàn bị xóa ngay. Tệp «cần kiểm tra» ở lại 7 ngày trong thùng rác Clean Smart.
-70	Ứng dụng của tôi: những ứng dụng lớn nhất và những ứng dụng bạn không mở trong 3 tháng.
-71	Xóa bộ nhớ đệm: Clean Smart đo bộ nhớ đệm của Facebook, WhatsApp, Chrome… rồi dẫn bạn đi từng ứng dụng (chạm 2 lần: Bộ nhớ, rồi Xóa bộ nhớ đệm). Cuối cùng bạn thấy dung lượng trống trước và sau.
-72	Nhắc mỗi tháng một lần nếu bộ nhớ đệm vượt 1 GB, và có nút Bộ nhớ đệm trên widget.
-73	Tệp tin nhắn cũ: ghi chú thoại, âm thanh và tài liệu của WhatsApp hoặc Telegram cũ hơn 6 tháng. Cần kiểm tra, rồi nằm 7 ngày trong thùng rác Clean Smart.
-74	Tệp trùng lặp: tài liệu, nhạc và tệp nén giống nhau từng bit. Giữ lại một bản, các bản sao vào thùng rác Clean Smart 7 ngày. Ảnh và video vẫn ở “Trùng lặp”.
-75	Thư
-76	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
-77	Kết nối: Gmail, Yahoo và iCloud yêu cầu MẬT KHẨU ỨNG DỤNG (16 chữ). Clean Smart mở đúng trang.
-78	Quảng cáo, bản tin, thông báo và thư rác bị xóa không cần xem lại, vào thùng rác hộp thư (30 ngày).
-79	Thư từ ngân hàng, cơ quan thuế hoặc y tế KHÔNG BAO GIỜ bị động đến.
-80	Chạm vào người gửi: luôn bỏ, luôn giữ, hoặc báo tôi khi họ viết.
-81	«Khôi phục thư» lấy lại thư trong thùng rác. «Lưu thư» giữ thư và tệp PDF của chúng.
-82	Nếu sao lưu bị gián đoạn, nó tiếp tục từ chỗ dừng. Nếu một thư quan trọng không sao lưu được, sẽ hiện cảnh báo đỏ với nút "Thử lại những thư đó".
-83	Rời Google Photos hoặc iCloud
-84	Toàn bộ ảnh của bạn trên USB hoặc ổ đĩa, sắp xếp theo năm, không trùng lặp.
-85	Cắm USB hoặc ổ đĩa (bộ chuyển USB-C) và chọn một thư mục trên đó.
-86	Yêu cầu bản sao từ Google (Takeout) hoặc Apple (privacy.apple.com): mẫu cho thấy cần đánh dấu gì.
-87	Chạm vào các tệp nhận được: mỗi tệp được sao chép, kiểm tra và sắp xếp theo năm.
-88	«Giải phóng Google» chỉ xuất hiện khi mọi thứ đã được sao chép và kiểm tra. Chính bạn là người xóa.
-89	Sao lưu và tự động
-90	Clean Smart cũng có thể tự làm việc.
-91	Chọn thư mục sao lưu: thẻ SD, USB hoặc Google Drive.
-92	Sao lưu mỗi đêm: khoảng 2 giờ, ảnh mới được sao chép.
-93	Dọn dẹp Chủ nhật: tệp rác an toàn, thư rác và quảng cáo tự đi; một thông báo tổng kết.
-94	Cập nhật: một dải màu cam xuất hiện. Chạm vào nó: phiên bản mới tự tải và cài đặt.
-95	Giải thích các tùy chọn
-96	Cỡ chữ
-97	Bình thường, lớn hoặc rất lớn.
-98	Cần biết: phải cuộn nhiều hơn một chút.
-99	Ngôn ngữ
-100	Giống điện thoại, hoặc một trong 16 ngôn ngữ.
-101	Cần biết: thay đổi áp dụng ngay.
-102	Bảo vệ ảnh yêu thích
-103	Ảnh yêu thích không bao giờ được đề xuất.
-104	Cần biết: bật theo mặc định.
-105	Mức độ
-106	Thận trọng: ít ảnh được đề xuất hơn. Nghiêm ngặt: nhiều hơn.
-107	Cần biết: phân tích lại sau khi thay đổi.
-108	Sao lưu trước khi xóa
-109	Sao chép ảnh vào thư mục của bạn trước mỗi lần dọn.
-110	Cần biết: tắt theo mặc định.
-111	Chế độ minh họa
-112	Hiển thị ứng dụng với ảnh và thư giả.
-113	Cần biết: không có gì trên điện thoại bị động đến.
-114	Có câu hỏi, hoặc muốn bản đầy đủ? Viết cho tôi: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
-115	Câu hỏi thường gặp
-116	Ảnh của tôi có bị xóa ngay không?
-117	Không. Chúng vào thùng rác trong 30 ngày. «Hoàn tác» đưa chúng trở lại.
-118	Ảnh của tôi có lên Internet không?
-119	Không. Mọi thứ diễn ra trên điện thoại. Chỉ bản sao lưu đi đến nơi bạn đã chọn.
-120	Mật khẩu ứng dụng của tôi bị từ chối?
-121	Gõ 16 chữ không có khoảng trắng, được tạo trên đúng tài khoản Google. Đổi mật khẩu Google sẽ hủy các mã cũ.
-122	Dung lượng không trở lại sau khi dọn?
-123	Thùng rác giữ ảnh 30 ngày. Chạm «Dọn thùng rác» trên màn hình chính.
-124	Làm sao có phiên bản mới nhất?
-125	Một dải màu cam xuất hiện trên màn hình chính: chạm vào nó. Hoặc Tùy chọn › «Tìm bản cập nhật».
-126	Đồng hồ cát chạy chậm: có bị kẹt không?
-127	Hãy nhìn bảng nhỏ dưới thanh. Miễn là chấm xanh còn nhấp nháy và dữ liệu tăng, nghĩa là đang chạy. Sao lưu thư có thể mất vài phút.
-128	Có sự cố: báo cho bạn thế nào?
-129	Tùy chọn › Cài đặt nâng cao › "Gửi báo cáo cho tác giả": một thư soạn sẵn, không có ảnh hay nội dung thư của bạn.
+37	Dung lượng của tôi đi đâu?
+38	Chạm «Dung lượng của tôi đi đâu?» dưới điểm sức khỏe: một vòng tròn rồi một thanh cho mỗi nhóm (ảnh, video, ứng dụng, bộ nhớ đệm, tệp vô ích), nhóm lớn nhất lên đầu. Chạm một dòng để mở công cụ dọn nhóm đó. Hãy cho phép «Truy cập dữ liệu sử dụng» để thấy tất cả; nếu không, chỉ tính ảnh và video.
+39	Gợi ý dưới vòng tròn
+40	Dưới điểm sức khỏe có một gợi ý chạm được, ví dụ «+10 điểm: chọn thư mục sao lưu». Chạm vào đó: Clean Smart mở đúng màn hình rồi gợi ý bước tiếp theo.
+41	Sao lưu lên đám mây
+42	Khi chọn thư mục sao lưu, hãy chọn thư mục OneDrive, Dropbox, Google Drive hoặc Nextcloud nếu có. Bản sao do ứng dụng đám mây gửi đi: hãy bật Wi-Fi.
+43	An toàn: được bảo vệ cả khỏi ứng dụng khác
+44	Clean Smart không xóa gì khi chưa có sự đồng ý của bạn. “Đưa vào nơi an toàn” đi xa hơn: một bản sao được đặt ngoài điện thoại, nên vẫn an toàn nếu ứng dụng khác xóa tệp hoặc điện thoại bị mất.
+45	Chạm nút màu tím “Đưa điều quan trọng vào nơi an toàn” ở màn hình chính, rồi chọn thẻ SD, USB hoặc thư mục đám mây.
+46	Ảnh: đánh dấu các thư mục cần sao chép. Thư: danh bạ, ngân hàng, cơ quan hành chính và y tế đã được chọn sẵn; chọn hoặc bỏ chọn những người khác, hoặc chọn “Lưu tất cả”.
+47	Khiên bảo vệ một thư mục hoặc người gửi mãi mãi: không bao giờ được đề xuất xóa và luôn được sao chép. Với một ảnh lẻ, chạm biểu tượng con mắt cạnh thư mục, rồi chạm vào ảnh.
+48	Với thư, chạm biểu tượng con mắt cạnh người gửi: bạn thấy thư của họ. Nhấn giữ một thư để đọc mà không đánh dấu đã đọc. Chạm một lần để bảo vệ.
+49	Bên trong biểu tượng con mắt của thư mục hoặc người gửi, nút “Xóa” cho bạn chọn thứ cần gỡ: ảnh vào thùng rác Android, thư vào thùng rác tài khoản, khôi phục được khoảng 30 ngày. Mục đã bảo vệ không thể xóa.
+50	Ở cuối màn hình, ô “Sau khi sao chép, gỡ khỏi điện thoại” giúp giải phóng dung lượng: chỉ những gì đã sao chép an toàn mới bị gỡ, không bao giờ mục đã bảo vệ, danh bạ hay thư quan trọng. Một hộp xác nhận cho biết số lượng.
+51	Một lời nhắc cho bạn biết khi có thứ mới được bảo vệ nhưng chưa sao chép. “Xem mục đã bảo vệ” hiển thị danh sách cùng nhật ký.
+52	Ảnh
+53	Trong Công cụ khác › Ảnh, để tự chọn:
+54	Ảnh trùng
+55	Bản sao giống hệt. Bản gốc được giữ.
+56	Ảnh giống nhau
+57	Ảnh chụp liên tiếp cách nhau vài giây. Ảnh đẹp nhất được giữ (mắt mở, nét nhất).
+58	Ảnh hỏng
+59	Mờ, quá tối, quá sáng hoặc quá nhỏ.
+60	Ảnh chụp màn hình
+61	Thường vô dụng sau đó.
+62	Video lớn
+63	Trên 100 MB. «Nén» làm chúng nhẹ hơn 3 đến 5 lần.
+64	Tệp WhatsApp
+65	Ảnh và video đã nhận hoặc đã gửi.
+66	Sắp xếp nhanh
+67	Từng ảnh một: vuốt trái để bỏ, vuốt phải để giữ.
+68	Bảo vệ hoặc gửi
+69	Đánh dấu ảnh trong một mục: bảo vệ (yêu thích, không bao giờ đề xuất nữa) hoặc gửi.
+70	Điện thoại: tệp rác
+71	Tệp tạm, ảnh thu nhỏ, thư mục trống, phần còn lại của ứng dụng. Ảnh, video và nhạc không bao giờ bị động đến.
+72	Chỉ một lần: cho phép «Truy cập mọi tệp». Việc tìm kiếm tự bắt đầu.
+73	Tệp an toàn bị xóa ngay. Tệp «cần kiểm tra» ở lại 7 ngày trong thùng rác Clean Smart.
+74	Ứng dụng của tôi: những ứng dụng lớn nhất và những ứng dụng bạn không mở trong 3 tháng.
+75	Xóa bộ nhớ đệm: Clean Smart đo bộ nhớ đệm của Facebook, WhatsApp, Chrome… rồi dẫn bạn đi từng ứng dụng (chạm 2 lần: Bộ nhớ, rồi Xóa bộ nhớ đệm). Cuối cùng bạn thấy dung lượng trống trước và sau.
+76	Nhắc mỗi tháng một lần nếu bộ nhớ đệm vượt 1 GB, và có nút Bộ nhớ đệm trên widget.
+77	Tệp tin nhắn cũ: ghi chú thoại, âm thanh và tài liệu của WhatsApp hoặc Telegram cũ hơn 6 tháng. Cần kiểm tra, rồi nằm 7 ngày trong thùng rác Clean Smart.
+78	Tệp trùng lặp: tài liệu, nhạc và tệp nén giống nhau từng bit. Giữ lại một bản, các bản sao vào thùng rác Clean Smart 7 ngày. Ảnh và video vẫn ở “Trùng lặp”.
+79	Danh bạ
+80	Trong Công cụ khác › Ảnh, phần Danh bạ. Không xóa gì khi bạn chưa đồng ý, và nếu bật sao lưu thì một bản .vcf được ghi trước.
+81	Trùng hệt nhau: các mục giống hệt. Chỉ giữ một.
+82	Mục gần giống: cùng số, tên khác nhau. Clean Smart GỘP chúng lại mà không xóa gì. Muốn tách, hãy mở mục đó trong Danh bạ của Android rồi chạm «Tách».
+83	Mục trống: không tên, không số, không email. Đây là những mục duy nhất có thể xóa một lần.
+84	Số không tên và tên không số hay email: chạm «Xem và chọn», rồi chỉ đánh dấu những mục cần xóa. Chúng có thể hữu ích: không gì mất đi khi bạn chưa đồng ý.
+85	Nút «Mở danh bạ của tôi» đưa bạn đến ứng dụng Danh bạ của Android để sửa một mục bằng tay.
+86	Thư
+87	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
+88	Kết nối: Gmail, Yahoo và iCloud yêu cầu MẬT KHẨU ỨNG DỤNG (16 chữ). Clean Smart mở đúng trang.
+89	Quảng cáo, bản tin, thông báo và thư rác bị xóa không cần xem lại, vào thùng rác hộp thư (30 ngày).
+90	Thư từ ngân hàng, cơ quan thuế hoặc y tế KHÔNG BAO GIỜ bị động đến.
+91	Chạm vào người gửi: luôn bỏ, luôn giữ, hoặc báo tôi khi họ viết.
+92	«Khôi phục thư» lấy lại thư trong thùng rác. «Lưu thư» giữ thư và tệp PDF của chúng.
+93	Nếu sao lưu bị gián đoạn, nó tiếp tục từ chỗ dừng. Nếu một thư quan trọng không sao lưu được, sẽ hiện cảnh báo đỏ với nút "Thử lại những thư đó".
+94	Rời Google Photos hoặc iCloud
+95	Toàn bộ ảnh của bạn trên USB hoặc ổ đĩa, sắp xếp theo năm, không trùng lặp.
+96	Cắm USB hoặc ổ đĩa (bộ chuyển USB-C) và chọn một thư mục trên đó.
+97	Yêu cầu bản sao từ Google (Takeout) hoặc Apple (privacy.apple.com): mẫu cho thấy cần đánh dấu gì.
+98	Chạm vào các tệp nhận được: mỗi tệp được sao chép, kiểm tra và sắp xếp theo năm.
+99	«Giải phóng Google» chỉ xuất hiện khi mọi thứ đã được sao chép và kiểm tra. Chính bạn là người xóa.
+100	Sao lưu và tự động
+101	Clean Smart cũng có thể tự làm việc.
+102	Chọn thư mục sao lưu: thẻ SD, USB hoặc Google Drive.
+103	Sao lưu mỗi đêm: khoảng 2 giờ, ảnh mới được sao chép.
+104	Dọn dẹp Chủ nhật: tệp rác an toàn, thư rác và quảng cáo tự đi; một thông báo tổng kết.
+105	Cập nhật: một dải màu cam xuất hiện. Chạm vào nó: phiên bản mới tự tải và cài đặt.
+106	Giải thích các tùy chọn
+107	Cỡ chữ
+108	Bình thường, lớn hoặc rất lớn.
+109	Cần biết: phải cuộn nhiều hơn một chút.
+110	Ngôn ngữ
+111	Giống điện thoại, hoặc một trong 16 ngôn ngữ.
+112	Cần biết: thay đổi áp dụng ngay.
+113	Bảo vệ ảnh yêu thích
+114	Ảnh yêu thích không bao giờ được đề xuất.
+115	Cần biết: bật theo mặc định.
+116	Mức độ
+117	Thận trọng: ít ảnh được đề xuất hơn. Nghiêm ngặt: nhiều hơn.
+118	Cần biết: phân tích lại sau khi thay đổi.
+119	Sao lưu trước khi xóa
+120	Sao chép ảnh vào thư mục của bạn trước mỗi lần dọn.
+121	Cần biết: tắt theo mặc định.
+122	Chế độ minh họa
+123	Hiển thị ứng dụng với ảnh và thư giả.
+124	Cần biết: không có gì trên điện thoại bị động đến.
+125	Có câu hỏi, hoặc muốn bản đầy đủ? Viết cho tôi: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
+126	Câu hỏi thường gặp
+127	Ảnh của tôi có bị xóa ngay không?
+128	Không. Chúng vào thùng rác trong 30 ngày. «Hoàn tác» đưa chúng trở lại.
+129	Ảnh của tôi có lên Internet không?
+130	Không. Mọi thứ diễn ra trên điện thoại. Chỉ bản sao lưu đi đến nơi bạn đã chọn.
+131	Mật khẩu ứng dụng của tôi bị từ chối?
+132	Gõ 16 chữ không có khoảng trắng, được tạo trên đúng tài khoản Google. Đổi mật khẩu Google sẽ hủy các mã cũ.
+133	Dung lượng không trở lại sau khi dọn?
+134	Thùng rác giữ ảnh 30 ngày. Chạm «Dọn thùng rác» trên màn hình chính.
+135	Làm sao có phiên bản mới nhất?
+136	Một dải màu cam xuất hiện trên màn hình chính: chạm vào nó. Hoặc Tùy chọn › «Tìm bản cập nhật».
+137	Đồng hồ cát chạy chậm: có bị kẹt không?
+138	Hãy nhìn bảng nhỏ dưới thanh. Miễn là chấm xanh còn nhấp nháy và dữ liệu tăng, nghĩa là đang chạy. Sao lưu thư có thể mất vài phút.
+139	Có sự cố: báo cho bạn thế nào?
+140	Tùy chọn › Cài đặt nâng cao › "Gửi báo cáo cho tác giả": một thư soạn sẵn, không có ảnh hay nội dung thư của bạn.

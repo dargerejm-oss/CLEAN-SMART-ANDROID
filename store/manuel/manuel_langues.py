@@ -176,9 +176,13 @@ def construire(code):
         f.write("".join(h))
     assets = os.path.normpath(os.path.join(ICI, "..", "..", "app", "src", "main", "assets"))
     out = os.path.join(assets, f"manuel_{code}.pdf")
-    subprocess.run([EDGE, "--headless", "--disable-gpu", "--no-pdf-header-footer", f"--user-data-dir={tmp}\\p",
-                    f"--print-to-pdf={out}", "file:///" + page.replace("\\", "/")], check=True,
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=180)
+    if os.name == "nt":
+        cmd = [EDGE, "--headless", "--disable-gpu", "--no-pdf-header-footer", f"--user-data-dir={tmp}\\p",
+               f"--print-to-pdf={out}", "file:///" + page.replace("\\", "/")]
+    else:  # Linux : Chrome sans fenetre
+        cmd = ["google-chrome", "--headless", "--no-sandbox", "--disable-gpu", "--no-pdf-header-footer",
+               f"--user-data-dir={tmp}/p", f"--print-to-pdf={out}", "file://" + page]
+    subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=180)
     print("OK", out, os.path.getsize(out) // 1024, "Ko")
 
 

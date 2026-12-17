@@ -35,96 +35,107 @@
 34	Bevor du einen Papierkorb leerst, tippe auf „Ansehen“: Du siehst jede Datei und kannst alles behalten.
 35	Mein Verlauf
 36	Tippe unter der Gesundheitsnote auf „Mein Verlauf“: der pro Monat freigewordene Platz, über 6 Monate.
-37	Sicherung in eine Cloud
-38	Wähle beim Sicherungsordner einen Ordner von OneDrive, Dropbox, Google Drive oder Nextcloud, falls angeboten. Die Kopie wird von der Cloud-App gesendet: Lass das WLAN an.
-39	In Sicherheit: auch vor anderen Apps geschützt
-40	Clean Smart löscht nichts ohne dein Einverständnis. „In Sicherheit bringen“ geht weiter: Eine Kopie liegt außerhalb des Telefons und ist geschützt, wenn eine andere App eine Datei löscht oder das Telefon verloren geht.
-41	Tippe auf der Startseite auf den lila Knopf „Wichtiges in Sicherheit bringen“ und wähle die SD-Karte, den USB-Stick oder den Cloud-Ordner.
-42	Fotos: Kreuze die zu kopierenden Ordner an. Mails: Deine Kontakte, Banken, Behörden und Gesundheit sind schon angekreuzt; kreuze die anderen an oder ab, oder wähle „Alles sichern“.
-43	Das Schild schützt einen Ordner oder Absender für immer: Er wird nie zum Löschen vorgeschlagen und immer kopiert. Für ein einzelnes Foto tippe auf das Auge neben dem Ordner und dann auf das Foto.
-44	Bei Mails tippe auf das Auge neben einem Absender: Du siehst seine Mails. Langes Drücken öffnet eine Mail zum Lesen, ohne sie als gelesen zu markieren. Ein einfaches Tippen schützt sie.
-45	Im Auge eines Ordners oder Absenders kannst du mit „Löschen“ wählen, was entfernt wird: Fotos kommen in den Papierkorb von Android, Mails in den des Kontos, etwa 30 Tage wiederherstellbar. Geschütztes kann nicht gelöscht werden.
-46	Unten schafft das Kästchen „Nach dem Kopieren vom Telefon entfernen“ Platz: Nur sicher Kopiertes verschwindet, nie Geschütztes, deine Kontakte oder wichtige Mails. Eine Bestätigung nennt die Anzahl.
-47	Eine Erinnerung sagt dir, wenn du etwas Neues geschützt hast, das noch nicht kopiert ist. „Meine geschützten Elemente“ zeigt die Liste mit dem Protokoll.
-48	Fotos
-49	In Weitere Werkzeuge › Fotos, um selbst zu wählen:
-50	Duplikate
-51	Identische Kopien. Das Original bleibt.
-52	Ähnliche Fotos
-53	Serienbilder im Abstand von Sekunden. Das beste bleibt (Augen offen, am schärfsten).
-54	Misslungene Fotos
-55	Unscharf, zu dunkel, zu hell oder zu klein.
-56	Screenshots
-57	Danach oft nutzlos.
-58	Große Videos
-59	Über 100 MB. „Komprimieren“ macht sie 3- bis 5-mal leichter.
-60	WhatsApp-Medien
-61	Empfangene oder gesendete Fotos und Videos.
-62	Schnell sortieren
-63	Ein Foto nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten.
-64	Schützen oder senden
-65	Markiere Fotos in einer Kategorie: schützen (Favorit, nie wieder vorgeschlagen) oder senden.
-66	Telefon: unnütze Dateien
-67	Temporäre Dateien, Miniaturen, leere Ordner, App-Reste. Fotos, Videos und Musik werden nie angerührt.
-68	Nur einmal: erlaube „Zugriff auf alle Dateien“. Die Suche startet von selbst.
-69	Sichere Dateien gehen sofort. Die „zu prüfenden“ bleiben 7 Tage im Clean-Smart-Papierkorb.
-70	Meine Apps: die größten und die, die du seit 3 Monaten nicht geöffnet hast.
-71	Caches leeren: Clean Smart misst den Cache von Facebook, WhatsApp, Chrome… und führt dich App für App (2 Tipper: Speicher, dann Cache leeren). Am Ende siehst du den freien Platz vorher und nachher.
-72	Eine Erinnerung einmal im Monat, wenn die Caches über 1 GB wiegen, und eine Schaltfläche Caches im Widget.
-73	Alte Messenger-Dateien: Sprachnachrichten, Audios und Dokumente von WhatsApp oder Telegram, älter als 6 Monate. Zu prüfen, dann 7 Tage im Clean-Smart-Papierkorb.
-74	Doppelte Dateien: Dokumente, Musik und Archive, die Bit für Bit identisch sind. Eines bleibt, die Kopien kommen 7 Tage in den Clean-Smart-Papierkorb. Fotos und Videos bleiben unter „Duplikate“.
-75	Mails
-76	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
-77	Verbinden: Gmail, Yahoo und iCloud verlangen ein APP-PASSWORT (16 Buchstaben). Clean Smart öffnet die richtige Seite.
-78	Werbung, Newsletter, Benachrichtigungen und Spam gehen ohne Prüfung in den Papierkorb deines Postfachs (30 Tage).
-79	Mails deiner Bank, des Finanzamts oder vom Gesundheitswesen werden NIE angerührt.
-80	Tippe auf einen Absender: immer wegwerfen, immer behalten oder mich benachrichtigen, wenn er schreibt.
-81	„Mails zurückholen“ holt die aus dem Papierkorb. „Mails sichern“ behält Mails und ihre PDFs.
-82	Wird die Sicherung unterbrochen, macht sie dort weiter, wo sie aufgehört hat. Konnte eine wichtige Mail nicht gesichert werden, erscheint eine rote Warnung mit der Taste „Diese erneut versuchen“.
-83	Google Fotos oder iCloud verlassen
-84	Alle deine Fotos auf einem USB-Stick oder einer Festplatte, nach Jahr sortiert, ohne Duplikate.
-85	Schließe den Stick oder die Festplatte an (USB-C-Adapter) und wähle einen Ordner darauf.
-86	Fordere die Kopie bei Google (Takeout) oder Apple (privacy.apple.com) an: das Muster zeigt, was anzukreuzen ist.
-87	Tippe auf die erhaltenen Dateien: jede wird kopiert, geprüft und nach Jahr sortiert.
-88	„Google freigeben“ erscheint erst, wenn alles kopiert und geprüft ist. Du selbst löschst.
-89	Sicherung und Automatik
-90	Clean Smart kann auch allein arbeiten.
-91	Wähle einen Sicherungsordner: SD-Karte, USB-Stick oder Google Drive.
-92	Sicherung jede Nacht: gegen 2 Uhr werden neue Fotos kopiert.
-93	Sonntagsreinigung: sichere unnütze Dateien, Spam und Werbung gehen von selbst; eine Benachrichtigung zieht Bilanz.
-94	Update: ein orangefarbenes Banner erscheint. Tippe darauf: die neue Version wird geladen und installiert.
-95	Die Optionen erklärt
-96	Textgröße
-97	Normal, groß oder sehr groß.
-98	Gut zu wissen: man muss etwas mehr scrollen.
-99	Sprache
-100	Wie das Telefon, oder eine der 16 Sprachen.
-101	Gut zu wissen: die Änderung gilt sofort.
-102	Meine Favoriten schützen
-103	Favoriten werden nie vorgeschlagen.
-104	Gut zu wissen: standardmäßig an.
-105	Strenge
-106	Vorsichtig: weniger Fotos vorgeschlagen. Streng: mehr.
-107	Gut zu wissen: nach einer Änderung neu prüfen.
-108	Vor dem Löschen sichern
-109	Kopiert die Fotos vor jeder Reinigung in deinen Ordner.
-110	Gut zu wissen: standardmäßig aus.
-111	Demo-Modus
-112	Zeigt die App mit falschen Fotos und Mails.
-113	Gut zu wissen: auf dem Telefon wird nichts angerührt.
-114	Eine Frage, oder die Vollversion? Schreib mir: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
-115	Häufige Fragen
-116	Werden meine Fotos sofort gelöscht?
-117	Nein. Sie kommen 30 Tage in den Papierkorb. „Rückgängig“ holt sie zurück.
-118	Gehen meine Fotos ins Internet?
-119	Nein. Alles passiert auf dem Telefon. Nur die Sicherung geht dorthin, wo du es gewählt hast.
-120	Mein App-Passwort wird abgelehnt?
-121	Tippe die 16 Buchstaben ohne Leerzeichen, erstellt im richtigen Google-Konto. Eine Änderung deines Google-Passworts macht alte Codes ungültig.
-122	Der Platz kommt nach der Reinigung nicht zurück?
-123	Der Papierkorb behält Fotos 30 Tage. Tippe auf „Papierkorb leeren“ auf dem Startbildschirm.
-124	Wie bekomme ich die neueste Version?
-125	Ein orangefarbenes Banner erscheint auf dem Startbildschirm: tippe darauf. Oder Optionen › „Nach Update suchen“.
-126	Die Sanduhr ist langsam: hängt es?
-127	Schau auf die kleine Tafel unter dem Balken. Solange der grüne Punkt blinkt und die Daten wachsen, arbeitet es. Eine Mail-Sicherung kann mehrere Minuten dauern.
-128	Ein Problem: wie sage ich es dir?
-129	Optionen › Erweiterte Einstellungen › „Bericht an den Autor senden“: eine ausgefüllte Mail, ohne deine Fotos und ohne den Inhalt deiner Mails.
+37	Wohin geht mein Platz?
+38	Tippe unter der Gesundheitsnote auf „Wohin geht mein Platz?“: ein Ring und ein Balken je Gruppe (Fotos, Videos, Apps, Caches, unnütze Dateien), die größte zuerst. Tippe auf eine Zeile, um das passende Reinigungswerkzeug zu öffnen. Erlaube „Zugriff auf Nutzungsdaten“, um alles zu sehen; sonst werden nur Fotos und Videos gezählt.
+39	Der Tipp unter dem Ring
+40	Unter der Gesundheitsnote steht ein antippbarer Tipp, zum Beispiel „+10 Punkte: Wähle einen Sicherungsordner“. Tippe darauf: Clean Smart öffnet den richtigen Bildschirm und schlägt dann den nächsten vor.
+41	Sicherung in eine Cloud
+42	Wähle beim Sicherungsordner einen Ordner von OneDrive, Dropbox, Google Drive oder Nextcloud, falls angeboten. Die Kopie wird von der Cloud-App gesendet: Lass das WLAN an.
+43	In Sicherheit: auch vor anderen Apps geschützt
+44	Clean Smart löscht nichts ohne dein Einverständnis. „In Sicherheit bringen“ geht weiter: Eine Kopie liegt außerhalb des Telefons und ist geschützt, wenn eine andere App eine Datei löscht oder das Telefon verloren geht.
+45	Tippe auf der Startseite auf den lila Knopf „Wichtiges in Sicherheit bringen“ und wähle die SD-Karte, den USB-Stick oder den Cloud-Ordner.
+46	Fotos: Kreuze die zu kopierenden Ordner an. Mails: Deine Kontakte, Banken, Behörden und Gesundheit sind schon angekreuzt; kreuze die anderen an oder ab, oder wähle „Alles sichern“.
+47	Das Schild schützt einen Ordner oder Absender für immer: Er wird nie zum Löschen vorgeschlagen und immer kopiert. Für ein einzelnes Foto tippe auf das Auge neben dem Ordner und dann auf das Foto.
+48	Bei Mails tippe auf das Auge neben einem Absender: Du siehst seine Mails. Langes Drücken öffnet eine Mail zum Lesen, ohne sie als gelesen zu markieren. Ein einfaches Tippen schützt sie.
+49	Im Auge eines Ordners oder Absenders kannst du mit „Löschen“ wählen, was entfernt wird: Fotos kommen in den Papierkorb von Android, Mails in den des Kontos, etwa 30 Tage wiederherstellbar. Geschütztes kann nicht gelöscht werden.
+50	Unten schafft das Kästchen „Nach dem Kopieren vom Telefon entfernen“ Platz: Nur sicher Kopiertes verschwindet, nie Geschütztes, deine Kontakte oder wichtige Mails. Eine Bestätigung nennt die Anzahl.
+51	Eine Erinnerung sagt dir, wenn du etwas Neues geschützt hast, das noch nicht kopiert ist. „Meine geschützten Elemente“ zeigt die Liste mit dem Protokoll.
+52	Fotos
+53	In Weitere Werkzeuge › Fotos, um selbst zu wählen:
+54	Duplikate
+55	Identische Kopien. Das Original bleibt.
+56	Ähnliche Fotos
+57	Serienbilder im Abstand von Sekunden. Das beste bleibt (Augen offen, am schärfsten).
+58	Misslungene Fotos
+59	Unscharf, zu dunkel, zu hell oder zu klein.
+60	Screenshots
+61	Danach oft nutzlos.
+62	Große Videos
+63	Über 100 MB. „Komprimieren“ macht sie 3- bis 5-mal leichter.
+64	WhatsApp-Medien
+65	Empfangene oder gesendete Fotos und Videos.
+66	Schnell sortieren
+67	Ein Foto nach dem anderen: nach links wischen zum Wegwerfen, nach rechts zum Behalten.
+68	Schützen oder senden
+69	Markiere Fotos in einer Kategorie: schützen (Favorit, nie wieder vorgeschlagen) oder senden.
+70	Telefon: unnütze Dateien
+71	Temporäre Dateien, Miniaturen, leere Ordner, App-Reste. Fotos, Videos und Musik werden nie angerührt.
+72	Nur einmal: erlaube „Zugriff auf alle Dateien“. Die Suche startet von selbst.
+73	Sichere Dateien gehen sofort. Die „zu prüfenden“ bleiben 7 Tage im Clean-Smart-Papierkorb.
+74	Meine Apps: die größten und die, die du seit 3 Monaten nicht geöffnet hast.
+75	Caches leeren: Clean Smart misst den Cache von Facebook, WhatsApp, Chrome… und führt dich App für App (2 Tipper: Speicher, dann Cache leeren). Am Ende siehst du den freien Platz vorher und nachher.
+76	Eine Erinnerung einmal im Monat, wenn die Caches über 1 GB wiegen, und eine Schaltfläche Caches im Widget.
+77	Alte Messenger-Dateien: Sprachnachrichten, Audios und Dokumente von WhatsApp oder Telegram, älter als 6 Monate. Zu prüfen, dann 7 Tage im Clean-Smart-Papierkorb.
+78	Doppelte Dateien: Dokumente, Musik und Archive, die Bit für Bit identisch sind. Eines bleibt, die Kopien kommen 7 Tage in den Clean-Smart-Papierkorb. Fotos und Videos bleiben unter „Duplikate“.
+79	Kontakte
+80	Unter Mehr Werkzeuge › Fotos, Bereich Kontakte. Ohne deine Zustimmung wird nichts gelöscht, und bei aktiver Sicherung wird vorher eine .vcf-Kopie geschrieben.
+81	Genaue Duplikate: identische Einträge. Nur einer bleibt erhalten.
+82	Ähnliche Einträge: gleiche Nummer, verschiedene Namen. Clean Smart FÜHRT sie ZUSAMMEN, ohne etwas zu löschen. Zum Trennen öffne den Eintrag in den Android-Kontakten und tippe auf „Trennen“.
+83	Leere Einträge: ohne Namen, Nummer und E-Mail. Nur diese können auf einmal gelöscht werden.
+84	Nummern ohne Namen und Namen ohne Nummer oder E-Mail: Tippe auf „Ansehen und auswählen“ und hake nur die Einträge zum Löschen an. Sie können nützlich sein: Ohne deine Zustimmung geht nichts weg.
+85	Die Taste „Meine Kontakte öffnen“ bringt dich in die Kontakte-App von Android, um einen Eintrag von Hand zu korrigieren.
+86	Mails
+87	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
+88	Verbinden: Gmail, Yahoo und iCloud verlangen ein APP-PASSWORT (16 Buchstaben). Clean Smart öffnet die richtige Seite.
+89	Werbung, Newsletter, Benachrichtigungen und Spam gehen ohne Prüfung in den Papierkorb deines Postfachs (30 Tage).
+90	Mails deiner Bank, des Finanzamts oder vom Gesundheitswesen werden NIE angerührt.
+91	Tippe auf einen Absender: immer wegwerfen, immer behalten oder mich benachrichtigen, wenn er schreibt.
+92	„Mails zurückholen“ holt die aus dem Papierkorb. „Mails sichern“ behält Mails und ihre PDFs.
+93	Wird die Sicherung unterbrochen, macht sie dort weiter, wo sie aufgehört hat. Konnte eine wichtige Mail nicht gesichert werden, erscheint eine rote Warnung mit der Taste „Diese erneut versuchen“.
+94	Google Fotos oder iCloud verlassen
+95	Alle deine Fotos auf einem USB-Stick oder einer Festplatte, nach Jahr sortiert, ohne Duplikate.
+96	Schließe den Stick oder die Festplatte an (USB-C-Adapter) und wähle einen Ordner darauf.
+97	Fordere die Kopie bei Google (Takeout) oder Apple (privacy.apple.com) an: das Muster zeigt, was anzukreuzen ist.
+98	Tippe auf die erhaltenen Dateien: jede wird kopiert, geprüft und nach Jahr sortiert.
+99	„Google freigeben“ erscheint erst, wenn alles kopiert und geprüft ist. Du selbst löschst.
+100	Sicherung und Automatik
+101	Clean Smart kann auch allein arbeiten.
+102	Wähle einen Sicherungsordner: SD-Karte, USB-Stick oder Google Drive.
+103	Sicherung jede Nacht: gegen 2 Uhr werden neue Fotos kopiert.
+104	Sonntagsreinigung: sichere unnütze Dateien, Spam und Werbung gehen von selbst; eine Benachrichtigung zieht Bilanz.
+105	Update: ein orangefarbenes Banner erscheint. Tippe darauf: die neue Version wird geladen und installiert.
+106	Die Optionen erklärt
+107	Textgröße
+108	Normal, groß oder sehr groß.
+109	Gut zu wissen: man muss etwas mehr scrollen.
+110	Sprache
+111	Wie das Telefon, oder eine der 16 Sprachen.
+112	Gut zu wissen: die Änderung gilt sofort.
+113	Meine Favoriten schützen
+114	Favoriten werden nie vorgeschlagen.
+115	Gut zu wissen: standardmäßig an.
+116	Strenge
+117	Vorsichtig: weniger Fotos vorgeschlagen. Streng: mehr.
+118	Gut zu wissen: nach einer Änderung neu prüfen.
+119	Vor dem Löschen sichern
+120	Kopiert die Fotos vor jeder Reinigung in deinen Ordner.
+121	Gut zu wissen: standardmäßig aus.
+122	Demo-Modus
+123	Zeigt die App mit falschen Fotos und Mails.
+124	Gut zu wissen: auf dem Telefon wird nichts angerührt.
+125	Eine Frage, oder die Vollversion? Schreib mir: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
+126	Häufige Fragen
+127	Werden meine Fotos sofort gelöscht?
+128	Nein. Sie kommen 30 Tage in den Papierkorb. „Rückgängig“ holt sie zurück.
+129	Gehen meine Fotos ins Internet?
+130	Nein. Alles passiert auf dem Telefon. Nur die Sicherung geht dorthin, wo du es gewählt hast.
+131	Mein App-Passwort wird abgelehnt?
+132	Tippe die 16 Buchstaben ohne Leerzeichen, erstellt im richtigen Google-Konto. Eine Änderung deines Google-Passworts macht alte Codes ungültig.
+133	Der Platz kommt nach der Reinigung nicht zurück?
+134	Der Papierkorb behält Fotos 30 Tage. Tippe auf „Papierkorb leeren“ auf dem Startbildschirm.
+135	Wie bekomme ich die neueste Version?
+136	Ein orangefarbenes Banner erscheint auf dem Startbildschirm: tippe darauf. Oder Optionen › „Nach Update suchen“.
+137	Die Sanduhr ist langsam: hängt es?
+138	Schau auf die kleine Tafel unter dem Balken. Solange der grüne Punkt blinkt und die Daten wachsen, arbeitet es. Eine Mail-Sicherung kann mehrere Minuten dauern.
+139	Ein Problem: wie sage ich es dir?
+140	Optionen › Erweiterte Einstellungen › „Bericht an den Autor senden“: eine ausgefüllte Mail, ohne deine Fotos und ohne den Inhalt deiner Mails.

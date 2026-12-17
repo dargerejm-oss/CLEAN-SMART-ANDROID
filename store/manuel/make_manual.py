@@ -17,7 +17,7 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
-FONTS = r"C:\Windows\Fonts"
+FONTS = os.environ.get("CS_FONTS", r"C:\Windows\Fonts")  # Linux : dossier avec segoeui.ttf, segoeuib.ttf, seguisb.ttf, seguiemj.ttf (ou equivalents)
 pdfmetrics.registerFont(TTFont("UI", os.path.join(FONTS, "segoeui.ttf")))
 pdfmetrics.registerFont(TTFont("UIB", os.path.join(FONTS, "segoeuib.ttf")))
 pdfmetrics.registerFont(TTFont("UISB", os.path.join(FONTS, "seguisb.ttf")))
@@ -296,6 +296,8 @@ TEXTS = {
               ("item", "↩️", "Annuler · Vider la corbeille", "Ces deux liens n'apparaissent qu'après un ménage."),
               ("item", "👁️", "Voir ce qu'il y a dedans", "Avant de vider une corbeille, touche « Voir » : tu vois chaque fichier et tu peux tout garder."),
               ("item", "📈", "Mon historique", "Touche « Mon historique » sous la note de santé : la place libérée chaque mois, sur 6 mois."),
+              ("item", "📊", "Où part ma place ?", "Touche « Où part ma place ? » sous la note de santé : un anneau, puis une barre par famille (photos, vidéos, applis, caches, fichiers inutiles), la plus grosse d'abord. Touche une ligne pour ouvrir l'outil qui nettoie. Autorise « Accès aux données d'utilisation » pour tout voir ; sinon, seules les photos et vidéos sont comptées."),
+              ("item", "👉", "Le conseil sous l'anneau", "Sous la note de santé, un conseil touchable, par exemple « +10 points : choisis un dossier de sauvegarde ». Touche-le : Clean Smart ouvre le bon écran, puis te propose le suivant."),
               ("item", "☁️", "Sauvegarde dans un cloud", "Au moment de choisir le dossier de sauvegarde, prends un dossier OneDrive, Dropbox, Google Drive ou Nextcloud s'il est proposé. La copie part par l'appli du cloud : garde le Wi-Fi.")]),
             ("🛟", "violet", "À l'abri : protégé même des autres applis",
              "Clean Smart n'efface rien sans ton accord. « À l'abri » va plus loin : une copie est mise hors du téléphone, donc protégée si une autre appli efface un fichier ou si le téléphone est perdu.",
@@ -325,6 +327,13 @@ TEXTS = {
               ("step", "Un rappel une fois par mois si les caches pèsent plus d'1 Go, et un bouton Caches sur le widget."),
               ("step", "Vieux fichiers de messagerie : notes vocales, audios et documents de WhatsApp ou Telegram de plus de 6 mois. À vérifier, puis 7 jours dans la corbeille Clean Smart."),
               ("step", "Doublons de fichiers : documents, musiques et archives identiques au bit près. Un exemplaire est gardé, les copies vont 7 jours dans la corbeille Clean Smart. Les photos et vidéos restent dans « Doublons ».")]),
+            ("📇", "indigo", "Contacts",
+             "Dans Plus d'outils › Photos, section Contacts. Rien n'est supprimé sans ton accord, et une copie .vcf est écrite avant si la sauvegarde est active.",
+             [("step", "Doublons exacts : des fiches identiques. Une seule est gardée."),
+              ("step", "Fiches proches : même numéro, noms différents. Clean Smart les RÉUNIT sans rien supprimer. Pour les séparer, ouvre la fiche dans Contacts d'Android, puis « Séparer »."),
+              ("step", "Fiches vides : ni nom, ni numéro, ni mail. Ce sont les seules qui peuvent être supprimées d'un coup."),
+              ("step", "Numéros sans nom et noms sans numéro ni mail : touche « Voir et choisir », puis coche seulement les fiches à supprimer. Elles peuvent être utiles : rien ne part sans ton accord."),
+              ("step", "Le bouton « Ouvrir mes contacts » t'emmène dans l'appli Contacts d'Android pour corriger une fiche à la main.")]),
             ("✉️", "bleu", "Mails",
              "Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…",
              [("step", "Connecter : Gmail, Yahoo et iCloud demandent un MOT DE PASSE D'APPLICATION (16 lettres). Clean Smart ouvre la bonne page."),
@@ -397,6 +406,8 @@ TEXTS = {
               ("item", "↩️", "Undo · Empty the bin", "These two links only appear after a clean-up."),
               ("item", "👁️", "See what is inside", "Before emptying a bin, tap \"See\": you see every file and can keep anything."),
               ("item", "📈", "My history", "Tap \"My history\" under the health score: the space freed each month, over 6 months."),
+              ("item", "📊", "Where does my space go?", "Tap \"Where does my space go?\" under the health score: a ring, then one bar per family (photos, videos, apps, caches, useless files), the biggest first. Tap a line to open the tool that cleans it. Allow \"Usage data access\" to see everything; without it, only photos and videos are counted."),
+              ("item", "👉", "The tip under the ring", "Under the health score, a tappable tip, for example \"+10 points: choose a backup folder\". Tap it: Clean Smart opens the right screen, then suggests the next one."),
               ("item", "☁️", "Backup to a cloud", "When you choose the backup folder, pick a OneDrive, Dropbox, Google Drive or Nextcloud folder if it is offered. The copy is sent by the cloud's app: keep Wi-Fi on.")]),
             ("🛟", "violet", "Put it safe: protected even from other apps",
              "Clean Smart deletes nothing without your approval. \"Put it safe\" goes further: a copy is placed outside the phone, so it is protected if another app deletes a file or the phone is lost.",
@@ -426,6 +437,13 @@ TEXTS = {
               ("step", "A reminder once a month if caches weigh over 1 GB, and a Caches button on the widget."),
               ("step", "Old messaging files: voice notes, audio and documents from WhatsApp or Telegram older than 6 months. To check, then 7 days in the Clean Smart bin."),
               ("step", "Duplicate files: documents, music and archives that are identical bit for bit. One copy is kept, the others go to the Clean Smart bin for 7 days. Photos and videos stay in \"Duplicates\".")]),
+            ("📇", "indigo", "Contacts",
+             "In More tools › Photos, Contacts section. Nothing is deleted without your approval, and a .vcf copy is written first if backup is on.",
+             [("step", "Exact duplicates: identical entries. Only one is kept."),
+              ("step", "Close entries: same number, different names. Clean Smart MERGES them without deleting anything. To separate them, open the entry in Android Contacts, then \"Separate\"."),
+              ("step", "Empty entries: no name, no number, no email. These are the only ones that can be deleted at once."),
+              ("step", "Numbers without a name and names without a number or email: tap \"See and choose\", then tick only the entries to delete. They may be useful: nothing leaves without your approval."),
+              ("step", "The \"Open my contacts\" button takes you to Android's Contacts app to fix an entry by hand.")]),
             ("✉️", "bleu", "Emails",
              "Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…",
              [("step", "Connect: Gmail, Yahoo and iCloud require an APP PASSWORD (16 letters). Clean Smart opens the right page."),
