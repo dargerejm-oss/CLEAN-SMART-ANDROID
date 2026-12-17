@@ -98,4 +98,26 @@ object Extras {
         }
         return res.sortedWith(compareByDescending<LigneComparee> { it.trouves }.thenBy { it.total }) to cibles.size
     }
+
+    class AlerteHistorique(val ligne: LigneTicket, val habituel: Double, val actuel: Double, val nbReleves: Int, val devise: String)
+
+    /** Articles de ce ticket plus chers que d'habitude, d'après les courses précédentes (ce n'est pas une preuve). */
+    fun alertesHistorique(c: Course, autres: List<Course>, dejaSignales: Set<String>): List<AlerteHistorique> {
+        val t = c.ticket ?: return emptyList()
+        val produits = Historique.construire(autres.filter { it.id != c.id }).associateBy { it.cle }
+        val res = mutableListOf<AlerteHistorique>()
+        for (l in t.lignes) {
+            if (l.id in dejaSignales || l.total <= 0) continue
+            val e = c.paires[l.id]?.let { id -> c.etiquettes.find { it.id == id } }
+            val p = produits[Historique.cleLigne(t.devise, l, e)] ?: continue
+            val prix = p.obs.sortedByDescending { it.date }.take(5).map { it.prixPaye }.sorted()
+            if (prix.size < 2) continue
+            val habituel = prix[prix.size / 2]
+            val q = if (l.quantite > 0) l.quantite else 1.0
+            val actuel = Math.round(((l.total - l.remise) / q) * 100.0) / 100.0
+            val seuil = if (t.devise.uppercase() == "EUR") 0.05 else 0.5
+            if (actuel - habituel >= seuil && actuel > habituel * 1.05) res += AlerteHistorique(l, habituel, actuel, prix.size, t.devise)
+        }
+        return res.sortedByDescending { it.actuel - it.habituel }
+    }
 }

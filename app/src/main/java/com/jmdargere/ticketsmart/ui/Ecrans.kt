@@ -230,8 +230,8 @@ private fun Etiquettes(vm: AppViewModel) {
         }
         TextButton(onClick = { edition = Etiquette(UUID.randomUUID().toString(), "", "", 0.0, "piece") }) { Text("✏️  Ajouter un article à la main", fontSize = 16.sp) }
         Spacer(Modifier.height(4.dp))
-        GrosBouton("Étape suivante : le ticket  ›", Vert, actif = c.etiquettes.isNotEmpty()) { vm.ecran = Ecran.TICKET }
-        if (c.etiquettes.isEmpty()) Text("Photographie au moins une étiquette pour continuer.", fontSize = 14.sp, color = Gris)
+        GrosBouton(if (c.etiquettes.isEmpty()) "Juste le ticket (sans étiquettes)  ›" else "Étape suivante : le ticket  ›", Vert) { vm.ecran = Ecran.TICKET }
+        if (c.etiquettes.isEmpty()) Text("Sans étiquettes, je compare ton ticket avec les prix que tu as déjà payés.", fontSize = 14.sp, color = Gris)
     }
     edition?.let { e ->
         EditEtiquette(e, onSauver = { vm.modifierEtiquette(it); edition = null }, onSupprimer = { vm.supprimerEtiquette(e); edition = null }, onFermer = { edition = null })
@@ -313,7 +313,7 @@ private fun Resultat(vm: AppViewModel) {
                 GrosBouton("🧾  Mode caisse : à montrer à la caissière", Rouge, hauteur = 64.dp) { vm.ecran = Ecran.CAISSE }
             }
         } else {
-            Bloc(VertClair) {
+            if (c.etiquettes.isNotEmpty()) Bloc(VertClair) {
                 Text("✅ Tous les prix sont justes", fontSize = 24.sp, fontWeight = FontWeight.Bold, color = Vert)
                 Text("${v.nbOk} article${if (v.nbOk > 1) "s" else ""} vérifié${if (v.nbOk > 1) "s" else ""}, aucun écart.", fontSize = 15.sp)
             }
@@ -331,6 +331,17 @@ private fun Resultat(vm: AppViewModel) {
         val mc = v.controles.filter { it.statut == Statut.MOINS_CHER }
         val se = v.controles.filter { it.statut == Statut.SANS_ETIQUETTE }
         val ok = v.controles.filter { it.statut == Statut.OK }
+        val alertes = remember(c, vm.courses) { Extras.alertesHistorique(c, vm.courses, pc.map { it.ligne.id }.toSet()) }
+        if (alertes.isNotEmpty()) {
+            Titre("Plus cher que d'habitude", Orange)
+            alertes.forEach { a ->
+                Bloc(OrangeClair) {
+                    Text(a.ligne.nomFr.ifBlank { a.ligne.nom }, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                    Text("Aujourd'hui ${Format.montant(a.actuel, a.devise)} · d'habitude ${Format.montant(a.habituel, a.devise)} (sur ${a.nbReleves} achats)", fontSize = 14.sp)
+                }
+            }
+            Text("Ce n'est pas une preuve : le prix a peut-être vraiment changé. Va regarder l'étiquette en rayon pour en être sûr.", fontSize = 13.sp, color = Gris)
+        }
         Section("À réclamer", Rouge, pc, d, v) { edition = it }
         Section("Moins cher que l'affichage", Vert, mc, d, v) { edition = it }
         if (v.sansTicket.isNotEmpty()) {

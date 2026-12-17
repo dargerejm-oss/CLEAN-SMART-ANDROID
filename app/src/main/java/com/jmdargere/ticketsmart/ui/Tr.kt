@@ -52,7 +52,10 @@ object Tr {
         "Ma liste de courses" to "รายการซื้อของ", "Mon résumé du mois" to "สรุปประจำเดือน", "Prix en hausse" to "ราคาที่สูงขึ้น",
         "Exporter en tableau (Excel)" to "ส่งออกเป็นตาราง (Excel)", "Retirer" to "เอาออก", "Enlever les articles cochés" to "เอารายการที่ติ๊กแล้วออก",
         "Ta liste est vide. Ajoute ce que tu veux acheter, puis coche en magasin." to "รายการว่างอยู่ เพิ่มสิ่งที่อยากซื้อ แล้วติ๊กตอนอยู่ในร้าน",
-        "Aucun écart de prix" to "ไม่มีส่วนต่างราคา", "Comparer les magasins" to "เปรียบเทียบร้านค้า",
+        "Aucun écart de prix" to "ไม่มีส่วนต่างราคา", "Plus cher que d'habitude" to "แพงกว่าปกติ",
+        "Juste le ticket (sans étiquettes)  ›" to "เฉพาะใบเสร็จ (ไม่มีป้ายราคา)  ›",
+        "Sans étiquettes, je compare ton ticket avec les prix que tu as déjà payés." to "ถ้าไม่มีป้ายราคา ฉันจะเทียบใบเสร็จกับราคาที่คุณเคยจ่ายแล้ว",
+        "Ce n'est pas une preuve : le prix a peut-être vraiment changé. Va regarder l'étiquette en rayon pour en être sûr." to "นี่ไม่ใช่หลักฐาน ราคาอาจเปลี่ยนจริง ไปดูป้ายราคาที่ชั้นวางเพื่อความแน่ใจ", "Comparer les magasins" to "เปรียบเทียบร้านค้า",
         "Combien coûte ta liste dans chaque magasin, d'après les prix que tu as déjà payés." to "รายการของคุณราคาเท่าไรในแต่ละร้าน จากราคาที่เคยจ่ายแล้ว",
         "Ta liste est vide : ajoute des articles dans « Ma liste de courses »." to "รายการว่างอยู่ เพิ่มสินค้าใน «รายการซื้อของ»", "Rien pour l'instant : vérifie un ticket et le résumé arrivera ici." to "ยังไม่มีอะไร ตรวจใบเสร็จแล้วสรุปจะมาอยู่ที่นี่",
     )
@@ -93,7 +96,10 @@ object Tr {
         "Ma liste de courses" to "My shopping list", "Mon résumé du mois" to "My monthly summary", "Prix en hausse" to "Rising prices",
         "Exporter en tableau (Excel)" to "Export as spreadsheet (Excel)", "Enlever les articles cochés" to "Remove ticked items",
         "Ta liste est vide. Ajoute ce que tu veux acheter, puis coche en magasin." to "Your list is empty. Add what you want to buy, then tick it in the store.",
-        "Aucun écart de prix" to "No price difference", "Comparer les magasins" to "Compare stores",
+        "Aucun écart de prix" to "No price difference", "Plus cher que d'habitude" to "More expensive than usual",
+        "Juste le ticket (sans étiquettes)  ›" to "Receipt only (no labels)  ›",
+        "Sans étiquettes, je compare ton ticket avec les prix que tu as déjà payés." to "Without labels, I compare your receipt with prices you already paid.",
+        "Ce n'est pas une preuve : le prix a peut-être vraiment changé. Va regarder l'étiquette en rayon pour en être sûr." to "This is not proof: the price may really have changed. Check the shelf label to be sure.", "Comparer les magasins" to "Compare stores",
         "Combien coûte ta liste dans chaque magasin, d'après les prix que tu as déjà payés." to "How much your list costs in each store, from prices you already paid.",
         "Ta liste est vide : ajoute des articles dans « Ma liste de courses »." to "Your list is empty: add items in \"My shopping list\".", "Rien pour l'instant : vérifie un ticket et le résumé arrivera ici." to "Nothing yet: check a receipt and the summary will appear here.",
     )
