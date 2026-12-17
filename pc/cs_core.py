@@ -14,7 +14,7 @@ import sys
 import threading
 import time
 
-VERSION = "2.2.1"
+VERSION = "2.2.2"
 DEPOT = "dargerejm-oss/CLEAN-SMART-ANDROID"
 
 # ------------------------------------------------------------------------------------------------ chemins

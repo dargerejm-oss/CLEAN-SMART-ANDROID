@@ -745,10 +745,12 @@ class App(tk.Tk):
             p = filedialog.askdirectory(title=T("Un dossier à mettre à l'abri"))
             if p and os.path.normpath(p) not in liste.get(0, "end"):
                 liste.insert("end", os.path.normpath(p))
+                estimer()
 
         def retirer():
             for i in reversed(liste.curselection()):
                 liste.delete(i)
+            estimer()
         lien(bt, T("➕ Ajouter un dossier"), ajouter).pack(side="left")
         lien(bt, T("➖ Retirer"), retirer, couleur=U.GRIS).pack(side="left", padx=18)
         tk.Label(c, text=T("Où je les mets :"), bg=U.CARTE, fg=U.TEXTE, font=police(13, True), anchor="w").pack(fill="x", pady=(10, 0))
@@ -760,7 +762,53 @@ class App(tk.Tk):
             if p:
                 dest["v"] = os.path.normpath(p)
                 d_lab.configure(text=dest["v"], fg=U.TEXTE)
+                estimer()
         lien(c, T("📁 Choisir le dossier de sauvegarde"), choisir_dest).pack(anchor="w")
+        est_lab = tk.Label(c, text="", bg=U.CARTE2, fg=U.TEXTE, font=police(12), anchor="w", justify="left", padx=8, pady=6, wraplength=880)
+        est_lab.pack(fill="x", pady=(10, 0))
+        etat = {"n": 0, "vivant": True}
+
+        def estimer():
+            srcs = list(liste.get(0, "end"))
+            if not srcs or not dest["v"]:
+                est_lab.configure(text=T("📏 Choisis ce que je copie et où : je te dirai la place nécessaire."), fg=U.GRIS)
+                return
+            etat["n"] += 1
+            num = etat["n"]
+            est_lab.configure(text=T("📏 Je calcule la place nécessaire…"), fg=U.GRIS)
+
+            def calc():
+                try:
+                    r = S.estimer_abri(srcs, dest["v"])
+                except Exception:
+                    r = None
+                try:
+                    self.after(0, lambda: montrer(num, srcs, r))
+                except Exception:
+                    pass
+            threading.Thread(target=calc, daemon=True).start()
+
+        def montrer(num, srcs, r):
+            if num != etat["n"] or not est_lab.winfo_exists():
+                return
+            if r is None:
+                est_lab.configure(text=T("📏 Je n'ai pas pu calculer la place nécessaire."), fg=U.ROUGE)
+                return
+            nb, octets, deja, libre = r
+            lignes = [T("📏 À copier : %1 fichiers, %2 (déjà à l'abri : %3).", fmt_nombre(nb), fmt_octets(octets), fmt_octets(deja)),
+                      T("💽 Place libre à destination : %1.", fmt_octets(libre))]
+            couleur = U.VERT
+            if S.meme_disque(srcs[0], dest["v"]):
+                lignes.append(T("⚠ La sauvegarde est sur le MÊME disque que tes fichiers : si ce disque tombe en panne, tout part avec. Choisis un disque externe ou une clé."))
+                couleur = U.ROUGE
+            if octets + 50 * 1024 * 1024 > libre:
+                lignes.append(T("❌ Il manque %1 de place. Libère de la place ou choisis un disque plus grand (ou retire un dossier de la liste).", fmt_octets(octets + 50 * 1024 * 1024 - libre)))
+                couleur = U.ROUGE
+            elif couleur != U.ROUGE:
+                lignes.append(T("✅ Il y a assez de place."))
+            est_lab.configure(text="\n".join(lignes), fg=couleur)
+        lien(c, T("🔄 Recalculer la place nécessaire"), estimer, couleur=U.GRIS).pack(anchor="w", pady=(6, 0))
+        self.after(200, estimer)
         prot = tk.BooleanVar(value=self.reglages.get("proteger_sources", True))
         tk.Checkbutton(c, text=T("🛡️ Protéger ces dossiers : aucun nettoyage ne les touchera"), variable=prot, bg=U.CARTE, activebackground=U.CARTE,
                        font=police(12), selectcolor="white").pack(anchor="w", pady=(10, 0))
@@ -781,9 +829,12 @@ class App(tk.Tk):
             def fin(t):
                 if t.erreur or not t.resultat:
                     return ensuite()
-                n, octets, erreurs = t.resultat
-                self.reglages.set("derniere_sauvegarde", time.time())
+                n, octets, erreurs, manque = t.resultat
+                if not manque:
+                    self.reglages.set("derniere_sauvegarde", time.time())
                 lignes = [T("%1 fichiers copiés (%2)", fmt_nombre(n), fmt_octets(octets)), T("De : %1", " ; ".join(srcs)), T("Vers : %1", dest["v"])]
+                if manque:
+                    lignes.append(T("⚠ ARRÊTÉ : le disque de sauvegarde est plein. Il manque encore %1. Rien n'a été supprimé ; relance avec un disque plus grand : les fichiers déjà copiés ne seront pas recopiés.", fmt_octets(manque)))
                 lignes.append(T("Chaque copie a été relue : tout est bon.") if not erreurs else T("%1 fichiers n'ont pas pu être copiés.", erreurs))
                 self.resume(T("🛟 Mis à l'abri"), lignes, ensuite)
             self.lancer(T("🛟 Je mets à l'abri"), S.mettre_a_l_abri, (srcs, dest["v"]), fin)

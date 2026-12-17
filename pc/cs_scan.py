@@ -821,41 +821,95 @@ class Mails:
 
 # ================================================================================================ mettre à l'abri (copie, jamais de suppression)
 
-def mettre_a_l_abri(travail, sources, destination):
-    """Copie les nouveaux fichiers ou ceux modifiés, puis RELIT la taille de chaque copie. Ne supprime rien. Retourne (copiés, octets, erreurs)."""
-    a_copier = []
+def _liste_a_copier(sources, destination):
+    """[(source, cible, taille)] des fichiers à copier (nouveaux ou modifiés) + octets déjà à l'abri. Lecture seule."""
+    paires = []
     for src in sources:
         if os.path.isfile(src):
-            a_copier.append((src, os.path.join(destination, os.path.basename(os.path.dirname(src)) or "racine", os.path.basename(src))))
+            paires.append((src, os.path.join(destination, os.path.basename(os.path.dirname(src)) or "racine", os.path.basename(src))))
             continue
         base = os.path.basename(os.path.normpath(src)) or "racine"
         for r, dirs, fichiers in os.walk(src):
             for f in fichiers:
                 p = os.path.join(r, f)
-                rel = os.path.relpath(p, src)
-                a_copier.append((p, os.path.join(destination, base, rel)))
-    n = octets = erreurs = 0
-    total = len(a_copier)
-    for i, (p, cible) in enumerate(a_copier):
-        if travail.est_arrete():
-            break
-        travail.avance(i / max(1, total), os.path.basename(p))
+                paires.append((p, os.path.join(destination, base, os.path.relpath(p, src))))
+    a_copier, deja = [], 0
+    for p, cible in paires:
         try:
             st = os.stat(p)
-            if os.path.exists(cible):
-                sc = os.stat(cible)
-                if sc.st_size == st.st_size and sc.st_mtime >= st.st_mtime - 2:
-                    continue
+        except OSError:
+            continue
+        try:
+            sc = os.stat(cible)
+            if sc.st_size == st.st_size and sc.st_mtime >= st.st_mtime - 2:
+                deja += st.st_size
+                continue
+        except OSError:
+            pass
+        a_copier.append((p, cible, st.st_size))
+    return a_copier, deja
+
+
+def estimer_abri(sources, destination, arret=None):
+    """Combien de place faut-il ? Retourne (nombre de fichiers, octets à copier, octets déjà à l'abri, place libre à destination)."""
+    a_copier, deja = _liste_a_copier(sources, destination or os.path.join(maison(), "_inexistant_"))
+    octets = sum(t for _, _, t in a_copier)
+    libre = 0
+    if destination:
+        d = destination
+        while d and not os.path.exists(d):
+            nd = os.path.dirname(d)
+            if nd == d:
+                break
+            d = nd
+        try:
+            libre = shutil.disk_usage(d).free
+        except OSError:
+            libre = 0
+    return len(a_copier), octets, deja, libre
+
+
+def meme_disque(a, b):
+    try:
+        return os.path.splitdrive(os.path.abspath(a))[0].lower() == os.path.splitdrive(os.path.abspath(b))[0].lower() if os.name == "nt" \
+            else os.stat(a).st_dev == os.stat(b if os.path.exists(b) else os.path.dirname(b)).st_dev
+    except OSError:
+        return False
+
+
+def mettre_a_l_abri(travail, sources, destination):
+    """Copie les nouveaux fichiers ou ceux modifiés, puis RELIT la taille de chaque copie. Ne supprime rien.
+    Vérifie la place avant et pendant. Retourne (copiés, octets, erreurs, manque) ; manque = octets qui n'ont pas tenu (0 si tout va bien)."""
+    travail.avance(0.0, "Je calcule la place nécessaire…")
+    a_copier, _ = _liste_a_copier(sources, destination)
+    total_octets = sum(t for _, _, t in a_copier) or 1
+    n = octets = erreurs = 0
+    manque = 0
+    fait = 0
+    for p, cible, t in a_copier:
+        if travail.est_arrete():
+            break
+        travail.avance(fait / total_octets, os.path.basename(p))
+        try:
             os.makedirs(os.path.dirname(cible), exist_ok=True)
+            libre = shutil.disk_usage(os.path.dirname(cible)).free
+            if libre < t + 50 * 1024 * 1024:       # on garde 50 Mo de marge : on s'arrête proprement avant que le disque soit plein
+                manque = sum(x for _, _, x in a_copier) - fait
+                break
             shutil.copy2(p, cible)
-            if os.path.getsize(cible) != st.st_size:
+            if os.path.getsize(cible) != t:
                 erreurs += 1
+                try:
+                    os.remove(cible)
+                except OSError:
+                    pass
                 continue
             n += 1
-            octets += st.st_size
+            octets += t
         except OSError:
             erreurs += 1
-    return n, octets, erreurs
+        fait += t
+    return n, octets, erreurs, manque
 
 
 # ================================================================================================ santé (même calcul que sur le téléphone)
