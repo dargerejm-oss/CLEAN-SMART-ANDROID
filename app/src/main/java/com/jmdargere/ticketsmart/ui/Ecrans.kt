@@ -48,6 +48,8 @@ fun App(vm: AppViewModel) {
             Ecran.REGLAGES -> EcranReglages(vm)
             Ecran.CAISSE -> Caisse(vm)
             Ecran.HISTORIQUE -> HistoriqueEcran(vm)
+            Ecran.LISTE -> ListeEcran(vm)
+            Ecran.MOIS -> MoisEcran(vm)
         }
     }
     vm.occupe?.let { Occupe(it) }
@@ -128,8 +130,17 @@ private fun Accueil(vm: AppViewModel) {
         }
         Text("Je compare ce que le magasin affiche avec ce qu'il t'a fait payer.", fontSize = 16.sp, color = Gris)
         GrosBouton("🛒  Nouvelle course", Vert, hauteur = 76.dp) { vm.nouvelleCourse() }
+        GrosBouton("📝  Ma liste de courses" + if (vm.liste.isNotEmpty()) " (${vm.liste.count { !it.fait }})" else "", Violet, hauteur = 56.dp) { vm.ecran = Ecran.LISTE }
+        val haus = remember(vm.courses) { Extras.hausses(Historique.construire(vm.courses)) }
+        if (haus.isNotEmpty()) {
+            Bloc(RougeClair, Modifier.clickable { vm.ecran = Ecran.HISTORIQUE }) {
+                Text("⚠ ${haus.size} prix en hausse", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Rouge)
+                Text("${haus[0].produit.nom} : +${Format.montant(haus[0].evol, haus[0].produit.devise)}", fontSize = 14.sp)
+            }
+        }
         if (vm.courses.any { it.ticket != null }) {
             GrosBouton("📈  Historique des prix", Turquoise, hauteur = 56.dp) { vm.ecran = Ecran.HISTORIQUE }
+            GrosBouton("📅  Mon résumé du mois", Orange, hauteur = 56.dp) { vm.ecran = Ecran.MOIS }
         }
         if (vm.courses.isNotEmpty()) {
             Text("Mes dernières courses", fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Texte, modifier = Modifier.padding(top = 8.dp))

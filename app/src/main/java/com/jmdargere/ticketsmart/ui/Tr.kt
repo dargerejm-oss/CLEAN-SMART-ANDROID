@@ -49,6 +49,10 @@ object Tr {
         "Refaire la photo du ticket" to "ถ่ายใบเสร็จใหม่", "Scanner le code-barres" to "สแกนบาร์โค้ด", "Vérifier mes prix" to "ตรวจราคาของฉัน",
         "Mettre ma clé" to "ใส่คีย์ของฉัน", "Choisir dans la galerie" to "เลือกจากแกลเลอรี", "Nouvelle course" to "เริ่มซื้อของใหม่",
         "Mode caisse : à montrer à la caissière" to "โหมดแคชเชียร์: แสดงให้แคชเชียร์ดู", "Prix justes" to "ราคาถูกต้อง",
+        "Ma liste de courses" to "รายการซื้อของ", "Mon résumé du mois" to "สรุปประจำเดือน", "Prix en hausse" to "ราคาที่สูงขึ้น",
+        "Exporter en tableau (Excel)" to "ส่งออกเป็นตาราง (Excel)", "Retirer" to "เอาออก", "Enlever les articles cochés" to "เอารายการที่ติ๊กแล้วออก",
+        "Ta liste est vide. Ajoute ce que tu veux acheter, puis coche en magasin." to "รายการว่างอยู่ เพิ่มสิ่งที่อยากซื้อ แล้วติ๊กตอนอยู่ในร้าน",
+        "Aucun écart de prix" to "ไม่มีส่วนต่างราคา", "Rien pour l'instant : vérifie un ticket et le résumé arrivera ici." to "ยังไม่มีอะไร ตรวจใบเสร็จแล้วสรุปจะมาอยู่ที่นี่",
     )
     private val en = mapOf(
         "Annuler" to "Cancel", "Article affiché" to "Displayed item", "Article" to "Item", "Attention" to "Warning",
@@ -84,6 +88,10 @@ object Tr {
         "Refaire la photo du ticket" to "Retake the receipt photo", "Scanner le code-barres" to "Scan the barcode", "Vérifier mes prix" to "Check my prices",
         "Mettre ma clé" to "Enter my key", "Choisir dans la galerie" to "Pick from gallery", "Nouvelle course" to "New trip",
         "Mode caisse : à montrer à la caissière" to "Cashier mode: show it to the cashier",
+        "Ma liste de courses" to "My shopping list", "Mon résumé du mois" to "My monthly summary", "Prix en hausse" to "Rising prices",
+        "Exporter en tableau (Excel)" to "Export as spreadsheet (Excel)", "Enlever les articles cochés" to "Remove ticked items",
+        "Ta liste est vide. Ajoute ce que tu veux acheter, puis coche en magasin." to "Your list is empty. Add what you want to buy, then tick it in the store.",
+        "Aucun écart de prix" to "No price difference", "Rien pour l'instant : vérifie un ticket et le résumé arrivera ici." to "Nothing yet: check a receipt and the summary will appear here.",
     )
 
     /** Traduit un texte français ; garde l'éventuel emoji de début et reste en français si la phrase est inconnue ou contient un montant. */

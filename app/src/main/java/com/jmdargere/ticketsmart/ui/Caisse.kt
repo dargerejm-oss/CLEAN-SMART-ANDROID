@@ -8,7 +8,10 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Button
+import androidx.compose.material3.Checkbox
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -101,6 +104,22 @@ fun HistoriqueEcran(vm: AppViewModel) {
     Bandeau("Historique des prix", onRetour = { vm.retour() })
     Corps {
         Text("Chaque prix payé est gardé : tu vois quel magasin est le moins cher et si un prix monte ou baisse.", fontSize = 15.sp, color = Gris)
+        val ctx = LocalContext.current
+        val hausses = remember(produits) { Extras.hausses(produits) }
+        if (hausses.isNotEmpty()) {
+            Bloc(RougeClair) {
+                Text("⚠ Prix en hausse", fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Rouge)
+                hausses.take(5).forEach { h ->
+                    Text("${h.produit.nom} · ${h.magasin} : +${Format.montant(h.evol, h.produit.devise)} (${Format.montant(h.prix, h.produit.devise)})", fontSize = 14.sp)
+                }
+            }
+        }
+        GrosBouton("📤  Exporter en tableau (Excel)", Bleu, hauteur = 52.dp) {
+            val f = Extras.exporterCsv(ctx, vm.courses)
+            val u = FileProvider.getUriForFile(ctx, "${ctx.packageName}.fichiers", f)
+            val it = Intent(Intent.ACTION_SEND).apply { type = "text/csv"; putExtra(Intent.EXTRA_STREAM, u); addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION) }
+            ctx.startActivity(Intent.createChooser(it, "Partager"))
+        }
         OutlinedTextField(recherche, { recherche = it }, label = { Text("Chercher un article") }, singleLine = true, modifier = Modifier.fillMaxWidth())
         val q = Rapprocher.normaliser(recherche)
         val liste = produits.filter { q.isBlank() || Rapprocher.normaliser(it.nom).contains(q) }
@@ -116,6 +135,53 @@ fun HistoriqueEcran(vm: AppViewModel) {
                         if (evol != null && evol != 0.0) Text((if (evol > 0) "▲ +" else "▼ ") + Format.montant(evol, p.devise), fontSize = 13.sp, color = if (evol > 0) Rouge else Vert, modifier = Modifier.padding(end = 10.dp))
                         Text(Format.montant(o.prixPaye, p.devise), fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Bleu)
                     }
+                }
+            }
+        }
+    }
+}
+
+// ------------------------------------------------------------------ liste de courses
+
+@Composable
+fun ListeEcran(vm: AppViewModel) {
+    var nouveau by remember { mutableStateOf("") }
+    Bandeau("Ma liste de courses", onRetour = { vm.retour() })
+    Corps {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            OutlinedTextField(nouveau, { nouveau = it }, label = { Text("Article") }, singleLine = true, modifier = Modifier.weight(1f))
+            Button(onClick = { vm.listeAjouter(nouveau); nouveau = "" }) { Text("+", fontSize = 22.sp) }
+        }
+        if (vm.liste.isEmpty()) Text("Ta liste est vide. Ajoute ce que tu veux acheter, puis coche en magasin.", fontSize = 16.sp, color = Gris)
+        vm.liste.forEach { l ->
+            Bloc {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Checkbox(checked = l.fait, onCheckedChange = { vm.listeCocher(l.id) })
+                    Text(l.texte, fontSize = 18.sp, color = if (l.fait) Gris else Texte, modifier = Modifier.weight(1f))
+                    TextButton(onClick = { vm.listeRetirer(l.id) }) { Text("Retirer", color = Rouge) }
+                }
+            }
+        }
+        if (vm.liste.any { it.fait }) TextButton(onClick = { vm.listeViderCoches() }) { Text("Enlever les articles cochés", fontSize = 16.sp) }
+    }
+}
+
+// ------------------------------------------------------------------ résumé du mois
+
+@Composable
+fun MoisEcran(vm: AppViewModel) {
+    val mois = remember(vm.courses) { Extras.resumeDuMois(vm.courses) }
+    Bandeau("Mon résumé du mois", onRetour = { vm.retour() })
+    Corps {
+        if (mois.isEmpty()) Text("Rien pour l'instant : vérifie un ticket et le résumé arrivera ici.", fontSize = 16.sp, color = Gris)
+        mois.forEach { m ->
+            Bloc(if (m.aReclamer.isEmpty()) VertClair else OrangeClair) {
+                Text(m.mois, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+                Text("${m.courses} course(s) vérifiée(s)", fontSize = 15.sp, color = Gris)
+                if (m.aReclamer.isEmpty()) Text("✅ Aucun écart de prix", fontSize = 16.sp, color = Vert, fontWeight = FontWeight.Bold)
+                else {
+                    Text("À réclamer : " + m.aReclamer.entries.joinToString(" + ") { Format.montant(it.value, it.key) }, fontSize = 20.sp, fontWeight = FontWeight.Bold, color = Rouge)
+                    Text("${m.nbEcarts} article(s) trop cher(s)", fontSize = 14.sp, color = Gris)
                 }
             }
         }

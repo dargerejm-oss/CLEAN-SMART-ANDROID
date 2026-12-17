@@ -18,6 +18,7 @@ val RougeClair = Color(0xFFFCE4E4)
 val Orange = Color(0xFFEF6C00)
 val OrangeClair = Color(0xFFFFF0DD)
 val Turquoise = Color(0xFF00838F)
+val Violet = Color(0xFF6A1B9A)
 
 private val Scheme = lightColorScheme(
     primary = Bleu, onPrimary = Color.White, secondary = Vert,

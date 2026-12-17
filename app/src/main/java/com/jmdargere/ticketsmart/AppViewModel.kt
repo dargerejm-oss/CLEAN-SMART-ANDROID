@@ -13,7 +13,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.util.UUID
 
-enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES, CAISSE, HISTORIQUE }
+enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES, CAISSE, HISTORIQUE, LISTE, MOIS }
 
 class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val ctx get() = getApplication<Application>()
@@ -33,6 +33,13 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     var nbPhotosTicket by mutableStateOf(0)
 
     val aUneCle get() = cle.isNotBlank()
+
+    var liste by mutableStateOf(Liste.lire(app))
+    private fun majListe(l: List<LigneListe>) { liste = l; Liste.ecrire(ctx, l) }
+    fun listeAjouter(t: String) { if (t.isNotBlank()) majListe(liste + LigneListe(java.util.UUID.randomUUID().toString(), t.trim(), false)) }
+    fun listeCocher(id: String) = majListe(liste.map { if (it.id == id) LigneListe(it.id, it.texte, !it.fait) else it })
+    fun listeRetirer(id: String) = majListe(liste.filter { it.id != id })
+    fun listeViderCoches() = majListe(liste.filter { !it.fait })
 
     var devise by mutableStateOf(reglages.devise)
     fun changerDevise(d: String) { devise = d; reglages.devise = d }
