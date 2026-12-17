@@ -672,8 +672,11 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         mailRefuse = false
     }
 
-    fun trashNewsletters() = mailResult?.senders?.filter { it.newsletter }?.map { it.email }?.let {
-        mailVoir(Tr.t("📰 Newsletters et pubs"), MailCriteria.From(it))
+    fun trashNewsletters() {
+        val r = mailResult ?: return
+        // 2.3.21 : les mêmes mails que le compteur (avant, seuls les expéditeurs ayant écrit 2 fois ou plus étaient retrouvés : « Aucun mail à jeter ici »)
+        if (r.newsUids.isNotEmpty()) mailVoir(Tr.t("📰 Newsletters et pubs"), MailCriteria.Uids(r.newsUids))
+        else mailVoir(Tr.t("📰 Newsletters et pubs"), MailCriteria.From(r.senders.filter { it.newsletter }.map { it.email }))
     }
 
     fun trashDoublons() = mailResult?.doublons?.takeIf { it.isNotEmpty() }?.let { mailVoir(Tr.t("👯 Mails en double"), MailCriteria.Uids(it)) }

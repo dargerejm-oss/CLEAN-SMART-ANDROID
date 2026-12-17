@@ -66,6 +66,8 @@ data class MailResult(
     val quotaMax: Long = 0,
     /** UID des mails a mettre a l'abri : expediteurs importants et factures (les plus recents). */
     val aGarder: List<Long> = emptyList(),
+    /** 2.3.21 : UID des newsletters et pubs qui peuvent partir (jamais les expediteurs importants), pour que le bouton Corbeille trouve les memes mails que le compteur. */
+    val newsUids: List<Long> = emptyList(),
 )
 
 /** Reconnait les mails importants et les classe (factures, colis, voyages). */
@@ -302,6 +304,7 @@ class MailCleaner(private val ctx: Context) {
             val aGarder = ArrayList<Long>()
             val senders = HashMap<String, Acc>()
             val big = ArrayList<BigMail>()
+            val newsUids = ArrayList<Long>()
             var bytes = 0L; var news = 0; var bigCount = 0; var bigBytes = 0L; var oldCount = 0; var oldBytes = 0L; var read = 0
 
             var a = total
@@ -322,8 +325,10 @@ class MailCleaner(private val ctx: Context) {
                         val uid = inbox.getUID(m)
                         val info = BigMail(name.ifEmpty { email }, subject, size, date, uid)
                         bytes += size
-                        if (isNews) news++
-                        if (size >= bigLimit) {
+                        // 2.3.21 : les mails des expediteurs importants ne sont jamais jetes, donc jamais comptes comme « a jeter »
+                        val imp = MailTri.important(email, name)
+                        if (isNews && !imp) { news++; if (newsUids.size < 3000) newsUids += uid }
+                        if (size >= bigLimit && !imp) {
                             bigCount++; bigBytes += size
                             if (big.size < 40) big += info
                         }
@@ -337,7 +342,7 @@ class MailCleaner(private val ctx: Context) {
                         val cle = "${email}|${subject}|${size}"
                         val avant = vus[cle]
                         if (avant != null && kotlin.math.abs(avant - date) < 120_000) doublons += uid else vus[cle] = date
-                        if (date in 1 until oldLimit) { oldCount++; oldBytes += size }
+                        if (date in 1 until oldLimit && !imp) { oldCount++; oldBytes += size }
                         if (email.isNotEmpty()) {
                             val acc = senders.getOrPut(email) { Acc(email, name) }
                             acc.count++; acc.bytes += size
@@ -372,7 +377,7 @@ class MailCleaner(private val ctx: Context) {
 
             progress(Tr.t("Terminé"), 100)
             return MailResult(total, read, bytes, news, bigCount, bigBytes, oldCount, oldBytes, top, big.sortedByDescending { it.size },
-                factures, colis, voyages, doublons, used, maxQ, aGarder)
+                factures, colis, voyages, doublons, used, maxQ, aGarder, newsUids)
         } finally {
             runCatching { if (inbox?.isOpen == true) inbox.close(false) }
             runCatching { st.close() }
