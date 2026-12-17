@@ -14,4 +14,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent { TicketSmartTheme { App(vm) } }
     }
+
+    override fun onResume() {
+        super.onResume()
+        vm.verifierMaj()
+    }
 }

@@ -11,6 +11,9 @@ object Rapprocher {
 
     private fun arrondi(v: Double) = round(v * 100.0) / 100.0
 
+    /** Total des prix affichés des articles du panier (prix à l'unité × quantité). */
+    fun totalAffiche(et: List<Etiquette>): Double = arrondi(et.sumOf { it.prix / (if (it.lot > 1.0) it.lot else 1.0) * it.qte })
+
     fun verifier(t: Ticket, etiquettes: List<Etiquette>, paires: Map<String, String>): Verdict {
         val parId = etiquettes.associateBy { it.id }
         val utilisees = mutableSetOf<String>()
@@ -46,6 +49,20 @@ object Rapprocher {
         return Verdict(controles, etiquettes.filter { it.id !in utilisees }, t.total, calcule, coherent)
     }
 
+    /** Chiffres du code sans les zéros de tête ; vide si trop court pour être fiable. */
+    fun codePropre(c: String): String = c.filter { it.isDigit() }.trimStart('0').takeIf { it.length >= 6 } ?: ""
+
+    /** Même code-barres sur l'étiquette et sur le ticket : l'association est sûre. */
+    fun apparierParCode(etiquettes: List<Etiquette>, t: Ticket): Map<String, String> {
+        val res = LinkedHashMap<String, String>(); val prises = mutableSetOf<String>()
+        for (l in t.lignes) {
+            val cl = codePropre(l.code); if (cl.isEmpty()) continue
+            val e = etiquettes.firstOrNull { it.id !in prises && codePropre(it.code) == cl } ?: continue
+            res[l.id] = e.id; prises += e.id
+        }
+        return res
+    }
+
     // ---- repli sans Internet : ressemblance des noms + prix identique ----
 
     fun normaliser(s: String): String =
@@ -64,6 +81,11 @@ object Rapprocher {
     }
 
     fun apparierLocal(etiquettes: List<Etiquette>, t: Ticket): Map<String, String> {
+        val parCode = apparierParCode(etiquettes, t)
+        if (parCode.isNotEmpty()) {
+            val reste = apparierLocal(etiquettes.filter { it.id !in parCode.values }, t.copy(lignes = t.lignes.filter { it.id !in parCode.keys }))
+            return parCode + reste
+        }
         val scores = mutableListOf<Triple<Double, String, String>>()
         for (l in t.lignes) for (e in etiquettes) {
             val q = if (l.quantite > 0) l.quantite else 1.0

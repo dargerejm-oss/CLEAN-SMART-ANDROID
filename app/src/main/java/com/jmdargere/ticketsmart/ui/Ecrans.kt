@@ -29,6 +29,7 @@ import androidx.compose.ui.unit.sp
 import androidx.core.content.FileProvider
 import com.jmdargere.ticketsmart.AppViewModel
 import com.jmdargere.ticketsmart.Ecran
+import com.google.mlkit.vision.codescanner.GmsBarcodeScanning
 import com.jmdargere.ticketsmart.data.*
 import java.io.File
 import java.text.DateFormat
@@ -109,6 +110,13 @@ private fun Accueil(vm: AppViewModel) {
         Text("⚙", color = Color.White, fontSize = 26.sp, modifier = Modifier.clickable { vm.ecran = Ecran.REGLAGES }.padding(12.dp))
     })
     Corps {
+        vm.maj?.let { n ->
+            Bloc(OrangeClair) {
+                Text("🆕 Nouvelle version ${n.nom}", fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Orange)
+                Spacer(Modifier.height(8.dp))
+                GrosBouton("⬇  Mettre à jour", Orange, hauteur = 52.dp) { vm.installerMaj() }
+            }
+        }
         if (!vm.aUneCle) {
             Bloc(OrangeClair) {
                 Text("Pour commencer", fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Orange)
@@ -178,7 +186,30 @@ private fun Etiquettes(vm: AppViewModel) {
                         if (e.nomFr.isNotBlank() && e.nomFr != e.nom) Text(e.nomFr, fontSize = 13.sp, color = Gris)
                         if (e.condition.isNotBlank()) Text("🏷 Promo : ${e.condition}", fontSize = 13.sp, color = Orange, fontWeight = FontWeight.Bold)
                     }
-                    Text(Format.montant(e.prix, "") + if (e.unite != "piece" && e.unite != "autre") " /${e.unite}" else "", fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Bleu)
+                    Column(horizontalAlignment = Alignment.End) {
+                        Text(Format.montant(e.prix, "") + if (e.unite != "piece" && e.unite != "autre") " /${e.unite}" else "", fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Bleu)
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text("−", fontSize = 24.sp, color = Gris, modifier = Modifier.clickable { vm.changerQte(e, -1.0) }.padding(horizontal = 12.dp, vertical = 2.dp))
+                            Text("×${Format.montant(e.qte, "")}", fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                            Text("+", fontSize = 24.sp, color = Bleu, modifier = Modifier.clickable { vm.changerQte(e, 1.0) }.padding(horizontal = 12.dp, vertical = 2.dp))
+                        }
+                    }
+                }
+            }
+        }
+        if (c.etiquettes.isNotEmpty()) {
+            val nb = c.etiquettes.sumOf { it.qte }.toInt()
+            Bloc(VertClair) {
+                Text("🛒 $nb article${if (nb > 1) "s" else ""} dans le panier · total affiché", fontSize = 15.sp, color = Gris)
+                Text(Format.montant(Rapprocher.totalAffiche(c.etiquettes), vm.devise), fontSize = 32.sp, fontWeight = FontWeight.Bold, color = Vert)
+                Spacer(Modifier.height(6.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    listOf("THB" to "฿ Baht", "EUR" to "€ Euro").forEach { (code, nom) ->
+                        val sel = vm.devise == code
+                        Box(Modifier.clip(RoundedCornerShape(10.dp)).background(if (sel) Bleu else Carte).clickable { vm.changerDevise(code) }.padding(horizontal = 14.dp, vertical = 8.dp)) {
+                            Text(nom, color = if (sel) Color.White else Texte, fontWeight = FontWeight.Bold)
+                        }
+                    }
                 }
             }
         }
@@ -194,19 +225,30 @@ private fun Etiquettes(vm: AppViewModel) {
 
 @Composable
 private fun EditEtiquette(e: Etiquette, onSauver: (Etiquette) -> Unit, onSupprimer: () -> Unit, onFermer: () -> Unit) {
+    val ctx = LocalContext.current
     var nom by remember { mutableStateOf(e.nom) }
     var prix by remember { mutableStateOf(if (e.prix > 0) Format.nombre(e.prix.toString())?.let { Format.montant(it, "") } ?: "" else "") }
+    var qte by remember { mutableStateOf(Format.montant(e.qte, "")) }
+    var code by remember { mutableStateOf(e.code) }
     AlertDialog(
         onDismissRequest = onFermer,
         title = { Text("Article affiché", fontWeight = FontWeight.Bold) },
         text = {
-            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 OutlinedTextField(nom, { nom = it }, label = { Text("Nom") }, singleLine = true)
                 OutlinedTextField(prix, { prix = it }, label = { Text("Prix affiché") }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
+                OutlinedTextField(qte, { qte = it }, label = { Text("Quantité dans le panier") }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
+                OutlinedTextField(code, { code = it.filter { c -> c.isDigit() } }, label = { Text("Code-barres (facultatif)") }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number))
+                TextButton(onClick = {
+                    runCatching { GmsBarcodeScanning.getClient(ctx).startScan().addOnSuccessListener { b -> b.rawValue?.let { code = it.filter { c -> c.isDigit() } } } }
+                }) { Text("📷  Scanner le code-barres") }
             }
         },
         confirmButton = {
-            TextButton(onClick = { val p = Format.nombre(prix); if (nom.isNotBlank() && p != null && p > 0) onSauver(e.copy(nom = nom.trim(), prix = p)) }) { Text("Enregistrer", fontWeight = FontWeight.Bold) }
+            TextButton(onClick = {
+                val p = Format.nombre(prix); val q = Format.nombre(qte) ?: 1.0
+                if (nom.isNotBlank() && p != null && p > 0) onSauver(e.copy(nom = nom.trim(), prix = p, qte = if (q < 1.0) 1.0 else q, code = code))
+            }) { Text("Enregistrer", fontWeight = FontWeight.Bold) }
         },
         dismissButton = {
             Row {
@@ -266,6 +308,9 @@ private fun Resultat(vm: AppViewModel) {
             Text("⚠ Le total ne tombe pas juste", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Orange)
             Text("Les lignes lues font ${Format.montant(v.totalCalcule, d)} alors que le ticket indique ${Format.montant(v.totalLu ?: 0.0, d)}. Une ligne est peut-être mal lue ou manquante : touche les lignes pour les corriger, ou refais la photo du ticket.", fontSize = 14.sp)
         }
+
+        val affiche = Rapprocher.totalAffiche(c.etiquettes)
+        if (affiche > 0 && t.total != null) Text("Total des prix affichés (articles photographiés) : ${Format.montant(affiche, d)} · total du ticket : ${Format.montant(t.total, d)}", fontSize = 14.sp, color = Gris)
 
         val pc = v.controles.filter { it.statut == Statut.PLUS_CHER }
         val mc = v.controles.filter { it.statut == Statut.MOINS_CHER }

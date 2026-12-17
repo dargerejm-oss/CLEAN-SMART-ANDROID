@@ -33,7 +33,8 @@ object Historique {
                 val unitaire = round(((l.total - l.remise) / q) * 100.0) / 100.0
                 val e = c.paires[l.id]?.let { id -> c.etiquettes.find { it.id == id } }
                 val affiche = e?.let { it.prix / (if (it.lot > 1.0) it.lot else 1.0) }
-                val cle = t.devise + "|" + Rapprocher.normaliser(nom)
+                val code = Rapprocher.codePropre(l.code).ifEmpty { e?.let { Rapprocher.codePropre(it.code) } ?: "" }
+                val cle = t.devise + "|" + if (code.isNotEmpty()) "code:$code" else Rapprocher.normaliser(nom)
                 map.getOrPut(cle) { Triple(nom, t.devise, mutableListOf()) }.third += Observation(magasin, c.date, unitaire, affiche, t.devise)
             }
         }

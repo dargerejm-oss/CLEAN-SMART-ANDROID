@@ -20,6 +20,10 @@ data class Etiquette(
     val lot: Double = 1.0,
     /** Texte de la promotion, vide s'il n'y en a pas. */
     val condition: String = "",
+    /** Nombre d'articles mis dans le panier (pour le total qui s'additionne). */
+    val qte: Double = 1.0,
+    /** Code-barres lu sur l'étiquette (chiffres), vide si inconnu. */
+    val code: String = "",
 )
 
 /** Une ligne du ticket de caisse. */
@@ -33,6 +37,8 @@ data class LigneTicket(
     val total: Double,
     /** Remise rattachée à la ligne (nombre positif). */
     val remise: Double,
+    /** Code article imprimé sur la ligne, vide si absent. */
+    val code: String = "",
 )
 
 data class Ticket(

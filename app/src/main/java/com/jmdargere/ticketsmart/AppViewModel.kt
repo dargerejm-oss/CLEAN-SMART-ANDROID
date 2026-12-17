@@ -8,7 +8,9 @@ import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.jmdargere.ticketsmart.data.*
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.util.UUID
 
 enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES, CAISSE, HISTORIQUE }
@@ -31,6 +33,37 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     var nbPhotosTicket by mutableStateOf(0)
 
     val aUneCle get() = cle.isNotBlank()
+
+    var devise by mutableStateOf(reglages.devise)
+    fun changerDevise(d: String) { devise = d; reglages.devise = d }
+
+    // ---- mise à jour depuis l'appli ----
+    var maj by mutableStateOf<MiseAJour.Nouvelle?>(null)
+
+    fun verifierMaj(forcer: Boolean = false) {
+        viewModelScope.launch { maj = withContext(Dispatchers.IO) { MiseAJour.verifier(ctx, forcer) } }
+    }
+
+    fun installerMaj() {
+        val n = maj ?: return
+        viewModelScope.launch {
+            try {
+                occupe = "Téléchargement de la nouvelle version…"
+                val f = withContext(Dispatchers.IO) { MiseAJour.telecharger(ctx, n.lien) { pct -> occupe = "Téléchargement : $pct %" } }
+                occupe = "J'ouvre l'installation…"
+                MiseAJour.installer(ctx, f)
+            } catch (e: Exception) {
+                message = "Je n'ai pas pu télécharger la mise à jour. Vérifie ta connexion Internet et réessaie."
+            } finally {
+                occupe = null
+            }
+        }
+    }
+
+    fun changerQte(e: Etiquette, delta: Double) {
+        val c = course ?: return
+        sauver(c.copy(etiquettes = c.etiquettes.map { if (it.id == e.id) it.copy(qte = (it.qte + delta).coerceAtLeast(1.0)) else it }))
+    }
 
     private fun sauver(c: Course) {
         course = c

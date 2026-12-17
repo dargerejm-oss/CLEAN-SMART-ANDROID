@@ -21,15 +21,15 @@ object Gemini {
 
     private const val CONSIGNE_ETIQUETTE = """Tu lis la photo d'une ou plusieurs étiquettes de prix de rayon de supermarché (Thaïlande ou France).
 Réponds UNIQUEMENT par un JSON de la forme :
-{"articles":[{"nom":"nom de l'article tel qu'écrit","nom_fr":"nom court en français (traduit ou translittéré si thaï)","prix":12.5,"unite":"piece","lot":1,"condition":"","boite":[ymin,xmin,ymax,xmax]}]}
-Règles : une entrée par étiquette lisible. "prix" = le prix que le client doit payer (le prix promotionnel s'il y en a un), nombre avec un point décimal, sans monnaie. "unite" vaut "piece", "kg", "100g", "litre" ou "autre" (prix au kilo, au litre…). "lot" = nombre d'articles auxquels ce prix s'applique : pour « 2 pour 100 บาท » ou « 2 for 100 », lot vaut 2 et prix vaut 100 ; sinon 1. "condition" = texte court de la promotion s'il y en a une (« 2 pour 100 », « -20 % »), sinon une chaîne vide. "boite" = le cadre de cette étiquette sur la photo, [ymin, xmin, ymax, xmax] en millièmes de la hauteur et de la largeur (0 à 1000). Si un prix ou un nom est illisible, ignore cette étiquette : ne devine jamais un chiffre."""
+{"articles":[{"nom":"nom de l'article tel qu'écrit","nom_fr":"nom court en français (traduit ou translittéré si thaï)","prix":12.5,"unite":"piece","lot":1,"condition":"","code":"","boite":[ymin,xmin,ymax,xmax]}]}
+Règles : une entrée par étiquette lisible. "prix" = le prix que le client doit payer (le prix promotionnel s'il y en a un), nombre avec un point décimal, sans monnaie. "unite" vaut "piece", "kg", "100g", "litre" ou "autre" (prix au kilo, au litre…). "lot" = nombre d'articles auxquels ce prix s'applique : pour « 2 pour 100 บาท » ou « 2 for 100 », lot vaut 2 et prix vaut 100 ; sinon 1. "condition" = texte court de la promotion s'il y en a une (« 2 pour 100 », « -20 % »), sinon une chaîne vide. "code" = les chiffres du code-barres imprimé sur l'étiquette s'ils sont lisibles, sinon une chaîne vide. "boite" = le cadre de cette étiquette sur la photo, [ymin, xmin, ymax, xmax] en millièmes de la hauteur et de la largeur (0 à 1000). Si un prix ou un nom est illisible, ignore cette étiquette : ne devine jamais un chiffre."""
 
     private const val CONSIGNE_TICKET = """Tu lis un ticket de caisse (Thaïlande ou France), éventuellement en plusieurs photos qui se suivent.
 Réponds UNIQUEMENT par un JSON de la forme :
 {"magasin":"nom du magasin","date":"AAAA-MM-JJ ou vide","devise":"THB ou EUR","total":123.5,
- "lignes":[{"nom":"libellé tel qu'imprimé","nom_fr":"nom court en français (traduit ou translittéré si thaï)","quantite":1,"prix_unitaire":12.5,"total_ligne":12.5,"remise":0}],
+ "lignes":[{"nom":"libellé tel qu'imprimé","nom_fr":"nom court en français (traduit ou translittéré si thaï)","quantite":1,"prix_unitaire":12.5,"total_ligne":12.5,"remise":0,"code":""}],
  "remises_globales":0}
-Règles : une ligne par article acheté. "quantite" = nombre d'articles (ou poids si vendu au poids). "prix_unitaire" = prix pour une pièce ou par kilo si le ticket l'indique, sinon null. "total_ligne" = montant de la ligne avant remise. Une ligne de remise ou de promotion se rattache à l'article concerné dans "remise" (nombre positif) ; une remise sur tout le ticket va dans "remises_globales". N'inclus PAS la TVA, les sous-totaux, l'argent donné, la monnaie rendue, les points de fidélité. "total" = montant final à payer. Nombres avec un point décimal, sans monnaie. Ne devine jamais un chiffre illisible."""
+Règles : une ligne par article acheté. "quantite" = nombre d'articles (ou poids si vendu au poids). "prix_unitaire" = prix pour une pièce ou par kilo si le ticket l'indique, sinon null. "total_ligne" = montant de la ligne avant remise. "code" = le code article imprimé sur la ligne (souvent 8 à 13 chiffres) s'il y en a un, sinon une chaîne vide. Une ligne de remise ou de promotion se rattache à l'article concerné dans "remise" (nombre positif) ; une remise sur tout le ticket va dans "remises_globales". N'inclus PAS la TVA, les sous-totaux, l'argent donné, la monnaie rendue, les points de fidélité. "total" = montant final à payer. Nombres avec un point décimal, sans monnaie. Ne devine jamais un chiffre illisible."""
 
     private const val CONSIGNE_APPARIER = """Voici des étiquettes de prix photographiées en rayon et les lignes du ticket de caisse du même passage en caisse.
 Associe chaque ligne du ticket à l'étiquette du même article (les noms peuvent être écrits différemment : abréviations, thaï/anglais/français, marque seule).
@@ -171,7 +171,7 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
             val boite = o.optJSONArray("boite")?.let { b -> if (b.length() == 4) (0 until 4).map { k -> b.optDouble(k, -1.0).toInt().coerceIn(0, 1000) } else null }
             val lot = (o.nombre("lot") ?: 1.0).let { if (it < 1.0) 1.0 else it }
             res += Etiquette(UUID.randomUUID().toString(), nom, o.optString("nom_fr"), prix, o.optString("unite", "piece").ifBlank { "piece" },
-                boite = boite, lot = lot, condition = o.optString("condition").trim())
+                boite = boite, lot = lot, condition = o.optString("condition").trim(), code = o.optString("code").filter { it.isDigit() })
         }
         return res
     }
@@ -187,7 +187,7 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
             lignes += LigneTicket(
                 UUID.randomUUID().toString(), nom, o.optString("nom_fr"),
                 (o.nombre("quantite") ?: 1.0).let { if (it <= 0) 1.0 else it },
-                o.nombre("prix_unitaire"), total, kotlin.math.abs(o.nombre("remise") ?: 0.0),
+                o.nombre("prix_unitaire"), total, kotlin.math.abs(o.nombre("remise") ?: 0.0), o.optString("code").filter { it.isDigit() },
             )
         }
         if (lignes.isEmpty()) throw GeminiErreur("Je n'ai trouvé aucun article sur ce ticket. Reprends la photo bien à plat, avec de la lumière, tout le ticket visible.")
@@ -200,6 +200,14 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
     /** ligne du ticket -> étiquette. Si Gemini est injoignable, on se rabat sur la ressemblance des noms et des prix. */
     suspend fun apparier(cle: String, modele: String, etiquettes: List<Etiquette>, ticket: Ticket): Map<String, String> {
         if (etiquettes.isEmpty()) return emptyMap()
+        val parCode = Rapprocher.apparierParCode(etiquettes, ticket)
+        val restesE = etiquettes.filter { it.id !in parCode.values }
+        val restesL = ticket.lignes.filter { it.id !in parCode.keys }
+        if (restesE.isEmpty() || restesL.isEmpty()) return parCode
+        return parCode + apparierNoms(cle, modele, restesE, ticket.copy(lignes = restesL))
+    }
+
+    private suspend fun apparierNoms(cle: String, modele: String, etiquettes: List<Etiquette>, ticket: Ticket): Map<String, String> {
         return try {
             val e = JSONArray(); for (x in etiquettes) e.put(JSONObject().put("id", x.id).put("nom", x.nom).put("nom_fr", x.nomFr).put("prix", x.prix))
             val l = JSONArray(); for (x in ticket.lignes) l.put(JSONObject().put("id", x.id).put("nom", x.nom).put("nom_fr", x.nomFr).put("quantite", x.quantite).put("total", x.total))
