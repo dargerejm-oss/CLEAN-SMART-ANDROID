@@ -57,6 +57,57 @@ def mesurer_place(travail=None):
     return {"total": total, "libre": libre, "utilise": utilise, "lignes": lignes}
 
 
+def detailler_autres(travail):
+    """Que contient « Autres » ? Gros dossiers du disque système et du profil, hors familles déjà comptées. Lecture seule.
+    Retourne [(chemin, octets, explication)] du plus gros au plus petit."""
+    d = dossiers_utilisateur()
+    h = maison()
+    deja = {os.path.normcase(os.path.normpath(p)) for p in d.values()}
+    deja.add(os.path.normcase(os.path.normpath(h)))
+    racine = os.path.splitdrive(h)[0] + os.sep if os.name == "nt" else os.sep
+    candidats = []
+    for base in (racine, h, os.path.join(h, "AppData")):
+        try:
+            noms = os.listdir(base)
+        except OSError:
+            continue
+        for n in noms:
+            p = os.path.join(base, n)
+            if os.path.normcase(os.path.normpath(p)) in deja or n.startswith("$") or n.lower() in ("appdata", "system volume information", "recovery"):
+                continue
+            if os.path.islink(p):
+                continue
+            candidats.append(p)
+    EXPL = {
+        "windows": "Windows lui-même. À ne pas toucher à la main (le « Nettoyage de disque » de Windows le fait sans risque).",
+        "program files": "Tes programmes installés. Se désinstallent dans Paramètres › Applications.",
+        "program files (x86)": "Tes programmes installés (32 bits). Se désinstallent dans Paramètres › Applications.",
+        "programdata": "Données partagées des programmes. Ne pas supprimer à la main.",
+        "users": "Les profils des utilisateurs de ce PC.",
+        "hiberfil.sys": "Fichier de veille prolongée de Windows (se réduit dans les paramètres d'alimentation).",
+        "pagefile.sys": "Mémoire virtuelle de Windows. Normal.",
+        "swapfile.sys": "Mémoire virtuelle de Windows. Normal.",
+        "windows.old": "Ancienne version de Windows : se supprime avec le « Nettoyage de disque » de Windows › Nettoyer les fichiers système.",
+        "onedrive": "Tes fichiers OneDrive synchronisés (clic droit › Libérer de l'espace pour les garder seulement en ligne).",
+        "roaming": "Réglages et données de tes programmes (mails Thunderbird, etc.). Ne pas supprimer à la main.",
+    }
+    res = []
+    for i, p in enumerate(candidats):
+        if travail.est_arrete():
+            break
+        travail.avance(i / max(1, len(candidats)), os.path.basename(p))
+        try:
+            t = os.path.getsize(p) if os.path.isfile(p) else taille_dossier(p, travail, limite_temps=120)
+        except OSError:
+            t = 0
+        if t < 200 * 1024 * 1024:
+            continue
+        nom = os.path.basename(p).lower()
+        res.append((p, t, EXPL.get(nom, "Un dossier à toi ou d'un programme : ouvre-le pour voir ce qu'il y a dedans.")))
+    res.sort(key=lambda x: -x[1])
+    return res[:15]
+
+
 # ================================================================================================ caches (effacés directement, liste montrée avant)
 
 def _glob_profils(base, sous):

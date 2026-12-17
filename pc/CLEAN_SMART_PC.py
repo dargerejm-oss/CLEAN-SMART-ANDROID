@@ -263,7 +263,7 @@ class App(tk.Tk):
         tk.Label(d, text=T("Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié."), bg=U.CARTE, fg=U.GRIS,
                  font=police(11), anchor="w", justify="left", wraplength=560).pack(fill="x", pady=(8, 0))
         cible = {"photos": self.photos, "videos": self.doublons, "musique": self.doublons, "documents": self.doublons,
-                 "telechargements": self.inutiles, "bureau": self.doublons, "applis": self.caches, "autres": None}
+                 "telechargements": self.inutiles, "bureau": self.doublons, "applis": self.caches, "autres": self.autres_detail}
         plus = max(1, max(o for _, o in r["lignes"]))
         for cle, octets in r["lignes"]:
             cm = cible[cle]
@@ -272,7 +272,7 @@ class App(tk.Tk):
             f.pack(fill="x")
             tk.Label(f, text=T(self.LIBELLES[cle]), bg=U.CARTE, fg=U.TEXTE, font=police(14, True), anchor="w").pack(side="left")
             if cm:
-                tk.Label(f, text=T("Nettoyer ›"), bg=U.CARTE, fg=U.BLEU, font=police(12, True)).pack(side="right")
+                tk.Label(f, text=T("Voir le détail ›") if cle == "autres" else T("Nettoyer ›"), bg=U.CARTE, fg=U.BLEU, font=police(12, True)).pack(side="right")
             tk.Label(f, text=fmt_octets(octets), bg=U.CARTE, fg=U.GRIS, font=police(13, True)).pack(side="right", padx=14)
             barre = tk.Canvas(c2, height=12, bg=U.CARTE, highlightthickness=0)
             barre.pack(fill="x", pady=(6, 0))
@@ -281,6 +281,35 @@ class App(tk.Tk):
             if cm:
                 for w in (c2, f) + tuple(f.winfo_children()):
                     w.bind("<Button-1>", lambda e, cm=cm: cm())
+
+    def autres_detail(self):
+        self.lancer(T("🔎 Que contient « Autres » ?"), lambda t: S.detailler_autres(t), (), self._autres_resultat, attente_fin=0.5)
+
+    def _autres_resultat(self, t):
+        liste = t.resultat
+        if t.erreur or liste is None:
+            return self.place()
+        corps = self.nouvel_ecran(T("🔎 Que contient « Autres » ?"))
+        c = carte(corps)
+        tk.Label(c, text=T("Voici les plus gros dossiers qui ne sont ni tes photos, ni tes vidéos, ni tes documents. Je ne supprime RIEN ici : ouvre un dossier pour voir ce qu'il contient."),
+                 bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w", justify="left", wraplength=900).pack(fill="x")
+        if not liste:
+            tk.Label(c, text=T("Aucun gros dossier trouvé : le reste est fait de très nombreux petits fichiers système."), bg=U.CARTE, fg=U.TEXTE,
+                     font=police(13), anchor="w", wraplength=900, justify="left").pack(fill="x", pady=8)
+        for chemin, octets, expl in liste:
+            c2 = carte(corps, pady=3)
+            f = tk.Frame(c2, bg=U.CARTE)
+            f.pack(fill="x")
+            tk.Label(f, text=chemin, bg=U.CARTE, fg=U.TEXTE, font=police(13, True), anchor="w").pack(side="left")
+            tk.Label(f, text=fmt_octets(octets), bg=U.CARTE, fg=U.ROUGE, font=police(14, True)).pack(side="right")
+            tk.Label(c2, text=T(expl), bg=U.CARTE, fg=U.GRIS, font=police(11), anchor="w", justify="left", wraplength=900).pack(fill="x")
+
+            def ouvrir(p=chemin):
+                try:
+                    os.startfile(p) if os.name == "nt" else None
+                except Exception:
+                    pass
+            lien(c2, T("📂 Ouvrir ce dossier"), ouvrir).pack(anchor="w", pady=(4, 0))
 
     # ------------------------------------------------------------------ historique
 
