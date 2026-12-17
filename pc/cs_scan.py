@@ -15,17 +15,59 @@ from cs_core import (CORBEILLE, T, est_protege, maison, taille_dossier)
 
 # ================================================================================================ place
 
+_GUIDS = {
+    "photos": "{33E28130-4E1E-4676-835A-98395C3BC3BB}", "videos": "{18989B1D-99B5-455B-841C-AB7C74E4DDFC}",
+    "musique": "{4BD8D571-6D19-48D3-BE97-422220080E43}", "documents": "{FDD39AD0-238F-46AF-ADB4-6C85480369C7}",
+    "telechargements": "{374DE290-123F-4565-9164-39C4925E467B}", "bureau": "{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}",
+}
+_NOMS = {
+    "photos": ("Pictures", "Images", "Mes images"), "videos": ("Videos", "Vidéos", "Mes vidéos"),
+    "musique": ("Music", "Musique", "Ma musique"), "documents": ("Documents", "Mes documents"),
+    "telechargements": ("Downloads", "Téléchargements"), "bureau": ("Desktop", "Bureau"),
+}
+
+
+def _dossier_windows(cle):
+    """Le vrai dossier connu de Windows (suit le nom français et OneDrive). None si on ne sait pas."""
+    if os.name != "nt":
+        return None
+    try:
+        import ctypes
+        from ctypes import wintypes
+        import uuid
+        g = uuid.UUID(_GUIDS[cle])
+
+        class GUID(ctypes.Structure):
+            _fields_ = [("a", wintypes.DWORD), ("b", wintypes.WORD), ("c", wintypes.WORD), ("d", ctypes.c_ubyte * 8)]
+        guid = GUID(g.time_low, g.time_mid, g.time_hi_version, (ctypes.c_ubyte * 8)(*g.bytes[8:]))
+        ptr = ctypes.c_wchar_p()
+        if ctypes.windll.shell32.SHGetKnownFolderPath(ctypes.byref(guid), 0, None, ctypes.byref(ptr)) == 0:
+            chemin = ptr.value
+            ctypes.windll.ole32.CoTaskMemFree(ptr)
+            return chemin
+    except Exception:
+        pass
+    return None
+
+
+def _trouver_dossier(cle):
+    h = maison()
+    vu = _dossier_windows(cle)
+    if vu and os.path.isdir(vu):
+        return vu
+    for base in (h, os.path.join(h, "OneDrive")):
+        for n in _NOMS[cle]:
+            p = os.path.join(base, n)
+            if os.path.isdir(p):
+                return p
+    return os.path.join(h, _NOMS[cle][0])
+
+
 def dossiers_utilisateur():
     h = maison()
-    return {
-        "photos": os.path.join(h, "Pictures"),
-        "videos": os.path.join(h, "Videos"),
-        "musique": os.path.join(h, "Music"),
-        "documents": os.path.join(h, "Documents"),
-        "telechargements": os.path.join(h, "Downloads"),
-        "bureau": os.path.join(h, "Desktop"),
-        "applis": os.environ.get("LOCALAPPDATA") or os.path.join(h, "AppData", "Local"),
-    }
+    d = {cle: _trouver_dossier(cle) for cle in _GUIDS}
+    d["applis"] = os.environ.get("LOCALAPPDATA") or os.path.join(h, "AppData", "Local")
+    return d
 
 
 def disque():
@@ -73,7 +115,7 @@ def detailler_autres(travail):
             continue
         for n in noms:
             p = os.path.join(base, n)
-            if os.path.normcase(os.path.normpath(p)) in deja or n.startswith("$") or n.lower() in ("appdata", "system volume information", "recovery"):
+            if os.path.normcase(os.path.normpath(p)) in deja or (n.startswith("$") and n.lower() != "$recycle.bin") or n.lower() in ("appdata", "system volume information", "recovery", "users"):
                 continue
             if os.path.islink(p):
                 continue
@@ -89,6 +131,7 @@ def detailler_autres(travail):
         "swapfile.sys": "Mémoire virtuelle de Windows. Normal.",
         "windows.old": "Ancienne version de Windows : se supprime avec le « Nettoyage de disque » de Windows › Nettoyer les fichiers système.",
         "onedrive": "Tes fichiers OneDrive synchronisés (clic droit › Libérer de l'espace pour les garder seulement en ligne).",
+        "$recycle.bin": "La corbeille de Windows : vide-la (clic droit sur l'icône Corbeille) pour libérer cette place.",
         "roaming": "Réglages et données de tes programmes (mails Thunderbird, etc.). Ne pas supprimer à la main.",
     }
     res = []

@@ -757,7 +757,7 @@ class App(tk.Tk):
         ensuite = ensuite or self.accueil
         corps = self.nouvel_ecran(T("🛟 Mettre à l'abri ce qui compte"))
         h = C.maison()
-        sources = self.reglages.get("sources_abri") or [p for p in (os.path.join(h, "Documents"), os.path.join(h, "Pictures")) if os.path.isdir(p)]
+        sources = self.reglages.get("sources_abri") or [p for p in (S.dossiers_utilisateur()["documents"], S.dossiers_utilisateur()["photos"]) if os.path.isdir(p)]
         dest = {"v": self.reglages.get("dossier_sauvegarde", "")}
         c = carte(corps)
         tk.Label(c, text=T("Je COPIE tes fichiers importants vers un disque externe ou une clé. Je ne supprime rien, et je relis chaque copie pour vérifier."),
