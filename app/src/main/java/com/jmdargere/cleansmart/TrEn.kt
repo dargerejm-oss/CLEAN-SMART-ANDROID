@@ -1251,5 +1251,15 @@ object TrEn {
         put("relie ta boîte mail", "connect your mailbox")
         put("✅ Tout est parfait", "✅ Everything is perfect")
         put("👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points.", "👉 A tappable tip under the health ring: tap it and I take you to the right screen to gain points.")
+        put("📇 Voir et choisir", "📇 View and choose")
+        put("❓ Numéros sans nom", "❓ Numbers without a name")
+        put("📵 Noms sans numéro ni mail", "📵 Names without number or email")
+        put("Décoche les fiches à garder.", "Untick the contacts to keep.")
+        put("🗑️ Supprimer %1", "🗑️ Delete %1")
+        put("Annuler, ne rien supprimer", "Cancel, delete nothing")
+        put("✅ %1 fiche(s) supprimée(s)", "✅ %1 contact(s) deleted")
+        put("✅ Fiches supprimées (démonstration)", "✅ Contacts deleted (demo)")
+        put("Contacts à supprimer", "Contacts to delete")
+        put("Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.", "These contacts may be useful: you choose which ones to delete. Nothing goes without your approval.")
     } }
 }

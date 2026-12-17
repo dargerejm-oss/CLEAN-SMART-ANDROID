@@ -11,7 +11,7 @@ TEXTES = [
  ("🗑️ Supprimer %1",
   "🗑️ Delete %1", "🗑️ Eliminar %1", "🗑️ Eliminar %1", "🗑️ %1 löschen", "🗑️ Elimina %1", "🗑️ ลบ %1", "🗑️ %1 हटाएँ", "🗑️ 删除 %1", "🗑️ حذف %1", "🗑️ Hapus %1", "🗑️ %1 を削除", "🗑️ %1 삭제", "🗑️ %1 sil", "🗑️ Xóa %1", "🗑️ Διαγραφή %1"),
  ("Annuler, ne rien supprimer",
-  "Cancel, delete nothing", "Cancelar, no eliminar nada", "Cancelar, não eliminar nada", "Abbrechen, nichts löschen", "Annulla, non eliminare nulla", "ยกเลิก ไม่ลบอะไร", "रद्द करें, कुछ न हटाएँ", "取消，不删除任何内容", "إلغاء، لا تحذف شيئًا", "Batal, jangan hapus apa pun", "キャンセル（何も削除しない）", "취소, 아무것도 삭제하지 않기", "İptal, hiçbir şey silme", "Άκυρο, μη διαγράψεις τίποτα", ),
+  "Cancel, delete nothing", "Cancelar, no eliminar nada", "Cancelar, não eliminar nada", "Abbrechen, nichts löschen", "Annulla, non eliminare nulla", "ยกเลิก ไม่ลบอะไร", "रद्द करें, कुछ न हटाएँ", "取消，不删除任何内容", "إلغاء، لا تحذف شيئًا", "Batal, jangan hapus apa pun", "キャンセル（何も削除しない）", "취소, 아무것도 삭제하지 않기", "İptal, hiçbir şey silme", "Hủy, không xóa gì cả", "Άκυρο, μη διαγράψεις τίποτα"),
  ("✅ %1 fiche(s) supprimée(s)",
   "✅ %1 contact(s) deleted", "✅ %1 ficha(s) eliminada(s)", "✅ %1 ficha(s) eliminada(s)", "✅ %1 Eintrag/Einträge gelöscht", "✅ %1 scheda/e eliminata/e", "✅ ลบรายชื่อแล้ว %1 รายการ", "✅ %1 संपर्क हटाए गए", "✅ 已删除 %1 个联系人", "✅ تم حذف %1 من الجهات", "✅ %1 kontak dihapus", "✅ 連絡先を %1 件削除しました", "✅ 연락처 %1개를 삭제했어요", "✅ %1 kişi silindi", "✅ Đã xóa %1 mục danh bạ", "✅ Διαγράφηκαν %1 επαφές"),
  ("✅ Fiches supprimées (démonstration)",

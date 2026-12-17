@@ -107,6 +107,7 @@ Annuler	ยกเลิก
 Annuler le ménage d'aujourd'hui	ยกเลิกการล้างวันนี้
 Annuler le ménage d'aujourd'hui ?	ยกเลิกการล้างวันนี้ไหม?
 Annuler, ne rien jeter	ยกเลิก ไม่ทิ้งอะไร
+Annuler, ne rien supprimer	ยกเลิก ไม่ลบอะไร
 Appeler	โทร
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple จะตรวจสอบคำขอแล้วส่งอีเมล ปกติภายใน 3 ถึง 7 วัน จากนั้นดาวน์โหลดไฟล์ที่ privacy.apple.com (ลงชื่อเข้าใช้จากโทรศัพท์)
 Apple · Données et confidentialité	Apple · ข้อมูลและความเป็นส่วนตัว
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	เดือนนี้
 Ce que je nettoie tout seul	สิ่งที่ฉันล้างเองได้
 Ces 6 mois : %1	6 เดือนนี้: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	รายชื่อเหล่านี้อาจมีประโยชน์ คุณเลือกเองว่าจะลบรายการไหน จะไม่มีอะไรถูกลบถ้าคุณไม่อนุญาต
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	อีเมลเหล่านี้จะไปอยู่ในถังขยะของบัญชี กู้คืนได้ราว 30 วัน
 Cet expéditeur est déjà protégé en entier.	ผู้ส่งรายนี้ได้รับการปกป้องทั้งหมดแล้ว
 Cette année	ปีนี้
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	แนะนำ: ฉ�
 Contacts en double	รายชื่อติดต่อซ้ำ
 Contacts vides	รายชื่อว่างเปล่า
 Contacts à réunir	รายชื่อที่ต้องรวม
+Contacts à supprimer	รายชื่อที่จะลบ
 Continuer quand même	ดำเนินการต่อ
 Copie automatique	คัดลอกอัตโนมัติ
 Copier les fichiers un par un	คัดลอกไฟล์ทีละไฟล์
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	รูปซ้ำ รูปถ่ายต่อเนื่องเกิน รูปดำหรือขาว ภาพหน้าจอเก่า
 Doublons, rafales, floues	รูปซ้ำ ถ่ายต่อเนื่อง เบลอ
 Doublons, rafales, photos ratées, captures	รูปซ้ำ ภาพถ่ายต่อเนื่อง รูปเสีย ภาพหน้าจอ
+Décoche les fiches à garder.	เอาเครื่องหมายออกจากรายชื่อที่ต้องการเก็บไว้
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	ยกเลิกเครื่องหมายอีเมลที่ต้องการเก็บ อีเมลจากธนาคาร ภาษี สุขภาพ และผู้ส่ง «เก็บเสมอ» จะไม่อยู่ในรายการนี้ ทั้งหมดไปที่ถังขยะอีเมล (กู้คืนได้)
 Démonstration…	สาธิต…
 Déplacement vers la corbeille…	กำลังย้ายไปถังขยะ…
@@ -987,6 +991,7 @@ vieux mails	อีเมลเก่า
 ✅ %1 : terminé et vérifié.\n	✅ %1: เสร็จและตรวจแล้ว\n
 ✅ %1 doublon(s) supprimé(s)	✅ ลบรูปซ้ำ %1 แล้ว
 ✅ %1 fiche(s) réunie(s)	✅ รวมรายชื่อแล้ว %1 รายการ
+✅ %1 fiche(s) supprimée(s)	✅ ลบรายชื่อแล้ว %1 รายการ
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ ลบรายชื่อว่างเปล่า %1 รายการแล้ว
 ✅ %1 mail(s) mis à la corbeille	✅ ย้ายอีเมล %1 ฉบับไปถังขยะแล้ว
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ บันทึกอีเมล %1 ฉบับ · PDF %2 · อัปเดตไฟล์เก็บ CleanSmart/Mails/index.html แล้ว
@@ -1003,6 +1008,7 @@ vieux mails	อีเมลเก่า
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ ตรวจดิสก์แล้ว: อ่าน %1 ใหม่ ไม่มีไฟล์เสีย
 ✅ Doublons supprimés (démonstration)	✅ ลบรูปซ้ำแล้ว (สาธิต)
 ✅ Fiches réunies (démonstration)	✅ รวมรายชื่อแล้ว (สาธิต)
+✅ Fiches supprimées (démonstration)	✅ ลบรายชื่อแล้ว (สาธิต)
 ✅ Fiches vides supprimées (démonstration)	✅ ลบรายชื่อว่างเปล่าแล้ว (สาธิต)
 ✅ Fichier %1 terminé	✅ ไฟล์ %1 เสร็จแล้ว
 ✅ La copie sur le disque est complète et vérifiée.	✅ สำเนาบนดิสก์ครบและตรวจแล้ว
@@ -1042,6 +1048,7 @@ vieux mails	อีเมลเก่า
 ✨ Ménage du dimanche	✨ ล้างวันอาทิตย์
 ✨ Quoi de neuf : %1	✨ มีอะไรใหม่: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ ย้ายอีเมลเก่าไปถังขยะ (สาธิต)
+❓ Numéros sans nom	❓ เบอร์ที่ไม่มีชื่อ
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ เครื่องหมาย "?" เล็ก ๆ ด้านบนของทุกหน้าจออธิบายว่าหน้านั้นใช้ทำอะไร
 ❤️ Santé du téléphone : %1 / 100	❤️ สุขภาพโทรศัพท์: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ ปัดซ้าย: อีเมลทั้งหมดของเขาไปถังขยะ   ·   ปัดขวา: เก็บไว้ ➡
@@ -1104,6 +1111,7 @@ vieux mails	อีเมลเก่า
 📂 Traiter un fichier ZIP à la main	📂 จัดการไฟล์ ZIP ด้วยตนเอง
 📅 Ton rapport du mois	📅 รายงานประจำเดือนของคุณ
 📇 Ouvrir mes contacts	📇 เปิดรายชื่อของฉัน
+📇 Voir et choisir	📇 ดูและเลือก
 📈 Mon historique	📈 ประวัติของฉัน
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 ใหม่: «พื้นที่ของฉันไปอยู่ที่ไหน?» วงแหวนและแท่งกราฟ: รูป วิดีโอ แอป แคช… แตะแถวเพื่อล้าง
 📊 Où part ma place ?	📊 พื้นที่ของฉันไปอยู่ที่ไหน?
@@ -1124,6 +1132,7 @@ vieux mails	อีเมลเก่า
 📱 Ouvrir l'app Google Photos	📱 เปิดแอป Google Photos
 📱 Téléphone	📱 โทรศัพท์
 📱 Téléphone presque plein	📱 โทรศัพท์ใกล้เต็ม
+📵 Noms sans numéro ni mail	📵 ชื่อที่ไม่มีเบอร์และอีเมล
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 คัดลอกและตรวจรูป %1 รูปและวิดีโอ %2 ไฟล์ จัดเรียงตามปี\n
 📸 PHOTOS : QUELS DOSSIERS	📸 รูปภาพ: โฟลเดอร์ไหน
 📸 Photos	📸 รูป
@@ -1163,6 +1172,7 @@ vieux mails	อีเมลเก่า
 🗑️ Ouvrir %1 pour effacer	🗑️ เปิด %1 เพื่อลบ
 🗑️ Photos bientôt effacées pour de bon	🗑️ รูปภาพใกล้ถูกลบถาวร
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ อีเมลของเขาจะไปที่ถังขยะทุกคืน
+🗑️ Supprimer %1	🗑️ ลบ %1
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ ลบ ZIP นี้ออกจากโทรศัพท์ (แนะนำ)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ ทิ้งเสมอ: %1   🛡️ เก็บเสมอ: %2   🔔 แจ้งฉัน: %3
 🗑️ Vider définitivement	🗑️ ล้างถาวร

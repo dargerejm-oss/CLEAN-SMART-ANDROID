@@ -107,6 +107,7 @@ Annuler	إلغاء
 Annuler le ménage d'aujourd'hui	إلغاء تنظيف اليوم
 Annuler le ménage d'aujourd'hui ?	إلغاء تنظيف اليوم؟
 Annuler, ne rien jeter	إلغاء، لا تحذف شيئًا
+Annuler, ne rien supprimer	إلغاء، لا تحذف شيئًا
 Appeler	اتصال
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	تتحقق Apple من الطلب ثم ترسل رسالة، عادةً خلال 3 إلى 7 أيام. بعدها نزّل الملفات من privacy.apple.com (سجّل الدخول من الهاتف).
 Apple · Données et confidentialité	Apple · البيانات والخصوصية
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	هذا الشهر
 Ce que je nettoie tout seul	ما أنظفه بنفسي
 Ces 6 mois : %1	هذه الأشهر الستة: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	قد تكون هذه الجهات مفيدة: أنت تختار ما تريد حذفه. لا يُحذف شيء دون موافقتك.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	ستذهب هذه الرسائل إلى سلة حسابك ويمكن استعادتها نحو 30 يومًا.
 Cet expéditeur est déjà protégé en entier.	هذا المرسل محمي بالكامل بالفعل.
 Cette année	هذه السنة
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	يُنصح: صنعت �
 Contacts en double	جهات اتصال مكررة
 Contacts vides	جهات اتصال فارغة
 Contacts à réunir	جهات اتصال للدمج
+Contacts à supprimer	جهات اتصال للحذف
 Continuer quand même	متابعة
 Copie automatique	نسخ تلقائي
 Copier les fichiers un par un	نسخ الملفات واحدًا تلو الآخر
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	مكررات، متتابعات زائدة، صور سوداء أو بيضاء، لقطات شاشة قديمة
 Doublons, rafales, floues	مكررات، متتابعات، ضبابية
 Doublons, rafales, photos ratées, captures	مكررات، لقطات متتابعة، صور فاشلة، لقطات شاشة
+Décoche les fiches à garder.	ألغِ تحديد الجهات التي تريد الاحتفاظ بها.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	أزل العلامة عن الرسائل التي تريد الاحتفاظ بها. رسائل البنك والضرائب والصحة ومرسلي «احتفظ دائمًا» ليست في هذه القائمة. كل شيء يذهب إلى سلة البريد (يمكن استرجاعه).
 Démonstration…	عرض…
 Déplacement vers la corbeille…	النقل إلى السلة…
@@ -987,6 +991,7 @@ vieux mails	رسائل قديمة
 ✅ %1 : terminé et vérifié.\n	✅ %1: مكتمل وتم التحقق منه\n
 ✅ %1 doublon(s) supprimé(s)	✅ تم حذف %1 مكررات
 ✅ %1 fiche(s) réunie(s)	✅ تم دمج %1 من الجهات
+✅ %1 fiche(s) supprimée(s)	✅ تم حذف %1 من الجهات
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ تم حذف %1 من الجهات الفارغة
 ✅ %1 mail(s) mis à la corbeille	✅ نُقلت %1 رسالة إلى السلة
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ حُفظت %1 رسائل · %2 PDF · تم تحديث الأرشيف CleanSmart/Mails/index.html
@@ -1003,6 +1008,7 @@ vieux mails	رسائل قديمة
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ تم التحقق من القرص: أُعيدت قراءة %1، لا توجد ملفات تالفة.
 ✅ Doublons supprimés (démonstration)	✅ تم حذف المكررات (عرض)
 ✅ Fiches réunies (démonstration)	✅ تم دمج الجهات (عرض تجريبي)
+✅ Fiches supprimées (démonstration)	✅ تم حذف الجهات (عرض تجريبي)
 ✅ Fiches vides supprimées (démonstration)	✅ تم حذف الجهات الفارغة (عرض تجريبي)
 ✅ Fichier %1 terminé	✅ الملف %1 مكتمل
 ✅ La copie sur le disque est complète et vérifiée.	✅ النسخة على القرص مكتملة وتم التحقق منها
@@ -1042,6 +1048,7 @@ vieux mails	رسائل قديمة
 ✨ Ménage du dimanche	✨ تنظيف يوم الأحد
 ✨ Quoi de neuf : %1	✨ الجديد: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ الرسائل القديمة إلى السلة (عرض)
+❓ Numéros sans nom	❓ أرقام بلا اسم
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ علامة «؟» صغيرة أعلى كل شاشة تشرح فائدتها.
 ❤️ Santé du téléphone : %1 / 100	❤️ صحة الهاتف: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ يسارًا: كل رسائله إلى السلة   ·   يمينًا: احتفظ ➡
@@ -1104,6 +1111,7 @@ vieux mails	رسائل قديمة
 📂 Traiter un fichier ZIP à la main	📂 معالجة ملف ZIP يدويًا
 📅 Ton rapport du mois	📅 تقريرك الشهري
 📇 Ouvrir mes contacts	📇 فتح جهات الاتصال
+📇 Voir et choisir	📇 عرض واختيار
 📈 Mon historique	📈 سجلي
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 جديد: «أين تذهب مساحتي؟». حلقة وأشرطة: الصور والفيديوهات والتطبيقات والذاكرة المؤقتة… المس سطرًا لتنظيفه.
 📊 Où part ma place ?	📊 أين تذهب مساحتي؟
@@ -1124,6 +1132,7 @@ vieux mails	رسائل قديمة
 📱 Ouvrir l'app Google Photos	📱 افتح تطبيق Google Photos
 📱 Téléphone	📱 الهاتف
 📱 Téléphone presque plein	📱 الهاتف شبه ممتلئ
+📵 Noms sans numéro ni mail	📵 أسماء بلا رقم ولا بريد
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 نُسخت %1 صورة و%2 فيديو وتم التحقق منها، مرتبة حسب السنة.\n
 📸 PHOTOS : QUELS DOSSIERS	📸 الصور: أي مجلدات
 📸 Photos	📸 الصور
@@ -1163,6 +1172,7 @@ vieux mails	رسائل قديمة
 🗑️ Ouvrir %1 pour effacer	🗑️ افتح %1 للحذف
 🗑️ Photos bientôt effacées pour de bon	🗑️ صور ستُحذف نهائيًا قريبًا
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ رسائله ستذهب إلى السلة كل ليلة
+🗑️ Supprimer %1	🗑️ حذف %1
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ احذف ملف ZIP هذا من الهاتف (يُنصح)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ احذف دائمًا: %1   🛡️ احتفظ دائمًا: %2   🔔 نبّهني: %3
 🗑️ Vider définitivement	🗑️ إفراغ نهائي

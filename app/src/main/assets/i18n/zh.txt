@@ -107,6 +107,7 @@ Annuler	取消
 Annuler le ménage d'aujourd'hui	撤销今天的清理
 Annuler le ménage d'aujourd'hui ?	撤销今天的清理？
 Annuler, ne rien jeter	取消，不删除任何内容
+Annuler, ne rien supprimer	取消，不删除任何内容
 Appeler	拨打电话
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple 会核实请求，通常在 3 到 7 天内发送邮件。之后在 privacy.apple.com 下载文件（在手机上登录）。
 Apple · Données et confidentialité	Apple · 数据与隐私
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	本月
 Ce que je nettoie tout seul	我自动清理的内容
 Ces 6 mois : %1	这 6 个月：%1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	这些联系人可能有用：删除哪些由你决定。未经你同意，什么都不会被删除。
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	这些邮件将进入账户回收站，约 30 天内可恢复。
 Cet expéditeur est déjà protégé en entier.	该发件人已被完整保护。
 Cette année	今年
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	建议：我已做了�
 Contacts en double	重复联系人
 Contacts vides	空联系人
 Contacts à réunir	待合并的联系人
+Contacts à supprimer	待删除的联系人
 Continuer quand même	仍然继续
 Copie automatique	自动复制
 Copier les fichiers un par un	逐个复制文件
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	重复、多余连拍、全黑或全白照片、旧截图。
 Doublons, rafales, floues	重复、连拍、模糊
 Doublons, rafales, photos ratées, captures	重复照片、连拍、拍坏的照片、截图
+Décoche les fiches à garder.	取消勾选要保留的联系人。
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	取消勾选你想保留的邮件。银行、税务、医疗以及「总是保留」发件人的邮件永远不会出现在此列表中。全部进入邮箱回收站（可恢复）。
 Démonstration…	演示…
 Déplacement vers la corbeille…	正在移至回收站…
@@ -988,6 +992,7 @@ vieux mails	封旧邮件
 ✅ %1 : terminé et vérifié.\n	✅ %1：已完成并核对。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 已删除 %1 个重复
 ✅ %1 fiche(s) réunie(s)	✅ 已合并 %1 个联系人
+✅ %1 fiche(s) supprimée(s)	✅ 已删除 %1 个联系人
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ 已删除 %1 个空联系人
 ✅ %1 mail(s) mis à la corbeille	✅ 已将 %1 封邮件移入回收站
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 已保存 %1 封邮件 · %2 个 PDF · CleanSmart/Mails/index.html 存档已更新
@@ -1004,6 +1009,7 @@ vieux mails	封旧邮件
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ 磁盘已检查：重新读取 %1，无损坏。
 ✅ Doublons supprimés (démonstration)	✅ 重复已删除（演示）
 ✅ Fiches réunies (démonstration)	✅ 已合并联系人（演示）
+✅ Fiches supprimées (démonstration)	✅ 已删除联系人（演示）
 ✅ Fiches vides supprimées (démonstration)	✅ 已删除空联系人（演示）
 ✅ Fichier %1 terminé	✅ 文件 %1 已完成
 ✅ La copie sur le disque est complète et vérifiée.	✅ 磁盘上的副本完整且已核对。
@@ -1043,6 +1049,7 @@ vieux mails	封旧邮件
 ✨ Ménage du dimanche	✨ 周日清理
 ✨ Quoi de neuf : %1	✨ 新功能：%1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ 旧邮件已移至回收站（演示）
+❓ Numéros sans nom	❓ 无姓名的号码
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ 每个屏幕顶部的小“?”会说明它的用途。
 ❤️ Santé du téléphone : %1 / 100	❤️ 手机健康：%1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ 向左滑：其全部邮件进入回收站   ·   向右滑：保留 ➡
@@ -1105,6 +1112,7 @@ vieux mails	封旧邮件
 📂 Traiter un fichier ZIP à la main	📂 手动处理 ZIP 文件
 📅 Ton rapport du mois	📅 你的月度报告
 📇 Ouvrir mes contacts	📇 打开我的通讯录
+📇 Voir et choisir	📇 查看并选择
 📈 Mon historique	📈 我的历史
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 新功能：“我的空间去哪了？”一个圆环和几条横杠：照片、视频、应用、缓存……点击一行即可清理。
 📊 Où part ma place ?	📊 我的空间去哪了？
@@ -1125,6 +1133,7 @@ vieux mails	封旧邮件
 📱 Ouvrir l'app Google Photos	📱 打开 Google 相册应用
 📱 Téléphone	📱 手机
 📱 Téléphone presque plein	📱 手机空间快满了
+📵 Noms sans numéro ni mail	📵 无号码无邮箱的姓名
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 已复制并核对 %1 张照片和 %2 个视频，按年份整理\n
 📸 PHOTOS : QUELS DOSSIERS	📸 照片：哪些文件夹
 📸 Photos	📸 照片
@@ -1164,6 +1173,7 @@ vieux mails	封旧邮件
 🗑️ Ouvrir %1 pour effacer	🗑️ 打开 %1 进行删除
 🗑️ Photos bientôt effacées pour de bon	🗑️ 照片即将被永久删除
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ 此人的邮件每晚都会进入回收站
+🗑️ Supprimer %1	🗑️ 删除 %1
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ 从手机删除这个 ZIP（推荐）
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 总是删除：%1   🛡️ 总是保留：%2   🔔 提醒我：%3
 🗑️ Vider définitivement	🗑️ 彻底清空

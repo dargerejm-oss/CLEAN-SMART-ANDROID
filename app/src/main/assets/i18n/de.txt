@@ -107,6 +107,7 @@ Annuler	Abbrechen
 Annuler le ménage d'aujourd'hui	Heutige Reinigung rückgängig machen
 Annuler le ménage d'aujourd'hui ?	Heutige Reinigung rückgängig machen?
 Annuler, ne rien jeter	Abbrechen, nichts wegwerfen
+Annuler, ne rien supprimer	Abbrechen, nichts löschen
 Appeler	Anrufen
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple prüft die Anfrage und schickt dann eine Mail, meist innerhalb von 3 bis 7 Tagen. Die Dateien werden dann auf privacy.apple.com heruntergeladen (melde dich vom Handy aus an).
 Apple · Données et confidentialité	Apple · Daten und Datenschutz
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Diesen Monat
 Ce que je nettoie tout seul	Was ich allein reinige
 Ces 6 mois : %1	Diese 6 Monate: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Diese Einträge können nützlich sein: Du wählst aus, welche gelöscht werden. Ohne deine Zustimmung geht nichts.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Diese Mails landen im Papierkorb deines Kontos, etwa 30 Tage wiederherstellbar.
 Cet expéditeur est déjà protégé en entier.	Dieser Absender ist schon vollständig geschützt.
 Cette année	Dieses Jahr
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Empfohlen: Ich habe ei
 Contacts en double	Doppelte Kontakte
 Contacts vides	Leere Kontakte
 Contacts à réunir	Kontakte zusammenführen
+Contacts à supprimer	Zu löschende Kontakte
 Continuer quand même	Trotzdem fortfahren
 Copie automatique	Automatische Kopie
 Copier les fichiers un par un	Die Dateien einzeln kopieren
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Duplikate, überzählige Serienbilder, schwarze oder weiße Fotos, alte Screenshots.
 Doublons, rafales, floues	Duplikate, Serien, unscharf
 Doublons, rafales, photos ratées, captures	Duplikate, Serien, misslungene Fotos, Screenshots
+Décoche les fiches à garder.	Entferne das Häkchen bei Einträgen, die bleiben sollen.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	Entferne das Häkchen bei Mails, die du behalten willst. Mails von deiner Bank, vom Finanzamt, zur Gesundheit und von „immer behalten“-Absendern sind nie in dieser Liste. Alles kommt in den Papierkorb deines Postfachs (wiederherstellbar).
 Démonstration…	Demo…
 Déplacement vers la corbeille…	In den Papierkorb verschieben…
@@ -988,6 +992,7 @@ vieux mails	alte Mails
 ✅ %1 : terminé et vérifié.\n	✅ %1: fertig und geprüft.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 Duplikat(e) gelöscht
 ✅ %1 fiche(s) réunie(s)	✅ %1 Eintrag/Einträge zusammengeführt
+✅ %1 fiche(s) supprimée(s)	✅ %1 Eintrag/Einträge gelöscht
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ %1 leere(r) Eintrag/Einträge gelöscht
 ✅ %1 mail(s) mis à la corbeille	✅ %1 Mail(s) in den Papierkorb verschoben
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 Mail(s) gesichert · %2 PDF · Archiv CleanSmart/Mails/index.html aktuell
@@ -1004,6 +1009,7 @@ vieux mails	alte Mails
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Datenträger geprüft: %1 neu gelesen, keins beschädigt.
 ✅ Doublons supprimés (démonstration)	✅ Duplikate gelöscht (Demo)
 ✅ Fiches réunies (démonstration)	✅ Einträge zusammengeführt (Demo)
+✅ Fiches supprimées (démonstration)	✅ Einträge gelöscht (Demo)
 ✅ Fiches vides supprimées (démonstration)	✅ Leere Einträge gelöscht (Demo)
 ✅ Fichier %1 terminé	✅ Datei %1 fertig
 ✅ La copie sur le disque est complète et vérifiée.	✅ Die Kopie auf dem Datenträger ist vollständig und geprüft.
@@ -1043,6 +1049,7 @@ vieux mails	alte Mails
 ✨ Ménage du dimanche	✨ Sonntagsreinigung
 ✨ Quoi de neuf : %1	✨ Neu: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ Alte Mails in den Papierkorb (Demo)
+❓ Numéros sans nom	❓ Nummern ohne Namen
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Ein kleines „?“ oben auf jedem Bildschirm erklärt, wofür er da ist.
 ❤️ Santé du téléphone : %1 / 100	❤️ Handy-Gesundheit: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Nach links: alle seine Mails in den Papierkorb   ·   Nach rechts: behalten ➡
@@ -1105,6 +1112,7 @@ vieux mails	alte Mails
 📂 Traiter un fichier ZIP à la main	📂 ZIP-Datei von Hand verarbeiten
 📅 Ton rapport du mois	📅 Dein Monatsbericht
 📇 Ouvrir mes contacts	📇 Meine Kontakte öffnen
+📇 Voir et choisir	📇 Ansehen und auswählen
 📈 Mon historique	📈 Mein Verlauf
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Neu: „Wohin geht mein Speicher?“. Ein Ring und Balken: Fotos, Videos, Apps, Caches… Tippe auf eine Zeile, um sie zu reinigen.
 📊 Où part ma place ?	📊 Wohin geht mein Speicher?
@@ -1125,6 +1133,7 @@ vieux mails	alte Mails
 📱 Ouvrir l'app Google Photos	📱 Die Google-Fotos-App öffnen
 📱 Téléphone	📱 Handy
 📱 Téléphone presque plein	📱 Handy fast voll
+📵 Noms sans numéro ni mail	📵 Namen ohne Nummer und Mail
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 %1 Fotos und %2 Videos kopiert und geprüft, nach Jahr geordnet\n
 📸 PHOTOS : QUELS DOSSIERS	📸 FOTOS: WELCHE ORDNER
 📸 Photos	📸 Fotos
@@ -1164,6 +1173,7 @@ vieux mails	alte Mails
 🗑️ Ouvrir %1 pour effacer	🗑️ %1 zum Löschen öffnen
 🗑️ Photos bientôt effacées pour de bon	🗑️ Fotos bald endgültig gelöscht
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Seine Mails kommen jede Nacht in den Papierkorb
+🗑️ Supprimer %1	🗑️ %1 löschen
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Diese ZIP vom Handy löschen (empfohlen)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Immer wegwerfen: %1   🛡️ Immer behalten: %2   🔔 Benachrichtigen: %3
 🗑️ Vider définitivement	🗑️ Endgültig leeren

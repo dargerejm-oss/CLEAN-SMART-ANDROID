@@ -107,6 +107,7 @@ Annuler	취소
 Annuler le ménage d'aujourd'hui	오늘 정리 되돌리기
 Annuler le ménage d'aujourd'hui ?	오늘 정리를 되돌릴까요?
 Annuler, ne rien jeter	취소, 아무것도 버리지 않기
+Annuler, ne rien supprimer	취소, 아무것도 삭제하지 않기
 Appeler	전화하기
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple이 요청을 확인한 후 보통 3~7일 안에 메일을 보냅니다. 그다음 privacy.apple.com에서 파일을 다운로드합니다(휴대폰에서 로그인).
 Apple · Données et confidentialité	Apple · 데이터 및 개인정보 보호
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	이번 달
 Ce que je nettoie tout seul	제가 알아서 정리하는 것
 Ces 6 mois : %1	최근 6개월: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	이 연락처들은 쓸모가 있을 수 있어요. 삭제할 것은 직접 고르세요. 동의 없이는 아무것도 지워지지 않아요.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	이 메일은 계정 휴지통으로 이동하며 약 30일간 복구할 수 있어요.
 Cet expéditeur est déjà protégé en entier.	이 보낸 사람은 이미 전체가 보호돼 있어요.
 Cette année	올해
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	권장: 두 번째 사
 Contacts en double	중복 연락처
 Contacts vides	빈 연락처
 Contacts à réunir	합칠 연락처
+Contacts à supprimer	삭제할 연락처
 Continuer quand même	그래도 계속
 Copie automatique	자동 복사
 Copier les fichiers un par un	파일을 하나씩 복사
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	중복, 남는 연속 촬영, 검거나 흰 사진, 오래된 스크린샷.
 Doublons, rafales, floues	중복, 연속 촬영, 흐림
 Doublons, rafales, photos ratées, captures	중복, 연사, 실패한 사진, 스크린샷
+Décoche les fiches à garder.	남길 연락처는 체크를 해제하세요.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	보관할 메일의 체크를 해제하세요. 은행, 세금, 건강, 「항상 보관」 보낸 사람의 메일은 이 목록에 없습니다. 모두 메일 휴지통으로 갑니다(복원 가능).
 Démonstration…	데모…
 Déplacement vers la corbeille…	휴지통으로 이동 중…
@@ -988,6 +992,7 @@ vieux mails	통 오래된 메일
 ✅ %1 : terminé et vérifié.\n	✅ %1: 완료 및 확인.\n
 ✅ %1 doublon(s) supprimé(s)	✅ 중복 %1개 삭제
 ✅ %1 fiche(s) réunie(s)	✅ 연락처 %1개를 합쳤어요
+✅ %1 fiche(s) supprimée(s)	✅ 연락처 %1개를 삭제했어요
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ 빈 연락처 %1개를 삭제했어요
 ✅ %1 mail(s) mis à la corbeille	✅ 메일 %1통을 휴지통으로 옮겼어요
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ 메일 %1통 저장 · PDF %2 · CleanSmart/Mails/index.html 보관함 업데이트
@@ -1004,6 +1009,7 @@ vieux mails	통 오래된 메일
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ 디스크 확인: %1 다시 읽음, 손상 없음.
 ✅ Doublons supprimés (démonstration)	✅ 중복 삭제(데모)
 ✅ Fiches réunies (démonstration)	✅ 연락처를 합쳤어요 (시연)
+✅ Fiches supprimées (démonstration)	✅ 연락처를 삭제했어요 (시연)
 ✅ Fiches vides supprimées (démonstration)	✅ 빈 연락처를 삭제했어요 (시연)
 ✅ Fichier %1 terminé	✅ 파일 %1 완료
 ✅ La copie sur le disque est complète et vérifiée.	✅ 디스크의 사본이 완전하며 확인되었습니다.
@@ -1043,6 +1049,7 @@ vieux mails	통 오래된 메일
 ✨ Ménage du dimanche	✨ 일요일 정리
 ✨ Quoi de neuf : %1	✨ 새 소식: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ 오래된 메일 휴지통으로(데모)
+❓ Numéros sans nom	❓ 이름 없는 번호
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ 각 화면 위의 작은 "?"가 그 화면의 용도를 설명합니다.
 ❤️ Santé du téléphone : %1 / 100	❤️ 휴대폰 건강: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ 왼쪽으로 밀기: 그 사람 메일 모두 휴지통으로   ·   오른쪽으로 밀기: 보관 ➡
@@ -1105,6 +1112,7 @@ vieux mails	통 오래된 메일
 📂 Traiter un fichier ZIP à la main	📂 ZIP 파일 직접 처리
 📅 Ton rapport du mois	📅 월간 보고서
 📇 Ouvrir mes contacts	📇 내 연락처 열기
+📇 Voir et choisir	📇 보고 고르기
 📈 Mon historique	📈 내 기록
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 새 기능: 「내 저장공간은 어디에 쓰일까요?」 링과 막대로 사진, 동영상, 앱, 캐시 등을 보여 줘요. 줄을 누르면 정리할 수 있어요.
 📊 Où part ma place ?	📊 내 저장공간은 어디에 쓰일까요?
@@ -1125,6 +1133,7 @@ vieux mails	통 오래된 메일
 📱 Ouvrir l'app Google Photos	📱 Google 포토 앱 열기
 📱 Téléphone	📱 휴대폰
 📱 Téléphone presque plein	📱 휴대폰 공간 부족
+📵 Noms sans numéro ni mail	📵 번호·메일 없는 이름
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 사진 %1장과 동영상 %2개를 복사 및 확인하고 연도별로 정리\n
 📸 PHOTOS : QUELS DOSSIERS	📸 사진: 어떤 폴더
 📸 Photos	📸 사진
@@ -1164,6 +1173,7 @@ vieux mails	통 오래된 메일
 🗑️ Ouvrir %1 pour effacer	🗑️ %1 열어서 삭제
 🗑️ Photos bientôt effacées pour de bon	🗑️ 사진이 곧 영구 삭제됩니다
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ 이 사람의 메일은 매일 밤 휴지통으로 갑니다
+🗑️ Supprimer %1	🗑️ %1 삭제
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ 이 ZIP을 휴대폰에서 삭제(권장)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 항상 버리기: %1   🛡️ 항상 보관: %2   🔔 알림 받기: %3
 🗑️ Vider définitivement	🗑️ 영구 삭제

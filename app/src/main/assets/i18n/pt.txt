@@ -107,6 +107,7 @@ Annuler	Cancelar
 Annuler le ménage d'aujourd'hui	Desfazer a limpeza de hoje
 Annuler le ménage d'aujourd'hui ?	Desfazer a limpeza de hoje?
 Annuler, ne rien jeter	Cancelar, não deitar nada fora
+Annuler, ne rien supprimer	Cancelar, não eliminar nada
 Appeler	Ligar
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	A Apple verifica o pedido e depois envia um e-mail, geralmente em 3 a 7 dias. Os ficheiros descarregam-se depois em privacy.apple.com (inicie sessão a partir do telemóvel).
 Apple · Données et confidentialité	Apple · Dados e privacidade
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Este mês
 Ce que je nettoie tout seul	O que eu limpo sozinho
 Ces 6 mois : %1	Estes 6 meses: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Estas fichas podem ser úteis: tu escolhes as que se eliminam. Nada sai sem o teu acordo.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Estes e-mails vão para o lixo da tua conta, recuperáveis cerca de 30 dias.
 Cet expéditeur est déjà protégé en entier.	Este remetente já está totalmente protegido.
 Cette année	Este ano
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Recomendado: fiz uma 2
 Contacts en double	Contactos duplicados
 Contacts vides	Contactos vazios
 Contacts à réunir	Contactos a reunir
+Contacts à supprimer	Contactos a eliminar
 Continuer quand même	Continuar mesmo assim
 Copie automatique	Cópia automática
 Copier les fichiers un par un	Copiar os ficheiros um a um
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Duplicados, rajadas a mais, fotos pretas ou brancas, capturas antigas.
 Doublons, rafales, floues	Duplicados, rajadas, desfocadas
 Doublons, rafales, photos ratées, captures	Duplicados, sequências, fotos falhadas, capturas
+Décoche les fiches à garder.	Desmarca as fichas a manter.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	Desmarque os e-mails que quer manter. Os e-mails do seu banco, dos impostos, da saúde e dos remetentes «manter sempre» nunca estão nesta lista. Tudo vai para a lixeira do seu correio (recuperável).
 Démonstration…	Demonstração…
 Déplacement vers la corbeille…	A mover para a lixeira…
@@ -988,6 +992,7 @@ vieux mails	e-mails antigos
 ✅ %1 : terminé et vérifié.\n	✅ %1: terminado e verificado.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 duplicado(s) apagado(s)
 ✅ %1 fiche(s) réunie(s)	✅ %1 ficha(s) reunida(s)
+✅ %1 fiche(s) supprimée(s)	✅ %1 ficha(s) eliminada(s)
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ %1 ficha(s) vazia(s) eliminada(s)
 ✅ %1 mail(s) mis à la corbeille	✅ %1 e-mail(s) movidos para o lixo
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 e-mail(s) guardado(s) · %2 PDF · arquivo CleanSmart/Mails/index.html atualizado
@@ -1004,6 +1009,7 @@ vieux mails	e-mails antigos
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Disco verificado: %1 relidas, nenhuma danificada.
 ✅ Doublons supprimés (démonstration)	✅ Duplicados apagados (demonstração)
 ✅ Fiches réunies (démonstration)	✅ Fichas reunidas (demonstração)
+✅ Fiches supprimées (démonstration)	✅ Fichas eliminadas (demonstração)
 ✅ Fiches vides supprimées (démonstration)	✅ Fichas vazias eliminadas (demonstração)
 ✅ Fichier %1 terminé	✅ Ficheiro %1 terminado
 ✅ La copie sur le disque est complète et vérifiée.	✅ A cópia no disco está completa e verificada.
@@ -1043,6 +1049,7 @@ vieux mails	e-mails antigos
 ✨ Ménage du dimanche	✨ Limpeza de domingo
 ✨ Quoi de neuf : %1	✨ Novidades: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ E-mails antigos para a lixeira (demonstração)
+❓ Numéros sans nom	❓ Números sem nome
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Um pequeno "?" no topo de cada ecrã explica para que serve.
 ❤️ Santé du téléphone : %1 / 100	❤️ Saúde do telemóvel: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Deslize para a esquerda: todos os e-mails dele para a lixeira   ·   Deslize para a direita: mantém-se ➡
@@ -1105,6 +1112,7 @@ vieux mails	e-mails antigos
 📂 Traiter un fichier ZIP à la main	📂 Tratar um ficheiro ZIP à mão
 📅 Ton rapport du mois	📅 O seu relatório do mês
 📇 Ouvrir mes contacts	📇 Abrir os meus contactos
+📇 Voir et choisir	📇 Ver e escolher
 📈 Mon historique	📈 O meu histórico
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Novo: «Para onde vai o meu espaço?». Um anel e barras: fotos, vídeos, aplicações, caches… Toca numa linha para a limpar.
 📊 Où part ma place ?	📊 Para onde vai o meu espaço?
@@ -1125,6 +1133,7 @@ vieux mails	e-mails antigos
 📱 Ouvrir l'app Google Photos	📱 Abrir a app Google Fotos
 📱 Téléphone	📱 Telemóvel
 📱 Téléphone presque plein	📱 Telemóvel quase cheio
+📵 Noms sans numéro ni mail	📵 Nomes sem número nem e-mail
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 %1 fotos e %2 vídeos copiados e verificados, arrumados por ano\n
 📸 PHOTOS : QUELS DOSSIERS	📸 FOTOS: QUAIS PASTAS
 📸 Photos	📸 Fotos
@@ -1164,6 +1173,7 @@ vieux mails	e-mails antigos
 🗑️ Ouvrir %1 pour effacer	🗑️ Abrir %1 para apagar
 🗑️ Photos bientôt effacées pour de bon	🗑️ Fotos em breve apagadas de vez
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Os e-mails dele irão para a lixeira todas as noites
+🗑️ Supprimer %1	🗑️ Eliminar %1
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Apagar este ZIP do telemóvel (recomendado)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Deitar sempre fora: %1   🛡️ Manter sempre: %2   🔔 Avisar-me: %3
 🗑️ Vider définitivement	🗑️ Esvaziar definitivamente

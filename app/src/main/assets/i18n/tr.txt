@@ -107,6 +107,7 @@ Annuler	İptal
 Annuler le ménage d'aujourd'hui	Bugünkü temizliği geri al
 Annuler le ménage d'aujourd'hui ?	Bugünkü temizlik geri alınsın mı?
 Annuler, ne rien jeter	İptal, hiçbir şey atma
+Annuler, ne rien supprimer	İptal, hiçbir şey silme
 Appeler	Ara
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple talebi kontrol eder ve genellikle 3-7 gün içinde e-posta gönderir. Dosyalar sonra privacy.apple.com'dan indirilir (telefondan oturum aç).
 Apple · Données et confidentialité	Apple · Veriler ve Gizlilik
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Bu ay
 Ce que je nettoie tout seul	Kendi başıma temizlediklerim
 Ces 6 mois : %1	Bu 6 ay: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Bu kayıtlar işe yarayabilir: hangilerinin silineceğini sen seçersin. Onayın olmadan hiçbir şey gitmez.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Bu e-postalar hesabının çöp kutusuna gider, yaklaşık 30 gün geri alınabilir.
 Cet expéditeur est déjà protégé en entier.	Bu gönderen zaten tamamen korunuyor.
 Cette année	Bu yıl
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Önerilen: 2. bir kopy
 Contacts en double	Kopya kişiler
 Contacts vides	Boş kişiler
 Contacts à réunir	Birleştirilecek kişiler
+Contacts à supprimer	Silinecek kişiler
 Continuer quand même	Yine de devam et
 Copie automatique	Otomatik kopya
 Copier les fichiers un par un	Dosyaları tek tek kopyala
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Kopyalar, fazla seri çekimler, siyah veya beyaz fotoğraflar, eski ekran görüntüleri.
 Doublons, rafales, floues	Kopyalar, seri çekimler, bulanıklar
 Doublons, rafales, photos ratées, captures	Kopyalar, seri çekimler, kötü fotoğraflar, ekran görüntüleri
+Décoche les fiches à garder.	Tutmak istediklerinin işaretini kaldır.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	Tutmak istediğin e-postaların işaretini kaldır. Bankandan, vergiden, sağlıktan gelenler ve «her zaman tut» gönderenleri bu listede asla yer almaz. Hepsi e-posta çöp kutuna gider (geri alınabilir).
 Démonstration…	Tanıtım…
 Déplacement vers la corbeille…	Çöp kutusuna taşınıyor…
@@ -988,6 +992,7 @@ vieux mails	eski e-posta
 ✅ %1 : terminé et vérifié.\n	✅ %1: bitti ve doğrulandı.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 kopya silindi
 ✅ %1 fiche(s) réunie(s)	✅ %1 kişi birleştirildi
+✅ %1 fiche(s) supprimée(s)	✅ %1 kişi silindi
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ %1 boş kişi silindi
 ✅ %1 mail(s) mis à la corbeille	✅ %1 e-posta çöp kutusuna taşındı
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 e-posta kaydedildi · %2 PDF · CleanSmart/Mails/index.html arşivi güncel
@@ -1004,6 +1009,7 @@ vieux mails	eski e-posta
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Disk kontrol edildi: %1 yeniden okundu, hiçbiri bozuk değil.
 ✅ Doublons supprimés (démonstration)	✅ Kopyalar silindi (tanıtım)
 ✅ Fiches réunies (démonstration)	✅ Kişiler birleştirildi (demo)
+✅ Fiches supprimées (démonstration)	✅ Kişiler silindi (demo)
 ✅ Fiches vides supprimées (démonstration)	✅ Boş kişiler silindi (demo)
 ✅ Fichier %1 terminé	✅ Dosya %1 bitti
 ✅ La copie sur le disque est complète et vérifiée.	✅ Diskteki kopya tam ve doğrulandı.
@@ -1043,6 +1049,7 @@ vieux mails	eski e-posta
 ✨ Ménage du dimanche	✨ Pazar temizliği
 ✨ Quoi de neuf : %1	✨ Yenilikler: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ Eski e-postalar çöp kutusuna (tanıtım)
+❓ Numéros sans nom	❓ İsimsiz numaralar
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Her ekranın üstündeki küçük "?" ne işe yaradığını açıklar.
 ❤️ Santé du téléphone : %1 / 100	❤️ Telefon sağlığı: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Sola kaydır: tüm e-postaları çöp kutusuna   ·   Sağa kaydır: tutulur ➡
@@ -1105,6 +1112,7 @@ vieux mails	eski e-posta
 📂 Traiter un fichier ZIP à la main	📂 Bir ZIP dosyasını elle işle
 📅 Ton rapport du mois	📅 Aylık raporun
 📇 Ouvrir mes contacts	📇 Kişilerimi aç
+📇 Voir et choisir	📇 Gör ve seç
 📈 Mon historique	📈 Geçmişim
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Yeni: «Yerim nereye gidiyor?». Bir halka ve çubuklar: fotoğraflar, videolar, uygulamalar, önbellekler… Temizlemek için bir satıra dokun.
 📊 Où part ma place ?	📊 Yerim nereye gidiyor?
@@ -1125,6 +1133,7 @@ vieux mails	eski e-posta
 📱 Ouvrir l'app Google Photos	📱 Google Fotoğraflar uygulamasını aç
 📱 Téléphone	📱 Telefon
 📱 Téléphone presque plein	📱 Telefon neredeyse dolu
+📵 Noms sans numéro ni mail	📵 Numarasız ve e-postasız isimler
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 %1 fotoğraf ve %2 video kopyalandı ve doğrulandı, yıla göre düzenlendi\n
 📸 PHOTOS : QUELS DOSSIERS	📸 FOTOĞRAFLAR: HANGİ KLASÖRLER
 📸 Photos	📸 Fotoğraflar
@@ -1164,6 +1173,7 @@ vieux mails	eski e-posta
 🗑️ Ouvrir %1 pour effacer	🗑️ Silmek için %1 aç
 🗑️ Photos bientôt effacées pour de bon	🗑️ Fotoğraflar yakında kalıcı olarak silinecek
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ E-postaları her gece çöp kutusuna gidecek
+🗑️ Supprimer %1	🗑️ %1 sil
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Bu ZIP'i telefondan sil (önerilen)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Her zaman at: %1   🛡️ Her zaman tut: %2   🔔 Bana haber ver: %3
 🗑️ Vider définitivement	🗑️ Kalıcı olarak boşalt

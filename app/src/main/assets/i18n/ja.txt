@@ -107,6 +107,7 @@ Annuler	キャンセル
 Annuler le ménage d'aujourd'hui	今日のお掃除を元に戻す
 Annuler le ménage d'aujourd'hui ?	今日のお掃除を元に戻しますか？
 Annuler, ne rien jeter	キャンセル、何も削除しない
+Annuler, ne rien supprimer	キャンセル（何も削除しない）
 Appeler	電話する
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple がリクエストを確認し、通常 3〜7 日でメールを送ります。その後 privacy.apple.com からファイルをダウンロードします（スマホからサインイン）。
 Apple · Données et confidentialité	Apple · データとプライバシー
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	今月
 Ce que je nettoie tout seul	自動でお掃除するもの
 Ces 6 mois : %1	この 6 か月：%1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	これらの連絡先は役に立つかもしれません。削除するものはあなたが選びます。同意なしに削除されることはありません。
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	これらのメールはアカウントのゴミ箱に入り、約30日間は元に戻せます。
 Cet expéditeur est déjà protégé en entier.	この送信者はすべて保護済みです。
 Cette année	今年
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	おすすめ：2 つ�
 Contacts en double	重複した連絡先
 Contacts vides	空の連絡先
 Contacts à réunir	まとめる連絡先
+Contacts à supprimer	削除する連絡先
 Continuer quand même	それでも続ける
 Copie automatique	自動コピー
 Copier les fichiers un par un	ファイルを 1 つずつコピー
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	重複、余分な連写、真っ黒・真っ白な写真、古いスクリーンショット。
 Doublons, rafales, floues	重複、連写、ピンぼけ
 Doublons, rafales, photos ratées, captures	重複・連写・失敗写真・スクリーンショット
+Décoche les fiches à garder.	残したい連絡先のチェックを外してください。
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	残したいメールのチェックを外してください。銀行、税金、医療、「常に残す」送信者のメールはこの一覧に入りません。すべてメールのごみ箱へ（復元可）。
 Démonstration…	デモ…
 Déplacement vers la corbeille…	ごみ箱へ移動中…
@@ -988,6 +992,7 @@ vieux mails	通の古いメール
 ✅ %1 : terminé et vérifié.\n	✅ %1：完了・確認済み。\n
 ✅ %1 doublon(s) supprimé(s)	✅ 重複 %1 件を削除
 ✅ %1 fiche(s) réunie(s)	✅ %1 件の連絡先をまとめました
+✅ %1 fiche(s) supprimée(s)	✅ 連絡先を %1 件削除しました
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ 空の連絡先を %1 件削除しました
 ✅ %1 mail(s) mis à la corbeille	✅ メール %1 通をゴミ箱に入れました
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ メール %1 通を保存 · PDF %2 · CleanSmart/Mails/index.html アーカイブを更新
@@ -1004,6 +1009,7 @@ vieux mails	通の古いメール
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ ディスクを確認しました：%1 を再読み込み、破損なし。
 ✅ Doublons supprimés (démonstration)	✅ 重複を削除しました（デモ）
 ✅ Fiches réunies (démonstration)	✅ 連絡先をまとめました（デモ）
+✅ Fiches supprimées (démonstration)	✅ 連絡先を削除しました（デモ）
 ✅ Fiches vides supprimées (démonstration)	✅ 空の連絡先を削除しました（デモ）
 ✅ Fichier %1 terminé	✅ ファイル %1 完了
 ✅ La copie sur le disque est complète et vérifiée.	✅ ディスク上のコピーは完全で確認済みです。
@@ -1043,6 +1049,7 @@ vieux mails	通の古いメール
 ✨ Ménage du dimanche	✨ 日曜日の整理
 ✨ Quoi de neuf : %1	✨ 新機能：%1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ 古いメールをごみ箱へ（デモ）
+❓ Numéros sans nom	❓ 名前のない番号
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ 各画面の上の小さな「?」で、その画面の使い道が分かります。
 ❤️ Santé du téléphone : %1 / 100	❤️ スマホの健康度：%1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ 左にスワイプ：その人のメールを全部ごみ箱へ   ·   右にスワイプ：残す ➡
@@ -1105,6 +1112,7 @@ vieux mails	通の古いメール
 📂 Traiter un fichier ZIP à la main	📂 ZIP ファイルを手動で処理
 📅 Ton rapport du mois	📅 今月のレポート
 📇 Ouvrir mes contacts	📇 連絡先を開く
+📇 Voir et choisir	📇 見て選ぶ
 📈 Mon historique	📈 履歴
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 新機能：「容量はどこに使われている？」リングとバーで、写真、動画、アプリ、キャッシュなどを表示。行をタップするとお掃除できます。
 📊 Où part ma place ?	📊 容量はどこに使われている？
@@ -1125,6 +1133,7 @@ vieux mails	通の古いメール
 📱 Ouvrir l'app Google Photos	📱 Google フォト アプリを開く
 📱 Téléphone	📱 スマホ
 📱 Téléphone presque plein	📱 スマホの空きが残りわずか
+📵 Noms sans numéro ni mail	📵 番号もメールもない名前
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 写真 %1 枚と動画 %2 本をコピー・確認し、年ごとに整理\n
 📸 PHOTOS : QUELS DOSSIERS	📸 写真：どのフォルダ
 📸 Photos	📸 写真
@@ -1164,6 +1173,7 @@ vieux mails	通の古いメール
 🗑️ Ouvrir %1 pour effacer	🗑️ %1 を開いて削除
 🗑️ Photos bientôt effacées pour de bon	🗑️ 写真がまもなく完全に削除されます
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ この送信者のメールは毎晩ごみ箱へ入ります
+🗑️ Supprimer %1	🗑️ %1 を削除
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ この ZIP をスマホから削除（おすすめ）
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ 常に削除：%1   🛡️ 常に残す：%2   🔔 知らせる：%3
 🗑️ Vider définitivement	🗑️ 完全に空にする

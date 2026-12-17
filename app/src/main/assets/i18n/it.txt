@@ -107,6 +107,7 @@ Annuler	Annulla
 Annuler le ménage d'aujourd'hui	Annulla la pulizia di oggi
 Annuler le ménage d'aujourd'hui ?	Annullare la pulizia di oggi?
 Annuler, ne rien jeter	Annulla, non buttare niente
+Annuler, ne rien supprimer	Annulla, non eliminare nulla
 Appeler	Chiama
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple controlla la richiesta e poi invia un'email, di solito entro 3-7 giorni. I file si scaricano poi su privacy.apple.com (accedi dal telefono).
 Apple · Données et confidentialité	Apple · Dati e privacy
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Questo mese
 Ce que je nettoie tout seul	Quello che pulisco da solo
 Ces 6 mois : %1	Questi 6 mesi: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Queste schede potrebbero servire: scegli tu quali eliminare. Niente parte senza il tuo consenso.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Queste mail andranno nel cestino del tuo account, recuperabili per circa 30 giorni.
 Cet expéditeur est déjà protégé en entier.	Questo mittente è già protetto per intero.
 Cette année	Quest'anno
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Consigliato: ho fatto 
 Contacts en double	Contatti doppi
 Contacts vides	Contatti vuoti
 Contacts à réunir	Contatti da unire
+Contacts à supprimer	Contatti da eliminare
 Continuer quand même	Continua comunque
 Copie automatique	Copia automatica
 Copier les fichiers un par un	Copia i file uno per uno
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Doppioni, raffiche in più, foto nere o bianche, vecchi screenshot.
 Doublons, rafales, floues	Doppioni, raffiche, sfocate
 Doublons, rafales, photos ratées, captures	Doppioni, raffiche, foto venute male, screenshot
+Décoche les fiches à garder.	Togli la spunta alle schede da tenere.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	Togli la spunta alle email da tenere. Le email della banca, delle tasse, della salute e dei mittenti «tieni sempre» non sono mai in questa lista. Tutto va nel cestino della tua posta (recuperabile).
 Démonstration…	Demo…
 Déplacement vers la corbeille…	Spostamento nel cestino…
@@ -988,6 +992,7 @@ vieux mails	email vecchie
 ✅ %1 : terminé et vérifié.\n	✅ %1: finito e verificato.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 doppione/i eliminato/i
 ✅ %1 fiche(s) réunie(s)	✅ %1 scheda/e unita/e
+✅ %1 fiche(s) supprimée(s)	✅ %1 scheda/e eliminata/e
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ %1 scheda/e vuota/e eliminata/e
 ✅ %1 mail(s) mis à la corbeille	✅ %1 mail spostate nel cestino
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 email salvata/e · %2 PDF · archivio CleanSmart/Mails/index.html aggiornato
@@ -1004,6 +1009,7 @@ vieux mails	email vecchie
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Disco verificato: %1 rilette, nessuna danneggiata.
 ✅ Doublons supprimés (démonstration)	✅ Doppioni eliminati (demo)
 ✅ Fiches réunies (démonstration)	✅ Schede unite (dimostrazione)
+✅ Fiches supprimées (démonstration)	✅ Schede eliminate (dimostrazione)
 ✅ Fiches vides supprimées (démonstration)	✅ Schede vuote eliminate (dimostrazione)
 ✅ Fichier %1 terminé	✅ File %1 finito
 ✅ La copie sur le disque est complète et vérifiée.	✅ La copia sul disco è completa e verificata.
@@ -1043,6 +1049,7 @@ vieux mails	email vecchie
 ✨ Ménage du dimanche	✨ Pulizia della domenica
 ✨ Quoi de neuf : %1	✨ Novità: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ Email vecchie nel cestino (demo)
+❓ Numéros sans nom	❓ Numeri senza nome
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Un piccolo "?" in alto in ogni schermata spiega a cosa serve.
 ❤️ Santé du téléphone : %1 / 100	❤️ Salute del telefono: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Scorri a sinistra: tutte le sue email nel cestino   ·   Scorri a destra: si tiene ➡
@@ -1105,6 +1112,7 @@ vieux mails	email vecchie
 📂 Traiter un fichier ZIP à la main	📂 Elabora un file ZIP a mano
 📅 Ton rapport du mois	📅 Il tuo resoconto del mese
 📇 Ouvrir mes contacts	📇 Apri i miei contatti
+📇 Voir et choisir	📇 Guarda e scegli
 📈 Mon historique	📈 La mia cronologia
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Novità: «Dove va il mio spazio?». Un anello e delle barre: foto, video, app, cache… Tocca una riga per pulirla.
 📊 Où part ma place ?	📊 Dove va il mio spazio?
@@ -1125,6 +1133,7 @@ vieux mails	email vecchie
 📱 Ouvrir l'app Google Photos	📱 Apri l'app Google Foto
 📱 Téléphone	📱 Telefono
 📱 Téléphone presque plein	📱 Telefono quasi pieno
+📵 Noms sans numéro ni mail	📵 Nomi senza numero né mail
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 %1 foto e %2 video copiati e verificati, ordinati per anno\n
 📸 PHOTOS : QUELS DOSSIERS	📸 FOTO: QUALI CARTELLE
 📸 Photos	📸 Foto
@@ -1164,6 +1173,7 @@ vieux mails	email vecchie
 🗑️ Ouvrir %1 pour effacer	🗑️ Apri %1 per cancellare
 🗑️ Photos bientôt effacées pour de bon	🗑️ Foto presto eliminate per sempre
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Le sue email andranno nel cestino ogni notte
+🗑️ Supprimer %1	🗑️ Elimina %1
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Elimina questo ZIP dal telefono (consigliato)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Butta sempre: %1   🛡️ Tieni sempre: %2   🔔 Avvisami: %3
 🗑️ Vider définitivement	🗑️ Svuota definitivamente

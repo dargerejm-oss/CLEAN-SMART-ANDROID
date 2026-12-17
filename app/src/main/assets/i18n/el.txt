@@ -107,6 +107,7 @@ Annuler	Ακύρωση
 Annuler le ménage d'aujourd'hui	Αναίρεση του σημερινού καθαρισμού
 Annuler le ménage d'aujourd'hui ?	Αναίρεση του σημερινού καθαρισμού;
 Annuler, ne rien jeter	Ακύρωση, να μην πεταχτεί τίποτα
+Annuler, ne rien supprimer	Άκυρο, μη διαγράψεις τίποτα
 Appeler	Κλήση
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Η Apple ελέγχει το αίτημα και μετά στέλνει email, συνήθως σε 3 έως 7 ημέρες. Τα αρχεία κατεβαίνουν μετά από το privacy.apple.com (σύνδεση από το τηλέφωνο).
 Apple · Données et confidentialité	Apple · Δεδομένα και απόρρητο
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Αυτόν τον μήνα
 Ce que je nettoie tout seul	Ό,τι καθαρίζω μόνος μου
 Ces 6 mois : %1	Αυτοί οι 6 μήνες: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Αυτές οι επαφές μπορεί να είναι χρήσιμες: διαλέγεις εσύ ποιες θα διαγραφούν. Τίποτα δεν φεύγει χωρίς τη συναίνεσή σου.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Αυτά τα email θα πάνε στον κάδο του λογαριασμού σου, ανακτώνται για περίπου 30 ημέρες.
 Cet expéditeur est déjà protégé en entier.	Αυτός ο αποστολέας είναι ήδη πλήρως προστατευμένος.
 Cette année	Φέτος
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Προτείνεται
 Contacts en double	Διπλές επαφές
 Contacts vides	Κενές επαφές
 Contacts à réunir	Επαφές προς ένωση
+Contacts à supprimer	Επαφές προς διαγραφή
 Continuer quand même	Συνέχεια ούτως ή άλλως
 Copie automatique	Αυτόματη αντιγραφή
 Copier les fichiers un par un	Αντιγραφή των αρχείων ένα ένα
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Διπλότυπα, περιττές ριπές, μαύρες ή λευκές φωτογραφίες, παλιά στιγμιότυπα.
 Doublons, rafales, floues	Διπλότυπα, ριπές, θολές
 Doublons, rafales, photos ratées, captures	Διπλότυπα, ριπές, αποτυχημένες φωτογραφίες, στιγμιότυπα
+Décoche les fiches à garder.	Ξε-τσέκαρε τις επαφές που θέλεις να κρατήσεις.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	Ξετσέκαρε τα email που θέλεις να κρατήσεις. Τα email της τράπεζας, της εφορίας, της υγείας και των αποστολέων «πάντα κράτημα» δεν είναι ποτέ σε αυτή τη λίστα. Όλα πάνε στον κάδο του email σου (με δυνατότητα επαναφοράς).
 Démonstration…	Επίδειξη…
 Déplacement vers la corbeille…	Μεταφορά στον κάδο…
@@ -987,6 +991,7 @@ vieux mails	παλιά email
 ✅ %1 : terminé et vérifié.\n	✅ %1: ολοκληρώθηκε και ελέγχθηκε.\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 διπλότυπο(α) διαγράφηκαν
 ✅ %1 fiche(s) réunie(s)	✅ Ενώθηκαν %1 επαφές
+✅ %1 fiche(s) supprimée(s)	✅ Διαγράφηκαν %1 επαφές
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ Διαγράφηκαν %1 κενές επαφές
 ✅ %1 mail(s) mis à la corbeille	✅ %1 email μετακινήθηκαν στον κάδο
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 email αποθηκεύτηκαν · %2 PDF · αρχείο CleanSmart/Mails/index.html ενημερωμένο
@@ -1003,6 +1008,7 @@ vieux mails	παλιά email
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Ο δίσκος ελέγχθηκε: %1 ξαναδιαβάστηκαν, καμία κατεστραμμένη.
 ✅ Doublons supprimés (démonstration)	✅ Τα διπλότυπα διαγράφηκαν (επίδειξη)
 ✅ Fiches réunies (démonstration)	✅ Οι επαφές ενώθηκαν (επίδειξη)
+✅ Fiches supprimées (démonstration)	✅ Οι επαφές διαγράφηκαν (επίδειξη)
 ✅ Fiches vides supprimées (démonstration)	✅ Οι κενές επαφές διαγράφηκαν (επίδειξη)
 ✅ Fichier %1 terminé	✅ Το αρχείο %1 ολοκληρώθηκε
 ✅ La copie sur le disque est complète et vérifiée.	✅ Το αντίγραφο στον δίσκο είναι πλήρες και ελεγμένο.
@@ -1042,6 +1048,7 @@ vieux mails	παλιά email
 ✨ Ménage du dimanche	✨ Καθαρισμός της Κυριακής
 ✨ Quoi de neuf : %1	✨ Τι νέο: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ Παλιά email στον κάδο (επίδειξη)
+❓ Numéros sans nom	❓ Αριθμοί χωρίς όνομα
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Ένα μικρό «;» πάνω σε κάθε οθόνη εξηγεί σε τι χρησιμεύει.
 ❤️ Santé du téléphone : %1 / 100	❤️ Υγεία τηλεφώνου: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Σύρε αριστερά: όλα του τα email στον κάδο   ·   Σύρε δεξιά: κρατιέται ➡
@@ -1104,6 +1111,7 @@ vieux mails	παλιά email
 📂 Traiter un fichier ZIP à la main	📂 Επεξεργασία αρχείου ZIP με το χέρι
 📅 Ton rapport du mois	📅 Η μηνιαία αναφορά σου
 📇 Ouvrir mes contacts	📇 Άνοιγμα των επαφών μου
+📇 Voir et choisir	📇 Δες και διάλεξε
 📈 Mon historique	📈 Το ιστορικό μου
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Νέο: «Πού πάει ο χώρος μου;». Ένας δακτύλιος και μπάρες: φωτογραφίες, βίντεο, εφαρμογές, προσωρινές μνήμες… Άγγιξε μια γραμμή για να την καθαρίσεις.
 📊 Où part ma place ?	📊 Πού πάει ο χώρος μου;
@@ -1124,6 +1132,7 @@ vieux mails	παλιά email
 📱 Ouvrir l'app Google Photos	📱 Άνοιγμα της εφαρμογής Google Photos
 📱 Téléphone	📱 Τηλέφωνο
 📱 Téléphone presque plein	📱 Το τηλέφωνο σχεδόν γέμισε
+📵 Noms sans numéro ni mail	📵 Ονόματα χωρίς αριθμό ή email
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 %1 φωτογραφίες και %2 βίντεο αντιγράφηκαν και ελέγχθηκαν, ταξινομημένα ανά έτος\n
 📸 PHOTOS : QUELS DOSSIERS	📸 ΦΩΤΟΓΡΑΦΙΕΣ: ΠΟΙΟΙ ΦΑΚΕΛΟΙ
 📸 Photos	📸 Φωτογραφίες
@@ -1163,6 +1172,7 @@ vieux mails	παλιά email
 🗑️ Ouvrir %1 pour effacer	🗑️ Άνοιγμα του %1 για διαγραφή
 🗑️ Photos bientôt effacées pour de bon	🗑️ Φωτογραφίες σύντομα διαγράφονται οριστικά
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Τα email του θα πηγαίνουν στον κάδο κάθε νύχτα
+🗑️ Supprimer %1	🗑️ Διαγραφή %1
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Διαγραφή αυτού του ZIP από το τηλέφωνο (προτείνεται)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Πάντα πέταμα: %1   🛡️ Πάντα κράτημα: %2   🔔 Ειδοποίησέ με: %3
 🗑️ Vider définitivement	🗑️ Οριστική εκκένωση

@@ -107,6 +107,7 @@ Annuler	Hủy
 Annuler le ménage d'aujourd'hui	Hoàn tác dọn dẹp hôm nay
 Annuler le ménage d'aujourd'hui ?	Hoàn tác dọn dẹp hôm nay?
 Annuler, ne rien jeter	Hủy, không bỏ gì cả
+Annuler, ne rien supprimer	Hủy, không xóa gì cả
 Appeler	Gọi
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple kiểm tra yêu cầu rồi gửi email, thường trong 3 đến 7 ngày. Sau đó tệp được tải về trên privacy.apple.com (đăng nhập từ điện thoại).
 Apple · Données et confidentialité	Apple · Dữ liệu và quyền riêng tư
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	Tháng này
 Ce que je nettoie tout seul	Những gì tôi tự dọn
 Ces 6 mois : %1	6 tháng này: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Những mục này có thể hữu ích: bạn chọn mục nào cần xóa. Không có gì bị xóa nếu bạn chưa đồng ý.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Các thư này vào thùng rác của tài khoản, có thể khôi phục khoảng 30 ngày.
 Cet expéditeur est déjà protégé en entier.	Người gửi này đã được bảo vệ toàn bộ.
 Cette année	Năm nay
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	Nên làm: tôi đã t
 Contacts en double	Danh bạ trùng
 Contacts vides	Danh bạ trống
 Contacts à réunir	Danh bạ cần gộp
+Contacts à supprimer	Danh bạ cần xóa
 Continuer quand même	Vẫn tiếp tục
 Copie automatique	Sao chép tự động
 Copier les fichiers un par un	Sao chép từng tệp một
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	Ảnh trùng, ảnh liên tiếp thừa, ảnh đen hoặc trắng, ảnh chụp màn hình cũ.
 Doublons, rafales, floues	Ảnh trùng, liên tiếp, mờ
 Doublons, rafales, photos ratées, captures	Ảnh trùng, chụp liên tiếp, ảnh hỏng, ảnh chụp màn hình
+Décoche les fiches à garder.	Bỏ chọn những mục muốn giữ lại.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	Bỏ chọn các email bạn muốn giữ. Email từ ngân hàng, thuế, y tế và người gửi «luôn giữ» không bao giờ có trong danh sách này. Tất cả vào thùng rác email (khôi phục được).
 Démonstration…	Minh họa…
 Déplacement vers la corbeille…	Đang chuyển vào thùng rác…
@@ -988,6 +992,7 @@ vieux mails	email cũ
 ✅ %1 : terminé et vérifié.\n	✅ %1: xong và đã kiểm tra.\n
 ✅ %1 doublon(s) supprimé(s)	✅ Đã xóa %1 ảnh trùng
 ✅ %1 fiche(s) réunie(s)	✅ Đã gộp %1 mục danh bạ
+✅ %1 fiche(s) supprimée(s)	✅ Đã xóa %1 mục danh bạ
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ Đã xóa %1 mục danh bạ trống
 ✅ %1 mail(s) mis à la corbeille	✅ Đã chuyển %1 thư vào thùng rác
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ Đã lưu %1 email · %2 PDF · tệp lưu trữ CleanSmart/Mails/index.html đã cập nhật
@@ -1004,6 +1009,7 @@ vieux mails	email cũ
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ Đã kiểm tra ổ đĩa: đọc lại %1, không hỏng ảnh nào.
 ✅ Doublons supprimés (démonstration)	✅ Đã xóa ảnh trùng (minh họa)
 ✅ Fiches réunies (démonstration)	✅ Đã gộp danh bạ (minh họa)
+✅ Fiches supprimées (démonstration)	✅ Đã xóa danh bạ (minh họa)
 ✅ Fiches vides supprimées (démonstration)	✅ Đã xóa danh bạ trống (minh họa)
 ✅ Fichier %1 terminé	✅ Tệp %1 đã xong
 ✅ La copie sur le disque est complète et vérifiée.	✅ Bản sao trên ổ đĩa đầy đủ và đã kiểm tra.
@@ -1043,6 +1049,7 @@ vieux mails	email cũ
 ✨ Ménage du dimanche	✨ Dọn dẹp ngày Chủ nhật
 ✨ Quoi de neuf : %1	✨ Có gì mới: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ Email cũ vào thùng rác (minh họa)
+❓ Numéros sans nom	❓ Số không tên
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Dấu "?" nhỏ ở đầu mỗi màn hình giải thích màn hình đó dùng để làm gì.
 ❤️ Santé du téléphone : %1 / 100	❤️ Sức khỏe điện thoại: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Vuốt trái: mọi email của họ vào thùng rác   ·   Vuốt phải: giữ lại ➡
@@ -1105,6 +1112,7 @@ vieux mails	email cũ
 📂 Traiter un fichier ZIP à la main	📂 Xử lý thủ công một tệp ZIP
 📅 Ton rapport du mois	📅 Báo cáo tháng của bạn
 📇 Ouvrir mes contacts	📇 Mở danh bạ của tôi
+📇 Voir et choisir	📇 Xem và chọn
 📈 Mon historique	📈 Lịch sử của tôi
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 Mới: «Dung lượng của tôi đi đâu?». Một vòng tròn và các thanh: ảnh, video, ứng dụng, bộ nhớ đệm… Chạm vào một dòng để dọn.
 📊 Où part ma place ?	📊 Dung lượng của tôi đi đâu?
@@ -1125,6 +1133,7 @@ vieux mails	email cũ
 📱 Ouvrir l'app Google Photos	📱 Mở ứng dụng Google Ảnh
 📱 Téléphone	📱 Điện thoại
 📱 Téléphone presque plein	📱 Điện thoại gần đầy
+📵 Noms sans numéro ni mail	📵 Tên không số, không thư
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 Đã sao chép và kiểm tra %1 ảnh và %2 video, sắp xếp theo năm\n
 📸 PHOTOS : QUELS DOSSIERS	📸 ẢNH: THƯ MỤC NÀO
 📸 Photos	📸 Ảnh
@@ -1164,6 +1173,7 @@ vieux mails	email cũ
 🗑️ Ouvrir %1 pour effacer	🗑️ Mở %1 để xóa
 🗑️ Photos bientôt effacées pour de bon	🗑️ Ảnh sắp bị xóa vĩnh viễn
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ Email của người này sẽ vào thùng rác mỗi đêm
+🗑️ Supprimer %1	🗑️ Xóa %1
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ Xóa ZIP này khỏi điện thoại (nên làm)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ Luôn bỏ: %1   🛡️ Luôn giữ: %2   🔔 Báo cho tôi: %3
 🗑️ Vider définitivement	🗑️ Dọn sạch vĩnh viễn

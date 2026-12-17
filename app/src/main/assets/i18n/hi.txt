@@ -107,6 +107,7 @@ Annuler	रद्द करें
 Annuler le ménage d'aujourd'hui	आज की सफ़ाई रद्द करें
 Annuler le ménage d'aujourd'hui ?	आज की सफ़ाई रद्द करें?
 Annuler, ne rien jeter	रद्द करें, कुछ न फेंकें
+Annuler, ne rien supprimer	रद्द करें, कुछ न हटाएँ
 Appeler	कॉल करें
 Apple vérifie la demande puis envoie un mail, en général sous 3 à 7 jours. Les fichiers se téléchargent ensuite sur privacy.apple.com (connecte-toi depuis le téléphone).	Apple अनुरोध की जाँच करके ईमेल भेजता है, आमतौर पर 3 से 7 दिन में। फिर privacy.apple.com पर फ़ाइलें डाउनलोड करें (फ़ोन से साइन इन करें)।
 Apple · Données et confidentialité	Apple · डेटा और गोपनीयता
@@ -168,6 +169,7 @@ Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, ma
 Ce mois-ci	यह महीना
 Ce que je nettoie tout seul	जो मैं ख़ुद साफ़ करता हूँ
 Ces 6 mois : %1	ये 6 महीने: %1
+Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	ये फ़ाइलें काम की हो सकती हैं: कौन-सी हटानी हैं, यह आप चुनते हैं। आपकी सहमति के बिना कुछ नहीं हटता।
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	ये मेल आपके खाते के कचरे में जाएँगे, लगभग 30 दिन तक वापस मिल सकते हैं।
 Cet expéditeur est déjà protégé en entier.	यह भेजने वाला पूरी तरह सुरक्षित है।
 Cette année	यह साल
@@ -231,6 +233,7 @@ Conseillé : j'ai fait une 2e copie (autre disque ou PC).	सुझाव: म�
 Contacts en double	डुप्लिकेट संपर्क
 Contacts vides	खाली संपर्क
 Contacts à réunir	जोड़ने वाले संपर्क
+Contacts à supprimer	हटाने वाले संपर्क
 Continuer quand même	जारी रखें
 Copie automatique	स्वचालित कॉपी
 Copier les fichiers un par un	फ़ाइलें एक-एक करके कॉपी करें
@@ -278,6 +281,7 @@ Doublons et rafales en trop (la meilleure photo est gardée), photos noires ou b
 Doublons, rafales en trop, photos noires ou blanches, vieilles captures.	डुप्लिकेट, अतिरिक्त बर्स्ट, काली या सफ़ेद फ़ोटो, पुराने स्क्रीनशॉट
 Doublons, rafales, floues	डुप्लिकेट, बर्स्ट, धुंधली
 Doublons, rafales, photos ratées, captures	डुप्लिकेट, बर्स्ट, ख़राब फ़ोटो, स्क्रीनशॉट
+Décoche les fiches à garder.	जिन फ़ाइलों को रखना है उनका निशान हटाएँ।
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	जो ईमेल रखने हैं उनका निशान हटाएँ। बैंक, कर, स्वास्थ्य और «हमेशा रखें» प्रेषकों के ईमेल इस सूची में नहीं हैं। सब ईमेल कूड़ेदान में जाता है (वापस ला सकते हैं)।
 Démonstration…	डेमो…
 Déplacement vers la corbeille…	कूड़ेदान में भेज रहा है…
@@ -987,6 +991,7 @@ vieux mails	पुराने ईमेल
 ✅ %1 : terminé et vérifié.\n	✅ %1: पूरी और जाँची गई\n
 ✅ %1 doublon(s) supprimé(s)	✅ %1 डुप्लिकेट हटाए
 ✅ %1 fiche(s) réunie(s)	✅ %1 संपर्क जोड़े गए
+✅ %1 fiche(s) supprimée(s)	✅ %1 संपर्क हटाए गए
 ✅ %1 fiche(s) vide(s) supprimée(s)	✅ %1 खाली संपर्क हटाए गए
 ✅ %1 mail(s) mis à la corbeille	✅ %1 मेल कचरे में डाले गए
 ✅ %1 mail(s) sauvegardé(s) · %2 PDF · archive CleanSmart/Mails/index.html à jour	✅ %1 ईमेल सहेजे · %2 PDF · संग्रह CleanSmart/Mails/index.html अपडेट
@@ -1003,6 +1008,7 @@ vieux mails	पुराने ईमेल
 ✅ Disque vérifié : %1 relues, aucune abîmée.	✅ डिस्क जाँची गई: %1 फिर पढ़ी गईं, कोई खराब फ़ाइल नहीं।
 ✅ Doublons supprimés (démonstration)	✅ डुप्लिकेट हटाए (डेमो)
 ✅ Fiches réunies (démonstration)	✅ फ़ाइलें जोड़ी गईं (डेमो)
+✅ Fiches supprimées (démonstration)	✅ फ़ाइलें हटाई गईं (डेमो)
 ✅ Fiches vides supprimées (démonstration)	✅ खाली संपर्क हटाए गए (डेमो)
 ✅ Fichier %1 terminé	✅ फ़ाइल %1 पूरी
 ✅ La copie sur le disque est complète et vérifiée.	✅ डिस्क पर कॉपी पूरी और जाँची गई
@@ -1042,6 +1048,7 @@ vieux mails	पुराने ईमेल
 ✨ Ménage du dimanche	✨ रविवार की सफ़ाई
 ✨ Quoi de neuf : %1	✨ नया क्या है: %1
 ✨ Vieux mails mis à la corbeille (démonstration)	✨ पुराने ईमेल कूड़ेदान में (डेमो)
+❓ Numéros sans nom	❓ बिना नाम के नंबर
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ हर स्क्रीन के ऊपर एक छोटा "?" बताता है कि वह किस काम की है।
 ❤️ Santé du téléphone : %1 / 100	❤️ फ़ोन का स्वास्थ्य: %1 / 100
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ बाईं ओर: उसके सारे ईमेल कूड़ेदान में   ·   दाईं ओर: रखें ➡
@@ -1104,6 +1111,7 @@ vieux mails	पुराने ईमेल
 📂 Traiter un fichier ZIP à la main	📂 ZIP फ़ाइल हाथ से प्रोसेस करें
 📅 Ton rapport du mois	📅 आपकी मासिक रिपोर्ट
 📇 Ouvrir mes contacts	📇 मेरे संपर्क खोलें
+📇 Voir et choisir	📇 देखें और चुनें
 📈 Mon historique	📈 मेरा इतिहास
 📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer.	📊 नया: «मेरी जगह कहाँ जाती है?»। एक घेरा और पट्टियाँ: फ़ोटो, वीडियो, ऐप्स, कैश… किसी पंक्ति को साफ़ करने के लिए टैप करें।
 📊 Où part ma place ?	📊 मेरी जगह कहाँ जाती है?
@@ -1124,6 +1132,7 @@ vieux mails	पुराने ईमेल
 📱 Ouvrir l'app Google Photos	📱 Google Photos ऐप खोलें
 📱 Téléphone	📱 फ़ोन
 📱 Téléphone presque plein	📱 फ़ोन लगभग भरा
+📵 Noms sans numéro ni mail	📵 बिना नंबर या मेल के नाम
 📸 %1 photos et %2 vidéos copiées et vérifiées, rangées par année\n	📸 %1 फ़ोटो और %2 वीडियो कॉपी और जाँचे गए, साल के अनुसार।\n
 📸 PHOTOS : QUELS DOSSIERS	📸 फ़ोटो: कौन-से फ़ोल्डर
 📸 Photos	📸 फ़ोटो
@@ -1163,6 +1172,7 @@ vieux mails	पुराने ईमेल
 🗑️ Ouvrir %1 pour effacer	🗑️ हटाने के लिए %1 खोलें
 🗑️ Photos bientôt effacées pour de bon	🗑️ फ़ोटो जल्द ही हमेशा के लिए हट जाएँगी
 🗑️ Ses mails partiront à la corbeille chaque nuit	🗑️ उसके ईमेल हर रात कूड़ेदान में जाएँगे
+🗑️ Supprimer %1	🗑️ %1 हटाएँ
 🗑️ Supprimer ce ZIP du téléphone (conseillé)	🗑️ यह ZIP फ़ोन से हटाएँ (सुझाव)
 🗑️ Toujours jeter : %1   🛡️ Toujours garder : %2   🔔 Me prévenir : %3	🗑️ हमेशा फेंकें: %1   🛡️ हमेशा रखें: %2   🔔 मुझे बताएँ: %3
 🗑️ Vider définitivement	🗑️ हमेशा के लिए खाली करें
