@@ -433,6 +433,18 @@ private fun EcranReglages(vm: AppViewModel) {
     Bandeau("Ma clé Gemini", onRetour = { vm.retour() })
     Corps {
         Bloc {
+            Text("Langue · ภาษา · Language", fontSize = 16.sp, fontWeight = FontWeight.Bold, color = Bleu)
+            Spacer(Modifier.height(6.dp))
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf("fr" to "Français", "th" to "ไทย", "en" to "English").forEach { (code, nom) ->
+                    val sel = Tr.langue == code
+                    Box(Modifier.clip(RoundedCornerShape(10.dp)).background(if (sel) Bleu else Color(0xFFE8EDF3)).clickable { Tr.langue = code; vm.reglages.langue = code }.padding(horizontal = 16.dp, vertical = 10.dp)) {
+                        androidx.compose.material3.Text(nom, color = if (sel) Color.White else Color.Black, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                    }
+                }
+            }
+        }
+        Bloc {
             Text("Comment avoir ta clé (gratuite)", fontSize = 18.sp, fontWeight = FontWeight.Bold, color = Bleu)
             Spacer(Modifier.height(6.dp))
             Text("1. Touche le bouton bleu ci-dessous : la page Google s'ouvre.\n2. Connecte-toi avec ton compte Google.\n3. Touche « Créer une clé API » (ou « Create API key »).\n4. Touche « Copier » à côté de la clé.\n5. Reviens ici et touche « Coller ma clé ».", fontSize = 16.sp)

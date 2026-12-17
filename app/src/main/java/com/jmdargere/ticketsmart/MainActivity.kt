@@ -12,6 +12,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        com.jmdargere.ticketsmart.ui.Tr.langue = vm.reglages.langue.ifBlank { if (java.util.Locale.getDefault().language == "th") "th" else "fr" }
         setContent { TicketSmartTheme { App(vm) } }
     }
 
