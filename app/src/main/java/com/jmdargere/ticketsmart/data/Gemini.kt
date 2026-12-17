@@ -1,0 +1,173 @@
+package com.jmdargere.ticketsmart.data
+
+import android.util.Base64
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
+import org.json.JSONArray
+import org.json.JSONObject
+import java.net.HttpURLConnection
+import java.net.URL
+import java.util.UUID
+
+class GeminiErreur(message: String) : Exception(message)
+
+/** Lecture des photos par Gemini (gratuit avec une clé Google AI Studio). Tout le calcul des prix reste dans l'appli. */
+object Gemini {
+    const val MODELE_DEFAUT = "gemini-flash-latest"
+
+    private const val CONSIGNE_ETIQUETTE = """Tu lis la photo d'une ou plusieurs étiquettes de prix de rayon de supermarché (Thaïlande ou France).
+Réponds UNIQUEMENT par un JSON de la forme :
+{"articles":[{"nom":"nom de l'article tel qu'écrit","nom_fr":"nom court en français (traduit ou translittéré si thaï)","prix":12.5,"unite":"piece"}]}
+Règles : une entrée par étiquette lisible. "prix" = le prix que le client doit payer (le prix promotionnel s'il y en a un), nombre avec un point décimal, sans monnaie. "unite" vaut "piece", "kg", "100g", "litre" ou "autre" (prix au kilo, au litre…). Si un prix ou un nom est illisible, ignore cette étiquette : ne devine jamais un chiffre."""
+
+    private const val CONSIGNE_TICKET = """Tu lis un ticket de caisse (Thaïlande ou France), éventuellement en plusieurs photos qui se suivent.
+Réponds UNIQUEMENT par un JSON de la forme :
+{"magasin":"nom du magasin","date":"AAAA-MM-JJ ou vide","devise":"THB ou EUR","total":123.5,
+ "lignes":[{"nom":"libellé tel qu'imprimé","nom_fr":"nom court en français (traduit ou translittéré si thaï)","quantite":1,"prix_unitaire":12.5,"total_ligne":12.5,"remise":0}],
+ "remises_globales":0}
+Règles : une ligne par article acheté. "quantite" = nombre d'articles (ou poids si vendu au poids). "prix_unitaire" = prix pour une pièce ou par kilo si le ticket l'indique, sinon null. "total_ligne" = montant de la ligne avant remise. Une ligne de remise ou de promotion se rattache à l'article concerné dans "remise" (nombre positif) ; une remise sur tout le ticket va dans "remises_globales". N'inclus PAS la TVA, les sous-totaux, l'argent donné, la monnaie rendue, les points de fidélité. "total" = montant final à payer. Nombres avec un point décimal, sans monnaie. Ne devine jamais un chiffre illisible."""
+
+    private const val CONSIGNE_APPARIER = """Voici des étiquettes de prix photographiées en rayon et les lignes du ticket de caisse du même passage en caisse.
+Associe chaque ligne du ticket à l'étiquette du même article (les noms peuvent être écrits différemment : abréviations, thaï/anglais/français, marque seule).
+Réponds UNIQUEMENT par un JSON : {"paires":[{"ligne":"id de la ligne","etiquette":"id de l'étiquette"}]}
+Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même article ; chaque ligne et chaque étiquette au plus une fois ; ne compare pas les prix pour décider (un prix différent est justement ce qu'on cherche)."""
+
+    private suspend fun appeler(cle: String, modele: String, consigne: String, images: List<ByteArray>, donnees: String? = null): JSONObject =
+        withContext(Dispatchers.IO) {
+            if (cle.isBlank()) throw GeminiErreur("Il manque ta clé Gemini : ouvre les réglages (⚙) pour la coller.")
+            val parts = JSONArray()
+            parts.put(JSONObject().put("text", consigne))
+            if (donnees != null) parts.put(JSONObject().put("text", donnees))
+            for (img in images) {
+                parts.put(JSONObject().put("inline_data", JSONObject()
+                    .put("mime_type", "image/jpeg")
+                    .put("data", Base64.encodeToString(img, Base64.NO_WRAP))))
+            }
+            val corps = JSONObject()
+                .put("contents", JSONArray().put(JSONObject().put("parts", parts)))
+                .put("generationConfig", JSONObject().put("responseMimeType", "application/json").put("temperature", 0))
+                .toString()
+            var essai = 0
+            while (true) {
+                essai++
+                val cx = URL("https://generativelanguage.googleapis.com/v1beta/models/$modele:generateContent").openConnection() as HttpURLConnection
+                try {
+                    cx.requestMethod = "POST"
+                    cx.connectTimeout = 20000
+                    cx.readTimeout = 90000
+                    cx.doOutput = true
+                    cx.setRequestProperty("Content-Type", "application/json")
+                    cx.setRequestProperty("x-goog-api-key", cle.trim())
+                    cx.outputStream.use { it.write(corps.toByteArray()) }
+                    val code = cx.responseCode
+                    if (code in 200..299) {
+                        val rep = cx.inputStream.bufferedReader().readText()
+                        val texte = JSONObject(rep).getJSONArray("candidates").getJSONObject(0)
+                            .getJSONObject("content").getJSONArray("parts").getJSONObject(0).getString("text")
+                        return@withContext JSONObject(nettoyer(texte))
+                    }
+                    val err = cx.errorStream?.bufferedReader()?.readText().orEmpty()
+                    if ((code == 429 || code == 503) && essai < 3) {
+                        delay(3000L * essai)
+                        continue
+                    }
+                    throw GeminiErreur(when (code) {
+                        400 -> if (err.contains("API key", true) || err.contains("API_KEY", true)) "Ta clé Gemini n'est pas valable : vérifie-la dans les réglages (⚙)." else "Gemini n'a pas compris la demande (photo trop lourde ?). Réessaie."
+                        401, 403 -> "Ta clé Gemini est refusée : vérifie-la dans les réglages (⚙)."
+                        404 -> "Le modèle « $modele » n'existe plus. Dans les réglages (⚙), remets le modèle par défaut."
+                        429 -> "Tu as atteint la limite gratuite de Gemini pour le moment. Attends une minute, ou demain si c'est la limite du jour."
+                        else -> "Gemini ne répond pas (erreur $code). Réessaie dans un instant."
+                    })
+                } catch (e: GeminiErreur) {
+                    throw e
+                } catch (e: java.io.IOException) {
+                    throw GeminiErreur("Pas de connexion à Internet : je ne peux pas lire la photo.")
+                } catch (e: org.json.JSONException) {
+                    throw GeminiErreur("Je n'ai pas réussi à lire la réponse de Gemini. Réessaie avec une photo plus nette.")
+                } finally {
+                    cx.disconnect()
+                }
+            }
+            @Suppress("UNREACHABLE_CODE")
+            throw GeminiErreur("inattendu")
+        }
+
+    private fun nettoyer(t: String): String {
+        var s = t.trim()
+        if (s.startsWith("```")) s = s.removePrefix("```json").removePrefix("```").removeSuffix("```").trim()
+        return s
+    }
+
+    private fun JSONObject.nombre(cle: String): Double? {
+        if (!has(cle) || isNull(cle)) return null
+        val v = get(cle)
+        return when (v) {
+            is Number -> v.toDouble()
+            is String -> Format.nombre(v)
+            else -> null
+        }
+    }
+
+    suspend fun tester(cle: String, modele: String): String {
+        val r = appeler(cle, modele, "Réponds par le JSON {\"ok\":true}.", emptyList())
+        return if (r.optBoolean("ok", true)) "ok" else "ok"
+    }
+
+    suspend fun lireEtiquettes(cle: String, modele: String, photo: ByteArray): List<Etiquette> {
+        val r = appeler(cle, modele, CONSIGNE_ETIQUETTE, listOf(photo))
+        val tab = r.optJSONArray("articles") ?: return emptyList()
+        val res = mutableListOf<Etiquette>()
+        for (i in 0 until tab.length()) {
+            val o = tab.optJSONObject(i) ?: continue
+            val prix = o.nombre("prix") ?: continue
+            val nom = o.optString("nom").ifBlank { o.optString("nom_fr") }
+            if (nom.isBlank() || prix <= 0) continue
+            res += Etiquette(UUID.randomUUID().toString(), nom, o.optString("nom_fr"), prix, o.optString("unite", "piece").ifBlank { "piece" })
+        }
+        return res
+    }
+
+    suspend fun lireTicket(cle: String, modele: String, photos: List<ByteArray>): Ticket {
+        val r = appeler(cle, modele, CONSIGNE_TICKET, photos)
+        val tab = r.optJSONArray("lignes") ?: JSONArray()
+        val lignes = mutableListOf<LigneTicket>()
+        for (i in 0 until tab.length()) {
+            val o = tab.optJSONObject(i) ?: continue
+            val total = o.nombre("total_ligne") ?: continue
+            val nom = o.optString("nom").ifBlank { o.optString("nom_fr") }
+            lignes += LigneTicket(
+                UUID.randomUUID().toString(), nom, o.optString("nom_fr"),
+                (o.nombre("quantite") ?: 1.0).let { if (it <= 0) 1.0 else it },
+                o.nombre("prix_unitaire"), total, kotlin.math.abs(o.nombre("remise") ?: 0.0),
+            )
+        }
+        if (lignes.isEmpty()) throw GeminiErreur("Je n'ai trouvé aucun article sur ce ticket. Reprends la photo bien à plat, avec de la lumière, tout le ticket visible.")
+        return Ticket(
+            r.optString("magasin"), r.optString("date"), r.optString("devise").ifBlank { "THB" },
+            r.nombre("total"), kotlin.math.abs(r.nombre("remises_globales") ?: 0.0), lignes,
+        )
+    }
+
+    /** ligne du ticket -> étiquette. Si Gemini est injoignable, on se rabat sur la ressemblance des noms et des prix. */
+    suspend fun apparier(cle: String, modele: String, etiquettes: List<Etiquette>, ticket: Ticket): Map<String, String> {
+        if (etiquettes.isEmpty()) return emptyMap()
+        return try {
+            val e = JSONArray(); for (x in etiquettes) e.put(JSONObject().put("id", x.id).put("nom", x.nom).put("nom_fr", x.nomFr).put("prix", x.prix))
+            val l = JSONArray(); for (x in ticket.lignes) l.put(JSONObject().put("id", x.id).put("nom", x.nom).put("nom_fr", x.nomFr).put("quantite", x.quantite).put("total", x.total))
+            val donnees = JSONObject().put("etiquettes", e).put("lignes_ticket", l).toString()
+            val r = appeler(cle, modele, CONSIGNE_APPARIER, emptyList(), donnees)
+            val tab = r.optJSONArray("paires") ?: JSONArray()
+            val idsE = etiquettes.map { it.id }.toSet(); val idsL = ticket.lignes.map { it.id }.toSet()
+            val res = LinkedHashMap<String, String>(); val prises = mutableSetOf<String>()
+            for (i in 0 until tab.length()) {
+                val o = tab.optJSONObject(i) ?: continue
+                val li = o.optString("ligne"); val et = o.optString("etiquette")
+                if (li in idsL && et in idsE && li !in res && et !in prises) { res[li] = et; prises += et }
+            }
+            res
+        } catch (e: GeminiErreur) {
+            Rapprocher.apparierLocal(etiquettes, ticket)
+        }
+    }
+}
