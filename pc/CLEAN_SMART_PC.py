@@ -20,7 +20,7 @@ import cs_core as C
 import cs_scan as S
 from cs_core import T, fmt_octets, fmt_nombre, pluriel, TXT
 from cs_ui import (Avancement, Defilant, GrosBouton, carte, dessiner_anneau, couleur_note, fenetre_choix, fenetre_resume,
-                   ligne_info, lien, police, titre_section, ouvrir_fichier)
+                   ligne_info, lien, police, titre_section, ouvrir_fichier, avec_icone)
 import cs_ui as U
 
 
@@ -59,7 +59,7 @@ class App(tk.Tk):
         self.tete.pack_propagate(False)
         self.btn_retour = tk.Label(self.tete, text="‹ " + T("Retour"), bg=U.BLEU, fg="white", font=police(14, True), cursor="hand2", padx=18)
         self.btn_retour.bind("<Button-1>", lambda e: self.accueil())
-        self.titre = tk.Label(self.tete, text="CLEAN SMART", bg=U.BLEU, fg="white", font=police(22, True))
+        self.titre = tk.Label(self.tete, text="CLEAN SMART", bg=U.BLEU, fg="white", font=police(22, True), compound="left")
         self.titre.place(relx=0.5, rely=0.5, anchor="center")
         aide = tk.Label(self.tete, text="❓", bg=U.BLEU, fg="#FF8A80", font=police(20, True), cursor="hand2", padx=16)
         aide.pack(side="right")
@@ -76,7 +76,7 @@ class App(tk.Tk):
     def nouvel_ecran(self, titre="CLEAN SMART", retour=True):
         for w in self.zone.winfo_children():
             w.destroy()
-        self.titre.configure(text=titre)
+        avec_icone(self.titre, titre, 36)
         if retour:
             self.btn_retour.configure(text="‹ " + T("Retour"))
             self.btn_retour.place(x=0, rely=0.5, anchor="w")
@@ -92,7 +92,7 @@ class App(tk.Tk):
         """Écran d'avancement + travail dans un fil ; `apres(travail)` quand c'est fini (bandeau TERMINÉ affiché d'abord)."""
         for w in self.zone.winfo_children():
             w.destroy()
-        self.titre.configure(text=titre)
+        avec_icone(self.titre, titre, 36)
         self.btn_retour.place_forget()
         t = C.Travail(titre)
         cadre = tk.Frame(self.zone, bg=U.FOND, padx=24, pady=14)
@@ -172,7 +172,8 @@ class App(tk.Tk):
                   ("👯", T("Doublons de fichiers"), self.doublons, U.VIOLET), ("🧊", T("Vider les caches"), self.caches, "#2D62B8"),
                   ("✉️", T("Mails"), self.mails_ecran, U.ROUGE), ("📇", T("Contacts"), self.contacts, "#5D6B82")]
         for i, (em, nom, cmd, col) in enumerate(outils):
-            t = tk.Label(grille, text="%s\n%s" % (em, nom), bg=col, fg="white", font=police(14, True), cursor="hand2", pady=16, wraplength=260)
+            t = tk.Label(grille, text=nom, bg=col, fg="white", font=police(14, True), cursor="hand2", pady=16, wraplength=260)
+            avec_icone(t, em + " " + nom, 56, compound="top")
             t.grid(row=i // 3, column=i % 3, sticky="nsew", padx=5, pady=5)
             t.bind("<Button-1>", lambda e, c=cmd: c())
         for k in range(3):
@@ -513,6 +514,8 @@ class App(tk.Tk):
                 e = tk.Entry(f, font=police(13), width=34, show="•" if cle == "mdp" else "")
                 if cle == "adresse":
                     e.insert(0, self.reglages.get("mail_adresse", ""))
+                if cle == "mdp" and self.reglages.get("mail_mdp"):
+                    e.insert(0, C.Secret.dechiffrer(self.reglages.get("mail_mdp")))
             e.pack(side="left")
             champs[cle] = e
         note = tk.Label(c, text="", bg=U.CARTE, fg=U.ORANGE, font=police(11), anchor="w", justify="left", wraplength=900)
@@ -525,7 +528,18 @@ class App(tk.Tk):
             note.configure(text=T(n) if n else "")
         champs["fourn"].bind("<<ComboboxSelected>>", majf)
         majf()
-        tk.Label(c, text=T("Ton mot de passe n'est jamais enregistré."), bg=U.CARTE, fg=U.GRIS, font=police(11), anchor="w").pack(fill="x", pady=(6, 0))
+        retenir = tk.BooleanVar(value=bool(self.reglages.get("mail_mdp")) or self.reglages.get("mail_retenir", True))
+        tk.Checkbutton(c, text=T("🔒 Retenir mon mot de passe sur ce PC (chiffré par Windows, lisible seulement par toi)"), variable=retenir, bg=U.CARTE,
+                       activebackground=U.CARTE, font=police(12), selectcolor="white").pack(anchor="w", pady=(6, 0))
+        liens = tk.Frame(c, bg=U.CARTE)
+        liens.pack(fill="x", pady=(4, 0))
+        lien(liens, T("🔑 Créer mon mot de passe d'application Gmail"), lambda: webbrowser.open("https://myaccount.google.com/apppasswords")).pack(side="left")
+        if self.reglages.get("mail_mdp"):
+            def oublier():
+                self.reglages.set("mail_mdp", "")
+                champs["mdp"].delete(0, "end")
+                note.configure(text=T("Mot de passe oublié : il n'est plus gardé sur ce PC."))
+            lien(liens, T("🗑 Oublier mon mot de passe"), oublier, couleur=U.GRIS).pack(side="left", padx=20)
 
         def go():
             hote, adr, mdp = champs["hote"].get().strip(), champs["adresse"].get().strip(), champs["mdp"].get()
@@ -534,6 +548,8 @@ class App(tk.Tk):
                 return
             self.reglages.set("mail_fournisseur", champs["fourn"].get())
             self.reglages.set("mail_adresse", adr)
+            self.reglages.set("mail_retenir", bool(retenir.get()))
+            self.reglages.set("mail_mdp", C.Secret.chiffrer(mdp) if retenir.get() else "")
             self._mails_analyser(hote, adr, mdp, ensuite)
         GrosBouton(c, T("🔎 Me connecter et regarder"), go, U.ROUGE).pack(fill="x", pady=(12, 0))
 
@@ -675,7 +691,7 @@ class App(tk.Tk):
 
     # ------------------------------------------------------------------ mettre à l'abri
 
-    def abri(self, ensuite=None):
+    def abri(self, ensuite=None, passer=False):
         ensuite = ensuite or self.accueil
         corps = self.nouvel_ecran(T("🛟 Mettre à l'abri ce qui compte"))
         h = C.maison()
@@ -739,6 +755,8 @@ class App(tk.Tk):
                 self.resume(T("🛟 Mis à l'abri"), lignes, ensuite)
             self.lancer(T("🛟 Je mets à l'abri"), S.mettre_a_l_abri, (srcs, dest["v"]), fin)
         GrosBouton(c, T("🛟 Mettre à l'abri maintenant"), go, "#2D62B8").pack(fill="x", pady=(14, 0))
+        if passer:
+            GrosBouton(corps, T("Passer cette étape ›"), ensuite, "#8D93A8", taille=13).pack(fill="x", pady=(10, 0))
 
     # ------------------------------------------------------------------ ménage complet
 
@@ -766,10 +784,7 @@ class App(tk.Tk):
         self.photos(ensuite=self._menage_5)
 
     def _menage_5(self):
-        if self.reglages.get("dossier_sauvegarde"):
-            self.abri(ensuite=self._menage_bilan)
-        else:
-            self._menage_bilan()
+        self.abri(ensuite=self._menage_bilan, passer=True)
 
     def _menage_bilan(self):
         corps = self.nouvel_ecran(T("✨ Ménage complet"), retour=False)

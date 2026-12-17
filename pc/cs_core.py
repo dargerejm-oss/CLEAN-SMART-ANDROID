@@ -14,7 +14,7 @@ import sys
 import threading
 import time
 
-VERSION = "2.0.0"
+VERSION = "2.1.0"
 DEPOT = "dargerejm-oss/CLEAN-SMART-ANDROID"
 
 # ------------------------------------------------------------------------------------------------ chemins
@@ -336,3 +336,48 @@ def est_protege(reglages, chemin):
         if c == pn or c.startswith(pn.rstrip("\\/") + os.sep):
             return True
     return False
+
+
+# ------------------------------------------------------------------------------------------------ mot de passe retenu (chiffré par Windows)
+
+class Secret:
+    """Garde un mot de passe sur ce PC : chiffré par Windows (DPAPI) pour ton compte Windows seulement.
+    Un autre utilisateur ou un autre PC ne peut pas le relire, même en copiant le fichier de réglages."""
+
+    @staticmethod
+    def _dpapi(donnees, chiffrer):
+        import ctypes
+        from ctypes import wintypes
+
+        class BLOB(ctypes.Structure):
+            _fields_ = [("cbData", wintypes.DWORD), ("pbData", ctypes.POINTER(ctypes.c_char))]
+
+        entree = BLOB(len(donnees), ctypes.cast(ctypes.create_string_buffer(donnees, len(donnees)), ctypes.POINTER(ctypes.c_char)))
+        sortie = BLOB()
+        f = ctypes.windll.crypt32.CryptProtectData if chiffrer else ctypes.windll.crypt32.CryptUnprotectData
+        if not f(ctypes.byref(entree), None, None, None, None, 0, ctypes.byref(sortie)):
+            raise OSError("DPAPI")
+        try:
+            return ctypes.string_at(sortie.pbData, sortie.cbData)
+        finally:
+            ctypes.windll.kernel32.LocalFree(sortie.pbData)
+
+    @staticmethod
+    def chiffrer(texte):
+        import base64
+        brut = texte.encode("utf-8")
+        if sys.platform.startswith("win"):
+            return "dpapi:" + base64.b64encode(Secret._dpapi(brut, True)).decode("ascii")
+        return "essai:" + base64.b64encode(brut).decode("ascii")      # hors Windows (essais seulement)
+
+    @staticmethod
+    def dechiffrer(valeur):
+        import base64
+        try:
+            if valeur.startswith("dpapi:") and sys.platform.startswith("win"):
+                return Secret._dpapi(base64.b64decode(valeur[6:]), False).decode("utf-8")
+            if valeur.startswith("essai:"):
+                return base64.b64decode(valeur[6:]).decode("utf-8")
+        except Exception:
+            pass
+        return ""

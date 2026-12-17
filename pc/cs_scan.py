@@ -786,7 +786,10 @@ def calculer_sante(reglages):
     total, libre = disque()
     parts = []
     ratio = (libre / total) if total else 0.25
-    p_place = int(40 * min(1.0, max(0.0, ratio / 0.25)))
+    # Sur un gros disque de PC, 25 % libres est irréaliste (930 Go -> 232 Go) : on donne tous les points à partir de
+    # 15 % libres OU de 120 Go libres, le plus facile des deux.
+    objectif = max(ratio / 0.15, libre / (120 * 1024 ** 3))
+    p_place = int(40 * min(1.0, max(0.0, objectif)))
     parts.append((40 - p_place, "menage", "libère de la place avec le Ménage complet"))
     dossier = reglages.get("dossier_sauvegarde")
     derniere = reglages.get("derniere_sauvegarde", 0)

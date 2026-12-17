@@ -92,12 +92,89 @@ class Defilant(tk.Frame):
 
 # ------------------------------------------------------------------------------------------------ boutons et cartes
 
+# ------------------------------------------------------------------------------------------------ émojis en couleur
+# Tk (Windows) dessine les émojis en petits traits noirs. On les dessine donc nous-mêmes en couleur (Pillow + police Segoe UI Emoji).
+
+_EMOJIS_BMP = set("✨✅⚠❓✏➕➖⏹⬆✉❌⭐❤☑✔")
+_CACHE_ICONES = {}
+_POLICE_EMOJI = []
+
+
+def _separer(texte):
+    """('📸 Photos') -> ('📸', 'Photos') ; sans émoji au début -> (None, texte)."""
+    if not texte:
+        return None, texte
+    c = texte[0]
+    if ord(c) >= 0x1F000 or c in _EMOJIS_BMP:
+        i = 1
+        while i < len(texte) and texte[i] in "\uFE0F\u200D":
+            i += 1
+        return texte[:i], texte[i:].lstrip()
+    return None, texte
+
+
+def _charger_police_emoji():
+    if _POLICE_EMOJI:
+        return _POLICE_EMOJI[0]
+    from PIL import ImageFont
+    essais = [(os.path.join(os.environ.get("WINDIR", "C:/Windows"), "Fonts", "seguiemj.ttf"), 128),
+              ("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)]
+    for chemin, t in essais:
+        try:
+            if os.path.exists(chemin):
+                _POLICE_EMOJI.append((ImageFont.truetype(chemin, t), t))
+                return _POLICE_EMOJI[0]
+        except Exception:
+            pass
+    _POLICE_EMOJI.append(None)
+    return None
+
+
+def icone(emoji, px):
+    """Émoji en couleur, `px` pixels de haut ; None si la police couleur manque (on garde alors le texte)."""
+    cle = (emoji, px)
+    if cle in _CACHE_ICONES:
+        return _CACHE_ICONES[cle]
+    res = None
+    try:
+        from PIL import Image, ImageDraw, ImageTk
+        f = _charger_police_emoji()
+        if f:
+            police_, t = f
+            im = Image.new("RGBA", (t * 2, t * 2), (0, 0, 0, 0))
+            ImageDraw.Draw(im).text((t // 2, t // 4), emoji, font=police_, embedded_color=True)
+            box = im.getbbox()
+            if box:
+                im = im.crop(box)
+                k = px / max(im.size)
+                im = im.resize((max(1, int(im.width * k)), max(1, int(im.height * k))), Image.LANCZOS)
+                res = ImageTk.PhotoImage(im)
+    except Exception:
+        res = None
+    _CACHE_ICONES[cle] = res
+    return res
+
+
+def avec_icone(widget, texte, px=26, compound="left"):
+    """Met `texte` sur le widget ; si il commence par un émoji, il est montré en couleur (image) à côté du texte."""
+    em, reste = _separer(texte)
+    img = icone(em, px) if em else None
+    if img is not None:
+        widget._icone = img
+        tk.Label.configure(widget, image=img, text=(" " + reste) if (compound == "left" and reste) else reste, compound=compound)
+    else:
+        widget._icone = None
+        tk.Label.configure(widget, image="", text=texte, compound="none")
+
+
 class GrosBouton(tk.Label):
     """Gros bouton de couleur (un Label : les boutons ttk ignorent la couleur sous Windows)."""
 
     def __init__(self, parent, texte, commande, couleur=VIOLET, taille=15, actif=True, **kw):
         super().__init__(parent, text=texte, bg=couleur if actif else CARTE2, fg=BLANC if actif else GRIS,
                          font=police(taille, True), cursor="hand2" if actif else "arrow", pady=12, padx=14, wraplength=900, **kw)
+        self._px = int(taille * 2.0)
+        avec_icone(self, texte, self._px)
         self.couleur = couleur
         self.commande = commande
         self.actif = actif
@@ -105,6 +182,12 @@ class GrosBouton(tk.Label):
             self.bind("<Button-1>", lambda e: self.commande())
             self.bind("<Enter>", lambda e: self.configure(bg=_assombrir(self.couleur)))
             self.bind("<Leave>", lambda e: self.configure(bg=self.couleur))
+
+    def configure(self, cnf=None, **kw):
+        if "text" in kw and hasattr(self, "_px"):
+            t = kw.pop("text")
+            avec_icone(self, t, self._px)
+        return super().configure(cnf, **kw)
 
     def activer(self, oui):
         self.actif = oui
@@ -121,6 +204,7 @@ def _assombrir(hexa, f=0.85):
 
 def lien(parent, texte, commande, couleur=BLEU, taille=11, fond=None):
     l = tk.Label(parent, text=texte, fg=couleur, bg=fond or parent.cget("bg"), font=police(taille, True), cursor="hand2", anchor="w")
+    avec_icone(l, texte, int(taille * 2.0))
     l.bind("<Button-1>", lambda e: commande())
     return l
 
@@ -142,6 +226,10 @@ def ligne_info(parent, emoji, titre, sous="", commande=None, fond=CARTE):
     f = tk.Frame(parent, bg=fond, cursor="hand2" if commande else "arrow")
     f.pack(fill="x", pady=4)
     pastille = tk.Label(f, text=emoji, bg=CARTE2, font=(POLICE, 18), width=3, height=1)
+    _im = icone(emoji, 30) if emoji else None
+    if _im is not None:
+        pastille.configure(image=_im, text="", width=54, height=42)
+        pastille._icone = _im
     pastille.pack(side="left", padx=(0, 12))
     c = tk.Frame(f, bg=fond)
     c.pack(side="left", fill="x", expand=True)
@@ -184,50 +272,252 @@ def couleur_note(note):
 
 # ------------------------------------------------------------------------------------------------ sablier 3D + barre
 
-class Sablier(tk.Canvas):
-    """Un sablier qui se vide : le sable change de couleur avec l'avancement, des grains tombent en continu."""
+class Sablier(tk.Label):
+    """Le sablier 3D de l'appli Android (même dessin, mêmes couleurs, même mouvement) : verre avec reflets, socles en bois,
+    sable qui passe du rouge au vert, filet et grains qui tombent, léger balancement permanent et deux grands balancements à la fin.
+    Dessiné en haute définition (Pillow) puis réduit : bords lisses, et le sable reste TOUJOURS dans le verre (découpé à la forme des ampoules)."""
+
+    BASE_L, BASE_H = 150.0, 220.0
+    SUR = 2          # dessin 2 fois plus fin, puis réduit
 
     def __init__(self, parent, taille=170, fond=CARTE):
-        super().__init__(parent, width=taille * 0.75, height=taille, bg=fond, highlightthickness=0)
-        self.h = taille
-        self.w = taille * 0.75
+        self.largeur = int(taille * 150 / 220)
+        self.hauteur = int(taille)
+        super().__init__(parent, bg=fond, bd=0, highlightthickness=0, width=self.largeur, height=self.hauteur)
+        self.fond = fond
         self.p = 0.0
+        self.vivant = True
         self.t0 = time.time()
+        self.t_fini = None
+        self._img = None
+        self._fixes = None
+        self.bind("<Destroy>", self._detruit)
+        self._actif = True
+        self._boucle()
 
+    # ---------------------------------------------------------------- interface
     def dessiner(self, p, vivant=True):
-        self.delete("all")
-        w, h = self.w, self.h
-        cx = w / 2
-        haut, bas = 10, h - 10
-        mid = h / 2
-        gauche, droite = 14, w - 14
-        col = couleur_sable(p)
-        # verre (reflet clair)
-        self.create_polygon(gauche, haut, droite, haut, cx + 6, mid, droite, bas, gauche, bas, cx - 6, mid, fill="#EAF2FB", outline="#5C7A99", width=3)
-        # sable du haut : triangle qui rétrécit
-        reste = 1 - p
-        if reste > 0.01:
-            hh = (mid - haut - 6) * reste
-            y0 = mid - 6 - hh
-            demi = (droite - gauche) / 2 * (1 - (mid - 6 - y0) / (mid - haut) * 0.92)
-            self.create_polygon(cx - demi, y0, cx + demi, y0, cx + 4, mid - 6, cx - 4, mid - 6, fill=col, outline="")
-        # sable du bas : tas qui monte
-        if p > 0.01:
-            hb = (bas - mid - 6) * p
-            y1 = bas - hb
-            demi = (droite - gauche) / 2 * (hb / (bas - mid) * 0.9 + 0.1)
-            self.create_polygon(cx - (droite - gauche) / 2 + 4, bas - 2, cx + (droite - gauche) / 2 - 4, bas - 2, cx + demi, y1, cx - demi, y1, fill=col, outline="")
-        # filet de grains
-        if vivant and p < 1:
-            t = (time.time() - self.t0) * 6
-            for k in range(5):
-                y = mid - 4 + ((t + k * 7) % 28) * ((bas - mid - 10) * p + 6) / 28
-                self.create_oval(cx - 2, y, cx + 2, y + 4, fill=col, outline="")
-        # reflet
-        self.create_line(gauche + 8, haut + 10, gauche + 8, mid - 14, fill="#FFFFFF", width=3)
-        # socles
-        self.create_rectangle(gauche - 6, haut - 8, droite + 6, haut, fill="#6D4C41", outline="")
-        self.create_rectangle(gauche - 6, bas, droite + 6, bas + 8, fill="#6D4C41", outline="")
+        self.p = max(0.0, min(1.0, p))
+        self.vivant = vivant
+        if self.p >= 1.0 and self.t_fini is None:
+            self.t_fini = time.time()
+        if self.p < 1.0:
+            self.t_fini = None
+
+    def _detruit(self, e):
+        if e.widget is self:
+            self._actif = False
+
+    def _boucle(self):
+        if not self._actif:
+            return
+        try:
+            self._rendre()
+        except Exception:
+            pass
+        self.after(40, self._boucle)
+
+    # ---------------------------------------------------------------- dessin
+    def _preparer(self, K):
+        """Formes et dégradés qui ne bougent jamais (calculés une fois)."""
+        from PIL import Image, ImageDraw
+        import numpy as np
+        W, H = int(150 * K), int(220 * K)
+
+        def cubique(p0, p1, p2, p3, n=24):
+            return [((1 - t) ** 3 * p0[0] + 3 * (1 - t) ** 2 * t * p1[0] + 3 * (1 - t) * t * t * p2[0] + t ** 3 * p3[0],
+                     (1 - t) ** 3 * p0[1] + 3 * (1 - t) ** 2 * t * p1[1] + 3 * (1 - t) * t * t * p2[1] + t ** 3 * p3[1])
+                    for t in [i / n for i in range(n + 1)]]
+
+        haut = [(30, 28), (120, 28)] + cubique((120, 28), (120, 70), (88, 92), (80, 110))[1:] + [(70, 110)] + \
+               cubique((70, 110), (62, 92), (30, 70), (30, 28))[1:]
+        bas = [(70, 110), (80, 110)] + cubique((80, 110), (88, 128), (120, 150), (120, 192))[1:] + [(30, 192)] + \
+              cubique((30, 192), (30, 150), (62, 128), (70, 110))[1:]
+
+        def masque(pts):
+            m = Image.new("L", (W, H), 0)
+            ImageDraw.Draw(m).polygon([(x * K, y * K) for x, y in pts], fill=255)
+            return m
+
+        f = {"K": K, "W": W, "H": H, "haut": haut, "bas": bas, "m_haut": masque(haut), "m_bas": masque(bas), "cubique": cubique}
+
+        # reflet doux sur le sable (radial blanc .45 -> transparent, centre (55,60), rayon 120)
+        ys, xs = np.mgrid[0:H, 0:W]
+        d = np.sqrt((xs - 55 * K) ** 2 + (ys - 60 * K) ** 2) / (120 * K)
+        a = np.clip(1 - d, 0, 1) * 0.45
+        refl = np.zeros((H, W, 4), np.uint8)
+        refl[..., :3] = 255
+        refl[..., 3] = (a * 255).astype(np.uint8)
+        f["reflet"] = Image.fromarray(refl, "RGBA")
+
+        # verre : dégradé horizontal blanc .75 / bleu clair / bleu / blanc .6
+        stops = [(0.0, (255, 255, 255, 191)), (1 / 3, (0xCF, 0xE9, 0xF5, 0x40)), (2 / 3, (0x9F, 0xD0, 0xE8, 0x2E)), (1.0, (255, 255, 255, 153))]
+        col = np.zeros((W, 4), np.float32)
+        for i in range(W):
+            t = i / max(1, W - 1)
+            for (t1, c1), (t2, c2) in zip(stops, stops[1:]):
+                if t <= t2:
+                    k = (t - t1) / (t2 - t1)
+                    col[i] = [c1[j] + (c2[j] - c1[j]) * k for j in range(4)]
+                    break
+        verre = np.repeat(col[None, :, :], H, axis=0).astype(np.uint8)
+        f["verre"] = Image.fromarray(verre, "RGBA")
+        return f
+
+    @staticmethod
+    def _bois(K, x0, y0, x1, y1):
+        """Rectangle arrondi en bois (dégradé vertical A1672F -> 7B4A1D -> 4E2C0E)."""
+        from PIL import Image, ImageDraw
+        import numpy as np
+        w, h = int((x1 - x0) * K), int((y1 - y0) * K)
+        cols = [(0xA1, 0x67, 0x2F), (0x7B, 0x4A, 0x1D), (0x4E, 0x2C, 0x0E)]
+        arr = np.zeros((h, w, 4), np.uint8)
+        for j in range(h):
+            t = j / max(1, h - 1) * 2
+            i = min(int(t), 1)
+            k = t - i
+            c = [cols[i][q] + (cols[i + 1][q] - cols[i][q]) * k for q in range(3)]
+            arr[j, :, :3] = c
+        arr[..., 3] = 255
+        im = Image.fromarray(arr, "RGBA")
+        m = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(m).rounded_rectangle([0, 0, w - 1, h - 1], radius=int(6 * K), fill=255)
+        im.putalpha(m)
+        return im
+
+    def _statiques(self, K):
+        """Calques qui ne changent jamais : le fond (ombre + socle du bas) et l'avant (verre, contour, reflets, socle du haut)."""
+        from PIL import Image, ImageDraw, ImageChops
+        f = self._fixes
+        W, H = f["W"], f["H"]
+        bois_bas = self._bois(K, 16, 196, 134, 212)
+        bois_haut = self._bois(K, 18, 14, 132, 30)
+        fond = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(fond).ellipse([13 * K, 205 * K, 137 * K, 219 * K], fill=(0, 0, 0, 56))
+        fond.alpha_composite(bois_bas, (int(16 * K), int(196 * K)))
+        avant = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        for nom in ("haut", "bas"):
+            v = f["verre"].copy()
+            v.putalpha(ImageChops.multiply(v.getchannel("A"), f["m_" + nom]))
+            avant = Image.alpha_composite(avant, v)
+        trait = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dt = ImageDraw.Draw(trait)
+        for nom in ("haut", "bas"):
+            pts = [(x * K, y * K) for x, y in f[nom]]
+            dt.line(pts + [pts[0]], fill=(0x8F, 0xB9, 0xCC, 255), width=max(1, int(2.5 * K)), joint="curve")
+        avant = Image.alpha_composite(avant, trait)
+        cub = f["cubique"]
+        refl = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dr = ImageDraw.Draw(refl)
+        for pts, al, ep in ((cub((40, 36), (42, 66), (60, 84), (66, 104)), 191, 5), (cub((40, 184), (42, 160), (52, 148), (58, 138)), 115, 4)):
+            P = [(x * K, y * K) for x, y in pts]
+            dr.line(P, fill=(255, 255, 255, al), width=int(ep * K), joint="curve")
+            r = ep * K / 2
+            for (x, y) in (P[0], P[-1]):
+                dr.ellipse([x - r, y - r, x + r, y + r], fill=(255, 255, 255, al))
+        avant = Image.alpha_composite(avant, refl)
+        avant.alpha_composite(bois_haut, (int(18 * K), int(14 * K)))
+        lis = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        dl = ImageDraw.Draw(lis)
+        dl.rounded_rectangle([18 * K, 14 * K, 132 * K, 18 * K], radius=int(2 * K), fill=(255, 255, 255, 64))
+        dl.rounded_rectangle([16 * K, 196 * K, 134 * K, 200 * K], radius=int(2 * K), fill=(255, 255, 255, 64))
+        avant = Image.alpha_composite(avant, lis)
+        f["fond"], f["avant"] = fond, avant
+
+    def _sable(self, K, p, couleur):
+        """Le sable (haut + bas), découpé à la forme du verre. Gardé en mémoire tant que l'avancement ne change pas d'un demi-pour-cent."""
+        from PIL import Image, ImageDraw, ImageChops
+        f = self._fixes
+        W, H = f["W"], f["H"]
+        cle = (round(p * 200), couleur)
+        if f.get("sable_cle") == cle:
+            return f["sable_img"]
+        rgb = tuple(int(couleur[i:i + 2], 16) for i in (1, 3, 5))
+        res = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+
+        def sable_dans(masque_verre, forme_fn):
+            nonlocal res
+            zone = Image.new("L", (W, H), 0)
+            forme_fn(ImageDraw.Draw(zone))
+            zone = ImageChops.multiply(zone, masque_verre)         # le sable ne sort jamais du verre
+            calque = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            calque.paste(Image.new("RGBA", (W, H), rgb + (255,)), (0, 0), zone)
+            rf = f["reflet"].copy()
+            rf.putalpha(ImageChops.multiply(rf.getchannel("A"), zone))
+            res = Image.alpha_composite(Image.alpha_composite(res, calque), rf)
+
+        h = 82.0 * (1 - p)
+        if h > 0.5:
+            sable_dans(f["m_haut"], lambda d: d.rectangle([20 * K, (110 - h) * K, 130 * K, 110 * K], fill=255))
+        if p > 0.005:
+            def tas(d):
+                y = 192 - 58 * p
+                bas_y = 192 - 70 * p - 6
+                ts = [i / 16 for i in range(17)]
+                pts = [(20, 192), (130, 192), (130, y)]
+                pts += [((1 - t) ** 2 * 130 + 2 * (1 - t) * t * 100 + t * t * 75, (1 - t) ** 2 * y + 2 * (1 - t) * t * y + t * t * bas_y) for t in ts]
+                pts += [((1 - t) ** 2 * 75 + 2 * (1 - t) * t * 50 + t * t * 20, (1 - t) ** 2 * bas_y + 2 * (1 - t) * t * y + t * t * y) for t in ts]
+                d.polygon([(x * K, yy * K) for x, yy in pts], fill=255)
+            sable_dans(f["m_bas"], tas)
+        f["sable_cle"], f["sable_img"] = cle, res
+        return res
+
+    def _rendre(self):
+        from PIL import Image, ImageDraw, ImageTk
+        import math
+        K = self.SUR * self.largeur / 150.0
+        if self._fixes is None or self._fixes["K"] != K:
+            self._fixes = self._preparer(K)
+            self._statiques(K)
+        f = self._fixes
+        W, H = f["W"], f["H"]
+        p = self.p
+        now = time.time()
+        ms = (now - self.t0) * 1000.0
+        ph = (ms % 1400.0) / 1400.0
+        couleur = couleur_sable(p)
+        rgb = tuple(int(couleur[i:i + 2], 16) for i in (1, 3, 5))
+
+        img = f["fond"].copy()
+        img.alpha_composite(self._sable(K, p, couleur))
+        if p < 1.0:    # filet (pointillés qui défilent) et grains qui tombent, par-dessus le sable
+            fil = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            d = ImageDraw.Draw(fil)
+            fond = 192 - 70 * p - 6
+            y = 108 - ph * 7
+            while y < fond:
+                ya, yb = max(y, 108), min(y + 3, fond)
+                if yb > ya:
+                    d.rectangle([(75 - 1.3) * K, ya * K, (75 + 1.3) * K, yb * K], fill=rgb + (255,))
+                y += 7
+            for i in range(7):
+                ff = (ph + i / 7.0) % 1.0
+                yy = 112 + (fond - 112) * ff * ff
+                xx = 75 + math.sin(i * 2.1 + ff * 6) * 1.4
+                al = int(255 * (1 - 0.4 * ff * ff))
+                r = 2.1 * K
+                d.ellipse([xx * K - r, yy * K - r, xx * K + r, yy * K + r], fill=rgb + (al,))
+            img.alpha_composite(fil)
+        img.alpha_composite(f["avant"])
+
+        # balancement : léger en permanence + grand à la fin (2 fois)
+        angle = 2.5 * math.sin(ms / 450.0)
+        if self.t_fini is not None:
+            t = (now - self.t_fini) * 1000.0
+            seg = [(300, 0, -8), (400, -8, 8), (300, 8, 0)] * 2
+            for dur, a0, a1 in seg:
+                if t < dur:
+                    angle += a0 + (a1 - a0) * (t / dur)
+                    break
+                t -= dur
+        if abs(angle) > 0.05:
+            img = img.rotate(angle, resample=Image.BILINEAR, center=(W / 2, H / 2))
+        img = img.resize((self.largeur, self.hauteur), Image.BILINEAR if self.SUR <= 2 else Image.LANCZOS)
+        fondrgb = tuple(int(self.fond[i:i + 2], 16) for i in (1, 3, 5)) if self.fond.startswith("#") else (255, 255, 255)
+        sortie = Image.new("RGBA", img.size, fondrgb + (255,))
+        sortie.alpha_composite(img)
+        self._img = ImageTk.PhotoImage(sortie.convert("RGB"))
+        self.configure(image=self._img)
 
 
 class BarreProgres(tk.Canvas):
@@ -281,7 +571,9 @@ class Avancement(tk.Frame):
         self.attente_fin = attente_fin
         self.suite_lancee = False
         c = carte(self, pady=14)
-        tk.Label(c, text=titre or travail.titre, bg=CARTE, fg=BLEU, font=police(20, True)).pack(anchor="w")
+        _t = tk.Label(c, text="", bg=CARTE, fg=BLEU, font=police(20, True))
+        avec_icone(_t, titre or travail.titre, 36)
+        _t.pack(anchor="w")
         ligne = tk.Frame(c, bg=CARTE)
         ligne.pack(fill="x", pady=10)
         self.sablier = Sablier(ligne)
