@@ -1,5 +1,6 @@
 package com.jmdargere.cleansmart.data
 
+import android.content.ContentUris
 import android.content.ContentValues
 import android.content.Context
 import android.provider.ContactsContract
@@ -122,8 +123,9 @@ class ContactsCleaner(ctx: Context) {
         return out
     }
 
+    /** 2.3.22 : suppression par l'adresse de chaque fiche (Contacts/ID) ; la suppression par « _id=? » sur Contacts.CONTENT_URI peut ne rien supprimer sans erreur. Retourne le nombre de fiches vraiment supprimees. */
     fun delete(ids: List<Long>): Int =
-        ids.sumOf { cr.delete(Contacts.CONTENT_URI, Contacts._ID + "=?", arrayOf(it.toString())) }
+        ids.sumOf { runCatching { cr.delete(ContentUris.withAppendedId(Contacts.CONTENT_URI, it), null, null) }.getOrDefault(0) }
 
     /**
      * REUNIR des fiches proches : Android les affiche comme UN seul contact et garde tout (noms, numeros, mails, photos).

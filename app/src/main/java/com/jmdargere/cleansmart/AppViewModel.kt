@@ -603,7 +603,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
         val n = withContext(Dispatchers.IO) { contactsCleaner.delete(ids) }
         contacts = withContext(Dispatchers.IO) { contactsCleaner.scan() }
-        say(Tr.t("✅ %1 doublon(s) supprimé(s)", fmtNum(n)))
+        if (n == 0) say(Tr.t("⚠ Android n'a supprimé aucune fiche. Ouvre l'appli Contacts d'Android pour les supprimer à la main.")) else say(Tr.t("✅ %1 doublon(s) supprimé(s)", fmtNum(n)))
     }
 
     /** 2.3.16 : REUNIR les fiches proches (meme numero, noms differents). Rien n'est efface : Android les montre comme un seul contact. */
@@ -627,7 +627,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
         val n = withContext(Dispatchers.IO) { contactsCleaner.delete(ids) }
         contacts = withContext(Dispatchers.IO) { contactsCleaner.scan() }
-        say(Tr.t("✅ %1 fiche(s) vide(s) supprimée(s)", fmtNum(n)))
+        if (n == 0) say(Tr.t("⚠ Android n'a supprimé aucune fiche. Ouvre l'appli Contacts d'Android pour les supprimer à la main.")) else say(Tr.t("✅ %1 fiche(s) vide(s) supprimée(s)", fmtNum(n)))
     }
 
     /** 2.3.19 : supprimer les fiches que l'utilisateur a choisies (numeros sans nom, noms sans numero). Le .vcf est fait d'abord si la sauvegarde est active. */
@@ -645,7 +645,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
         val n = withContext(Dispatchers.IO) { contactsCleaner.delete(ids) }
         contacts = withContext(Dispatchers.IO) { contactsCleaner.scan() }
-        say(Tr.t("✅ %1 fiche(s) supprimée(s)", fmtNum(n)))
+        if (n == 0) say(Tr.t("⚠ Android n'a supprimé aucune fiche. Ouvre l'appli Contacts d'Android pour les supprimer à la main.")) else say(Tr.t("✅ %1 fiche(s) supprimée(s)", fmtNum(n)))
     }
 
     // ------------------------------------------------------------------ mails
