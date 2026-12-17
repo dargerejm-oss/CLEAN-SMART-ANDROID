@@ -142,10 +142,13 @@ private fun Accueil(vm: AppViewModel) {
             GrosBouton("📈  Historique des prix", Turquoise, hauteur = 56.dp) { vm.ecran = Ecran.HISTORIQUE }
             GrosBouton("📅  Mon résumé du mois", Orange, hauteur = 56.dp) { vm.ecran = Ecran.MOIS }
         }
+        val ctxV = LocalContext.current
+        val versionNom = remember { runCatching { ctxV.packageManager.getPackageInfo(ctxV.packageName, 0).versionName }.getOrNull() ?: "" }
         if (vm.courses.isNotEmpty()) {
             Text("Mes dernières courses", fontSize = 17.sp, fontWeight = FontWeight.Bold, color = Texte, modifier = Modifier.padding(top = 8.dp))
             vm.courses.forEach { c -> LigneCourse(vm, c) }
         }
+        Text("Version " + versionNom, fontSize = 13.sp, color = Gris, modifier = Modifier.padding(top = 12.dp))
     }
 }
 
