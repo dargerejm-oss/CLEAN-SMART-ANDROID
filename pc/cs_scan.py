@@ -6,11 +6,12 @@ Rien n'est supprimé ici sans que l'appelant l'ait demandé : les fonctions `che
 """
 import hashlib
 import os
+import sys
 import re
 import shutil
 import time
 
-from cs_core import (CORBEILLE, est_protege, maison, taille_dossier)
+from cs_core import (CORBEILLE, T, est_protege, maison, taille_dossier)
 
 # ================================================================================================ place
 
@@ -259,6 +260,8 @@ def envoyer_corbeille(travail, chemins, reglages=None):
     """Envoie à la corbeille de Windows (récupérable). Retourne (nombre, octets, échecs)."""
     n = octets = echecs = 0
     total = len(chemins)
+    journal = []
+    travail.journal = journal      # pour pouvoir « annuler ce que je viens de faire »
     for i, p in enumerate(chemins):
         if travail.est_arrete():
             break
@@ -272,9 +275,85 @@ def envoyer_corbeille(travail, chemins, reglages=None):
         if CORBEILLE.envoyer(p):
             n += 1
             octets += t
+            journal.append({"orig": os.path.normpath(p), "secours": CORBEILLE.dernier_secours})
         else:
             echecs += 1
     return n, octets, echecs
+
+
+_SCRIPT_RESTAURER = r"""
+param([string]$fichier)
+$ErrorActionPreference = 'SilentlyContinue'
+$wanted = Get-Content -Raw -Encoding UTF8 $fichier | ConvertFrom-Json
+$sh = New-Object -ComObject Shell.Application
+$bin = $sh.Namespace(10)
+$restaures = @()
+foreach ($it in @($bin.Items())) {
+  $loc = $bin.GetDetailsOf($it, 1)
+  $ext = [IO.Path]::GetExtension($it.Path)
+  foreach ($w in $wanted) {
+    $dir = [IO.Path]::GetDirectoryName($w)
+    $leaf = [IO.Path]::GetFileName($w)
+    if (($loc -eq $dir) -and (($it.Name -eq $leaf) -or (($it.Name + $ext) -eq $leaf))) {
+      $ok = $false
+      foreach ($v in $it.Verbs()) { $n = $v.Name.Replace('&','').ToLower(); if ($n -match 'restaur|restore|undelete|annuler la suppression') { $v.DoIt(); $ok = $true; break } }
+      if (-not $ok) { $it.InvokeVerb('undelete') }
+      $restaures += $w
+      break
+    }
+  }
+}
+Start-Sleep -Milliseconds 600
+$restaures | ConvertTo-Json -Compress
+"""
+
+
+def restaurer_corbeille(travail, entrees):
+    """Remet à leur place d'origine les fichiers envoyés à la corbeille (journal [{orig, secours}]).
+    Retourne (remis, introuvables). Un fichier déjà revenu, ou déjà vidé de la corbeille, est compté « introuvable »."""
+    import json, subprocess, tempfile
+    remis, restant = 0, []
+    a_windows = []
+    for i, e in enumerate(entrees):
+        if travail.est_arrete():
+            break
+        travail.avance(0.4 * i / max(1, len(entrees)), os.path.basename(e["orig"]))
+        if e.get("secours"):
+            try:
+                if os.path.exists(e["secours"]) and not os.path.exists(e["orig"]):
+                    os.makedirs(os.path.dirname(e["orig"]), exist_ok=True)
+                    shutil.move(e["secours"], e["orig"])
+                    remis += 1
+                    continue
+            except Exception:
+                pass
+            restant.append(e["orig"])
+        elif os.path.exists(e["orig"]):
+            remis += 1                      # déjà revenu (tu l'as peut-être remis toi-même)
+        else:
+            a_windows.append(e["orig"])
+    if a_windows and sys.platform.startswith("win"):
+        travail.avance(0.5, T("Je les sors de la corbeille de Windows…"))
+        fich = os.path.join(tempfile.gettempdir(), "cs_restaurer.json")
+        with open(fich, "w", encoding="utf-8") as f:
+            json.dump(a_windows, f)
+        scr = os.path.join(tempfile.gettempdir(), "cs_restaurer.ps1")
+        with open(scr, "w", encoding="utf-8-sig") as f:
+            f.write(_SCRIPT_RESTAURER)
+        try:
+            subprocess.run(["powershell", "-NoProfile", "-ExecutionPolicy", "Bypass", "-File", scr, fich],
+                           capture_output=True, timeout=600, creationflags=0x08000000)
+        except Exception:
+            pass
+        travail.avance(0.9, T("Je vérifie…"))
+        for p in a_windows:
+            if os.path.exists(p):
+                remis += 1
+            else:
+                restant.append(p)
+    else:
+        restant += a_windows
+    return remis, restant
 
 
 # ================================================================================================ doublons de fichiers

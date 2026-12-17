@@ -14,7 +14,7 @@ import sys
 import threading
 import time
 
-VERSION = "2.1.0"
+VERSION = "2.2.0"
 DEPOT = "dargerejm-oss/CLEAN-SMART-ANDROID"
 
 # ------------------------------------------------------------------------------------------------ chemins
@@ -204,9 +204,11 @@ class Corbeille:
 
     def __init__(self):
         self.dossier_secours = os.path.join(dossier_donnees(), "Corbeille Clean Smart")
+        self.dernier_secours = None      # où est allé le dernier fichier si la corbeille de Windows a refusé
 
     def envoyer(self, chemin):
         """Retourne True si le fichier ou le dossier est parti à la corbeille."""
+        self.dernier_secours = None
         try:
             import send2trash
             send2trash.send2trash(os.path.normpath(chemin))
@@ -218,6 +220,7 @@ class Corbeille:
             nom = os.path.basename(chemin.rstrip("\\/")) or "fichier"
             cible = os.path.join(self.dossier_secours, time.strftime("%Y%m%d-%H%M%S-") + nom)
             shutil.move(chemin, cible)
+            self.dernier_secours = cible
             return True
         except Exception:
             return False

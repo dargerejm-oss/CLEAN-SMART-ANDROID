@@ -165,6 +165,9 @@ class App(tk.Tk):
         tk.Label(corps, text=T("Fichiers, photos et mails : je te guide, un écran après l'autre"), bg=U.FOND, fg=U.GRIS, font=police(11)).pack(pady=(4, 8))
         GrosBouton(corps, T("🛟 Mettre à l'abri ce qui compte"), self.abri, "#2D62B8", taille=16).pack(fill="x")
         tk.Label(corps, text=T("Choisis tes photos et tes mails à protéger, même des autres applis."), bg=U.FOND, fg=U.GRIS, font=police(11)).pack(pady=(4, 8))
+        nb_annul = len((self.reglages.get("journal_corbeille") or {}).get("entrees") or [])
+        if nb_annul:
+            GrosBouton(corps, T("↩ Annuler ce que je viens de faire (%1 fichiers)", fmt_nombre(nb_annul)), self.annuler_dernier, "#8D6E00", taille=14).pack(fill="x", pady=(0, 8))
         titre_section(corps, T("PLUS D'OUTILS"))
         grille = tk.Frame(corps, bg=U.FOND)
         grille.pack(fill="x")
@@ -355,15 +358,45 @@ class App(tk.Tk):
                       lambda cles: self._corbeille(cles, T(g.titre), lambda: self.inutiles(ensuite)),
                       avertissement=T("Tout va dans la corbeille de Windows : tu peux les remettre."))
 
+    # ---- annuler ce que je viens de faire ----
+
+    def _noter_journal(self, entrees):
+        if not entrees:
+            return
+        j = self.reglages.get("journal_corbeille") or {"date": 0, "entrees": []}
+        if time.time() - j.get("date", 0) > 3 * 3600:     # une nouvelle série de ménage : on repart de zéro
+            j = {"date": 0, "entrees": []}
+        j["date"] = time.time()
+        j["entrees"] = j["entrees"] + entrees
+        self.reglages.set("journal_corbeille", j)
+
+    def annuler_dernier(self):
+        j = self.reglages.get("journal_corbeille") or {}
+        entrees = j.get("entrees") or []
+        if not entrees:
+            return self.accueil()
+
+        def fin(t):
+            if t.erreur or t.resultat is None:
+                return self.accueil()
+            remis, restant = t.resultat
+            self.reglages.set("journal_corbeille", {"date": 0, "entrees": []} if not restant else {"date": time.time(), "entrees": [e for e in entrees if e["orig"] in set(restant)]})
+            lignes = [T("%1 fichiers remis à leur place d'origine", fmt_nombre(remis))]
+            if restant:
+                lignes.append(T("%1 introuvables dans la corbeille (déjà vidée, ou fichier d'un disque sans corbeille).", fmt_nombre(len(restant))))
+            self.resume(T("↩ Annulé"), lignes, self.accueil)
+        self.lancer(T("↩ Je remets tout en place"), S.restaurer_corbeille, (entrees,), fin)
+
     def _corbeille(self, chemins, titre, ensuite):
         def fin(t):
             if t.erreur or not t.resultat:
                 return ensuite()
             n, octets, echecs = t.resultat
+            self._noter_journal(getattr(t, "journal", []))
             C.noter_libere(self.reglages, octets)
             self.libere_session += octets
             lignes = [T("%1 envoyés à la corbeille de Windows (%2)", fmt_nombre(n), fmt_octets(octets)),
-                      T("Tu peux les remettre depuis la corbeille de Windows.")]
+                      T("Pour tout remettre à sa place : bouton « Annuler ce que je viens de faire » sur l'accueil.")]
             if echecs:
                 lignes.append(T("%1 n'ont pas pu partir (fichier ouvert ?) : ils sont restés en place.", echecs))
             self.resume(titre, lignes, ensuite)
