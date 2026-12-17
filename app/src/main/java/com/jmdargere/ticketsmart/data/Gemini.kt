@@ -10,7 +10,10 @@ import java.net.HttpURLConnection
 import java.net.URL
 import java.util.UUID
 
-class GeminiErreur(message: String) : Exception(message)
+open class GeminiErreur(message: String) : Exception(message)
+
+/** Gemini n'a pas répondu à temps (la connexion elle-même marche). */
+class GeminiLent(message: String) : GeminiErreur(message)
 
 /** Lecture des photos par Gemini (gratuit avec une clé Google AI Studio). Tout le calcul des prix reste dans l'appli. */
 object Gemini {
@@ -55,7 +58,7 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
                 try {
                     cx.requestMethod = "POST"
                     cx.connectTimeout = if (rapide) 10000 else 20000
-                    cx.readTimeout = if (rapide) 25000 else 90000
+                    cx.readTimeout = if (rapide) 35000 else 90000
                     cx.doOutput = true
                     cx.setRequestProperty("Content-Type", "application/json")
                     cx.setRequestProperty("x-goog-api-key", cle.trim())
@@ -82,7 +85,7 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
                 } catch (e: GeminiErreur) {
                     throw e
                 } catch (e: java.net.SocketTimeoutException) {
-                    throw GeminiErreur("Gemini met trop de temps à répondre. Vérifie ta connexion Internet, puis réessaie dans un instant.")
+                    throw GeminiLent("Gemini met trop de temps à répondre. Vérifie ta connexion Internet, puis réessaie dans un instant.")
                 } catch (e: java.io.IOException) {
                     throw GeminiErreur("Pas de connexion à Internet : je ne peux pas lire la photo.")
                 } catch (e: org.json.JSONException) {
@@ -112,7 +115,7 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
     }
 
     /** Test en 2 temps, avec un message précis : 1) la clé et la connexion (simple lecture de la liste des modèles), 2) une vraie petite demande. */
-    suspend fun tester(cle: String, modele: String): String = withContext(Dispatchers.IO) {
+    suspend fun tester(cle: String, modele: String): String /* le modèle qui répond */ = withContext(Dispatchers.IO) {
         if (cle.isBlank()) throw GeminiErreur("Il manque ta clé Gemini : colle-la d'abord.")
         // 1) connexion + clé
         val cx = URL("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1").openConnection() as HttpURLConnection
@@ -143,9 +146,17 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
         } finally {
             cx.disconnect()
         }
-        // 2) une vraie demande
-        val r = appeler(cle, modele, "Réponds par le JSON {\"ok\":true}.", emptyList(), rapide = true)
-        if (r.has("ok")) "ok" else "ok"
+        // 2) une vraie demande ; si le modèle est lent, on essaie des modèles plus légers
+        val essais = listOf(modele, "gemini-flash-lite-latest", "gemini-2.5-flash-lite").distinct()
+        for (m in essais) {
+            try {
+                appeler(cle, m, "Réponds par le JSON {\"ok\":true}.", emptyList(), rapide = true)
+                return@withContext m
+            } catch (e: GeminiLent) {
+                continue
+            }
+        }
+        throw GeminiErreur("Ta clé est bonne et la connexion à Google marche, mais Gemini ne répond pas à temps depuis ce téléphone. Réessaie dans quelques minutes, ou avec un autre Wi-Fi.")
     }
 
     suspend fun lireEtiquettes(cle: String, modele: String, photo: ByteArray): List<Etiquette> {
