@@ -378,7 +378,7 @@ private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit)
 
 /** Lecture d'un mail, sans le marquer « lu ». */
 @Composable
-private fun LireMail(vm: AppViewModel, m: com.jmdargere.cleansmart.data.BigMail, fermer: () -> Unit) {
+fun LireMail(vm: AppViewModel, m: com.jmdargere.cleansmart.data.BigMail, fermer: () -> Unit) {
     var contenu by remember { mutableStateOf<Pair<String, List<String>>?>(null) }
     var fini by remember { mutableStateOf(false) }
     LaunchedEffect(m.uid) { contenu = vm.abriLireMail(m.uid); fini = true }

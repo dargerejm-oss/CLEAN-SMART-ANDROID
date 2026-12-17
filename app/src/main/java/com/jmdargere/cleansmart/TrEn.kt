@@ -1262,5 +1262,6 @@ object TrEn {
         put("Contacts à supprimer", "Contacts to delete")
         put("Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.", "These contacts may be useful: you choose which ones to delete. Nothing goes without your approval.")
         put("⚠ Android n'a supprimé aucune fiche. Ouvre l'appli Contacts d'Android pour les supprimer à la main.", "⚠ Android did not delete any entry. Open Android's Contacts app to delete them by hand.")
+        put("👁️ Lire", "👁️ Read")
     } }
 }

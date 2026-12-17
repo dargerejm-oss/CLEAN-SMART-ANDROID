@@ -27,6 +27,10 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -51,6 +55,7 @@ import com.jmdargere.cleansmart.data.plural
 @Composable
 fun MailRevueDialog(vm: AppViewModel) {
     val r = vm.mailRevue ?: return
+    var lire by remember { mutableStateOf<com.jmdargere.cleansmart.data.BigMail?>(null) }
     Dialog(onDismissRequest = { vm.revueFermer() }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
         Column(Modifier.fillMaxSize().background(Fond).padding(bottom = barreBas())) {
             Column(Modifier.fillMaxWidth().background(Bleu).padding(16.dp, 14.dp)) {
@@ -78,6 +83,7 @@ fun MailRevueDialog(vm: AppViewModel) {
                             Text(m.subject.ifEmpty { Tr.t("(sans objet)") }, fontSize = 13.sp, maxLines = 1, overflow = TextOverflow.Ellipsis, color = Texte)
                             Text("${fmtDate(m.date)} · ${fmtBytes(m.size)}", color = Gris, fontSize = 11.sp)
                         }
+                        if (!r.spam) TextButton(onClick = { lire = m }) { Text(Tr.t("👁️ Lire"), color = Violet2, fontWeight = FontWeight.Bold) }
                     }
                 }
                 if (r.mails.size > 500) item {
@@ -91,6 +97,7 @@ fun MailRevueDialog(vm: AppViewModel) {
             }
         }
     }
+    lire?.let { m -> LireMail(vm, m) { lire = null } }
 }
 
 /** Les choix pour un expediteur : toujours jeter, toujours garder, me prevenir, se desabonner. */
