@@ -1,0 +1,793 @@
+# -*- coding: utf-8 -*-
+"""CLEAN SMART PC : le même esprit que l'appli du téléphone, sur Windows.
+
+Un anneau de santé, un conseil, un gros bouton vert « Ménage complet », « Mettre à l'abri ce qui compte »,
+et quelques outils : photos, fichiers inutiles, doublons, caches, mails, contacts.
+Jamais de suppression directe : corbeille de Windows (fichiers), corbeille du compte (mails), nouveau fichier .vcf (contacts).
+"""
+import json
+import os
+import sys
+import threading
+import time
+import tkinter as tk
+import webbrowser
+from tkinter import filedialog, ttk
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import cs_core as C
+import cs_scan as S
+from cs_core import T, fmt_octets, fmt_nombre, pluriel, TXT
+from cs_ui import (Avancement, Defilant, GrosBouton, carte, dessiner_anneau, couleur_note, fenetre_choix, fenetre_resume,
+                   ligne_info, lien, police, titre_section, ouvrir_fichier)
+import cs_ui as U
+
+
+def adresse_contact(reglages):
+    """L'adresse « Un souci ? Écris-moi » n'est pas écrite dans le programme : elle vient des réglages (contact_mail) ou de CLEAN_SMART_CONTACT."""
+    return reglages.get("contact_mail") or os.environ.get("CLEAN_SMART_CONTACT") or ""
+
+
+class App(tk.Tk):
+    def __init__(self):
+        super().__init__()
+        self.reglages = C.Reglages()
+        TXT.choisir(self.reglages.get("langue", "auto"))
+        self.title("CLEAN SMART")
+        self.configure(bg=U.FOND)
+        sw, sh = self.winfo_screenwidth(), self.winfo_screenheight()
+        largeur = min(1100, int(sw * 0.96))
+        self.geometry("%dx%d+%d+%d" % (largeur, min(780, int(sh * 0.9)), max(0, (sw - largeur) // 2), 10))
+        self.minsize(760, 520)
+        self.mails = None
+        self.maj = None
+        self.libere_session = 0
+        self.ecran_courant = None
+        self._tete()
+        self.zone = tk.Frame(self, bg=U.FOND)
+        self.zone.pack(fill="both", expand=True)
+        threading.Thread(target=self._chercher_maj, daemon=True).start()
+        self.protocol("WM_DELETE_WINDOW", self._quitter)
+        self.accueil()
+
+    # ------------------------------------------------------------------ cadre commun
+
+    def _tete(self):
+        self.tete = tk.Frame(self, bg=U.BLEU, height=64)
+        self.tete.pack(fill="x")
+        self.tete.pack_propagate(False)
+        self.btn_retour = tk.Label(self.tete, text="‹ " + T("Retour"), bg=U.BLEU, fg="white", font=police(14, True), cursor="hand2", padx=18)
+        self.btn_retour.bind("<Button-1>", lambda e: self.accueil())
+        self.titre = tk.Label(self.tete, text="CLEAN SMART", bg=U.BLEU, fg="white", font=police(22, True))
+        self.titre.place(relx=0.5, rely=0.5, anchor="center")
+        aide = tk.Label(self.tete, text="❓", bg=U.BLEU, fg="#FF8A80", font=police(20, True), cursor="hand2", padx=16)
+        aide.pack(side="right")
+        aide.bind("<Button-1>", lambda e: self.aide())
+
+    def _quitter(self):
+        try:
+            if self.mails:
+                self.mails.fermer()
+        except Exception:
+            pass
+        self.destroy()
+
+    def nouvel_ecran(self, titre="CLEAN SMART", retour=True):
+        for w in self.zone.winfo_children():
+            w.destroy()
+        self.titre.configure(text=titre)
+        if retour:
+            self.btn_retour.configure(text="‹ " + T("Retour"))
+            self.btn_retour.place(x=0, rely=0.5, anchor="w")
+        else:
+            self.btn_retour.place_forget()
+        d = Defilant(self.zone)
+        d.pack(fill="both", expand=True)
+        corps = tk.Frame(d.interieur, bg=U.FOND)
+        corps.pack(fill="both", expand=True, padx=24, pady=14)
+        return corps
+
+    def lancer(self, titre, fonction, args, apres, attente_fin=1.4):
+        """Écran d'avancement + travail dans un fil ; `apres(travail)` quand c'est fini (bandeau TERMINÉ affiché d'abord)."""
+        for w in self.zone.winfo_children():
+            w.destroy()
+        self.titre.configure(text=titre)
+        self.btn_retour.place_forget()
+        t = C.Travail(titre)
+        cadre = tk.Frame(self.zone, bg=U.FOND, padx=24, pady=14)
+        cadre.pack(fill="both", expand=True)
+        Avancement(self, cadre, t, apres, attente_fin=attente_fin).pack(fill="both", expand=True)
+        t.lancer(fonction, *args)
+        return t
+
+    def resume(self, titre, lignes, ensuite=None):
+        w = fenetre_resume(self, titre, lignes)
+        self.wait_window(w)
+        (ensuite or self.accueil)()
+
+    def message(self, titre, texte, ensuite=None):
+        corps = self.nouvel_ecran(titre, retour=ensuite is None)
+        c = carte(corps)
+        tk.Label(c, text=texte, bg=U.CARTE, fg=U.TEXTE, font=police(14), justify="left", anchor="w", wraplength=900).pack(fill="x")
+        GrosBouton(c, T("✓ C'est bon"), ensuite or self.accueil, U.VERT).pack(fill="x", pady=(14, 0))
+
+    def aide(self):
+        fenetre_resume(self, T("Comment ça marche"), [
+            T("Rien n'est supprimé directement : les fichiers vont à la corbeille de Windows, les mails à la corbeille de ton compte."),
+            T("Seuls les caches (navigateurs, fichiers temporaires) sont effacés, et la liste est montrée d'abord."),
+            T("« Mettre à l'abri » copie tes fichiers sur un disque externe ou une clé, sans rien supprimer."),
+            T("Les dossiers mis à l'abri sont protégés : aucun nettoyage ne les touche."),
+        ], bouton=T("✓ C'est bon"))
+
+    # ------------------------------------------------------------------ accueil
+
+    def accueil(self):
+        self.ecran_courant = "accueil"
+        corps = self.nouvel_ecran("CLEAN SMART", retour=False)
+        if self.maj:
+            b = tk.Label(corps, text="⬆  " + T("Une nouvelle version est disponible (%1) : touche ici pour la télécharger.", self.maj[0]),
+                         bg=U.ORANGE, fg="white", font=police(13, True), cursor="hand2", pady=10)
+            b.pack(fill="x", pady=(0, 8))
+            b.bind("<Button-1>", lambda e: webbrowser.open(self.maj[1]))
+        note, gain, action, libelle = S.calculer_sante(self.reglages)
+        couleur = couleur_note(note)
+        c = carte(corps, pady=4)
+        ligne = tk.Frame(c, bg=U.CARTE)
+        ligne.pack(fill="x")
+        cv = tk.Canvas(ligne, width=190, height=190, bg=U.CARTE, highlightthickness=0)
+        cv.pack(side="left", padx=(0, 24))
+        dessiner_anneau(cv, 95, 95, 78, note / 100.0, couleur, 16)
+        cv.create_text(95, 88, text=str(note), font=police(44, True), fill=couleur)
+        cv.create_text(95, 132, text="/ 100", font=police(13), fill=U.GRIS)
+        d = tk.Frame(ligne, bg=U.CARTE)
+        d.pack(side="left", fill="x", expand=True)
+        etat = T("En pleine forme") if note >= 80 else T("Correct, mais peut mieux faire") if note >= 55 else T("Il a besoin d'un bon ménage")
+        tk.Label(d, text=etat, bg=U.CARTE, fg=couleur, font=police(20, True), anchor="w").pack(fill="x")
+        total, libre = S.disque()
+        tk.Label(d, text=T("%1 libres sur %2", fmt_octets(libre), fmt_octets(total)), bg=U.CARTE, fg=U.TEXTE, font=police(14, True), anchor="w").pack(fill="x")
+        lib = int(self.reglages.get("libere_total", 0))
+        if lib > 0:
+            tk.Label(d, text="🎉 " + T("%1 libérés au total", fmt_octets(lib)), bg=U.CARTE, fg=U.VERT, font=police(13, True), anchor="w").pack(fill="x")
+        lien(d, T("📊 Où part ma place ?"), self.place, taille=13).pack(fill="x", pady=(6, 0))
+        lien(d, T("📈 Mon historique"), self.historique, taille=13).pack(fill="x")
+        if action:
+            suite = {"menage": self.menage_complet, "dossier_sauvegarde": self.abri, "abri": self.abri, "photos": self.photos,
+                     "inutiles": self.inutiles, "mails": self.mails_ecran}[action]
+            b = tk.Label(c, text=T("👉 +%1 points : %2", gain, T(libelle)), bg=U.ORANGE, fg="white", font=police(13, True),
+                         cursor="hand2", pady=10)
+            b.pack(fill="x", pady=(12, 0))
+            b.bind("<Button-1>", lambda e: suite())
+        elif note >= 95:
+            tk.Label(c, text=T("✅ Tout est parfait"), bg=U.CARTE, fg=U.VERT, font=police(13, True)).pack(pady=(10, 0))
+        # le gros bouton
+        GrosBouton(corps, T("✨ Ménage complet"), self.menage_complet, U.VERT, taille=24).pack(fill="x", pady=(12, 0), ipady=10)
+        tk.Label(corps, text=T("Fichiers, photos et mails : je te guide, un écran après l'autre"), bg=U.FOND, fg=U.GRIS, font=police(11)).pack(pady=(4, 8))
+        GrosBouton(corps, T("🛟 Mettre à l'abri ce qui compte"), self.abri, "#2D62B8", taille=16).pack(fill="x")
+        tk.Label(corps, text=T("Choisis tes photos et tes mails à protéger, même des autres applis."), bg=U.FOND, fg=U.GRIS, font=police(11)).pack(pady=(4, 8))
+        titre_section(corps, T("PLUS D'OUTILS"))
+        grille = tk.Frame(corps, bg=U.FOND)
+        grille.pack(fill="x")
+        outils = [("📸", T("Photos"), self.photos, U.ORANGE), ("🧽", T("Fichiers inutiles"), self.inutiles, U.TURQUOISE),
+                  ("👯", T("Doublons de fichiers"), self.doublons, U.VIOLET), ("🧊", T("Vider les caches"), self.caches, "#2D62B8"),
+                  ("✉️", T("Mails"), self.mails_ecran, U.ROUGE), ("📇", T("Contacts"), self.contacts, "#5D6B82")]
+        for i, (em, nom, cmd, col) in enumerate(outils):
+            t = tk.Label(grille, text="%s\n%s" % (em, nom), bg=col, fg="white", font=police(14, True), cursor="hand2", pady=16, wraplength=260)
+            t.grid(row=i // 3, column=i % 3, sticky="nsew", padx=5, pady=5)
+            t.bind("<Button-1>", lambda e, c=cmd: c())
+        for k in range(3):
+            grille.grid_columnconfigure(k, weight=1, uniform="o")
+        # pied : langue + contact
+        pied = tk.Frame(corps, bg=U.FOND)
+        pied.pack(fill="x", pady=(18, 4))
+        tk.Label(pied, text="🌐", bg=U.FOND, font=police(14)).pack(side="left")
+        self.choix_langue = ttk.Combobox(pied, state="readonly", width=16, values=[C.NOMS[k] for k in C.CODES], font=police(11))
+        cur = self.reglages.get("langue", "auto")
+        self.choix_langue.set(C.NOMS.get(TXT.code if cur == "auto" else cur, "Français"))
+        self.choix_langue.pack(side="left", padx=8)
+        self.choix_langue.bind("<<ComboboxSelected>>", self._changer_langue)
+        contact = adresse_contact(self.reglages)
+        if contact:
+            lien(pied, T("💬 Un souci ? Écris-moi"), lambda: webbrowser.open("mailto:" + contact + "?subject=Clean Smart PC " + C.VERSION),
+                 couleur=U.GRIS).pack(side="right")
+        tk.Label(pied, text="v" + C.VERSION, bg=U.FOND, fg=U.GRIS, font=police(10)).pack(side="right", padx=14)
+
+    def _changer_langue(self, _):
+        nom = self.choix_langue.get()
+        code = next((k for k, v in C.NOMS.items() if v == nom), "fr")
+        self.reglages.set("langue", code)
+        TXT.choisir(code)
+        self.accueil()
+
+    # ------------------------------------------------------------------ mise à jour
+
+    def _chercher_maj(self):
+        try:
+            import urllib.request
+            req = urllib.request.Request("https://api.github.com/repos/%s/releases?per_page=30" % C.DEPOT,
+                                         headers={"User-Agent": "CleanSmartPC"})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                data = json.load(r)
+
+            def num(v):
+                return tuple(int(x) for x in v.split(".") if x.isdigit())
+            meilleur = None
+            for rel in data:
+                tag = rel.get("tag_name", "")
+                if tag.startswith("pc-2") and not rel.get("prerelease"):
+                    v = tag[3:]
+                    if num(v) > num(C.VERSION) and (meilleur is None or num(v) > num(meilleur[0])):
+                        meilleur = (v, rel.get("html_url"))
+            if meilleur:
+                self.maj = meilleur
+                self.after(0, lambda: self.ecran_courant == "accueil" and self.accueil())
+        except Exception:
+            pass
+
+    # ------------------------------------------------------------------ où part ma place
+
+    LIBELLES = {"photos": "📸 Photos", "videos": "🎞️ Vidéos", "musique": "🎵 Musiques et audio", "documents": "📄 Documents",
+                "telechargements": "📥 Téléchargements", "bureau": "🖥️ Bureau", "applis": "🧩 Applis et caches", "autres": "Autres (documents, système…)"}
+    COULEURS = {"photos": U.ORANGE, "videos": U.VIOLET, "musique": U.TURQUOISE, "documents": "#2D62B8", "telechargements": U.ROUGE,
+                "bureau": "#5D6B82", "applis": "#8E6A00", "autres": "#8D93A8"}
+
+    def place(self):
+        self.lancer(T("📊 Où part ma place ?"), lambda t: S.mesurer_place(t), (), self._place_resultat, attente_fin=0.6)
+
+    def _place_resultat(self, t):
+        if t.erreur or not t.resultat:
+            return self.accueil()
+        r = t.resultat
+        corps = self.nouvel_ecran(T("📊 Où part ma place ?"))
+        c = carte(corps)
+        cv = tk.Canvas(c, width=210, height=210, bg=U.CARTE, highlightthickness=0)
+        cv.pack(side="left", padx=(0, 24))
+        debut = 90.0
+        total = max(1, r["total"])
+        for cle, octets in r["lignes"]:
+            ang = 360.0 * octets / total
+            if ang > 0.4:
+                cv.create_arc(15, 15, 195, 195, start=debut, extent=-ang, style="arc", outline=self.COULEURS[cle], width=26)
+                debut -= ang
+        pct = round(100.0 * r["utilise"] / total)
+        cv.create_text(105, 95, text="%d %%" % pct, font=police(30, True), fill=U.TEXTE)
+        cv.create_text(105, 128, text=T("utilisé"), font=police(13), fill=U.GRIS)
+        d = tk.Frame(c, bg=U.CARTE)
+        d.pack(side="left", fill="x", expand=True)
+        tk.Label(d, text=T("%1 utilisés sur %2", fmt_octets(r["utilise"]), fmt_octets(r["total"])), bg=U.CARTE, fg=U.TEXTE, font=police(15, True), anchor="w").pack(fill="x")
+        tk.Label(d, text=T("%1 libres", fmt_octets(r["libre"])), bg=U.CARTE, fg=U.VERT, font=police(15, True), anchor="w").pack(fill="x")
+        tk.Label(d, text=T("Touche une ligne pour la nettoyer. Ici, on regarde seulement : rien n'est modifié."), bg=U.CARTE, fg=U.GRIS,
+                 font=police(11), anchor="w", justify="left", wraplength=560).pack(fill="x", pady=(8, 0))
+        cible = {"photos": self.photos, "videos": self.doublons, "musique": self.doublons, "documents": self.doublons,
+                 "telechargements": self.inutiles, "bureau": self.doublons, "applis": self.caches, "autres": None}
+        plus = max(1, max(o for _, o in r["lignes"]))
+        for cle, octets in r["lignes"]:
+            cm = cible[cle]
+            c2 = carte(corps, pady=3)
+            f = tk.Frame(c2, bg=U.CARTE, cursor="hand2" if cm else "arrow")
+            f.pack(fill="x")
+            tk.Label(f, text=T(self.LIBELLES[cle]), bg=U.CARTE, fg=U.TEXTE, font=police(14, True), anchor="w").pack(side="left")
+            if cm:
+                tk.Label(f, text=T("Nettoyer ›"), bg=U.CARTE, fg=U.BLEU, font=police(12, True)).pack(side="right")
+            tk.Label(f, text=fmt_octets(octets), bg=U.CARTE, fg=U.GRIS, font=police(13, True)).pack(side="right", padx=14)
+            barre = tk.Canvas(c2, height=12, bg=U.CARTE, highlightthickness=0)
+            barre.pack(fill="x", pady=(6, 0))
+            barre.bind("<Configure>", lambda e, b=barre, o=octets, k=cle: (b.delete("all"), b.create_rectangle(0, 0, e.width, 12, fill=U.CARTE2, outline=""),
+                                                                           b.create_rectangle(0, 0, e.width * o / plus, 12, fill=self.COULEURS[k], outline="")))
+            if cm:
+                for w in (c2, f) + tuple(f.winfo_children()):
+                    w.bind("<Button-1>", lambda e, cm=cm: cm())
+
+    # ------------------------------------------------------------------ historique
+
+    def historique(self):
+        h = self.reglages.get("historique", {})
+        mois = sorted(h)[-6:]
+        lignes = [T("%1 : %2 libérés", m, fmt_octets(h[m])) for m in reversed(mois)] or [T("Rien de libéré pour l'instant : lance un ménage !")]
+        fenetre_resume(self, T("📈 Mon historique"), lignes)
+
+    # ------------------------------------------------------------------ caches
+
+    def caches(self, ensuite=None, auto=False):
+        ensuite = ensuite or self.accueil
+        self.lancer(T("🧊 Vider les caches"), lambda t: S.mesurer_caches(t), (), lambda t: self._caches_liste(t, ensuite, auto), attente_fin=0.5)
+
+    def _caches_liste(self, t, ensuite, auto):
+        liste = t.resultat or []
+        if not liste:
+            return self.message(T("🧊 Vider les caches"), T("Rien à vider : tes caches sont déjà légers."), ensuite)
+        etat = {}
+        if auto:   # Ménage complet : le sans-risque part tout seul, on dit ce qui est vidé
+            return self._caches_vider(liste, ensuite)
+        corps = self.nouvel_ecran(T("🧊 Vider les caches"))
+        c = carte(corps)
+        tk.Label(c, text=T("Les navigateurs et Windows refont ces fichiers tout seuls. Je ne touche à aucun de tes documents."),
+                 bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 8))
+        for cle, nom, octets, chemins in liste:
+            v = tk.BooleanVar(value=True)
+            etat[cle] = v
+            f = tk.Frame(c, bg=U.CARTE)
+            f.pack(fill="x", pady=3)
+            tk.Checkbutton(f, variable=v, bg=U.CARTE, activebackground=U.CARTE, selectcolor="white").pack(side="left")
+            tk.Label(f, text=T(nom), bg=U.CARTE, fg=U.TEXTE, font=police(13, True)).pack(side="left")
+            tk.Label(f, text=fmt_octets(octets), bg=U.CARTE, fg=U.GRIS, font=police(13, True)).pack(side="right")
+        total = sum(o for _, _, o, _ in liste)
+        tk.Label(c, text=T("Un programme ouvert garde ses fichiers : ferme tes navigateurs avant pour tout vider."), bg=U.CARTE, fg=U.ORANGE,
+                 font=police(11), anchor="w").pack(fill="x", pady=(8, 0))
+        GrosBouton(c, T("🧊 Vider ces caches (%1)", fmt_octets(total)),
+                   lambda: self._caches_vider([x for x in liste if etat[x[0]].get()], ensuite), U.VERT).pack(fill="x", pady=(12, 0))
+
+    def _caches_vider(self, choix, ensuite):
+        noms = [T(n) for _, n, _, _ in choix]
+
+        def fin(t):
+            octets = t.resultat or 0
+            C.noter_libere(self.reglages, octets)
+            self.libere_session += octets
+            self.resume(T("🧊 Caches vidés"), [T("Place gagnée : %1", fmt_octets(octets))] + [("• " + n) for n in noms], ensuite)
+        self.lancer(T("🧊 Je vide les caches"), S.vider_caches, (choix,), fin)
+
+    # ------------------------------------------------------------------ fichiers inutiles
+
+    def inutiles(self, ensuite=None):
+        ensuite = ensuite or self.accueil
+        self.lancer(T("🧽 Fichiers inutiles"), S.chercher_inutiles, (self.reglages,), lambda t: self._inutiles_liste(t, ensuite), attente_fin=0.5)
+
+    def _inutiles_liste(self, t, ensuite):
+        groupes = t.resultat or []
+        sur = sum(g.taille for g in groupes if g.cle in ("tmp", "install", "vieux"))
+        self.reglages.set("junk_sur", sur)
+        if not groupes:
+            return self.message(T("🧽 Fichiers inutiles"), T("Rien d'inutile trouvé : ton PC est propre."), ensuite)
+        corps = self.nouvel_ecran(T("🧽 Fichiers inutiles"))
+        for g in groupes:
+            c = carte(corps)
+            ligne_info(c, g.emoji, "%s · %s" % (T(g.titre), pluriel(len(g.fichiers), "fichier")), "%s  (%s)" % (T(g.explication), fmt_octets(g.taille)))
+            GrosBouton(c, T("📇 Voir et choisir"), lambda g=g: self._choisir_fichiers(g, ensuite), U.ROUGE, taille=13).pack(fill="x", pady=(8, 0))
+        GrosBouton(corps, T("✓ Terminé"), ensuite, U.VERT).pack(fill="x", pady=(14, 0))
+
+    def _choisir_fichiers(self, g, ensuite):
+        elements = [(f.chemin, os.path.basename(f.chemin), os.path.dirname(f.chemin), f.taille, time.strftime("%d/%m/%Y", time.localtime(f.date)), "")
+                    for f in g.fichiers]
+        fenetre_choix(self, g.emoji + "  " + T(g.titre), T("Touche un fichier pour l'ouvrir. Décoche ceux à garder."), elements, g.defaut_a_jeter,
+                      lambda n: T("🗑️ Mettre %1 à la corbeille", pluriel(n, "fichier")),
+                      lambda cles: self._corbeille(cles, T(g.titre), lambda: self.inutiles(ensuite)),
+                      avertissement=T("Tout va dans la corbeille de Windows : tu peux les remettre."))
+
+    def _corbeille(self, chemins, titre, ensuite):
+        def fin(t):
+            if t.erreur or not t.resultat:
+                return ensuite()
+            n, octets, echecs = t.resultat
+            C.noter_libere(self.reglages, octets)
+            self.libere_session += octets
+            lignes = [T("%1 envoyés à la corbeille de Windows (%2)", fmt_nombre(n), fmt_octets(octets)),
+                      T("Tu peux les remettre depuis la corbeille de Windows.")]
+            if echecs:
+                lignes.append(T("%1 n'ont pas pu partir (fichier ouvert ?) : ils sont restés en place.", echecs))
+            self.resume(titre, lignes, ensuite)
+        self.lancer(T("🗑️ Je mets à la corbeille"), S.envoyer_corbeille, (chemins, self.reglages), fin)
+
+    # ------------------------------------------------------------------ doublons
+
+    def doublons(self, ensuite=None):
+        ensuite = ensuite or self.accueil
+        self.lancer(T("👯 Doublons de fichiers"), S.chercher_doublons, (self.reglages,), lambda t: self._doublons_liste(t, ensuite), attente_fin=0.5)
+
+    def _doublons_liste(self, t, ensuite):
+        groupes = t.resultat or []
+        if not groupes:
+            return self.message(T("👯 Doublons de fichiers"), T("Aucun doublon : chaque fichier existe une seule fois."), ensuite)
+        elements, total = [], 0
+        for g in groupes:
+            for f in g[1:]:
+                elements.append((f.chemin, os.path.basename(f.chemin), os.path.dirname(f.chemin), f.taille,
+                                 time.strftime("%d/%m/%Y", time.localtime(f.date)), T("identique à %1", os.path.basename(g[0].chemin))))
+                total += f.taille
+        corps = self.nouvel_ecran(T("👯 Doublons de fichiers"))
+        c = carte(corps)
+        ligne_info(c, "👯", pluriel(len(elements), "doublon"), T("%1 à récupérer. Un exemplaire de chaque est toujours gardé.", fmt_octets(total)))
+        GrosBouton(c, T("📇 Voir et choisir"), lambda: fenetre_choix(
+            self, T("👯 Doublons de fichiers"), T("Un exemplaire de chaque fichier est gardé. Décoche ceux à garder aussi."), elements, True,
+            lambda n: T("🗑️ Mettre %1 à la corbeille", pluriel(n, "doublon")),
+            lambda cles: self._corbeille(cles, T("👯 Doublons de fichiers"), ensuite),
+            avertissement=T("Tout va dans la corbeille de Windows : tu peux les remettre.")), U.ROUGE, taille=13).pack(fill="x", pady=(8, 0))
+        GrosBouton(corps, T("Passer cette étape ›"), ensuite, "#8D93A8", taille=13).pack(fill="x", pady=(10, 0))
+
+    # ------------------------------------------------------------------ photos
+
+    CATS = [("doublons", "👯", "Photos en double", True), ("rafales", "📸", "Rafales : les photos en trop", True),
+            ("floues", "🌫️", "Photos floues", True), ("sombres", "🌑", "Photos très sombres", True),
+            ("claires", "⬜", "Photos blanches ou vides", True), ("captures", "📱", "Captures d'écran", False)]
+
+    def photos(self, ensuite=None):
+        ensuite = ensuite or self.accueil
+        self.lancer(T("📸 Photos"), S.chercher_photos, (self.reglages,), lambda t: self._photos_liste(t, ensuite), attente_fin=0.5)
+
+    def _photos_liste(self, t, ensuite):
+        res = t.resultat
+        if not res or not res.get("_n"):
+            return self.message(T("📸 Photos"), T("Je n'ai pas trouvé de photos dans ton dossier Images."), ensuite)
+        n = res.get("_n", 0) or 1
+        self.reglages.set("ratio_photos", sum(len(v) for k, v in res.items() if not k.startswith("_") and k != "captures") / n)
+        corps = self.nouvel_ecran(T("📸 Photos"))
+        vide = True
+        for cle, em, nom, defaut in self.CATS:
+            liste = res.get(cle, [])
+            if not liste:
+                continue
+            vide = False
+            c = carte(corps)
+            ligne_info(c, em, "%s · %s" % (T(nom), pluriel(len(liste), "photo")), fmt_octets(sum(f.taille for f, _ in liste)))
+            GrosBouton(c, T("👁️ Voir en vignettes"), lambda l=liste, nom=nom, d=defaut: self._mosaique(l, nom, d, ensuite), U.ORANGE, taille=13).pack(fill="x", pady=(8, 0))
+        if vide:
+            return self.message(T("📸 Photos"), T("Tes photos sont en ordre : rien à jeter."), ensuite)
+        GrosBouton(corps, T("✓ Terminé"), ensuite, U.VERT).pack(fill="x", pady=(14, 0))
+
+    def _mosaique(self, liste, nom, defaut, ensuite):
+        """Vignettes : touche une photo pour la GARDER (cadre vert) ou la remettre à jeter (cadre rouge)."""
+        try:
+            from PIL import Image, ImageTk
+        except Exception:
+            return
+        w = tk.Toplevel(self)
+        w.title(T(nom))
+        w.configure(bg=U.FOND)
+        w.transient(self)
+        sw, sh = self.winfo_screenwidth(), self.winfo_screenheight()
+        w.geometry("%dx%d+%d+%d" % (min(1100, int(sw * 0.85)), int(sh * 0.85), int(sw * 0.07), int(sh * 0.05)))
+        tete = tk.Frame(w, bg=U.BLEU, padx=16, pady=10)
+        tete.pack(fill="x")
+        tk.Label(tete, text=T(nom), bg=U.BLEU, fg="white", font=police(16, True), anchor="w").pack(fill="x")
+        tk.Label(tete, text=T("Touche une photo pour la garder. Double-clic : l'ouvrir en grand. Tout va dans la corbeille de Windows."),
+                 bg=U.BLEU, fg="#DDE6FF", font=police(11), anchor="w").pack(fill="x")
+        compteur = tk.Label(tete, text="", bg=U.BLEU, fg="white", font=police(11, True), anchor="w")
+        compteur.pack(fill="x")
+        bas = tk.Frame(w, bg=U.FOND, padx=14, pady=10)
+        bas.pack(side="bottom", fill="x")
+        zone = Defilant(w)
+        zone.pack(fill="both", expand=True)
+        jetees = {f.chemin: defaut for f, _ in liste}
+        cases, images = {}, []
+
+        def maj():
+            n = sum(1 for v in jetees.values() if v)
+            taille = sum(f.taille for f, _ in liste if jetees[f.chemin])
+            compteur.configure(text=T("%1 sur %2 · %3", fmt_nombre(n), fmt_nombre(len(liste)), fmt_octets(taille)))
+            bouton.configure(text=T("🗑️ Mettre %1 à la corbeille", pluriel(n, "photo")))
+            bouton.activer(n > 0)
+
+        def basculer(p):
+            jetees[p] = not jetees[p]
+            cases[p].configure(bg=U.ROUGE if jetees[p] else U.VERT)
+            maj()
+
+        def valider():
+            chemins = [p for p, v in jetees.items() if v]
+            w.destroy()
+            self._corbeille(chemins, T(nom), lambda: self.photos(ensuite))
+        bouton = GrosBouton(bas, "", valider, U.ROUGE)
+        bouton.pack(fill="x")
+        lien(bas, T("Annuler, ne rien supprimer"), w.destroy, couleur=U.GRIS, fond=U.FOND).pack(pady=(8, 0))
+        colonnes = 6
+        for i, (f, info) in enumerate(liste[:300]):
+            cadre = tk.Frame(zone.interieur, bg=U.ROUGE if defaut else U.VERT, padx=4, pady=4)
+            cadre.grid(row=i // colonnes, column=i % colonnes, padx=4, pady=4)
+            cases[f.chemin] = cadre
+            try:
+                with Image.open(f.chemin) as im:
+                    im.draft("RGB", (300, 300))
+                    im = im.convert("RGB")
+                    im.thumbnail((140, 140))
+                    ph = ImageTk.PhotoImage(im)
+            except Exception:
+                ph = None
+            images.append(ph)
+            lab = tk.Label(cadre, image=ph, text="" if ph else "?", bg=U.CARTE, width=140, height=140)
+            lab.pack()
+            lab.bind("<Button-1>", lambda e, p=f.chemin: basculer(p))
+            lab.bind("<Double-Button-1>", lambda e, p=f.chemin: ouvrir_fichier(p))
+        if len(liste) > 300:
+            tk.Label(zone.interieur, text=T("… et %1 autres (relance après ce lot)", fmt_nombre(len(liste) - 300)), bg=U.FOND, fg=U.GRIS).grid(columnspan=colonnes)
+        w._images = images
+        maj()
+        w.grab_set()
+
+    # ------------------------------------------------------------------ mails
+
+    def mails_ecran(self, ensuite=None):
+        ensuite = ensuite or self.accueil
+        corps = self.nouvel_ecran(T("✉️ Mails"))
+        c = carte(corps)
+        tk.Label(c, text=T("Je regarde seulement les en-têtes (qui écrit, la taille, la date). Rien n'est lu, et rien n'est effacé sans ton accord : les mails vont à la corbeille de ton compte."),
+                 bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 10))
+        champs = {}
+        for etiquette, cle in ((T("Ma messagerie"), "fourn"), (T("Serveur"), "hote"), (T("Mon adresse mail"), "adresse"), (T("Mot de passe"), "mdp")):
+            f = tk.Frame(c, bg=U.CARTE)
+            f.pack(fill="x", pady=4)
+            tk.Label(f, text=etiquette, bg=U.CARTE, fg=U.TEXTE, font=police(13, True), width=18, anchor="w").pack(side="left")
+            if cle == "fourn":
+                e = ttk.Combobox(f, state="readonly", values=list(S.SERVEURS), font=police(13), width=30)
+                e.set(self.reglages.get("mail_fournisseur", "Gmail"))
+            else:
+                e = tk.Entry(f, font=police(13), width=34, show="•" if cle == "mdp" else "")
+                if cle == "adresse":
+                    e.insert(0, self.reglages.get("mail_adresse", ""))
+            e.pack(side="left")
+            champs[cle] = e
+        note = tk.Label(c, text="", bg=U.CARTE, fg=U.ORANGE, font=police(11), anchor="w", justify="left", wraplength=900)
+        note.pack(fill="x", pady=(4, 0))
+
+        def majf(_=None):
+            h, n = S.SERVEURS.get(champs["fourn"].get(), ("", ""))
+            champs["hote"].delete(0, "end")
+            champs["hote"].insert(0, h)
+            note.configure(text=T(n) if n else "")
+        champs["fourn"].bind("<<ComboboxSelected>>", majf)
+        majf()
+        tk.Label(c, text=T("Ton mot de passe n'est jamais enregistré."), bg=U.CARTE, fg=U.GRIS, font=police(11), anchor="w").pack(fill="x", pady=(6, 0))
+
+        def go():
+            hote, adr, mdp = champs["hote"].get().strip(), champs["adresse"].get().strip(), champs["mdp"].get()
+            if not hote or not adr or not mdp:
+                note.configure(text=T("Remplis le serveur, ton adresse et ton mot de passe."))
+                return
+            self.reglages.set("mail_fournisseur", champs["fourn"].get())
+            self.reglages.set("mail_adresse", adr)
+            self._mails_analyser(hote, adr, mdp, ensuite)
+        GrosBouton(c, T("🔎 Me connecter et regarder"), go, U.ROUGE).pack(fill="x", pady=(12, 0))
+
+    def _mails_analyser(self, hote, adr, mdp, ensuite):
+        def travail(t):
+            if self.mails:
+                self.mails.fermer()
+            self.mails = S.Mails()
+            t.avance(0.02, T("Connexion…"))
+            self.mails.connecter(hote, adr, mdp)
+            q = self.mails.quota()
+            if q and q[1] > 0:
+                self.reglages.set("quota_mail", q[0] / q[1])
+            self.reglages.set("mail_relie", True)
+            return self.mails.scanner(t)
+
+        def fin(t):
+            if t.erreur or not t.resultat:
+                msg = (t.erreur or "").splitlines()[0] if t.erreur else ""
+                return self.message(T("✉️ Mails"), T("Je n'ai pas pu me connecter : vérifie l'adresse, le serveur et le mot de passe (Gmail et Yahoo demandent un mot de passe d'application).") + ("\n\n" + msg if msg else ""),
+                                    lambda: self.mails_ecran(ensuite))
+            self._mails_resultat(t.resultat, ensuite)
+        self.lancer(T("✉️ Je regarde ta boîte mail"), travail, (), fin, attente_fin=0.6)
+
+    def _mails_resultat(self, res, ensuite):
+        corps = self.nouvel_ecran(T("✉️ Mails"))
+        c = carte(corps)
+        ligne_info(c, "🛡️", T("%1 mails regardés", fmt_nombre(res["total"])),
+                   T("%1 mails importants (banque, impôts, factures, santé…) sont protégés : je ne les propose jamais.", fmt_nombre(res["importants"])))
+        groupes = []
+        if res["newsletters"]:
+            groupes.append(("newsletters", "📰", T("Newsletters et publicités"), True))
+        if res["gros"]:
+            groupes.append(("gros", "📦", T("Gros mails (plus de 10 Mo)"), False))
+        if res["vieux"]:
+            groupes.append(("vieux", "🕰️", T("Vieux mails (plus de 2 ans)"), False))
+        if not groupes:
+            tk.Label(c, text=T("Ta boîte est en ordre : rien à proposer."), bg=U.CARTE, fg=U.VERT, font=police(14, True)).pack(pady=8)
+        for cle, em, nom, defaut in groupes:
+            c2 = carte(corps)
+            if cle == "newsletters":
+                n = sum(len(v) for v in res["newsletters"].values())
+                taille = sum(m["taille"] for v in res["newsletters"].values() for m in v)
+                ligne_info(c2, em, "%s · %s" % (nom, pluriel(n, "mail")), "%s · %s" % (pluriel(len(res["newsletters"]), "expéditeur"), fmt_octets(taille)))
+            else:
+                n = len(res[cle])
+                ligne_info(c2, em, "%s · %s" % (nom, pluriel(n, "mail")), fmt_octets(sum(m["taille"] for m in res[cle])))
+            GrosBouton(c2, T("📇 Voir et choisir"), lambda cle=cle, nom=nom, d=defaut: self._mails_choisir(res, cle, nom, d, ensuite), U.ROUGE, taille=13).pack(fill="x", pady=(8, 0))
+        GrosBouton(corps, T("✓ Terminé"), ensuite, U.VERT).pack(fill="x", pady=(14, 0))
+
+    def _mails_choisir(self, res, cle, nom, defaut, ensuite):
+        if cle == "newsletters":
+            elements = [(exp, exp, T("%1 mails", len(msgs)), sum(m["taille"] for m in msgs), time.strftime("%d/%m/%Y", time.localtime(max(m["date"] for m in msgs))),
+                         msgs[0]["sujet"][:70]) for exp, msgs in sorted(res["newsletters"].items(), key=lambda x: -len(x[1]))]
+            tous = {exp: [m["uid"] for m in msgs] for exp, msgs in res["newsletters"].items()}
+        else:
+            elements = [(m["uid"], m["sujet"][:80] or "(sans objet)", m["de"][:60], m["taille"], time.strftime("%d/%m/%Y", time.localtime(m["date"])), "") for m in res[cle]]
+            tous = {m["uid"]: [m["uid"]] for m in res[cle]}
+
+        def valider(cles):
+            uids = [u for k in cles for u in tous[k]]
+
+            def fin(t):
+                if t.erreur:
+                    return self.message(T("✉️ Mails"), (t.erreur.splitlines()[0]), lambda: self.mails_ecran(ensuite))
+                n = t.resultat or 0
+                self.resume(T("✉️ Mails à la corbeille"), [T("%1 mails envoyés dans la corbeille de ton compte.", fmt_nombre(n)),
+                                                           T("Ils y restent environ 30 jours : tu peux les remettre.")], ensuite)
+            self.lancer(T("✉️ Je mets les mails à la corbeille"), lambda t: self.mails.jeter(t, uids), (), fin)
+        fenetre_choix(self, nom, T("Décoche ce que tu veux garder."), elements, defaut,
+                      lambda n: T("🗑️ Mettre %1 à la corbeille", fmt_nombre(n)), valider,
+                      detail=lambda k: None, avertissement=T("Les mails vont à la corbeille de ton compte, pas effacés pour toujours."))
+
+    # ------------------------------------------------------------------ contacts (.vcf)
+
+    def contacts(self, ensuite=None):
+        ensuite = ensuite or self.accueil
+        corps = self.nouvel_ecran(T("📇 Contacts"))
+        c = carte(corps)
+        tk.Label(c, text=T("Windows n'a pas de répertoire à nettoyer. Exporte tes contacts en fichier .vcf (Google Contacts › Exporter › vCard), choisis-le ici, et je te prépare un NOUVEAU fichier propre. Ton fichier d'origine n'est jamais modifié."),
+                 bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 10))
+
+        def choisir():
+            p = filedialog.askopenfilename(title=T("Mon fichier de contacts"), filetypes=[("vCard", "*.vcf"), ("*", "*.*")])
+            if p:
+                self._contacts_analyse(p, ensuite)
+        GrosBouton(c, T("📂 Choisir mon fichier .vcf"), choisir, U.VIOLET).pack(fill="x")
+
+    def _contacts_analyse(self, chemin, ensuite):
+        try:
+            fiches = S.lire_vcf(chemin)
+        except Exception as e:
+            return self.message(T("📇 Contacts"), str(e), ensuite)
+        a = S.analyser_contacts(fiches)
+        corps = self.nouvel_ecran(T("📇 Contacts"))
+        c = carte(corps)
+        ligne_info(c, "📇", T("%1 contacts lus", fmt_nombre(len(fiches))), os.path.basename(chemin))
+        choix = {}
+        defs = [("doublons", "👥", T("Contacts en double"), "Même nom et même numéro : un seul est gardé.", True),
+                ("proches", "🧩", T("Fiches à réunir"), "Même numéro, noms un peu différents : je les réunis en une seule fiche, sans rien perdre.", True),
+                ("vides", "🕳️", T("Fiches vides"), "Ni nom, ni numéro, ni mail : il n'y a rien dedans.", True),
+                ("sans_coord", "📵", T("Noms sans numéro ni mail"), "Souvent des restes (« . Météo »). Décoche ceux que tu veux garder.", True),
+                ("sans_nom", "❓", T("Numéros sans nom"), "Peut-être des gens à rappeler : rien n'est coché au départ.", False)]
+        for cle, em, titre, expl, defaut in defs:
+            lst = a[cle]
+            if not lst:
+                continue
+            c2 = carte(corps)
+            nb = len(lst)
+            if cle in ("doublons", "proches"):
+                exemples = ", ".join(fiches[g[0]].nom or "?" for g in lst[:3])
+            else:
+                exemples = ", ".join((fiches[i].nom or (fiches[i].tels[0] if fiches[i].tels else "?")) for i in lst[:3])
+            ligne_info(c2, em, "%s · %s" % (titre, nb), "%s\n%s" % (exemples + ("…" if nb > 3 else ""), T(expl)))
+            v = tk.BooleanVar(value=defaut)
+            choix[cle] = v
+            tk.Checkbutton(c2, text=T("Faire cela dans le nouveau fichier"), variable=v, bg=U.CARTE, activebackground=U.CARTE, font=police(12),
+                           selectcolor="white").pack(anchor="w")
+        if not choix:
+            tk.Label(c, text=T("Tes contacts sont en ordre : rien à proposer."), bg=U.CARTE, fg=U.VERT, font=police(14, True)).pack(pady=8)
+
+        def creer():
+            a_enlever, fusions = [], []
+            if choix.get("doublons") and choix["doublons"].get():
+                a_enlever += [i for g in a["doublons"] for i in g[1:]]
+            if choix.get("proches") and choix["proches"].get():
+                fusions = a["proches"]
+            for k in ("vides", "sans_coord", "sans_nom"):
+                if choix.get(k) and choix[k].get():
+                    a_enlever += a[k]
+            sortie = os.path.splitext(chemin)[0] + "_nettoye.vcf"
+            n = S.ecrire_vcf_propre(fiches, a_enlever, fusions, sortie)
+            self.resume(T("📇 Fichier de contacts prêt"), [
+                T("Nouveau fichier : %1", sortie), T("%1 contacts dedans (au lieu de %2).", fmt_nombre(n), fmt_nombre(len(fiches))),
+                T("Ton fichier d'origine n'a pas changé. Importe le nouveau dans Google Contacts ou Outlook quand tu es prêt.")], ensuite)
+        if choix:
+            GrosBouton(corps, T("📄 Créer le fichier nettoyé"), creer, U.VERT).pack(fill="x", pady=(14, 0))
+        GrosBouton(corps, T("Passer cette étape ›"), ensuite, "#8D93A8", taille=13).pack(fill="x", pady=(10, 0))
+
+    # ------------------------------------------------------------------ mettre à l'abri
+
+    def abri(self, ensuite=None):
+        ensuite = ensuite or self.accueil
+        corps = self.nouvel_ecran(T("🛟 Mettre à l'abri ce qui compte"))
+        h = C.maison()
+        sources = self.reglages.get("sources_abri") or [p for p in (os.path.join(h, "Documents"), os.path.join(h, "Pictures")) if os.path.isdir(p)]
+        dest = {"v": self.reglages.get("dossier_sauvegarde", "")}
+        c = carte(corps)
+        tk.Label(c, text=T("Je COPIE tes fichiers importants vers un disque externe ou une clé. Je ne supprime rien, et je relis chaque copie pour vérifier."),
+                 bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 8))
+        tk.Label(c, text=T("Ce que je mets à l'abri :"), bg=U.CARTE, fg=U.TEXTE, font=police(13, True), anchor="w").pack(fill="x")
+        liste = tk.Listbox(c, height=5, font=police(12), selectmode="extended")
+        liste.pack(fill="x", pady=4)
+        for s in sources:
+            liste.insert("end", s)
+        bt = tk.Frame(c, bg=U.CARTE)
+        bt.pack(fill="x")
+
+        def ajouter():
+            p = filedialog.askdirectory(title=T("Un dossier à mettre à l'abri"))
+            if p and os.path.normpath(p) not in liste.get(0, "end"):
+                liste.insert("end", os.path.normpath(p))
+
+        def retirer():
+            for i in reversed(liste.curselection()):
+                liste.delete(i)
+        lien(bt, T("➕ Ajouter un dossier"), ajouter).pack(side="left")
+        lien(bt, T("➖ Retirer"), retirer, couleur=U.GRIS).pack(side="left", padx=18)
+        tk.Label(c, text=T("Où je les mets :"), bg=U.CARTE, fg=U.TEXTE, font=police(13, True), anchor="w").pack(fill="x", pady=(10, 0))
+        d_lab = tk.Label(c, text=dest["v"] or T("(pas encore choisi)"), bg=U.CARTE2, fg=U.TEXTE, font=police(12), anchor="w", padx=8, pady=6)
+        d_lab.pack(fill="x", pady=4)
+
+        def choisir_dest():
+            p = filedialog.askdirectory(title=T("Mon disque ou ma clé de sauvegarde"))
+            if p:
+                dest["v"] = os.path.normpath(p)
+                d_lab.configure(text=dest["v"], fg=U.TEXTE)
+        lien(c, T("📁 Choisir le dossier de sauvegarde"), choisir_dest).pack(anchor="w")
+        prot = tk.BooleanVar(value=self.reglages.get("proteger_sources", True))
+        tk.Checkbutton(c, text=T("🛡️ Protéger ces dossiers : aucun nettoyage ne les touchera"), variable=prot, bg=U.CARTE, activebackground=U.CARTE,
+                       font=police(12), selectcolor="white").pack(anchor="w", pady=(10, 0))
+
+        def go():
+            srcs = list(liste.get(0, "end"))
+            if not srcs or not dest["v"]:
+                d_lab.configure(text=T("⚠ Choisis d'abord ce que je mets à l'abri et où."), fg=U.ROUGE)
+                return
+            if any(os.path.normcase(dest["v"]).startswith(os.path.normcase(s)) for s in srcs):
+                d_lab.configure(text=T("⚠ Le dossier de sauvegarde ne doit pas être dans un dossier à mettre à l'abri."), fg=U.ROUGE)
+                return
+            self.reglages.set("sources_abri", srcs)
+            self.reglages.set("dossier_sauvegarde", dest["v"])
+            self.reglages.set("proteger_sources", prot.get())
+            self.reglages.set("proteges", srcs if prot.get() else [])
+
+            def fin(t):
+                if t.erreur or not t.resultat:
+                    return ensuite()
+                n, octets, erreurs = t.resultat
+                self.reglages.set("derniere_sauvegarde", time.time())
+                lignes = [T("%1 fichiers copiés (%2)", fmt_nombre(n), fmt_octets(octets)), T("De : %1", " ; ".join(srcs)), T("Vers : %1", dest["v"])]
+                lignes.append(T("Chaque copie a été relue : tout est bon.") if not erreurs else T("%1 fichiers n'ont pas pu être copiés.", erreurs))
+                self.resume(T("🛟 Mis à l'abri"), lignes, ensuite)
+            self.lancer(T("🛟 Je mets à l'abri"), S.mettre_a_l_abri, (srcs, dest["v"]), fin)
+        GrosBouton(c, T("🛟 Mettre à l'abri maintenant"), go, "#2D62B8").pack(fill="x", pady=(14, 0))
+
+    # ------------------------------------------------------------------ ménage complet
+
+    def menage_complet(self):
+        corps = self.nouvel_ecran(T("✨ Ménage complet"))
+        self.libere_session = 0
+        c = carte(corps)
+        tk.Label(c, text=T("Je te guide, un écran après l'autre. Rien n'est supprimé sans ton accord, sauf les caches."), bg=U.CARTE, fg=U.GRIS,
+                 font=police(13), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 10))
+        for n, (em, txt) in enumerate([("🟢", T("Sans risque : je vide les caches (la liste est montrée)")), ("🟠", T("À toi : fichiers inutiles")),
+                                       ("🟠", T("À toi : doublons de fichiers")), ("🟠", T("À toi : photos à trier")), ("🛟", T("À l'abri : copier ce qui compte"))], 1):
+            ligne_info(c, em, "%d. %s" % (n, txt))
+        GrosBouton(c, T("✨ Commencer"), self._menage_1, U.VERT, taille=20).pack(fill="x", pady=(14, 0), ipady=8)
+
+    def _menage_1(self):
+        self.caches(ensuite=self._menage_2, auto=True)
+
+    def _menage_2(self):
+        self.inutiles(ensuite=self._menage_3)
+
+    def _menage_3(self):
+        self.doublons(ensuite=self._menage_4)
+
+    def _menage_4(self):
+        self.photos(ensuite=self._menage_5)
+
+    def _menage_5(self):
+        if self.reglages.get("dossier_sauvegarde"):
+            self.abri(ensuite=self._menage_bilan)
+        else:
+            self._menage_bilan()
+
+    def _menage_bilan(self):
+        corps = self.nouvel_ecran(T("✨ Ménage complet"), retour=False)
+        tk.Label(corps, text="✓  " + T("TERMINÉ"), bg=U.VERT, fg="white", font=police(34, True)).pack(fill="x", ipady=14)
+        c = carte(corps)
+        tk.Label(c, text=T("🎉 %1 libérés pendant ce ménage", fmt_octets(self.libere_session)), bg=U.CARTE, fg=U.VERT, font=police(20, True)).pack(pady=8)
+        total, libre = S.disque()
+        tk.Label(c, text=T("%1 libres sur %2", fmt_octets(libre), fmt_octets(total)), bg=U.CARTE, fg=U.TEXTE, font=police(15)).pack()
+        GrosBouton(c, T("✓ C'est bon"), self.accueil, U.VERT).pack(fill="x", pady=(14, 0))
+
+
+def main():
+    app = App()
+    if "--test" in sys.argv:   # essai automatique : la fenêtre s'ouvre, s'affiche, puis se ferme
+        app.update()
+        app.after(500, app.destroy)
+    app.mainloop()
+
+
+if __name__ == "__main__":
+    main()

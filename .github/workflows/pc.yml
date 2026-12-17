@@ -1,0 +1,44 @@
+name: Clean Smart PC
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['pc/**', '.github/workflows/pc.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Outils
+        shell: bash
+        run: pip install pillow numpy send2trash pyinstaller
+      - name: Textes des langues
+        shell: bash
+        run: |
+          mkdir -p pc/i18n
+          cp store/i18n/langues/*.txt store/i18n/langues/cles.json pc/i18n/
+          cp app/src/main/java/com/jmdargere/cleansmart/TrEn.kt pc/i18n/
+      - name: Essai de la fenêtre
+        shell: bash
+        run: cd pc && python CLEAN_SMART_PC.py --test
+      - name: Construire l'EXE
+        shell: bash
+        run: |
+          cd pc
+          pyinstaller --onefile --windowed --name CLEAN_SMART_PC --add-data "i18n;i18n" CLEAN_SMART_PC.py
+      - name: Publier
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=$(python -c "import re;print(re.search(r'VERSION\s*=\s*\"([^\"]+)\"',open('pc/cs_core.py',encoding='utf-8').read()).group(1)")
+          TAG="pc-test-${VER}-${GITHUB_RUN_NUMBER}"
+          if [ "${GITHUB_REF_NAME}" = "main" ]; then TAG="pc-${VER}"; fi
+          PRE=""; if [ "${GITHUB_REF_NAME}" != "main" ]; then PRE="--prerelease"; fi
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" pc/dist/CLEAN_SMART_PC.exe $PRE --title "Clean Smart PC $VER" --notes "Version PC de Clean Smart" --target "$GITHUB_SHA"
+          echo "TAG=$TAG"
