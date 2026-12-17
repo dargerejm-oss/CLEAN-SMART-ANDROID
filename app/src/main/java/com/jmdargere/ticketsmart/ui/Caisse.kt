@@ -30,6 +30,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.FileProvider
 import com.jmdargere.ticketsmart.AppViewModel
+import com.jmdargere.ticketsmart.Ecran
 import com.jmdargere.ticketsmart.data.*
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
