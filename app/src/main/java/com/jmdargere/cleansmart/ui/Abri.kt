@@ -264,7 +264,7 @@ private fun PhotosDossier(vm: AppViewModel, dossier: String, effacer: (List<com.
     var aEffacer by remember { mutableStateOf<Set<String>>(emptySet()) }
     androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
         properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.fillMaxSize().background(Carte).padding(12.dp)) {
+        Column(Modifier.fillMaxSize().background(Carte).padding(12.dp).padding(bottom = barreBas())) {
             Text("📁 $dossier", fontWeight = FontWeight.ExtraBold, fontSize = 18.sp, color = Bleu)
             Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Box(Modifier.weight(1f)) { BigButton(Tr.t("🛡️ Protéger"), color = if (!effacerMode) Vert else Gris) { effacerMode = false } }
@@ -329,7 +329,7 @@ private fun MailsExpediteur(vm: AppViewModel, email: String, fermer: () -> Unit)
     val fmt = remember { java.text.SimpleDateFormat("dd/MM/yyyy", java.util.Locale.getDefault()) }
     androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
         properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.fillMaxSize().background(Carte).padding(12.dp)) {
+        Column(Modifier.fillMaxSize().background(Carte).padding(12.dp).padding(bottom = barreBas())) {
             Text("✉️ $email", fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, color = Bleu, maxLines = 1, overflow = TextOverflow.Ellipsis)
             if (!expProtege) Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 Box(Modifier.weight(1f)) { BigButton(Tr.t("🛡️ Protéger"), color = if (!effacerMode) Vert else Gris) { effacerMode = false } }
@@ -384,7 +384,7 @@ private fun LireMail(vm: AppViewModel, m: com.jmdargere.cleansmart.data.BigMail,
     LaunchedEffect(m.uid) { contenu = vm.abriLireMail(m.uid); fini = true }
     androidx.compose.ui.window.Dialog(onDismissRequest = fermer,
         properties = androidx.compose.ui.window.DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.fillMaxSize().background(Carte).padding(14.dp)) {
+        Column(Modifier.fillMaxSize().background(Carte).padding(14.dp).padding(bottom = barreBas())) {
             Text(m.subject.ifBlank { Tr.t("(sans objet)") }, fontWeight = FontWeight.ExtraBold, fontSize = 17.sp, color = Bleu)
             Text(m.from + " · " + java.text.SimpleDateFormat("dd/MM/yyyy", java.util.Locale.getDefault()).format(java.util.Date(m.date)), color = Gris, fontSize = 12.sp)
             Gap(8)

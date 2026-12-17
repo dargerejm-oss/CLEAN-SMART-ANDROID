@@ -75,7 +75,7 @@ fun PhotoRevueDialog(vm: AppViewModel, fermer: () -> Unit, bouton: String? = nul
     val toutes = vm.safeTous
     val jetees = toutes.filter { it.key !in vm.safeGardees }
     Dialog(onDismissRequest = fermer, properties = DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.fillMaxSize().background(Fond).navigationBarsPadding()) {
+        Column(Modifier.fillMaxSize().background(Fond).padding(bottom = barreBas())) {
             Column(Modifier.fillMaxWidth().background(Bleu).padding(16.dp, 14.dp)) {
                 Text(Tr.t("🧹 Le ménage sûr"), color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
                 Text(Tr.t("%1 sur %2 · %3", fmtNum(jetees.size), fmtNum(toutes.size), fmtBytes(jetees.sumOf { it.size })),

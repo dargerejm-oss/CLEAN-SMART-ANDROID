@@ -64,7 +64,7 @@ fun FichiersInutilesDialog(vm: AppViewModel, g: GroupeInutile, fermer: () -> Uni
     val racine = remember { android.os.Environment.getExternalStorageDirectory().path }
     val gardes = g.fichiers.count { it.path in vm.junkGardes }
     Dialog(onDismissRequest = fermer, properties = DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.fillMaxSize().background(Fond).navigationBarsPadding()) {
+        Column(Modifier.fillMaxSize().background(Fond).padding(bottom = barreBas())) {
             Column(Modifier.fillMaxWidth().background(Bleu).padding(16.dp, 14.dp)) {
                 Text(g.emoji + "  " + g.titre, color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
                 Text(Tr.t("Touche un fichier pour l'ouvrir. Décoche ceux à garder."), color = Color(0xDDFFFFFF), fontSize = 13.sp)
@@ -89,7 +89,7 @@ fun FichiersInutilesDialog(vm: AppViewModel, g: GroupeInutile, fermer: () -> Uni
                     }
                 }
             }
-            Column(Modifier.padding(start = 12.dp, top = 12.dp, end = 12.dp, bottom = 34.dp)) {
+            Column(Modifier.padding(start = 12.dp, top = 12.dp, end = 12.dp, bottom = 12.dp)) {
                 BigButton(Tr.t("✓ C'est bon"), color = Vert, onClick = fermer)
             }
         }

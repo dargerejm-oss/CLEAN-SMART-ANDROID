@@ -64,6 +64,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
@@ -673,3 +674,14 @@ fun Gap(h: Int = 8) = Spacer(Modifier.height(h.dp))
 fun RowGap(w: Int = 8) = Spacer(Modifier.width(w.dp))
 
 val Centered = Arrangement.Center
+
+
+/**
+ * 2.3.18 : place a laisser en bas d'un ecran plein ecran (Dialog). Dans un Dialog, Android ne donne pas toujours la hauteur
+ * des 3 boutons de navigation : le bouton du bas passait dessous et ne se touchait plus. On garde au moins 52 dp.
+ */
+@androidx.compose.runtime.Composable
+fun barreBas(): androidx.compose.ui.unit.Dp {
+    val nav = androidx.compose.foundation.layout.WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+    return if (nav > 52.dp) nav else 52.dp
+}

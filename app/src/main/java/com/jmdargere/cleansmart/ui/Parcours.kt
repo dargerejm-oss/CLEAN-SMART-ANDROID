@@ -216,7 +216,7 @@ private fun Etape2(vm: AppViewModel, a: ParcoursActions, accesFichiers: Boolean,
 private fun MailsSursDialog(vm: AppViewModel, fermer: () -> Unit) {
     val tous = vm.pcMailsSurs.orEmpty()
     Dialog(onDismissRequest = fermer, properties = DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.fillMaxSize().background(Fond).navigationBarsPadding()) {
+        Column(Modifier.fillMaxSize().background(Fond).padding(bottom = barreBas())) {
             Column(Modifier.fillMaxWidth().background(Bleu).padding(16.dp, 14.dp)) {
                 Text(Tr.t("✉️ Mails sans risque"), color = Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
                 Text(Tr.t("Touche un mail pour le garder."), color = Color(0xDDFFFFFF), fontSize = 13.sp)
@@ -236,7 +236,7 @@ private fun MailsSursDialog(vm: AppViewModel, fermer: () -> Unit) {
                     }
                 }
             }
-            Column(Modifier.padding(start = 12.dp, top = 12.dp, end = 12.dp, bottom = 34.dp)) {
+            Column(Modifier.padding(start = 12.dp, top = 12.dp, end = 12.dp, bottom = 12.dp)) {
                 BigButton(Tr.t("✓ C'est bon"), color = Vert, onClick = fermer)
             }
         }

@@ -52,7 +52,7 @@ import com.jmdargere.cleansmart.data.plural
 fun MailRevueDialog(vm: AppViewModel) {
     val r = vm.mailRevue ?: return
     Dialog(onDismissRequest = { vm.revueFermer() }, properties = DialogProperties(usePlatformDefaultWidth = false)) {
-        Column(Modifier.fillMaxSize().background(Fond).navigationBarsPadding()) {
+        Column(Modifier.fillMaxSize().background(Fond).padding(bottom = barreBas())) {
             Column(Modifier.fillMaxWidth().background(Bleu).padding(16.dp, 14.dp)) {
                 Text(r.titre, color = androidx.compose.ui.graphics.Color.White, fontWeight = FontWeight.ExtraBold, fontSize = 19.sp)
                 val choisis = r.mails.filter { it.uid in r.coches }
