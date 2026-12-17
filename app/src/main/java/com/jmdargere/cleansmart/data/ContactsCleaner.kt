@@ -13,16 +13,19 @@ data class ContactDup(val name: String, val number: String, val keep: Long, val 
 /** Meme numero, noms un peu differents (« Marie » et « Marie Dupont ») : on peut les REUNIR en une seule fiche, sans rien perdre. */
 data class ContactProche(val noms: List<String>, val number: String, val ids: List<Long>)
 
+/** Une fiche que l'utilisateur peut choisir de supprimer (id Android + ce qu'on lui montre : numero ou nom). */
+data class FicheContact(val id: Long, val texte: String)
+
 data class ContactsResult(
     val total: Int,
     val groups: List<ContactDup>,
     val proches: List<ContactProche> = emptyList(),
     /** Fiches totalement vides : ni nom, ni numero, ni mail, rien. Les seules que Clean Smart propose de supprimer. */
     val vides: List<Long> = emptyList(),
-    /** Numeros ou mails sans nom : a completer dans « Contacts » (Clean Smart ne les supprime pas). */
-    val sansNom: List<String> = emptyList(),
-    /** Fiches avec un nom mais ni numero ni mail : a regarder dans « Contacts » (Clean Smart ne les supprime pas). */
-    val sansCoordonnees: List<String> = emptyList(),
+    /** Numeros ou mails sans nom : l'utilisateur choisit ceux a supprimer (decoches par defaut). */
+    val sansNom: List<FicheContact> = emptyList(),
+    /** Fiches avec un nom mais ni numero ni mail : l'utilisateur choisit ceux a supprimer (coches par defaut). */
+    val sansCoordonnees: List<FicheContact> = emptyList(),
 ) {
     val duplicates get() = groups.sumOf { it.remove.size }
     /** Y a-t-il quelque chose a proposer en plus des doublons exacts ? */
@@ -99,9 +102,9 @@ class ContactsCleaner(ctx: Context) {
         }
         val vides = noms.filter { (id, nom) -> nom.isBlank() && id !in avecDonnees && id !in avecNumero && id !in avecMail }.keys.toList()
         val sansNom = noms.filter { (id, nom) -> (id in avecNumero || id in avecMail) && (nom.isBlank() || ressembleAUnNumero(nom)) }
-            .map { (id, nom) -> nom.ifBlank { info[id]?.second ?: "" } }.filter { it.isNotBlank() }
+            .map { (id, nom) -> FicheContact(id, nom.ifBlank { info[id]?.second ?: "" }) }.filter { it.texte.isNotBlank() }
         val sansCoordonnees = noms.filter { (id, nom) -> nom.isNotBlank() && !ressembleAUnNumero(nom) && id !in avecNumero && id !in avecMail && id !in vides }
-            .map { it.value }
+            .map { FicheContact(it.key, it.value) }
 
         return ContactsResult(noms.size.coerceAtLeast(info.size), groups, proches, vides, sansNom, sansCoordonnees)
     }

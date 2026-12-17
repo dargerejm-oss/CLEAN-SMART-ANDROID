@@ -630,6 +630,24 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         say(Tr.t("✅ %1 fiche(s) vide(s) supprimée(s)", fmtNum(n)))
     }
 
+    /** 2.3.19 : supprimer les fiches que l'utilisateur a choisies (numeros sans nom, noms sans numero). Le .vcf est fait d'abord si la sauvegarde est active. */
+    fun supprimerContactsChoisis(ids: List<Long>) = run(Tr.t("Contacts à supprimer")) {
+        val r = contacts ?: return@run
+        if (ids.isEmpty()) return@run
+        if (demo) {
+            demoAttente(Tr.t("Contacts à supprimer"))
+            contacts = r.copy(sansNom = r.sansNom.filter { it.id !in ids }, sansCoordonnees = r.sansCoordonnees.filter { it.id !in ids })
+            say(Tr.t("✅ Fiches supprimées (démonstration)")); return@run
+        }
+        val tree = settings.backupTree
+        if (settings.backupBeforeDelete && backup.isUsable(tree)) {
+            withContext(Dispatchers.IO) { backup.saveContacts(tree!!, contactsCleaner.lookupKeys(ids)) }
+        }
+        val n = withContext(Dispatchers.IO) { contactsCleaner.delete(ids) }
+        contacts = withContext(Dispatchers.IO) { contactsCleaner.scan() }
+        say(Tr.t("✅ %1 fiche(s) supprimée(s)", fmtNum(n)))
+    }
+
     // ------------------------------------------------------------------ mails
 
     fun connectMail(p: Provider, host: String, email: String, password: String, onOk: () -> Unit) = run(Tr.t("Connexion à la messagerie")) {

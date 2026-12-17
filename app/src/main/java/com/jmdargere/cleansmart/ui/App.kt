@@ -805,6 +805,12 @@ private fun Photos(
         // Contacts en double
         vm.contacts?.let { c ->
             item {
+                var choixFiches by remember { mutableStateOf(0) }   // 0 = rien, 1 = numeros sans nom, 2 = noms sans numero
+                if (choixFiches != 0) {
+                    val sans = choixFiches == 1
+                    ContactsChoixDialog(vm, if (sans) Tr.t("❓ Numéros sans nom") else Tr.t("📵 Noms sans numéro ni mail"),
+                        if (sans) c.sansNom else c.sansCoordonnees, cochesParDefaut = !sans) { choixFiches = 0 }
+                }
                 SectionTitle(Tr.t("CONTACTS"))
                 BoxCard {
                     if (c.duplicates == 0) InfoRow("👥", Tr.t("Aucun contact en double"), Tr.t("sur %1 contacts", fmtNum(c.total)))
@@ -850,16 +856,18 @@ private fun Photos(
                     val ctxC = androidx.compose.ui.platform.LocalContext.current
                     if (c.sansNom.isNotEmpty()) {
                         InfoRow("❓", plural(c.sansNom.size, Tr.t("numéro sans nom"), Tr.t("numéros sans nom")),
-                            c.sansNom.take(3).joinToString(", ") + if (c.sansNom.size > 3) "…" else "")
+                            c.sansNom.take(3).joinToString(", ") { it.texte } + if (c.sansNom.size > 3) "…" else "")
                     }
                     if (c.sansCoordonnees.isNotEmpty()) {
                         InfoRow("📵", plural(c.sansCoordonnees.size, Tr.t("nom sans numéro ni mail"), Tr.t("noms sans numéro ni mail")),
-                            c.sansCoordonnees.take(3).joinToString(", ") + if (c.sansCoordonnees.size > 3) "…" else "")
+                            c.sansCoordonnees.take(3).joinToString(", ") { it.texte } + if (c.sansCoordonnees.size > 3) "…" else "")
                     }
                     if (c.sansNom.isNotEmpty() || c.sansCoordonnees.isNotEmpty()) {
-                        Text(Tr.t("Clean Smart ne supprime pas ceux-là : à toi de les compléter ou de les enlever dans l'appli Contacts."),
+                        Text(Tr.t("Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord."),
                             color = Gris, fontSize = 12.sp, lineHeight = 16.sp)
                         Gap(6)
+                        if (c.sansNom.isNotEmpty()) { BigButton(Tr.t("📇 Voir et choisir") + " · " + Tr.t("❓ Numéros sans nom"), color = Rouge) { choixFiches = 1 }; Gap(6) }
+                        if (c.sansCoordonnees.isNotEmpty()) { BigButton(Tr.t("📇 Voir et choisir") + " · " + Tr.t("📵 Noms sans numéro ni mail"), color = Rouge) { choixFiches = 2 }; Gap(6) }
                         BigButton(Tr.t("📇 Ouvrir mes contacts"), color = Carte2) {
                             runCatching { ctxC.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.provider.ContactsContract.Contacts.CONTENT_URI)) }
                         }
