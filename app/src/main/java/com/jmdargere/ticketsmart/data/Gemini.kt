@@ -111,9 +111,41 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
         }
     }
 
-    suspend fun tester(cle: String, modele: String): String {
+    /** Test en 2 temps, avec un message précis : 1) la clé et la connexion (simple lecture de la liste des modèles), 2) une vraie petite demande. */
+    suspend fun tester(cle: String, modele: String): String = withContext(Dispatchers.IO) {
+        if (cle.isBlank()) throw GeminiErreur("Il manque ta clé Gemini : colle-la d'abord.")
+        // 1) connexion + clé
+        val cx = URL("https://generativelanguage.googleapis.com/v1beta/models?pageSize=1").openConnection() as HttpURLConnection
+        val debut = System.currentTimeMillis()
+        try {
+            cx.connectTimeout = 12000
+            cx.readTimeout = 12000
+            cx.setRequestProperty("x-goog-api-key", cle.trim())
+            val code = cx.responseCode
+            if (code !in 200..299) {
+                val err = cx.errorStream?.bufferedReader()?.readText().orEmpty()
+                throw GeminiErreur(when (code) {
+                    400 -> "Google dit que la clé n'est pas valable (erreur 400). Recopie-la en entier, sans espace."
+                    401 -> "Google refuse cette clé (erreur 401)."
+                    403 -> "Google refuse cette clé pour Gemini (erreur 403). Crée-en une nouvelle dans « un nouveau projet » sur aistudio.google.com/apikey."
+                    else -> "Google répond par l'erreur $code. " + err.take(120)
+                })
+            }
+        } catch (e: GeminiErreur) {
+            throw e
+        } catch (e: java.net.UnknownHostException) {
+            throw GeminiErreur("Ce téléphone ne trouve pas l'adresse de Google (DNS). Vérifie le Wi-Fi, un VPN ou le « DNS privé ».")
+        } catch (e: java.net.SocketTimeoutException) {
+            val t = (System.currentTimeMillis() - debut) / 1000
+            throw GeminiErreur("Pas de réponse de Google après $t s. L'appli est peut-être bloquée par le réseau (Xiaomi : Paramètres › Applications › Ticket Smart › Restriction des données). Détail : " + (e.message ?: "délai dépassé"))
+        } catch (e: java.io.IOException) {
+            throw GeminiErreur("Connexion à Google impossible : " + (e.javaClass.simpleName) + " " + (e.message ?: ""))
+        } finally {
+            cx.disconnect()
+        }
+        // 2) une vraie demande
         val r = appeler(cle, modele, "Réponds par le JSON {\"ok\":true}.", emptyList(), rapide = true)
-        return if (r.optBoolean("ok", true)) "ok" else "ok"
+        if (r.has("ok")) "ok" else "ok"
     }
 
     suspend fun lireEtiquettes(cle: String, modele: String, photo: ByteArray): List<Etiquette> {
