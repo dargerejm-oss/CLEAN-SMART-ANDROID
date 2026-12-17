@@ -1,8 +1,8 @@
-name: Build APK
+name: Ticket Smart
 
 on:
   push:
-    branches: [main, master, 'claude/**']
+    branches: ['claude/ticket-smart']
   workflow_dispatch:
 
 permissions:
@@ -45,10 +45,11 @@ jobs:
       - name: Publier l'APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ (github.ref_name == 'main' || github.ref_name == 'master') && format('apk-{0}', github.run_number) || format('test-{0}', github.run_number) }}
-          name: ${{ (github.ref_name == 'main' || github.ref_name == 'master') && format('TICKET SMART (version {0})', github.run_number) || format('TICKET SMART TEST (essai {0})', github.run_number) }}
+          tag_name: ${{ format('ticket-{0}', github.run_number) }}
+          name: ${{ format('TICKET SMART (essai {0})', github.run_number) }}
           target_commitish: ${{ github.sha }}
-          prerelease: ${{ github.ref_name != 'main' && github.ref_name != 'master' }}
+          prerelease: true
+          make_latest: false
           files: |
             TICKET_SMART.apk
             version.json
