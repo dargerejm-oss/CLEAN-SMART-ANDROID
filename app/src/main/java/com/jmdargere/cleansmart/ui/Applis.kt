@@ -115,7 +115,9 @@ fun Applis(vm: AppViewModel) {
                     Gap(10)
                     BigButton(Tr.t("🗑️ Désinstaller"), color = Rouge) {
                         choisie = null
+                        // Repli : si Android refuse la desinstallation directe (appli du systeme...), ouvrir sa page.
                         runCatching { ctx.startActivity(Intent(Intent.ACTION_DELETE, Uri.parse("package:" + a.pkg))) }
+                            .onFailure { runCatching { ctx.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + a.pkg))) } }
                     }
                     Gap(6)
                     BigButton(Tr.t("🧊 Vider son cache"), color = Carte2) {
