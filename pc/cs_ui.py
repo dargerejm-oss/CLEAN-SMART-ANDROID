@@ -10,18 +10,18 @@ from tkinter import font as tkfont
 from cs_core import T, fmt_duree, fmt_octets, fmt_nombre, TXT
 
 # couleurs reprises de l'appli Android
-BLEU = "#1F4599"
-FOND = "#F3F4FA"
+BLEU = "#0D47A1"
+FOND = "#F4F6FB"
 CARTE = "#FFFFFF"
-CARTE2 = "#E9ECF6"
-VERT = "#2F7D32"
+CARTE2 = "#E9EDF7"
+VERT = "#2E7D32"
 VERT_CLAIR = "#DDEFDD"
 ORANGE = "#EF6C00"
-ROUGE = "#B3342F"
-VIOLET = "#7B3FA0"
-TURQUOISE = "#00897B"
-GRIS = "#5F6578"
-TEXTE = "#1B1F33"
+ROUGE = "#C62828"
+VIOLET = "#6A1B9A"
+TURQUOISE = "#00838F"
+GRIS = "#5F6475"
+TEXTE = "#1E2230"
 BLANC = "#FFFFFF"
 
 POLICE = "Segoe UI"

@@ -154,6 +154,7 @@ class App(tk.Tk):
             self.message(T("PC & DISQUE PRO"), T("Impossible de l'ouvrir : %1", str(e)), ensuite=self.accueil)
 
     def accueil(self):
+        """Accueil calqué sur l'Android : la carte santé, le gros bouton vert, « Mettre à l'abri », « Plus d'outils » replié."""
         self.ecran_courant = "accueil"
         corps = self.nouvel_ecran("CLEAN SMART", retour=False)
         if self.maj:
@@ -166,23 +167,24 @@ class App(tk.Tk):
         c = carte(corps, pady=4)
         ligne = tk.Frame(c, bg=U.CARTE)
         ligne.pack(fill="x")
-        cv = tk.Canvas(ligne, width=190, height=190, bg=U.CARTE, highlightthickness=0)
-        cv.pack(side="left", padx=(0, 24))
-        dessiner_anneau(cv, 95, 95, 78, note / 100.0, couleur, 16)
-        cv.create_text(95, 88, text=str(note), font=police(44, True), fill=couleur)
-        cv.create_text(95, 132, text="/ 100", font=police(13), fill=U.GRIS)
+        cv = tk.Canvas(ligne, width=170, height=170, bg=U.CARTE, highlightthickness=0)
+        cv.pack(side="left", padx=(0, 22))
+        dessiner_anneau(cv, 85, 85, 70, note / 100.0, couleur, 14)
+        cv.create_text(85, 78, text=str(note), font=police(40, True), fill=couleur)
+        cv.create_text(85, 120, text="/ 100", font=police(12), fill=U.GRIS)
         d = tk.Frame(ligne, bg=U.CARTE)
         d.pack(side="left", fill="x", expand=True)
         etat = T("En pleine forme") if note >= 80 else T("Correct, mais peut mieux faire") if note >= 55 else T("Il a besoin d'un bon ménage")
-        tk.Label(d, text=etat, bg=U.CARTE, fg=couleur, font=police(20, True), anchor="w").pack(fill="x")
+        tk.Label(d, text=etat, bg=U.CARTE, fg=couleur, font=police(19, True), anchor="w").pack(fill="x")
         total, libre = S.disque()
-        tk.Label(d, text=T("%1 libres sur %2", fmt_octets(libre), fmt_octets(total)), bg=U.CARTE, fg=U.TEXTE, font=police(14, True), anchor="w").pack(fill="x")
+        tk.Label(d, text=T("%1 libres sur %2", fmt_octets(libre), fmt_octets(total)), bg=U.CARTE, fg=U.TEXTE,
+                 font=police(14, True), anchor="w").pack(fill="x", pady=(2, 0))
         lib = int(self.reglages.get("libere_total", 0))
         if lib > 0:
-            tk.Label(d, text="🎉 " + T("%1 libérés au total", fmt_octets(lib)), bg=U.CARTE, fg=U.VERT, font=police(13, True), anchor="w").pack(fill="x")
+            tk.Label(d, text="🎉 " + T("%1 libérés au total", fmt_octets(lib)), bg=U.CARTE, fg=U.VERT,
+                     font=police(13, True), anchor="w").pack(fill="x")
         lien(d, T("📊 Où part ma place ?"), self.place, taille=13).pack(fill="x", pady=(6, 0))
         lien(d, T("📈 Mon historique"), self.historique, taille=13).pack(fill="x")
-        lien(d, T("🔍 Comparer deux dossiers"), self.comparer, taille=13).pack(fill="x")
         if action:
             suite = {"menage": self.menage_complet, "dossier_sauvegarde": self.abri, "abri": self.abri, "photos": self.photos,
                      "inutiles": self.inutiles, "mails": self.mails_ecran}[action]
@@ -192,43 +194,54 @@ class App(tk.Tk):
             b.bind("<Button-1>", lambda e: suite())
         elif note >= 95:
             tk.Label(c, text=T("✅ Tout est parfait"), bg=U.CARTE, fg=U.VERT, font=police(13, True)).pack(pady=(10, 0))
-        # le gros bouton
+        # le gros bouton vert : même rôle que sur l'Android
         GrosBouton(corps, T("✨ Ménage complet"), self.menage_complet, U.VERT, taille=24).pack(fill="x", pady=(12, 0), ipady=10)
-        tk.Label(corps, text=T("Fichiers, photos et mails : je te guide, un écran après l'autre"), bg=U.FOND, fg=U.GRIS, font=police(11)).pack(pady=(4, 8))
-        GrosBouton(corps, T("🛟 Mettre à l'abri ce qui compte"), self.abri, "#2D62B8", taille=16).pack(fill="x")
-        tk.Label(corps, text=T("Choisis tes photos et tes mails à protéger, même des autres applis."), bg=U.FOND, fg=U.GRIS, font=police(11)).pack(pady=(4, 8))
+        tk.Label(corps, text=T("Fichiers, photos et mails : je te guide, un écran après l'autre"), bg=U.FOND, fg=U.GRIS,
+                 font=police(11)).pack(pady=(4, 8))
+        GrosBouton(corps, T("🛟 Mettre à l'abri ce qui compte"), self.abri, U.BLEU, taille=16).pack(fill="x")
+        tk.Label(corps, text=T("Choisis tes photos et tes mails à protéger, même des autres applis."), bg=U.FOND, fg=U.GRIS,
+                 font=police(11)).pack(pady=(4, 4))
         nb_annul = len((self.reglages.get("journal_corbeille") or {}).get("entrees") or [])
         if nb_annul:
-            GrosBouton(corps, T("↩ Annuler ce que je viens de faire (%1 fichiers)", fmt_nombre(nb_annul)), self.annuler_dernier, "#8D6E00", taille=14).pack(fill="x", pady=(0, 8))
-        titre_section(corps, T("PLUS D'OUTILS"))
-        lien(corps, T("🖥️ Lancer PC & DISQUE PRO (système, disque, démarrage)"), self.lancer_pc_disque,
-             couleur=U.BLEU, taille=13).pack(fill="x", pady=(0, 6))
-        grille = tk.Frame(corps, bg=U.FOND)
-        grille.pack(fill="x")
-        outils = [("📸", T("Photos"), self.photos, U.ORANGE), ("🧽", T("Fichiers inutiles"), self.inutiles, U.TURQUOISE),
-                  ("👯", T("Doublons de fichiers"), self.doublons, U.VIOLET), ("🧊", T("Vider les caches"), self.caches, "#2D62B8"),
-                  ("✉️", T("Mails"), self.mails_ecran, U.ROUGE), ("📇", T("Contacts"), self.contacts, "#5D6B82")]
-        for i, (em, nom, cmd, col) in enumerate(outils):
-            t = tk.Label(grille, text=nom, bg=col, fg="white", font=police(14, True), cursor="hand2", pady=16, wraplength=260)
-            avec_icone(t, em + " " + nom, 56, compound="top")
-            t.grid(row=i // 3, column=i % 3, sticky="nsew", padx=5, pady=5)
-            t.bind("<Button-1>", lambda e, c=cmd: c())
-        for k in range(3):
-            grille.grid_columnconfigure(k, weight=1, uniform="o")
-        # pied : langue + contact
+            lien(corps, T("↩️ Annuler ce que je viens de faire (%1 fichiers)", fmt_nombre(nb_annul)), self.annuler_dernier,
+                 couleur=U.ROUGE, taille=12).pack(fill="x", pady=(0, 6))
+        # « Plus d'outils » : replié par défaut, comme sur l'Android
+        plus = carte(corps, pady=6)
+        if not getattr(self, "plus_ouvert", False):
+            ligne_info(plus, "🧰", T("Plus d'outils"), T("Photos, fichiers, mails, contacts, outils Windows…"),
+                       commande=self.basculer_plus)
+        else:
+            outils = [("📸", T("Photos"), T("Doublons, rafales, floues"), self.photos),
+                      ("🧹", T("Fichiers inutiles"), T("Corbeille, téléchargements, fichiers temporaires"), self.inutiles),
+                      ("👯", T("Doublons de fichiers"), T("Fichiers identiques à supprimer"), self.doublons),
+                      ("🧊", T("Vider les caches"), T("Navigateurs, applis, Windows"), self.caches),
+                      ("✉️", T("Mails"), T("Trier, protéger"), self.mails_ecran),
+                      ("📇", T("Contacts"), T("Doublons et fiches vides"), self.contacts),
+                      ("🔍", T("Comparer deux dossiers"), T("Ce qui manque dans l'un ou l'autre"), self.comparer),
+                      ("🖥️", T("PC & DISQUE PRO"), T("Système, disque, démarrage"), self.lancer_pc_disque)]
+            for em, nom, sous, cmd in outils:
+                ligne_info(plus, em, nom, sous, commande=cmd)
+            lien(plus, T("Replier ▲"), self.basculer_plus, couleur=U.GRIS, taille=12).pack(fill="x", pady=(6, 2))
+        # un souci ? message déjà prêt, comme l'Android
+        contact = adresse_contact(self.reglages)
+        if contact:
+            lien(corps, T("💬 Un souci ? Écris-moi"),
+                 lambda: webbrowser.open("mailto:" + contact + "?subject=Clean Smart PC " + C.VERSION),
+                 couleur=U.GRIS, taille=12).pack(pady=(14, 0))
+        # pied : langue + version
         pied = tk.Frame(corps, bg=U.FOND)
-        pied.pack(fill="x", pady=(18, 4))
+        pied.pack(fill="x", pady=(14, 4))
         tk.Label(pied, text="🌐", bg=U.FOND, font=police(14)).pack(side="left")
         self.choix_langue = ttk.Combobox(pied, state="readonly", width=16, values=[C.NOMS[k] for k in C.CODES], font=police(11))
         cur = self.reglages.get("langue", "auto")
         self.choix_langue.set(C.NOMS.get(TXT.code if cur == "auto" else cur, "Français"))
         self.choix_langue.pack(side="left", padx=8)
         self.choix_langue.bind("<<ComboboxSelected>>", self._changer_langue)
-        contact = adresse_contact(self.reglages)
-        if contact:
-            lien(pied, T("💬 Un souci ? Écris-moi"), lambda: webbrowser.open("mailto:" + contact + "?subject=Clean Smart PC " + C.VERSION),
-                 couleur=U.GRIS).pack(side="right")
         tk.Label(pied, text="v" + C.VERSION, bg=U.FOND, fg=U.GRIS, font=police(10)).pack(side="right", padx=14)
+
+    def basculer_plus(self):
+        self.plus_ouvert = not getattr(self, "plus_ouvert", False)
+        self.accueil()
 
     def _changer_langue(self, _):
         nom = self.choix_langue.get()
