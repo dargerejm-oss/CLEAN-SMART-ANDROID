@@ -94,7 +94,34 @@ class App(tk.Tk):
         corps.pack(fill="both", expand=True, padx=24, pady=14)
         if getattr(self, "menage_etape", None):
             self._barre_menage(corps)
+        elif titre in self._sections():
+            texte, couleur = self._sections()[titre]
+            self._banniere(corps, titre, texte, couleur)
         return corps
+
+    def _sections(self):
+        """Texte et couleur de l'en-tête de chaque écran, comme sur l'Android (clés traduites)."""
+        return {
+            T("📸 Photos"): (T("Doublons, rafales, photos ratées, captures : tu choisis ce qui part."), U.ORANGE),
+            T("🧽 Fichiers inutiles"): (T("Fichiers temporaires, téléchargements anciens, corbeille : la liste est montrée avant."), U.TURQUOISE),
+            T("👯 Doublons de fichiers"): (T("Fichiers identiques : un seul exemplaire est gardé."), U.VIOLET),
+            T("🧊 Vider les caches"): (T("Caches des navigateurs et des applis : sans risque."), "#2D62B8"),
+            T("✉️ Mails"): (T("Newsletters, gros mails, vieux mails : les mails importants ne sont jamais touchés."), U.ROUGE),
+            T("📇 Contacts"): (T("Doublons et fiches vides : un fichier de sauvegarde est créé avant."), "#5D6B82"),
+            T("📈 Mon historique"): (T("Ce que Clean Smart a libéré, mois par mois."), U.BLEU),
+            T("📊 Où part ma place ?"): (T("Qui prend la place sur ton PC."), U.BLEU),
+            T("🛟 Mettre à l'abri ce qui compte"): (T("Copie tes photos et tes mails importants ailleurs, avant tout nettoyage."), "#1565C0"),
+            T("🔍 Comparer deux dossiers"): (T("Ce qui est dans l'un et pas dans l'autre. Rien n'est modifié."), U.BLEU),
+            T("🔎 Que contient « Autres » ?"): (T("Le détail de la place prise par « Autres »."), U.BLEU),
+        }
+
+    def _banniere(self, corps, titre, texte, couleur):
+        """Bandeau coloré en haut de l'écran, comme les en-têtes de l'Android."""
+        b = tk.Frame(corps, bg=couleur)
+        b.pack(fill="x", pady=(0, 12))
+        tk.Label(b, text=titre, bg=couleur, fg="white", font=police(20, True), anchor="w").pack(fill="x", padx=16, pady=(12, 0))
+        tk.Label(b, text=texte, bg=couleur, fg="white", font=police(12), anchor="w", justify="left",
+                 wraplength=880).pack(fill="x", padx=16, pady=(4, 12))
 
     def lancer(self, titre, fonction, args, apres, attente_fin=1.4):
         """Écran d'avancement + travail dans un fil ; `apres(travail)` quand c'est fini (bandeau TERMINÉ affiché d'abord)."""
