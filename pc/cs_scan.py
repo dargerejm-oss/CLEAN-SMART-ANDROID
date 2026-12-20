@@ -470,7 +470,11 @@ def _md5(chemin, limite=None):
     return h.hexdigest()
 
 
-def chercher_doublons(travail, reglages, racines=None, taille_min=20 * 1024, extensions=None):
+# 2.3.11 : photos et vidéos ne sont jamais traitées par « Doublons de fichiers » : ce sont les applis photo qui s'en occupent.
+EXT_MEDIAS = (".jpg", ".jpeg", ".png", ".bmp", ".webp", ".tif", ".tiff", ".heic", ".heif", ".cr2", ".cr3", ".nef", ".arw", ".raf", ".dng", ".orf", ".rw2",
+              ".mp4", ".mov", ".avi", ".mkv", ".wmv", ".m4v", ".3gp", ".mts", ".m2ts", ".webm")
+
+def chercher_doublons(travail, reglages, racines=None, taille_min=20 * 1024, extensions=None, sans_medias=True):
     """Groupes de fichiers identiques : taille -> début du fichier -> fichier entier. Retourne [[Fichier, ...]] (le premier = celui à garder)."""
     d = dossiers_utilisateur()
     racines = racines or [d["documents"], d["photos"], d["telechargements"], d["bureau"], d["videos"], d["musique"]]
@@ -488,6 +492,8 @@ def chercher_doublons(travail, reglages, racines=None, taille_min=20 * 1024, ext
             if t < taille_min or est_protege(reglages, p):
                 continue
             if extensions and not p.lower().endswith(extensions):
+                continue
+            if sans_medias and not extensions and p.lower().endswith(EXT_MEDIAS):
                 continue
             par_taille.setdefault(t, []).append(Fichier(p, t, m))
             fichiers_vus += 1
@@ -640,7 +646,7 @@ def chercher_photos(travail, reglages, racines=None):
     deja = {f.chemin for f, _ in res["rafales"]}
     res["floues"] = [(f, x) for f, x in res["floues"] if f.chemin not in deja]
     travail.avance(0.92, "Les doublons exacts…")
-    groupes = chercher_doublons(_SousTravail(travail, 0.92, 1.0), reglages, racines=racines, taille_min=1024, extensions=EXT_PHOTOS)
+    groupes = chercher_doublons(_SousTravail(travail, 0.92, 1.0), reglages, racines=racines, taille_min=1024, extensions=EXT_PHOTOS, sans_medias=False)
     vus = {f.chemin for cat in res.values() for f, _ in cat}
     for g in groupes:
         for f in g[1:]:
