@@ -118,6 +118,7 @@
   (`vm.sante`, `ui/Sante.kt`), ménage automatique du dimanche (option `sundayClean`, `Night.menageDuDimanche`), Options
   simplifiées (3 cartes + « Réglages avancés » replié), photos du ménage sûr visibles avant de jeter (`PhotoRevueDialog`),
   iCloud renommé « Récupérer mes photos iCloud (ancien iPhone) ».
+- PC 2.2.5 : boutons « ☑️ Tout cocher » / « ⬜ Tout décocher » dans les listes de choix (`cs_ui.barre_tout`, utilisée par `fenetre_choix`, la mosaïque de photos et la liste des caches) ; mêmes textes que l'appli Android (déjà traduits). Non testé : pas de tkinter dans l'environnement de Claude, seulement py_compile.
 - Version PC à part : `Documents/CLEAN_SMART_PC` (Python/Tkinter → .exe, publiée en pc-1.3).
 
 ## Version 1.8

@@ -673,6 +673,16 @@ def fenetre_resume(app, titre, lignes, bouton=None):
     return w
 
 
+def barre_tout(parent, cocher, decocher, fond=None):
+    """Deux boutons « Tout cocher » / « Tout décocher » pour les listes de choix (2.2.5)."""
+    f = tk.Frame(parent, bg=fond or FOND, padx=14, pady=6)
+    for texte, cmd in ((T("☑️ Tout cocher"), cocher), (T("⬜ Tout décocher"), decocher)):
+        b = tk.Label(f, text=texte, bg=BLEU, fg=BLANC, font=police(12, True), cursor="hand2", padx=14, pady=6)
+        b.bind("<Button-1>", lambda e, c=cmd: c())
+        b.pack(side="left", padx=(0, 10))
+    return f
+
+
 # ------------------------------------------------------------------------------------------------ choix de fichiers à cocher
 
 def fenetre_choix(app, titre, sous_titre, elements, coches_par_defaut, texte_bouton, quand_valide, detail=None, avertissement=None):
@@ -693,6 +703,12 @@ def fenetre_choix(app, titre, sous_titre, elements, coches_par_defaut, texte_bou
     etat = {k[0]: tk.BooleanVar(value=coches_par_defaut) for k in elements}
     compteur = tk.Label(tete, text="", bg=BLEU, fg=BLANC, font=police(11, True), anchor="w")
     compteur.pack(fill="x")
+
+    def tout(val):
+        for v in etat.values():
+            v.set(val)
+        maj()
+    barre_tout(w, lambda: tout(True), lambda: tout(False)).pack(fill="x")
     bas = tk.Frame(w, bg=FOND, padx=14, pady=10)
     bas.pack(side="bottom", fill="x")
     zone = Defilant(w)

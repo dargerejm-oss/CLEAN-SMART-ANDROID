@@ -336,6 +336,8 @@ class App(tk.Tk):
         c = carte(corps)
         tk.Label(c, text=T("Les navigateurs et Windows refont ces fichiers tout seuls. Je ne touche à aucun de tes documents."),
                  bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 8))
+        barre = U.barre_tout(c, lambda: [v.set(True) for v in etat.values()], lambda: [v.set(False) for v in etat.values()], fond=U.CARTE)
+        barre.pack(fill="x", pady=(0, 4))
         for cle, nom, octets, chemins in liste:
             v = tk.BooleanVar(value=True)
             etat[cle] = v
@@ -506,12 +508,20 @@ class App(tk.Tk):
                  bg=U.BLEU, fg="#DDE6FF", font=police(11), anchor="w").pack(fill="x")
         compteur = tk.Label(tete, text="", bg=U.BLEU, fg="white", font=police(11, True), anchor="w")
         compteur.pack(fill="x")
+        jetees = {f.chemin: defaut for f, _ in liste}
+        cases, images = {}, []
+
+        def tout(val):
+            for p_ in jetees:
+                jetees[p_] = val
+                if p_ in cases:
+                    cases[p_].configure(bg=U.ROUGE if val else U.VERT)
+            maj()
+        U.barre_tout(w, lambda: tout(True), lambda: tout(False)).pack(fill="x")
         bas = tk.Frame(w, bg=U.FOND, padx=14, pady=10)
         bas.pack(side="bottom", fill="x")
         zone = Defilant(w)
         zone.pack(fill="both", expand=True)
-        jetees = {f.chemin: defaut for f, _ in liste}
-        cases, images = {}, []
 
         def maj():
             n = sum(1 for v in jetees.values() if v)
