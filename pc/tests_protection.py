@@ -5,7 +5,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cs_core import est_protege
-from cs_scan import IMPORTANT
+from cs_scan import IMPORTANT, est_important
+from cs_core import liste_perso
 
 ECHECS = []
 
@@ -49,4 +50,14 @@ if ECHECS:
     for e in ECHECS:
         print(" -", e)
     sys.exit(1)
-print("OK : %d vérifications de protection réussies" % (len(a_proteger) + len(pas_proteger) + 6))
+
+# 2.3.8 : « Ma liste protégée » s'ajoute à la liste de base, sans la remplacer
+perso = liste_perso({"mots_proteges": ["  Club Photo "], "expediteurs_proteges": ["Jean Durand"]})
+verifier(perso["mots"] == ["Club Photo"], "mots perso nettoyés")
+verifier(est_important("club.photo@x.fr", "Club Photo : cotisation", perso), "mot perso non reconnu")
+verifier(est_important("Jean Durand <a@b.fr>", "Bonjour", perso), "expéditeur perso non reconnu")
+verifier(not est_important("newsletter@shop.fr", "Promo du jour", perso), "mail normal protégé à tort avec liste perso")
+verifier(est_important("service-public@x.fr", "Avis", perso), "liste de base perdue avec liste perso")
+verifier(not est_important("newsletter@shop.fr", "Promo", liste_perso({})), "liste vide protège à tort")
+verifier(est_protege({"proteger_pdf": False, "proteges": ["/d"]}, "/d/x.pdf"), "dossier protégé ignoré")
+print("OK : %d vérifications de protection réussies" % (len(a_proteger) + len(pas_proteger) + 13))

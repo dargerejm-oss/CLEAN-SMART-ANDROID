@@ -113,6 +113,7 @@ class App(tk.Tk):
             T("🛟 Mettre à l'abri ce qui compte"): (T("Copie tes photos et tes mails importants ailleurs, avant tout nettoyage."), "#1565C0"),
             T("🔍 Comparer deux dossiers"): (T("Ce qui est dans l'un et pas dans l'autre. Rien n'est modifié."), U.BLEU),
             T("🔎 Que contient « Autres » ?"): (T("Le détail de la place prise par « Autres »."), U.BLEU),
+            T("🛡️ Ma liste protégée"): (T("Ce qui ne sera jamais touché : tu ajoutes et retires ici."), U.VERT),
         }
 
     def _banniere(self, corps, titre, texte, couleur):
@@ -248,6 +249,7 @@ class App(tk.Tk):
                       ("✉️", T("Mails"), T("Trier, protéger"), self.mails_ecran),
                       ("📇", T("Contacts"), T("Doublons et fiches vides"), self.contacts),
                       ("🔍", T("Comparer deux dossiers"), T("Ce qui manque dans l'un ou l'autre"), self.comparer),
+                      ("🛡️", T("Ma liste protégée"), T("Ce qui ne sera jamais touché"), self.ma_liste),
                       ("🖥️", T("PC & DISQUE PRO"), T("Système, disque, démarrage"), self.lancer_pc_disque)]
             for em, nom, sous, cmd in outils:
                 ligne_info(plus, em, nom, sous, commande=cmd)
@@ -268,6 +270,61 @@ class App(tk.Tk):
         self.choix_langue.pack(side="left", padx=8)
         self.choix_langue.bind("<<ComboboxSelected>>", self._changer_langue)
         tk.Label(pied, text="v" + C.VERSION, bg=U.FOND, fg=U.GRIS, font=police(10)).pack(side="right", padx=14)
+
+    def ma_liste(self):
+        """2.3.8 : « Ma liste protégée » : ce qui ne sera jamais touché par un nettoyage, modifiable ici."""
+        corps = self.nouvel_ecran(T("🛡️ Ma liste protégée"))
+        tk.Label(corps, text=T("Tout ce qui est ici ne sera jamais touché par un nettoyage, même avec « Ménage complet »."),
+                 bg=U.FOND, fg=U.GRIS, font=police(11), wraplength=860, justify="left").pack(anchor="w", pady=(0, 4))
+        c = carte(corps, pady=6)
+        pdf = tk.BooleanVar(value=self.reglages.get("proteger_pdf", True))
+
+        def cocher_pdf():
+            self.reglages.set("proteger_pdf", pdf.get())
+        tk.Checkbutton(c, text=T("📄 Tous les PDF (contrats, factures, billets, attestations)"), variable=pdf, command=cocher_pdf,
+                       bg=U.CARTE, activebackground=U.CARTE, font=police(12), selectcolor="white").pack(anchor="w", padx=14, pady=10)
+        self._liste_protegee(corps, T("🛟 Dossiers protégés"), "proteges", T("➕ Ajouter un dossier"), dossier=True)
+        self._liste_protegee(corps, T("🔤 Mots dans un mail"), "mots_proteges", T("➕ Ajouter un mot"))
+        self._liste_protegee(corps, T("👤 Expéditeurs"), "expediteurs_proteges", T("➕ Ajouter une adresse ou un nom"))
+        tk.Label(corps, text=T("Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : cette liste s'y ajoute."),
+                 bg=U.FOND, fg=U.GRIS, font=police(10), wraplength=860, justify="left").pack(anchor="w", pady=(10, 0))
+
+    def _liste_protegee(self, corps, titre, cle, bouton, dossier=False):
+        """Une liste modifiable : ajouter, retirer la sélection."""
+        U.titre_section(corps, titre)
+        c = carte(corps, pady=2)
+        liste = tk.Listbox(c, height=4, font=police(12), selectmode="extended")
+        liste.pack(fill="x", padx=14, pady=(10, 4))
+        for v in self.reglages.get(cle) or []:
+            liste.insert("end", v)
+        entree = None
+        if not dossier:
+            entree = tk.Entry(c, font=police(12))
+            entree.pack(fill="x", padx=14, pady=4)
+            entree.bind("<Return>", lambda e: ajouter())
+
+        def ajouter():
+            if dossier:
+                v = filedialog.askdirectory(title=titre, parent=self) or ""
+            else:
+                v = entree.get().strip()
+            if not v:
+                return
+            vals = list(self.reglages.get(cle) or [])
+            if v not in vals:
+                vals.append(v)
+                self.reglages.set(cle, vals)
+            self.ma_liste()
+
+        def retirer():
+            sel = set(liste.curselection())
+            if not sel:
+                return
+            vals = [v for i, v in enumerate(self.reglages.get(cle) or []) if i not in sel]
+            self.reglages.set(cle, vals)
+            self.ma_liste()
+        lien(c, bouton, ajouter, couleur=U.VERT, taille=12).pack(anchor="w", padx=14, pady=(0, 4))
+        lien(c, T("✖ Retirer la sélection"), retirer, couleur=U.ROUGE, taille=12).pack(anchor="w", padx=14, pady=(0, 10))
 
     def basculer_plus(self):
         self.plus_ouvert = not getattr(self, "plus_ouvert", False)
@@ -818,7 +875,7 @@ class App(tk.Tk):
             if q and q[1] > 0:
                 self.reglages.set("quota_mail", q[0] / q[1])
             self.reglages.set("mail_relie", True)
-            return self.mails.scanner(t)
+            return self.mails.scanner(t, perso=C.liste_perso(self.reglages))
 
         def fin(t):
             if t.erreur or not t.resultat:
@@ -1112,7 +1169,9 @@ class App(tk.Tk):
             self.reglages.set("sources_abri", srcs)
             self.reglages.set("dossier_sauvegarde", dest["v"])
             self.reglages.set("proteger_sources", prot.get())
-            self.reglages.set("proteges", srcs if prot.get() else [])
+            if prot.get():   # 2.3.8 : on ajoute aux dossiers protégés, sans effacer « Ma liste protégée »
+                deja = list(self.reglages.get("proteges") or [])
+                self.reglages.set("proteges", deja + [s for s in srcs if s not in deja])
 
             def fin(t):
                 if t.erreur or not t.resultat:

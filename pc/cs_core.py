@@ -14,7 +14,7 @@ import sys
 import threading
 import time
 
-VERSION = "2.3.7"
+VERSION = "2.3.8"
 DEPOT = "dargerejm-oss/CLEAN-SMART-ANDROID"
 
 # ------------------------------------------------------------------------------------------------ chemins
@@ -343,6 +343,14 @@ def est_protege(reglages, chemin):
         if c == pn or c.startswith(pn.rstrip("\\/") + os.sep):
             return True
     return False
+
+
+def liste_perso(reglages):
+    """2.3.8 : ce que l'utilisateur ajoute lui-même à « Ma liste protégée » (mots dans un mail, expéditeurs)."""
+    reglages = reglages or {}
+    mots = [str(m).strip() for m in (reglages.get("mots_proteges") or []) if str(m).strip()]
+    exp = [str(e).strip().lower() for e in (reglages.get("expediteurs_proteges") or []) if str(e).strip()]
+    return {"mots": mots, "expediteurs": exp}
 
 
 # ------------------------------------------------------------------------------------------------ mot de passe retenu (chiffré par Windows)

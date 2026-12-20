@@ -810,6 +810,19 @@ IMPORTANT = re.compile(
     r"mot de passe|password|code de sécurité|sécurité|verification|vérification|loyer|notaire|avocat)", re.I)
 
 
+def est_important(de, sujet, perso=None):
+    """2.3.8 : la liste de base (IMPORTANT) plus ce que l'utilisateur a ajouté dans « Ma liste protégée »."""
+    texte = de + " " + sujet
+    if IMPORTANT.search(texte):
+        return True
+    if not perso:
+        return False
+    bas = texte.lower()
+    if any(m.lower() in bas for m in perso.get("mots", [])):
+        return True
+    return any(e in de.lower() for e in perso.get("expediteurs", []))
+
+
 class Mails:
     def __init__(self):
         self.m = None
@@ -858,7 +871,7 @@ class Mails:
             pass
         return None
 
-    def scanner(self, travail, plus_vieux_que_jours=730, gros_octets=10 * 1024 * 1024):
+    def scanner(self, travail, plus_vieux_que_jours=730, gros_octets=10 * 1024 * 1024, perso=None):
         """Lit seulement les en-têtes de la boîte de réception. Retourne {'newsletters': {expéditeur: [msg]}, 'gros': [...], 'vieux': [...], 'importants': nb}."""
         from email.header import decode_header, make_header
         from email.utils import parsedate_to_datetime
@@ -898,7 +911,7 @@ class Mails:
                 except Exception:
                     ts = time.time()
                 msg = {"uid": mu.group(1), "de": de, "sujet": sujet, "taille": int(ms.group(1)) if ms else 0, "date": ts}
-                if IMPORTANT.search(de + " " + sujet):
+                if est_important(de, sujet, perso):
                     res["importants"] += 1
                     continue   # jamais proposé
                 adresse = re.search(r"[\w.+-]+@[\w.-]+", de)
