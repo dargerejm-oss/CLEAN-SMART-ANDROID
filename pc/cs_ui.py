@@ -61,7 +61,7 @@ class Defilant(tk.Frame):
     def __init__(self, parent, fond=FOND):
         super().__init__(parent, bg=fond)
         self.canvas = tk.Canvas(self, bg=fond, highlightthickness=0)
-        self.barre = tk.Scrollbar(self, orient="vertical", command=self.canvas.yview, width=18)
+        self.barre = tk.Scrollbar(self, orient="vertical", command=self.canvas.yview, width=30, elementborderwidth=2, troughcolor="#DDE3EF", bg="#8D93A8", activebackground="#5F6475")
         self.interieur = tk.Frame(self.canvas, bg=fond)
         self.fenetre = self.canvas.create_window((0, 0), window=self.interieur, anchor="nw")
         self.canvas.configure(yscrollcommand=self.barre.set)
