@@ -785,11 +785,29 @@ SERVEURS = {
     "Autre": ("", ""),
 }
 
+# 2.3.7 : mails à protéger (jamais proposés à la suppression), par catégorie demandée :
+# administrations, banques, voyages et billets, santé, assurances, et services « assistance » / « service client ».
 IMPORTANT = re.compile(
-    r"(banque|bank|impots|impôts|dgfip|urssaf|ameli|cpam|mutuelle|assurance|sécurité sociale|securite sociale|retraite|carsat|caf\b|"
-    r"facture|invoice|reçu|recu|receipt|commande|order|billet|ticket|réservation|reservation|booking|colis|livraison|"
-    r"santé|sante|médecin|medecin|docteur|hôpital|hopital|laboratoire|ordonnance|"
-    r"mot de passe|password|code de sécurité|sécurité|verification|vérification|contrat|loyer|notaire|avocat)", re.I)
+    # administrations
+    r"(administration|service[- ]public|gouv|impots|impôts|dgfip|urssaf|ameli|cpam|caf\b|carsat|sécurité sociale|securite sociale|"
+    r"retraite|pôle emploi|pole emploi|france travail|préfecture|prefecture|mairie|trésor public|tresor public|amende|antai|"
+    # banques
+    r"banque|bank|crédit|credit|caisse d'épargne|caisse d'epargne|bnp|société générale|societe generale|lcl\b|boursorama|revolut|"
+    r"relevé|releve|virement|prélèvement|prelevement|"
+    # factures, commandes, colis
+    r"facture|invoice|reçu|recu|receipt|commande|order|colis|livraison|"
+    # voyages et billets
+    r"voyage|billet|ticket|e-ticket|eticket|boarding|embarquement|réservation|reservation|booking|\bvol\b|hôtel|hotel|"
+    r"airline|air france|lufthansa|ryanair|easyjet|transavia|vueling|emirates|qatar|klm|sncf|trainline|flixbus|expedia|"
+    # santé
+    r"santé|sante|médecin|medecin|docteur|hôpital|hopital|laboratoire|ordonnance|doctolib|pharmac|résultat|resultat|"
+    r"analyse|rendez-vous|\brdv\b|"
+    # assurances
+    r"assurance|assureur|mutuelle|axa|maif|macif|matmut|allianz|groupama|maaf|generali|sinistre|contrat|attestation|police|"
+    # assistance et service client (les services qui écrivent pour un dossier)
+    r"assistance|service client|service-client|customer service|support|"
+    # sécurité et mots de passe
+    r"mot de passe|password|code de sécurité|sécurité|verification|vérification|loyer|notaire|avocat)", re.I)
 
 
 class Mails:

@@ -14,7 +14,7 @@ import sys
 import threading
 import time
 
-VERSION = "2.3.6"
+VERSION = "2.3.7"
 DEPOT = "dargerejm-oss/CLEAN-SMART-ANDROID"
 
 # ------------------------------------------------------------------------------------------------ chemins
@@ -332,7 +332,11 @@ def noter_libere(reglages, octets):
 # ------------------------------------------------------------------------------------------------ fichiers protégés (« Mettre à l'abri »)
 
 def est_protege(reglages, chemin):
-    """Un fichier ou dossier mis à l'abri n'est jamais touché par aucun nettoyage."""
+    """Un fichier ou dossier mis à l'abri n'est jamais touché par aucun nettoyage.
+    2.3.7 : tous les PDF sont protégés (contrats, billets, factures, attestations), sauf si l'option est coupée."""
+    reglages = reglages or {}
+    if reglages.get("proteger_pdf", True) and os.path.splitext(chemin)[1].lower() == ".pdf":
+        return True
     c = os.path.normcase(os.path.abspath(chemin))
     for p in reglages.get("proteges", []):
         pn = os.path.normcase(os.path.abspath(p))
