@@ -587,7 +587,10 @@ class App(tk.Tk):
                 total += f.taille
         corps = self.nouvel_ecran(T("👯 Doublons de fichiers"))
         c = carte(corps)
-        ligne_info(c, "👯", pluriel(len(elements), "doublon"), T("%1 à récupérer. Un exemplaire de chaque est toujours gardé.", fmt_octets(total)))
+        tk.Label(c, text=T("Espace à récupérer"), bg=U.CARTE, fg=U.GRIS, font=police(13)).pack(fill="x")
+        tk.Label(c, text=fmt_octets(total), bg=U.CARTE, fg=U.VIOLET, font=police(34, True)).pack(fill="x")
+        tk.Label(c, text=T("%1 à récupérer. Un exemplaire de chaque est toujours gardé.", pluriel(len(elements), "doublon")),
+                 bg=U.CARTE, fg=U.GRIS, font=police(12)).pack(fill="x")
         GrosBouton(c, T("📇 Voir et choisir"), lambda: fenetre_choix(
             self, T("👯 Doublons de fichiers"), T("Un exemplaire de chaque fichier est gardé. Coche ceux que tu veux supprimer."), elements, False,
             lambda n: T("🗑️ Mettre %1 à la corbeille", pluriel(n, "doublon")),
