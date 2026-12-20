@@ -69,7 +69,7 @@ class Defilant(tk.Frame):
         self.canvas.pack(side="left", fill="both", expand=True)
         self.interieur.bind("<Configure>", lambda e: self.canvas.configure(scrollregion=self.canvas.bbox("all")))
         self.canvas.bind("<Configure>", lambda e: self.canvas.itemconfigure(self.fenetre, width=e.width))
-        for w in (self.canvas, self.interieur):
+        for w in (self.canvas, self.interieur, self.barre):   # 2.3.10 : la molette marche aussi sur l'ascenseur
             w.bind("<Enter>", self._lier)
             w.bind("<Leave>", self._delier)
 
