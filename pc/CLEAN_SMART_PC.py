@@ -937,8 +937,9 @@ class App(tk.Tk):
         ensuite = ensuite or self.accueil
         corps = self.nouvel_ecran(T("📇 Contacts"))
         c = carte(corps)
-        tk.Label(c, text=T("Windows n'a pas de répertoire à nettoyer. Exporte tes contacts en fichier .vcf (Google Contacts › Exporter › vCard), choisis-le ici, et je te prépare un NOUVEAU fichier propre. Ton fichier d'origine n'est jamais modifié."),
-                 bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 10))
+        ligne_info(c, "📥", T("Exporte tes contacts"), T("Google Contacts › Exporter › vCard (fichier .vcf)"))
+        ligne_info(c, "🔎", T("Je repère les doublons et les fiches vides"), T("Rien n'est supprimé sans ton accord"))
+        ligne_info(c, "🛡️", T("Ton fichier d'origine n'est jamais modifié"), T("Je te prépare un NOUVEAU fichier propre"))
 
         def choisir():
             p = filedialog.askopenfilename(title=T("Mon fichier de contacts"), filetypes=[("vCard", "*.vcf"), ("*", "*.*")])
