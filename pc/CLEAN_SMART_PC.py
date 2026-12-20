@@ -92,6 +92,8 @@ class App(tk.Tk):
         d.pack(fill="both", expand=True)
         corps = tk.Frame(d.interieur, bg=U.FOND)
         corps.pack(fill="both", expand=True, padx=24, pady=14)
+        if getattr(self, "menage_etape", None):
+            self._barre_menage(corps)
         return corps
 
     def lancer(self, titre, fonction, args, apres, attente_fin=1.4):
@@ -156,6 +158,7 @@ class App(tk.Tk):
     def accueil(self):
         """Accueil calqué sur l'Android : la carte santé, le gros bouton vert, « Mettre à l'abri », « Plus d'outils » replié."""
         self.ecran_courant = "accueil"
+        self.menage_etape = None
         corps = self.nouvel_ecran("CLEAN SMART", retour=False)
         if self.maj:
             b = tk.Label(corps, text="⬆  " + T("Une nouvelle version est disponible (%1) : touche ici pour la télécharger.", self.maj[0]),
@@ -1047,37 +1050,82 @@ class App(tk.Tk):
 
     # ------------------------------------------------------------------ ménage complet
 
+    # ---------- Ménage complet : 5 étapes, comme sur l'Android ----------
+    MENAGE_NOMS = ("Je regarde", "Sans risque", "À toi", "À l'abri", "Bilan")
+
+    def _barre_menage(self, corps):
+        """Barre des 5 étapes + bannière colorée, en haut de chaque écran du Ménage complet."""
+        n = self.menage_etape
+        em, titre, texte, couleur = {
+            1: ("🔍", "Je regarde tout", "Clean Smart regarde ton PC, tes photos et ta boîte mail. Rien n'est supprimé à cette étape.", "#0D47A1"),
+            2: ("✅", "Ce que je nettoie tout seul", "Caches et fichiers sans risque. La liste est montrée avant.", U.VERT),
+            3: ("🤔", "À toi de décider", "Fichiers, doublons et photos : tu choisis, rien n'est jeté sans ton accord.", U.ORANGE),
+            4: ("💾", "Je mets à l'abri", "Copie ce qui compte à part, avant tout nettoyage définitif.", "#1565C0"),
+            5: ("🎉", "Bilan", "Voilà ce qui a été fait pendant ce ménage.", U.VERT),
+        }[n]
+        barre = tk.Frame(corps, bg=U.CARTE)
+        barre.pack(fill="x", pady=(0, 10))
+        for i, nom in enumerate(self.MENAGE_NOMS, 1):
+            col = tk.Frame(barre, bg=U.CARTE)
+            col.grid(row=0, column=i - 1, sticky="ew", padx=4, pady=8)
+            if i < n:
+                rond, fond = "✓", U.VERT
+            elif i == n:
+                rond, fond = str(i), couleur
+            else:
+                rond, fond = str(i), "#D5D9E2"
+            tk.Label(col, text=rond, bg=fond, fg="white", font=police(16 if i == n else 13, True),
+                     width=3, height=1).pack()
+            tk.Label(col, text=T(nom), bg=U.CARTE, fg=U.TEXTE if i == n else U.GRIS,
+                     font=police(10, i == n)).pack()
+        for i in range(5):
+            barre.grid_columnconfigure(i, weight=1, uniform="etape")
+        tk.Label(corps, text=T("Étape %1 sur %2", n, 5), bg=U.FOND, fg=U.GRIS, font=police(11)).pack(anchor="w")
+        bandeau = tk.Frame(corps, bg=couleur)
+        bandeau.pack(fill="x", pady=(4, 12))
+        tk.Label(bandeau, text=em + "  " + T(titre), bg=couleur, fg="white", font=police(20, True),
+                 anchor="w").pack(fill="x", padx=16, pady=(12, 0))
+        tk.Label(bandeau, text=T(texte), bg=couleur, fg="white", font=police(12), anchor="w", justify="left",
+                 wraplength=880).pack(fill="x", padx=16, pady=(4, 12))
+
     def menage_complet(self):
-        corps = self.nouvel_ecran(T("✨ Ménage complet"))
+        self.menage_etape = 1
         self.libere_session = 0
+        corps = self.nouvel_ecran(T("✨ Ménage complet"))
         c = carte(corps)
-        tk.Label(c, text=T("Je te guide, un écran après l'autre. Rien n'est supprimé sans ton accord, sauf les caches."), bg=U.CARTE, fg=U.GRIS,
-                 font=police(13), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 10))
-        for n, (em, txt) in enumerate([("🟢", T("Sans risque : je vide les caches (la liste est montrée)")), ("🟠", T("À toi : fichiers inutiles")),
-                                       ("🟠", T("À toi : doublons de fichiers")), ("🟠", T("À toi : photos à trier")), ("🛟", T("À l'abri : copier ce qui compte"))], 1):
-            ligne_info(c, em, "%d. %s" % (n, txt))
-        GrosBouton(c, T("✨ Commencer"), self._menage_1, U.VERT, taille=20).pack(fill="x", pady=(14, 0), ipady=8)
+        ligne_info(c, "📸", T("Photos"), T("Doublons, rafales, photos ratées, captures"))
+        ligne_info(c, "🧹", T("Fichiers"), T("Caches, fichiers inutiles, doublons de fichiers"))
+        ligne_info(c, "✉️", T("Mails"), T("Newsletters, gros mails, vieux mails"))
+        GrosBouton(corps, T("🔍 Commencer"), self._menage_1, U.VERT, taille=20).pack(fill="x", pady=(14, 0), ipady=8)
+        tk.Label(corps, text=T("Tu peux arrêter à tout moment : rien n'est jeté sans ton accord."), bg=U.FOND,
+                 fg=U.GRIS, font=police(11)).pack(pady=(8, 0))
 
     def _menage_1(self):
+        self.menage_etape = 2
         self.caches(ensuite=self._menage_2, auto=True)
 
     def _menage_2(self):
+        self.menage_etape = 3
         self.inutiles(ensuite=self._menage_3)
 
     def _menage_3(self):
+        self.menage_etape = 3
         self.doublons(ensuite=self._menage_4)
 
     def _menage_4(self):
+        self.menage_etape = 3
         self.photos(ensuite=self._menage_5)
 
     def _menage_5(self):
+        self.menage_etape = 4
         self.abri(ensuite=self._menage_bilan, passer=True)
 
     def _menage_bilan(self):
+        self.menage_etape = 5
         corps = self.nouvel_ecran(T("✨ Ménage complet"), retour=False)
-        tk.Label(corps, text="✓  " + T("TERMINÉ"), bg=U.VERT, fg="white", font=police(34, True)).pack(fill="x", ipady=14)
         c = carte(corps)
-        tk.Label(c, text=T("🎉 %1 libérés pendant ce ménage", fmt_octets(self.libere_session)), bg=U.CARTE, fg=U.VERT, font=police(20, True)).pack(pady=8)
+        tk.Label(c, text="🎉 " + T("%1 libérés pendant ce ménage", fmt_octets(self.libere_session)), bg=U.CARTE, fg=U.VERT,
+                 font=police(20, True)).pack(pady=8)
         total, libre = S.disque()
         tk.Label(c, text=T("%1 libres sur %2", fmt_octets(libre), fmt_octets(total)), bg=U.CARTE, fg=U.TEXTE, font=police(15)).pack()
         GrosBouton(c, T("✓ C'est bon"), self.accueil, U.VERT).pack(fill="x", pady=(14, 0))
