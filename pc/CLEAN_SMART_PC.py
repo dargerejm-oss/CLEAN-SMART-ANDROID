@@ -29,6 +29,12 @@ def adresse_contact(reglages):
     return reglages.get("contact_mail") or os.environ.get("CLEAN_SMART_CONTACT") or ""
 
 
+class _Resultat:
+    """Enveloppe un résultat déjà calculé, pour réafficher un écran sans relancer l'analyse (2.3.14)."""
+    def __init__(self, resultat):
+        self.resultat = resultat
+
+
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
@@ -663,9 +669,26 @@ class App(tk.Tk):
             ("floues", "🌫️", "Photos floues", False), ("sombres", "🌑", "Photos très sombres", False),
             ("claires", "⬜", "Photos blanches ou vides", False), ("captures", "📱", "Captures d'écran", False)]
 
-    def photos(self, ensuite=None):
+    def photos(self, ensuite=None, forcer=True):
+        """2.3.14 : forcer=False réaffiche l'analyse déjà faite, sans rien relire. Par défaut, on refait l'analyse (rapide : seules les photos nouvelles ou modifiées sont remesurées)."""
         ensuite = ensuite or self.accueil
-        self.lancer(T("📸 Photos"), S.chercher_photos, (self.reglages,), lambda t: self._photos_liste(t, ensuite), attente_fin=0.5)
+        if not forcer and getattr(self, "photos_res", None) is not None:
+            return self._photos_liste(_Resultat(self.photos_res), ensuite)
+
+        def fin(t):
+            self.photos_res = t.resultat
+            self._photos_liste(t, ensuite)
+        self.lancer(T("📸 Photos"), S.chercher_photos, (self.reglages,), fin, attente_fin=0.5)
+
+    def _photos_retirer(self, chemins, ensuite):
+        """2.3.14 : après une suppression, on retire ces photos de l'analyse déjà faite et on réaffiche la liste. Rien n'est relancé."""
+        retires = set(chemins)
+        res = dict(getattr(self, "photos_res", None) or {})
+        for k, v in list(res.items()):
+            if not k.startswith("_"):
+                res[k] = [(f, x) for f, x in v if f.chemin not in retires]
+        self.photos_res = res
+        self._photos_liste(_Resultat(res), ensuite)
 
     def _photos_liste(self, t, ensuite):
         res = t.resultat
@@ -753,7 +776,7 @@ class App(tk.Tk):
         def valider():
             chemins = [p for p, v in jetees.items() if v]
             w.destroy()
-            self._corbeille(chemins, T(nom), lambda: self.photos(ensuite))
+            self._corbeille(chemins, T(nom), lambda: self._photos_retirer(chemins, ensuite))
         bouton = GrosBouton(bas, "", valider, U.ROUGE)
         bouton.pack(fill="x")
         lien(bas, T("Annuler, ne rien supprimer"), w.destroy, couleur=U.GRIS, fond=U.FOND).pack(pady=(8, 0))
@@ -1290,7 +1313,7 @@ class App(tk.Tk):
 
     def _menage_4(self):
         self.menage_etape = 3
-        self.photos(ensuite=self._menage_5)
+        self.photos(ensuite=self._menage_5, forcer=True)
 
     def _menage_5(self):
         self.menage_etape = 4

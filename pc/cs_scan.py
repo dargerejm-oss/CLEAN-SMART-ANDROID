@@ -590,8 +590,36 @@ def _date_prise(chemin, mtime):
     return mtime
 
 
+def _fichier_memoire_photos():
+    from cs_core import dossier_donnees
+    return os.path.join(dossier_donnees(), "mesures_photos.json")
+
+
+def charger_memoire_photos():
+    """2.3.14 : mesures déjà faites (netteté, luminosité, empreinte), par photo. Une photo non modifiée n'est pas remesurée."""
+    import json
+    try:
+        with open(_fichier_memoire_photos(), encoding="utf-8") as fh:
+            m = json.load(fh)
+        return m if isinstance(m, dict) else {}
+    except Exception:
+        return {}
+
+
+def sauver_memoire_photos(mesures):
+    import json
+    try:
+        chemin = _fichier_memoire_photos()
+        with open(chemin + ".tmp", "w", encoding="utf-8") as fh:
+            json.dump(mesures, fh)
+        os.replace(chemin + ".tmp", chemin)
+    except Exception:
+        pass
+
+
 def chercher_photos(travail, reglages, racines=None):
-    """Photos à regarder. Retourne un dict catégorie -> [(Fichier, détail)]. Lecture seule ; la meilleure photo de chaque rafale est gardée."""
+    """Photos à regarder. Retourne un dict catégorie -> [(Fichier, détail)]. Lecture seule ; la meilleure photo de chaque rafale est gardée.
+    2.3.14 : les mesures sont gardées ; une 2e analyse ne remesure que les photos nouvelles ou modifiées."""
     d = dossiers_utilisateur()
     racines = racines or [d["photos"]]
     fichiers = []
@@ -603,6 +631,8 @@ def chercher_photos(travail, reglages, racines=None):
     n = len(fichiers)
     res = {"rafales": [], "floues": [], "sombres": [], "claires": [], "captures": []}
     infos = []
+    memo = charger_memoire_photos()
+    nouvelle = {}
     for i, f in enumerate(sorted(fichiers, key=lambda f: f.date)):
         if travail.est_arrete():
             break
@@ -612,21 +642,26 @@ def chercher_photos(travail, reglages, racines=None):
         if re.search(r"(screenshot|capture d.?écran|capture d.?ecran|screen shot|capture_)", nom) or "screenshots" in bas:
             res["captures"].append((f, ""))
             continue
-        try:
-            g, taille = _gris_reduit(f.chemin)
-        except Exception:
-            continue
-        moy = float(g.mean())
-        net = nettete(g)
-        if moy < 30:
+        cle = "%s|%d|%d" % (f.chemin, f.taille, int(f.date))
+        x = memo.get(cle)
+        if x is None:
+            try:
+                g, _taille = _gris_reduit(f.chemin)
+                x = {"moy": float(g.mean()), "std": float(g.std()), "net": float(nettete(g)),
+                     "emp": int(empreinte(g)), "dp": float(_date_prise(f.chemin, f.date))}
+            except Exception:
+                continue
+        nouvelle[cle] = x
+        if x["moy"] < 30:
             res["sombres"].append((f, ""))
             continue
-        if moy > 240 and float(g.std()) < 12:
+        if x["moy"] > 240 and x["std"] < 12:
             res["claires"].append((f, ""))
             continue
-        infos.append((f, net, empreinte(g), _date_prise(f.chemin, f.date)))
-        if net < 25:
+        infos.append((f, x["net"], x["emp"], x["dp"]))
+        if x["net"] < 25:
             res["floues"].append((f, ""))
+    sauver_memoire_photos(nouvelle)
     # rafales : empreintes proches ET moins de 15 s entre deux photos ; la plus nette est gardée
     infos.sort(key=lambda x: x[3])
     i = 0
@@ -649,7 +684,6 @@ def chercher_photos(travail, reglages, racines=None):
     travail.avance(0.98, "Presque fini…")
     res["_n"] = n
     return res
-
 
 class _SousTravail:
     """Fait avancer un travail entre deux valeurs (pour enchaîner deux étapes)."""
