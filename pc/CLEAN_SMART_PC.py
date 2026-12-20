@@ -696,9 +696,11 @@ class App(tk.Tk):
 
     # ------------------------------------------------------------------ mails
 
-    def mails_ecran(self, ensuite=None):
+    def mails_ecran(self, ensuite=None, forcer_formulaire=False):
         ensuite = ensuite or self.accueil
         corps = self.nouvel_ecran(T("✉️ Mails"))
+        if self.reglages.get("mail_relie") and self.reglages.get("mail_adresse") and not forcer_formulaire:
+            return self._mails_connecte(corps, ensuite)
         c = carte(corps)
         tk.Label(c, text=T("Je regarde seulement les en-têtes (qui écrit, la taille, la date). Rien n'est lu, et rien n'est effacé sans ton accord : les mails vont à la corbeille de ton compte."),
                  bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w", justify="left", wraplength=900).pack(fill="x", pady=(0, 10))
@@ -752,6 +754,29 @@ class App(tk.Tk):
             self.reglages.set("mail_mdp", C.Secret.chiffrer(mdp) if retenir.get() else "")
             self._mails_analyser(hote, adr, mdp, ensuite)
         GrosBouton(c, T("🔎 Me connecter et regarder"), go, U.ROUGE).pack(fill="x", pady=(12, 0))
+
+    def _mails_connecte(self, corps, ensuite):
+        """Compte déjà relié : la tuile verte « Ménage guidé des mails » et le compte, comme sur l'Android."""
+        adr = self.reglages.get("mail_adresse", "")
+        fourn = self.reglages.get("mail_fournisseur", "Gmail")
+        hote = S.SERVEURS.get(fourn, ("", ""))[0]
+        GrosBouton(corps, T("🧭 Ménage guidé des mails"), lambda: self._mails_guide(ensuite), U.VERT, taille=20).pack(fill="x", pady=(6, 0), ipady=8)
+        tk.Label(corps, text=T("Trier, mettre l'important à l'abri, vider la boîte · 4 étapes · conseillé"), bg=U.FOND, fg=U.GRIS,
+                 font=police(11)).pack(pady=(4, 10))
+        c = carte(corps)
+        ligne_info(c, "✉️", adr, hote or fourn)
+        liens = tk.Frame(c, bg=U.CARTE)
+        liens.pack(fill="x", pady=(4, 0))
+        lien(liens, T("🔁 Changer de messagerie"), lambda: self.mails_ecran(ensuite, forcer_formulaire=True), couleur=U.GRIS).pack(side="left")
+
+    def _mails_guide(self, ensuite):
+        """Relance le ménage avec le compte gardé ; sans mot de passe gardé, on repasse par le formulaire."""
+        chiffre = self.reglages.get("mail_mdp")
+        if not chiffre:
+            return self.mails_ecran(ensuite, forcer_formulaire=True)
+        fourn = self.reglages.get("mail_fournisseur", "Gmail")
+        hote = S.SERVEURS.get(fourn, ("", ""))[0]
+        self._mails_analyser(hote, self.reglages.get("mail_adresse", ""), C.Secret.dechiffrer(chiffre), ensuite)
 
     def _mails_analyser(self, hote, adr, mdp, ensuite):
         def travail(t):
