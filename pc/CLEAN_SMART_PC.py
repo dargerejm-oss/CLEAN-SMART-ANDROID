@@ -128,6 +128,31 @@ class App(tk.Tk):
 
     # ------------------------------------------------------------------ accueil
 
+    def lancer_pc_disque(self):
+        """Ouvre PC & DISQUE PRO (logiciel séparé pour le système, le disque et le démarrage).
+        Le chemin est demandé une seule fois, puis mémorisé dans les réglages."""
+        import subprocess
+        chemin = self.reglages.get("chemin_pc_disque") or ""
+        if not chemin or not os.path.exists(chemin):
+            chemin = filedialog.askopenfilename(
+                title=T("Où est PC_DISQUE_PRO ?"),
+                filetypes=[(T("PC & DISQUE PRO"), "PC_DISQUE_PRO.py PC_DISQUE_PRO.exe"), (T("Tous les fichiers"), "*.*")])
+            if not chemin:
+                return
+            self.reglages.set("chemin_pc_disque", chemin)
+            self.reglages.sauver()
+        try:
+            if chemin.lower().endswith(".py"):
+                exe = sys.executable
+                pyw = exe.replace("python.exe", "pythonw.exe")
+                if os.path.exists(pyw):
+                    exe = pyw
+                subprocess.Popen([exe, chemin], cwd=os.path.dirname(chemin))
+            else:
+                os.startfile(chemin)
+        except Exception as e:
+            self.message(T("PC & DISQUE PRO"), T("Impossible de l'ouvrir : %1", str(e)), ensuite=self.accueil)
+
     def accueil(self):
         self.ecran_courant = "accueil"
         corps = self.nouvel_ecran("CLEAN SMART", retour=False)
@@ -176,6 +201,8 @@ class App(tk.Tk):
         if nb_annul:
             GrosBouton(corps, T("↩ Annuler ce que je viens de faire (%1 fichiers)", fmt_nombre(nb_annul)), self.annuler_dernier, "#8D6E00", taille=14).pack(fill="x", pady=(0, 8))
         titre_section(corps, T("PLUS D'OUTILS"))
+        lien(corps, T("🖥️ Lancer PC & DISQUE PRO (système, disque, démarrage)"), self.lancer_pc_disque,
+             couleur=U.BLEU, taille=13).pack(fill="x", pady=(0, 6))
         grille = tk.Frame(corps, bg=U.FOND)
         grille.pack(fill="x")
         outils = [("📸", T("Photos"), self.photos, U.ORANGE), ("🧽", T("Fichiers inutiles"), self.inutiles, U.TURQUOISE),
