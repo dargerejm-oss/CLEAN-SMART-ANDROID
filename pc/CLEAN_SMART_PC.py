@@ -483,10 +483,20 @@ class App(tk.Tk):
         if not groupes:
             return self.message(T("🧽 Fichiers inutiles"), T("Rien d'inutile trouvé : ton PC est propre."), ensuite)
         corps = self.nouvel_ecran(T("🧽 Fichiers inutiles"))
-        for g in groupes:
-            c = carte(corps)
-            ligne_info(c, g.emoji, "%s · %s" % (T(g.titre), pluriel(len(g.fichiers), "fichier")), "%s  (%s)" % (T(g.explication), fmt_octets(g.taille)))
-            GrosBouton(c, T("📇 Voir et choisir"), lambda g=g: self._choisir_fichiers(g, ensuite), U.ROUGE, taille=13).pack(fill="x", pady=(8, 0))
+        # comme l'Android : une tuile colorée par groupe (touche pour voir et choisir)
+        couleurs = [U.TURQUOISE, U.ORANGE, U.VIOLET, U.BLEU, U.ROUGE, "#5D6B82"]
+        grille = tk.Frame(corps, bg=U.FOND)
+        grille.pack(fill="x")
+        for i, g in enumerate(groupes):
+            t = tk.Label(grille, text="%s\n%s\n%s · %s" % (g.emoji, T(g.titre), pluriel(len(g.fichiers), "fichier"), fmt_octets(g.taille)),
+                         bg=couleurs[i % len(couleurs)], fg="white", font=police(14, True), cursor="hand2", pady=16,
+                         wraplength=380, justify="center")
+            t.grid(row=i // 2, column=i % 2, sticky="nsew", padx=5, pady=5)
+            t.bind("<Button-1>", lambda e, g=g: self._choisir_fichiers(g, ensuite))
+            tk.Label(grille, text=T(g.explication), bg=U.FOND, fg=U.GRIS, font=police(11), wraplength=380,
+                     justify="center").grid(row=i // 2 + len(groupes), column=i % 2, sticky="ew", padx=5)
+        for k in range(2):
+            grille.grid_columnconfigure(k, weight=1, uniform="inutile")
         GrosBouton(corps, T("✓ Terminé"), ensuite, U.VERT).pack(fill="x", pady=(14, 0))
 
     def _choisir_fichiers(self, g, ensuite):
