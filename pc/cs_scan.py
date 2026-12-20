@@ -601,7 +601,7 @@ def chercher_photos(travail, reglages, racines=None):
                 if p.lower().endswith(EXT_PHOTOS) and not est_protege(reglages, p):
                     fichiers.append(Fichier(p, t, m))
     n = len(fichiers)
-    res = {"doublons": [], "rafales": [], "floues": [], "sombres": [], "claires": [], "captures": []}
+    res = {"rafales": [], "floues": [], "sombres": [], "claires": [], "captures": []}
     infos = []
     for i, f in enumerate(sorted(fichiers, key=lambda f: f.date)):
         if travail.est_arrete():
@@ -645,13 +645,8 @@ def chercher_photos(travail, reglages, racines=None):
     # une photo floue qui est déjà dans une rafale n'est comptée qu'une fois
     deja = {f.chemin for f, _ in res["rafales"]}
     res["floues"] = [(f, x) for f, x in res["floues"] if f.chemin not in deja]
-    travail.avance(0.92, "Les doublons exacts…")
-    groupes = chercher_doublons(_SousTravail(travail, 0.92, 1.0), reglages, racines=racines, taille_min=1024, extensions=EXT_PHOTOS, sans_medias=False)
-    vus = {f.chemin for cat in res.values() for f, _ in cat}
-    for g in groupes:
-        for f in g[1:]:
-            if f.chemin not in vus:
-                res["doublons"].append((f, "identique à " + os.path.basename(g[0].chemin)))
+    # 2.3.12 : les doublons de photos ne sont plus cherchés ici : ce sont les applis photo qui s'en occupent.
+    travail.avance(0.98, "Presque fini…")
     res["_n"] = n
     return res
 

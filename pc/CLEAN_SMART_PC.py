@@ -658,7 +658,7 @@ class App(tk.Tk):
     # ------------------------------------------------------------------ photos
 
     # 2.2.6 : rien n'est coché au départ : c'est toi qui choisis ce qui part (vert = garder, rouge = jeter)
-    CATS = [("doublons", "👯", "Photos en double", False), ("rafales", "📸", "Rafales : les photos en trop", False),
+    CATS = [("rafales", "📸", "Rafales : les photos en trop", False),
             ("floues", "🌫️", "Photos floues", False), ("sombres", "🌑", "Photos très sombres", False),
             ("claires", "⬜", "Photos blanches ou vides", False), ("captures", "📱", "Captures d'écran", False)]
 
