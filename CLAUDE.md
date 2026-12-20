@@ -118,6 +118,7 @@
   (`vm.sante`, `ui/Sante.kt`), ménage automatique du dimanche (option `sundayClean`, `Night.menageDuDimanche`), Options
   simplifiées (3 cartes + « Réglages avancés » replié), photos du ménage sûr visibles avant de jeter (`PhotoRevueDialog`),
   iCloud renommé « Récupérer mes photos iCloud (ancien iPhone) ».
+- PC 2.2.6 (audit de sécurité) : (1) rien n'est coché au départ dans les photos (doublons, rafales, floues, sombres, claires) ni dans les doublons de fichiers ; (2) Bureau et Documents sont protégés par défaut (`proteges`, réglé au 1er lancement) : aucun nettoyage ne les touche, donc les doublons qui s'y trouvent ne sont plus proposés ; (3) récapitulatif et accord (`messagebox.askyesno`) avant chaque envoi à la corbeille (`App._corbeille`). Non testé sur Windows.
 - PC 2.2.5 : boutons « ☑️ Tout cocher » / « ⬜ Tout décocher » dans les listes de choix (`cs_ui.barre_tout`, utilisée par `fenetre_choix`, la mosaïque de photos et la liste des caches) ; mêmes textes que l'appli Android (déjà traduits). Non testé : pas de tkinter dans l'environnement de Claude, seulement py_compile.
 - Version PC à part : `Documents/CLEAN_SMART_PC` (Python/Tkinter → .exe, publiée en pc-1.3).
 

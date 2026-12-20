@@ -33,6 +33,12 @@ class App(tk.Tk):
     def __init__(self):
         super().__init__()
         self.reglages = C.Reglages()
+        if self.reglages.get("proteges") is None:   # 2.2.6 : Bureau et Documents protégés par défaut
+            try:
+                d_ = S.dossiers_utilisateur()
+                self.reglages.set("proteges", [d_["bureau"], d_["documents"]])
+            except Exception:
+                pass
         TXT.choisir(self.reglages.get("langue", "auto"))
         self.title("CLEAN SMART PC " + C.VERSION)
         self.configure(bg=U.FOND)
@@ -419,6 +425,25 @@ class App(tk.Tk):
         self.lancer(T("↩ Je remets tout en place"), S.restaurer_corbeille, (entrees,), fin)
 
     def _corbeille(self, chemins, titre, ensuite):
+        # 2.2.6 : récapitulatif et accord explicite avant d'envoyer quoi que ce soit à la corbeille
+        if not chemins:
+            return ensuite()
+        from tkinter import messagebox
+        octets = 0
+        for p_ in chemins:
+            try:
+                octets += os.path.getsize(p_) if os.path.isfile(p_) else 0
+            except OSError:
+                pass
+        ok = messagebox.askyesno(
+            T("Mettre à la corbeille ?"),
+            T("%1 vont à la corbeille de Windows (%2).", pluriel(len(chemins), "élément"), fmt_octets(octets)) + "\n\n" +
+            T("Ils restent récupérables : tu peux les remettre depuis la corbeille.") + "\n" +
+            T("Les dossiers protégés (Bureau, Documents…) ne sont jamais touchés."),
+            parent=self)
+        if not ok:
+            return ensuite()
+
         def fin(t):
             if t.erreur or not t.resultat:
                 return ensuite()
@@ -453,7 +478,7 @@ class App(tk.Tk):
         c = carte(corps)
         ligne_info(c, "👯", pluriel(len(elements), "doublon"), T("%1 à récupérer. Un exemplaire de chaque est toujours gardé.", fmt_octets(total)))
         GrosBouton(c, T("📇 Voir et choisir"), lambda: fenetre_choix(
-            self, T("👯 Doublons de fichiers"), T("Un exemplaire de chaque fichier est gardé. Décoche ceux à garder aussi."), elements, True,
+            self, T("👯 Doublons de fichiers"), T("Un exemplaire de chaque fichier est gardé. Coche ceux que tu veux supprimer."), elements, False,
             lambda n: T("🗑️ Mettre %1 à la corbeille", pluriel(n, "doublon")),
             lambda cles: self._corbeille(cles, T("👯 Doublons de fichiers"), ensuite),
             avertissement=T("Tout va dans la corbeille de Windows : tu peux les remettre.")), U.ROUGE, taille=13).pack(fill="x", pady=(8, 0))
@@ -461,9 +486,10 @@ class App(tk.Tk):
 
     # ------------------------------------------------------------------ photos
 
-    CATS = [("doublons", "👯", "Photos en double", True), ("rafales", "📸", "Rafales : les photos en trop", True),
-            ("floues", "🌫️", "Photos floues", True), ("sombres", "🌑", "Photos très sombres", True),
-            ("claires", "⬜", "Photos blanches ou vides", True), ("captures", "📱", "Captures d'écran", False)]
+    # 2.2.6 : rien n'est coché au départ : c'est toi qui choisis ce qui part (vert = garder, rouge = jeter)
+    CATS = [("doublons", "👯", "Photos en double", False), ("rafales", "📸", "Rafales : les photos en trop", False),
+            ("floues", "🌫️", "Photos floues", False), ("sombres", "🌑", "Photos très sombres", False),
+            ("claires", "⬜", "Photos blanches ou vides", False), ("captures", "📱", "Captures d'écran", False)]
 
     def photos(self, ensuite=None):
         ensuite = ensuite or self.accueil
