@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	การ์ด SD, แฟลชไดรฟ
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	ไฟล์นี้คัดลอกและตรวจแล้ว ทำซ้ำจะไม่เกิดรูปซ้ำ แต่ไม่จำเป็น\n\nคุณน่าจะต้องการไฟล์ถัดไป (%1)
 Ce mois-ci	เดือนนี้
 Ce que je nettoie tout seul	สิ่งที่ฉันล้างเองได้
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	สิ่งที่จะไม่ถูกแตะต้องเลย: เพิ่มและลบได้ที่นี่
 Ces 6 mois : %1	6 เดือนนี้: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	รายชื่อเหล่านี้อาจมีประโยชน์ คุณเลือกเองว่าจะลบรายการไหน จะไม่มีอะไรถูกลบถ้าคุณไม่อนุญาต
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	อีเมลเหล่านี้จะไปอยู่ในถังขยะของบัญชี กู้คืนได้ราว 30 วัน
@@ -429,6 +430,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	อีเมลที่เก่ากว่า %1 ปีไปที่ถังขยะอีเมล อีเมลสำคัญถูกเก็บไว้
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	อีเมลที่เก่ากว่า 2 ปีไปที่ถังขยะอีเมล
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	อีเมลที่ใหญ่กว่า 5 MB ไปที่ถังขยะอีเมล
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	อีเมลจากหน่วยงานราชการ ธนาคาร การเดินทาง สุขภาพ และประกัน ได้รับการคุ้มครองอยู่แล้ว รายการของคุณจะเพิ่มเข้าไป
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	อีเมลสำคัญ (ธนาคาร ภาษี สุขภาพ…) จะไม่ถูกแตะต้องเลย
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	อีเมลที่ลบผิดจะอยู่ที่นี่ 30 วัน แตะเพื่อใส่กลับในกล่องจดหมาย
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	จดหมายข่าว โฆษณา การแจ้งเตือน และอีเมลซ้ำไปที่ถังขยะอีเมล (ทั้งกล่องจดหมายเข้า)\n\nอีเมลสำคัญไม่ถูกแตะเด็ดขาด
@@ -724,6 +726,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	แตะรูปที่จะลบ รูปจะไปอยู่ในถังขยะของ Android (30 วัน) รูปที่ปกป้องไว้ลบไม่ได้: เอาการปกป้องออกก่อน
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	แตะรูปที่จะทิ้ง รูปอื่นทั้งหมดจะถูกเก็บไว้ กดค้าง: ดูภาพขนาดใหญ่
 Touche pour fermer	แตะเพื่อปิด
+Touche pour retirer	แตะเพื่อลบ
 Touche pour vérifier à nouveau	แตะเพื่อตรวจอีกครั้ง
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	แค่แตะลิงก์ «ดาวน์โหลด» ในอีเมลของ Google Clean Smart จะคัดลอกแต่ละไฟล์ไปที่ดิสก์ทันทีที่มาถึง Download แม้ไฟล์อื่นยังดาวน์โหลดอยู่
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	แตะผู้ส่ง: ทิ้งเสมอ เก็บเสมอ แจ้งฉัน ยกเลิกการติดตาม
@@ -744,6 +747,7 @@ Tous les fichiers sont traités ?	จัดการไฟล์ครบแล�
 Tous les mails avec un PDF	อีเมลทั้งหมดที่มี PDF
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	อีเมลทั้งหมดของ %1 (อย่างน้อย %2 ฉบับ) ไปที่ถังขยะอีเมล
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	อีเมลทั้งหมดจากผู้ส่งจดหมายข่าว %1 ราย ไปที่ถังขยะอีเมล (ทั้งกล่องจดหมายเข้า ไม่ใช่แค่ที่วิเคราะห์)\n\nกู้คืนได้จากถังขยะ
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	สิ่งที่อยู่ที่นี่จะไม่ถูกแตะต้องเลยเมื่อทำความสะอาดอีเมล
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	ทุกอย่างที่ลบไปอยู่ในถังขยะ 30 วัน คุณคืนทั้งหมดได้ในแตะเดียว
 Tout cocher	เลือกทั้งหมด
 Tout décocher	ยกเลิกเลือกทั้งหมด
@@ -789,7 +793,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	โทรศัพท์ รูป และอีเมล: ฉันพาทำทีละหน้าจอ
 Un bouton, et c'est trié	ปุ่มเดียว จัดเรียบร้อย
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	แคชคือสำเนาชั่วคราวที่แอปเก็บไว้เพื่อให้ทำงานเร็วขึ้น (รูปจาก Facebook สื่อของ WhatsApp หน้าเว็บของ Chrome…) แคชจะสร้างขึ้นใหม่เอง คุณไม่เสียทั้งรูป ข้อความ หรือรหัสผ่าน การเปิดแอปครั้งแรกหลังล้างจะช้าลงเล็กน้อยเท่านั้น
+Un mot	หนึ่งคำ
 Un souci ? Écris-moi	มีปัญหา? เขียนถึงฉัน
+Une adresse ou un nom	ที่อยู่อีเมลหรือชื่อ
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	หนึ่งการ์ดต่อผู้ส่ง: ปัดซ้ายเพื่อทิ้งอีเมลทั้งหมดของเขา ปัดขวาเพื่อเก็บ
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	หนึ่งการ์ดต่อผู้ส่ง: ปัดซ้ายเพื่อทิ้งอีเมลทั้งหมดของเขา ปัดขวาเพื่อเก็บไว้
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	สำเนาของสิ่งสำคัญ บนการ์ด SD แฟลชไดรฟ์ หรือ Google Drive เฉพาะรูปที่ดี ไม่เอารูปซ้ำหรือรูปเสีย
@@ -1052,6 +1058,8 @@ vieux mails	อีเมลเก่า
 ❓ Numéros sans nom	❓ เบอร์ที่ไม่มีชื่อ
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ เครื่องหมาย "?" เล็ก ๆ ด้านบนของทุกหน้าจออธิบายว่าหน้านั้นใช้ทำอะไร
 ❤️ Santé du téléphone : %1 / 100	❤️ สุขภาพโทรศัพท์: %1 / 100
+➕ Ajouter ce mot	➕ เพิ่มคำนี้
+➕ Ajouter cet expéditeur	➕ เพิ่มผู้ส่งนี้
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ ปัดซ้าย: อีเมลทั้งหมดของเขาไปถังขยะ   ·   ปัดขวา: เก็บไว้ ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ ปัดซ้ายเพื่อทิ้ง   ·   ปัดขวาเพื่อเก็บ ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 กำลังดาวน์โหลด: จะเริ่มคัดลอกทันทีที่เสร็จ
@@ -1091,6 +1099,7 @@ vieux mails	อีเมลเก่า
 👉 À faire maintenant	👉 สิ่งที่ต้องทำตอนนี้
 👉 à télécharger puis traiter	👉 ดาวน์โหลดแล้วจัดการ
 👍 Tu as déjà la dernière version (%1)	👍 คุณมีเวอร์ชันล่าสุดแล้ว (%1)
+👤 Expéditeurs	👤 ผู้ส่ง
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 ไฟล์ซ้ำ (เอกสาร เพลง…) “📈 ประวัติของฉัน” ของพื้นที่ที่ได้คืน และการสำรองข้อมูลไปยังคลาวด์
 👯 Mails en double	👯 อีเมลซ้ำ
 💡 Aide	💡 ช่วยเหลือ
@@ -1159,6 +1168,7 @@ vieux mails	อีเมลเก่า
 🔔 Mail de %1	🔔 อีเมลจาก %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 คุณจะได้รับแจ้งเมื่อเขาส่งอีเมลถึงคุณ
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 แจ้งเตือนเดือนละครั้งหากแคชเกิน 1 GB และมีปุ่ม “🧊 แคช” ในวิดเจ็ต
+🔤 Mots dans un mail	🔤 คำในอีเมล
 🕰️ Vieux mails	🕰️ อีเมลเก่า
 🕰️ Vieux mails (les importants sont gardés)	🕰️ อีเมลเก่า (เก็บอีเมลสำคัญไว้)
 🗑️ Bientôt effacées pour de bon	🗑️ ใกล้ถูกลบถาวร
@@ -1196,6 +1206,7 @@ vieux mails	อีเมลเก่า
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ ผู้ส่งสำคัญ (ธนาคาร หน่วยงานราชการ สุขภาพ…): อีเมลของเขาไม่ถูกทิ้งเด็ดขาด
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ ปุ่มลบจะปรากฏเมื่อสำเนาครบและเลือกช่อง 1 และ 2 แล้ว
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ อีเมลจากธนาคาร หน่วยงานราชการ หรือสุขภาพ ไม่ไปที่ถังขยะเด็ดขาด
+🛡️ Ma liste protégée	🛡️ รายการที่ได้รับการคุ้มครองของฉัน
 🛡️ Mes protégés	🛡️ รายการที่ปกป้อง
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ จะไม่ล้าง %1 ก่อนตรวจสำเนา: เลือกช่องแรกก่อน
 🛡️ Protéger	🛡️ ปกป้อง

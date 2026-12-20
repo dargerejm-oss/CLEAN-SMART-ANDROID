@@ -153,6 +153,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         com.jmdargere.cleansmart.data.JournalMail.init(app)
         Tr.choix = Tr.CODES.getOrNull(settings.langue - 1)
         com.jmdargere.cleansmart.data.Regles.init(app)
+        com.jmdargere.cleansmart.data.MaListe.init(app)
         com.jmdargere.cleansmart.data.AlertesMail.programmer(app)
         Night.schedule(app, settings)
         verifierMiseAJour(false)

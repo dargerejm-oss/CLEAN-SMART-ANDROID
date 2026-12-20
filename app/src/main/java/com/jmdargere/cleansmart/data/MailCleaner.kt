@@ -77,7 +77,10 @@ object MailTri {
         "banque", "bank", "credit", "bnpparibas", "societegenerale", "labanquepostale", "lcl.fr", "boursorama",
         "caisse-epargne", "creditmutuel", "cic.fr", "hellobank", "fortuneo", "revolut", "paypal", "notaire",
         "mutuelle", "assurance", "doctolib", "hopital", "chu-", "edf.fr", "engie", "trésor", "tresor",
-        "avocat", "huissier", "tribunal", "prefecture", "mairie", "syndic", "bailleur", "foncia", "nexity", "universite", "crous",
+        "avocat", "huissier", "tribunal", "prefecture", "mairie", "syndic", "bailleur", "foncia", "nexity", "universite",
+        // 2.3.22 : assistance, service client, compagnies aériennes et voyages, administrations (comme sur le PC)
+        "assistance", "service client", "service-client", "air france", "airfrance", "ryanair", "lufthansa", "easyjet",
+        "transavia", "emirates", "klm", "qatar", "flixbus", "trainline", "dgfip", "carsat", "antai", "france travail", "crous",
         "axa", "maif", "macif", "matmut", "groupama", "allianz", "generali", "malakoff", "harmonie", "swisslife", "cpam", "msa.fr",
     )
     private val FACTURE = Regex("(?i)facture|invoice|re[çc]u de paiement|avis d'[ée]ch[ée]ance|relev[ée]|quittance|bulletin de (salaire|paie)|avis d'imp[oô]t|attestation|contrat|devis|convocation|certificat|[ée]ch[ée]ancier|bail\\b|ordonnance|r[ée]sultats? d'analyse")
@@ -99,7 +102,7 @@ object MailTri {
 
     fun important(email: String, name: String): Boolean {
         val s = (email + " " + name).lowercase()
-        return IMPORTANT.any { it in s } || Regles.garder(email)
+        return IMPORTANT.any { it in s } || Regles.garder(email) || MaListe.protege(email, name)
     }
 
     private val BANQUE = listOf("banque", "bank", "credit", "bnpparibas", "societegenerale", "labanquepostale", "lcl.fr", "boursorama",

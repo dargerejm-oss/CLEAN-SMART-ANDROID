@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	SD-Karte, USB-Stick, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Diese Datei ist schon kopiert und geprüft. Wiederholen erzeugt keine Duplikate, ist aber unnötig.\n\nDu wolltest wohl die nächste (%1).
 Ce mois-ci	Diesen Monat
 Ce que je nettoie tout seul	Was ich allein reinige
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	Was nie angerührt wird: Hier hinzufügen und entfernen.
 Ces 6 mois : %1	Diese 6 Monate: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Diese Einträge können nützlich sein: Du wählst aus, welche gelöscht werden. Ohne deine Zustimmung geht nichts.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Diese Mails landen im Papierkorb deines Kontos, etwa 30 Tage wiederherstellbar.
@@ -430,6 +431,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	Mails älter als %1 Jahre kommen in den Papierkorb deines Postfachs. Wichtige bleiben erhalten.
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	Mails älter als 2 Jahre kommen in den Papierkorb deines Postfachs.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	Mails über 5 MB kommen in den Papierkorb deines Postfachs.
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	E-Mails von Behörden, Banken, Reisen, Gesundheit und Versicherungen sind bereits geschützt; deine Liste kommt hinzu.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Wichtige Mails (Bank, Steuern, Gesundheit…) werden nie angerührt.
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Versehentlich gelöschte Mails bleiben hier 30 Tage. Tippe sie an, um sie ins Postfach zurückzulegen.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	Newsletter, Werbung, Benachrichtigungen und doppelte Mails kommen in den Papierkorb deines Postfachs (der ganze Posteingang).\n\nWichtige Mails werden nie angerührt.
@@ -725,6 +727,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Tippe auf die Fotos, die gelöscht werden sollen. Sie landen im Papierkorb von Android (30 Tage). Ein geschütztes Foto kann nicht gelöscht werden: Entferne zuerst den Schutz.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Tippe die Fotos an, die weg sollen. Alle anderen bleiben. Lange drücken: groß ansehen.
 Touche pour fermer	Zum Schließen tippen
+Touche pour retirer	Tippen zum Entfernen
 Touche pour vérifier à nouveau	Tippen, um erneut zu prüfen
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Tippe einfach auf die Links „Herunterladen“ in der Google-Mail. Clean Smart kopiert jede Datei auf den Datenträger, sobald sie in Download ankommt, auch während die anderen noch laden.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Tippe auf einen Absender: immer wegwerfen, immer behalten, benachrichtigen, abmelden.
@@ -745,6 +748,7 @@ Tous les fichiers sont traités ?	Sind alle Dateien verarbeitet?
 Tous les mails avec un PDF	Alle Mails mit PDF
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	Alle Mails von %1 (mindestens %2 Mails) kommen in den Papierkorb deines Postfachs.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	Alle Mails von %1 Newsletter-Absender(n) kommen in den Papierkorb deines Postfachs (der ganze Posteingang, nicht nur die analysierten Mails).\n\nDu kannst sie aus dem Papierkorb zurückholen.
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	Alles hier wird bei der E-Mail-Reinigung nie angerührt.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	Alles, was weg ist, liegt 30 Tage im Papierkorb. Du kannst alles mit einem Tipp zurückholen.
 Tout cocher	Alle ankreuzen
 Tout décocher	Alle abwählen
@@ -790,7 +794,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	Telefon, Fotos und Mails: Ich führe dich, ein Bildschirm nach dem anderen
 Un bouton, et c'est trié	Eine Taste, und es ist sortiert
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Ein Cache besteht aus temporären Kopien, die Apps behalten, um schneller zu sein (Facebook-Bilder, WhatsApp-Medien, Chrome-Seiten…). Sie entstehen von selbst neu: Du verlierst weder Fotos noch Nachrichten noch Passwörter. Das erste Öffnen einer App ist nur etwas langsamer.
+Un mot	Ein Wort
 Un souci ? Écris-moi	Ein Problem? Schreib mir
+Une adresse ou un nom	Eine Adresse oder ein Name
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Eine Karte pro Absender: nach links wischen, um ALLE seine Mails wegzuwerfen, nach rechts, um ihn zu behalten.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Eine Karte pro Absender: nach links wischen wirft ALLE seine Mails weg, nach rechts behält sie.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Eine Kopie dessen, was zählt, auf SD-Karte, USB-Stick oder Google Drive. Nur die guten Fotos: nie Duplikate oder misslungene.
@@ -1053,6 +1059,8 @@ vieux mails	alte Mails
 ❓ Numéros sans nom	❓ Nummern ohne Namen
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Ein kleines „?“ oben auf jedem Bildschirm erklärt, wofür er da ist.
 ❤️ Santé du téléphone : %1 / 100	❤️ Handy-Gesundheit: %1 / 100
+➕ Ajouter ce mot	➕ Dieses Wort hinzufügen
+➕ Ajouter cet expéditeur	➕ Diesen Absender hinzufügen
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Nach links: alle seine Mails in den Papierkorb   ·   Nach rechts: behalten ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Nach links wischen zum Wegwerfen   ·   Nach rechts zum Behalten ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 läuft: Die Kopie beginnt, sobald es fertig ist.
@@ -1092,6 +1100,7 @@ vieux mails	alte Mails
 👉 À faire maintenant	👉 Jetzt zu tun
 👉 à télécharger puis traiter	👉 herunterladen, dann verarbeiten
 👍 Tu as déjà la dernière version (%1)	👍 Du hast schon die neueste Version (%1)
+👤 Expéditeurs	👤 Absender
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 Doppelte Dateien (Dokumente, Musik…), „📈 Mein Verlauf“ des gewonnenen Platzes und Sicherung in eine Cloud.
 👯 Mails en double	👯 Doppelte Mails
 💡 Aide	💡 Hilfe
@@ -1160,6 +1169,7 @@ vieux mails	alte Mails
 🔔 Mail de %1	🔔 Mail von %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Du wirst benachrichtigt, wenn er dir schreibt
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Eine Erinnerung pro Monat, wenn die Caches über 1 GB wiegen, und eine Schaltfläche „🧊 Caches“ im Widget.
+🔤 Mots dans un mail	🔤 Wörter in einer E-Mail
 🕰️ Vieux mails	🕰️ Alte Mails
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Alte Mails (wichtige bleiben)
 🗑️ Bientôt effacées pour de bon	🗑️ Bald endgültig gelöscht
@@ -1197,6 +1207,7 @@ vieux mails	alte Mails
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ Wichtiger Absender (Bank, Behörde, Gesundheit…): Seine Mails werden nie weggeworfen.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ Die Löschtaste erscheint, wenn die Kopie vollständig ist und die Felder 1 und 2 angekreuzt sind.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Mails von deiner Bank, von Behörden oder zur Gesundheit kommen nie in den Papierkorb.
+🛡️ Ma liste protégée	🛡️ Meine geschützte Liste
 🛡️ Mes protégés	🛡️ Meine geschützten Elemente
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ %1 wird nie freigeräumt, bevor die Kopie geprüft ist: Kreuze zuerst das erste Feld an.
 🛡️ Protéger	🛡️ Schützen

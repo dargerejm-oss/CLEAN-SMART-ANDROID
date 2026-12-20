@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	SD कार्ड, USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	यह फ़ाइल पहले ही कॉपी और जाँची जा चुकी है। दोबारा करने से डुप्लिकेट नहीं बनेंगे, पर ज़रूरत नहीं।\n\nशायद आप अगली फ़ाइल (%1) चाहते हैं।
 Ce mois-ci	यह महीना
 Ce que je nettoie tout seul	जो मैं ख़ुद साफ़ करता हूँ
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	जिसे कभी नहीं छुआ जाएगा: यहाँ जोड़ें और हटाएँ।
 Ces 6 mois : %1	ये 6 महीने: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	ये फ़ाइलें काम की हो सकती हैं: कौन-सी हटानी हैं, यह आप चुनते हैं। आपकी सहमति के बिना कुछ नहीं हटता।
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	ये मेल आपके खाते के कचरे में जाएँगे, लगभग 30 दिन तक वापस मिल सकते हैं।
@@ -429,6 +430,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	%1 साल से पुराने ईमेल ईमेल कूड़ेदान में जाते हैं। ज़रूरी ईमेल रखे जाते हैं।
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	2 साल से पुराने ईमेल ईमेल कूड़ेदान में जाते हैं।
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	5 MB से बड़े ईमेल ईमेल कूड़ेदान में जाते हैं।
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	सरकारी विभाग, बैंक, यात्रा, स्वास्थ्य और बीमा के ईमेल पहले से सुरक्षित हैं; आपकी सूची उनमें जुड़ती है।
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	ज़रूरी मेल (बैंक, टैक्स, स्वास्थ्य…) कभी नहीं छुए जाते।
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	गलती से मिटाए गए मेल यहाँ 30 दिन रहते हैं। उन्हें दबाकर मेलबॉक्स में वापस रखें।
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	न्यूज़लेटर, विज्ञापन, सूचनाएँ और डुप्लिकेट ईमेल कूड़ेदान में जाते हैं (पूरा इनबॉक्स)।\n\nज़रूरी ईमेल को कभी नहीं छुआ जाता।
@@ -724,6 +726,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	हटाने वाली फ़ोटो पर टैप करें। वे Android के कचरे में जाएँगी (30 दिन)। सुरक्षित फ़ोटो नहीं हटाई जा सकती: पहले उसकी सुरक्षा हटाएँ।
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	जिन फ़ोटो को हटाना है उन्हें छुएँ। बाकी सब रखी जाएँगी। देर तक दबाएँ: बड़ा देखें।
 Touche pour fermer	बंद करने के लिए छुएँ
+Touche pour retirer	हटाने के लिए छुएँ
 Touche pour vérifier à nouveau	फिर से जाँचने के लिए टैप करें
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	बस Google के ईमेल में «डाउनलोड» लिंक पर टैप करें। Clean Smart हर फ़ाइल Download में आते ही डिस्क पर कॉपी कर देता है, भले बाकी अभी डाउनलोड हो रही हों।
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	किसी प्रेषक पर टैप करें: हमेशा फेंकें, हमेशा रखें, मुझे बताएँ, सदस्यता छोड़ें।
@@ -744,6 +747,7 @@ Tous les fichiers sont traités ?	सारी फ़ाइलें प्र�
 Tous les mails avec un PDF	PDF वाले सभी मेल
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	%1 के सारे ईमेल (कम से कम %2) ईमेल कूड़ेदान में जाते हैं।
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	%1 न्यूज़लेटर प्रेषकों के सारे ईमेल कूड़ेदान में जाते हैं (पूरा इनबॉक्स, सिर्फ़ विश्लेषित नहीं)।\n\nकूड़ेदान से वापस ला सकते हैं।
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	यहाँ की हर चीज़ ईमेल की सफ़ाई में कभी नहीं छुई जाएगी।
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	जो कुछ गया है वह 30 दिन रीसायकल बिन में है। आप एक टैप में सब वापस ला सकते हैं।
 Tout cocher	सब चुनें
 Tout décocher	सब हटाएँ
@@ -789,7 +793,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	फ़ोन, फ़ोटो और मेल: मैं एक-एक स्क्रीन करके आपका मार्गदर्शन करूँगा
 Un bouton, et c'est trié	एक बटन, सब व्यवस्थित
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	कैश अस्थायी प्रतियाँ होती हैं जो ऐप तेज़ चलने के लिए रखते हैं (Facebook की तस्वीरें, WhatsApp का मीडिया, Chrome के पेज…)। वे अपने आप दोबारा बन जाती हैं: तुम्हारी कोई फ़ोटो, संदेश या पासवर्ड नहीं जाता। ऐप पहली बार खुलने पर बस थोड़ा धीमा होता है।
+Un mot	एक शब्द
 Un souci ? Écris-moi	कोई समस्या? मुझे लिखें
+Une adresse ou un nom	एक पता या नाम
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	हर प्रेषक का एक कार्ड: बाईं ओर स्वाइप से उसके सारे ईमेल फेंकें, दाईं ओर से रखें।
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	हर भेजने वाले का एक कार्ड: उसके सारे मेल फेंकने के लिए बाएँ, रखने के लिए दाएँ स्वाइप करें।
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	ज़रूरी चीज़ों की कॉपी, SD कार्ड, USB या Google Drive पर। सिर्फ़ अच्छी फ़ोटो: डुप्लिकेट या ख़राब कभी नहीं।
@@ -1052,6 +1058,8 @@ vieux mails	पुराने ईमेल
 ❓ Numéros sans nom	❓ बिना नाम के नंबर
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ हर स्क्रीन के ऊपर एक छोटा "?" बताता है कि वह किस काम की है।
 ❤️ Santé du téléphone : %1 / 100	❤️ फ़ोन का स्वास्थ्य: %1 / 100
+➕ Ajouter ce mot	➕ यह शब्द जोड़ें
+➕ Ajouter cet expéditeur	➕ यह भेजने वाला जोड़ें
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ बाईं ओर: उसके सारे ईमेल कूड़ेदान में   ·   दाईं ओर: रखें ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ बाईं ओर स्वाइप फेंकने के लिए   ·   दाईं ओर रखने के लिए ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 डाउनलोड हो रही है: खत्म होते ही कॉपी शुरू होगी
@@ -1091,6 +1099,7 @@ vieux mails	पुराने ईमेल
 👉 À faire maintenant	👉 अभी क्या करें
 👉 à télécharger puis traiter	👉 डाउनलोड करें फिर प्रोसेस करें
 👍 Tu as déjà la dernière version (%1)	👍 आपके पास नवीनतम संस्करण है (%1)
+👤 Expéditeurs	👤 भेजने वाले
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 डुप्लिकेट फ़ाइलें (दस्तावेज़, संगीत…), जगह के लाभ का “📈 मेरा इतिहास”, और क्लाउड में बैकअप।
 👯 Mails en double	👯 डुप्लिकेट ईमेल
 💡 Aide	💡 मदद
@@ -1159,6 +1168,7 @@ vieux mails	पुराने ईमेल
 🔔 Mail de %1	🔔 %1 का ईमेल
 🔔 Tu seras prévenu quand il t'écrit	🔔 जब वह आपको लिखेगा, आपको सूचना मिलेगी
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 कैश 1 GB से ज़्यादा हों तो महीने में एक याद दिलाना, और विजेट में “🧊 कैश” बटन।
+🔤 Mots dans un mail	🔤 ईमेल में शब्द
 🕰️ Vieux mails	🕰️ पुराने ईमेल
 🕰️ Vieux mails (les importants sont gardés)	🕰️ पुराने ईमेल (ज़रूरी रखे जाते हैं)
 🗑️ Bientôt effacées pour de bon	🗑️ जल्द ही हमेशा के लिए हट जाएँगी
@@ -1196,6 +1206,7 @@ vieux mails	पुराने ईमेल
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ ज़रूरी प्रेषक (बैंक, सरकारी दफ़्तर, स्वास्थ्य…): उनके ईमेल कभी नहीं फेंके जाते।
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ हटाने का बटन तब दिखता है जब कॉपी पूरी हो और बॉक्स 1 और 2 पर निशान हो।
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ बैंक, सरकारी दफ़्तर या स्वास्थ्य के ईमेल कभी कूड़ेदान में नहीं जाते।
+🛡️ Ma liste protégée	🛡️ मेरी सुरक्षित सूची
 🛡️ Mes protégés	🛡️ मेरे सुरक्षित
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ कॉपी जाँचे बिना %1 साफ़ नहीं करेंगे: पहले पहले बॉक्स पर निशान लगाएँ।
 🛡️ Protéger	🛡️ सुरक्षित करें

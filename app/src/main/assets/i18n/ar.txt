@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	بطاقة SD، ذاكرة USB، Google Driv
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	هذا الملف نُسخ وتم التحقق منه سابقًا. إعادته لن تنشئ مكررات، لكنها غير ضرورية.\n\nربما تقصد الملف التالي (%1).
 Ce mois-ci	هذا الشهر
 Ce que je nettoie tout seul	ما أنظفه بنفسي
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	ما لن يُمسّ أبداً: أضف أو احذف هنا.
 Ces 6 mois : %1	هذه الأشهر الستة: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	قد تكون هذه الجهات مفيدة: أنت تختار ما تريد حذفه. لا يُحذف شيء دون موافقتك.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	ستذهب هذه الرسائل إلى سلة حسابك ويمكن استعادتها نحو 30 يومًا.
@@ -429,6 +430,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	الرسائل الأقدم من %1 سنوات تذهب إلى سلة البريد. يُحتفظ بالمهمة.
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	الرسائل الأقدم من سنتين تذهب إلى سلة البريد.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	الرسائل الأكبر من 5 MB تذهب إلى سلة البريد.
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	رسائل الإدارات والبنوك والسفر والصحة والتأمين محمية أصلاً، وقائمتك تُضاف إليها.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	الرسائل المهمة (البنك، الضرائب، الصحة…) لا تُمسّ أبدًا.
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	تبقى الرسائل المحذوفة بالخطأ هنا 30 يومًا. المسها لإعادتها إلى صندوق بريدك.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	النشرات والإعلانات والإشعارات والرسائل المكررة تذهب إلى سلة البريد (كل صندوق الوارد).\n\nالرسائل المهمة لا تُلمس أبدًا.
@@ -724,6 +726,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	المس الصور المراد حذفها. ستذهب إلى سلة Android (30 يومًا). لا يمكن حذف صورة محمية: أزل حمايتها أولًا.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	المس الصور التي تريد حذفها. كل الباقي يُحتفظ به. ضغطة مطولة: عرضها بالحجم الكامل.
 Touche pour fermer	المس للإغلاق
+Touche pour retirer	اضغط للإزالة
 Touche pour vérifier à nouveau	المس للفحص من جديد
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	فقط المس روابط «تنزيل» في رسالة Google. ينسخ Clean Smart كل ملف إلى القرص فور وصوله إلى Download، حتى أثناء تنزيل الملفات الأخرى.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	المس مرسلًا: احذف دائمًا، احتفظ دائمًا، نبّهني، إلغاء الاشتراك.
@@ -744,6 +747,7 @@ Tous les fichiers sont traités ?	هل عولجت كل الملفات؟
 Tous les mails avec un PDF	كل الرسائل التي فيها PDF
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	كل رسائل %1 (%2 على الأقل) تذهب إلى سلة البريد.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	كل رسائل %1 مرسلي النشرات تذهب إلى سلة البريد (كل صندوق الوارد، لا المحللة فقط).\n\nيمكن استرجاعها من السلة.
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	لن يُمسّ أي شيء هنا أبداً عند تنظيف البريد.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	كل ما حُذف موجود في سلة المهملات لمدة 30 يومًا. يمكنك إعادة كل شيء بلمسة واحدة.
 Tout cocher	اختر الكل
 Tout décocher	ألغِ الكل
@@ -789,7 +793,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	الهاتف والصور والبريد: أرشدك شاشة بعد شاشة
 Un bouton, et c'est trié	زر واحد، كل شيء مرتب
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	الذاكرة المؤقتة هي نسخ مؤقتة تحتفظ بها التطبيقات لتعمل أسرع (صور فيسبوك، وسائط واتساب، صفحات كروم…). تُعاد إنشاؤها تلقائيًا: لن تفقد أي صورة أو رسالة أو كلمة مرور. أول فتح للتطبيق يكون أبطأ قليلًا فقط.
+Un mot	كلمة
 Un souci ? Écris-moi	مشكلة؟ راسلني
+Une adresse ou un nom	عنوان أو اسم
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	بطاقة لكل مرسل: اسحب يسارًا لحذف كل رسائله، ويمينًا للاحتفاظ بها.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	بطاقة لكل مرسل: اسحب لليسار للتخلص من كل رسائله، ولليمين للاحتفاظ بها.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	نسخة مما يهم على بطاقة SD أو مفتاح USB أو Google Drive. الصور الجيدة فقط: لا مكررات ولا صور فاشلة.
@@ -1052,6 +1058,8 @@ vieux mails	رسائل قديمة
 ❓ Numéros sans nom	❓ أرقام بلا اسم
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ علامة «؟» صغيرة أعلى كل شاشة تشرح فائدتها.
 ❤️ Santé du téléphone : %1 / 100	❤️ صحة الهاتف: %1 / 100
+➕ Ajouter ce mot	➕ أضف هذه الكلمة
+➕ Ajouter cet expéditeur	➕ أضف هذا المرسل
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ يسارًا: كل رسائله إلى السلة   ·   يمينًا: احتفظ ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ اسحب يسارًا للحذف   ·   يمينًا للاحتفاظ ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 قيد التنزيل: يبدأ النسخ فور انتهائه
@@ -1091,6 +1099,7 @@ vieux mails	رسائل قديمة
 👉 À faire maintenant	👉 ما يجب فعله الآن
 👉 à télécharger puis traiter	👉 نزّل ثم عالج
 👍 Tu as déjà la dernière version (%1)	👍 لديك أحدث إصدار (%1)
+👤 Expéditeurs	👤 المرسلون
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 الملفات المكررة (مستندات، موسيقى…)، و«📈 سجلي» للمساحة المكتسبة، والنسخ الاحتياطي إلى سحابة.
 👯 Mails en double	👯 رسائل مكررة
 💡 Aide	💡 مساعدة
@@ -1159,6 +1168,7 @@ vieux mails	رسائل قديمة
 🔔 Mail de %1	🔔 رسالة من %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 ستُنبَّه عندما يراسلك
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 تذكير شهري إذا تجاوزت الذاكرة المؤقتة 1 غيغابايت، وزر «🧊 الذاكرة المؤقتة» في الودجت.
+🔤 Mots dans un mail	🔤 كلمات في بريد
 🕰️ Vieux mails	🕰️ رسائل قديمة
 🕰️ Vieux mails (les importants sont gardés)	🕰️ رسائل قديمة (المهمة محفوظة)
 🗑️ Bientôt effacées pour de bon	🗑️ ستُحذف نهائيًا قريبًا
@@ -1196,6 +1206,7 @@ vieux mails	رسائل قديمة
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ المرسلون المهمون (البنك، الإدارات، الصحة…): رسائلهم لا تُحذف أبدًا.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ يظهر زر الحذف عندما تكتمل النسخة وتُعلَّم الخانتان 1 و2.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ رسائل البنك أو الإدارات أو الصحة لا تذهب إلى السلة أبدًا.
+🛡️ Ma liste protégée	🛡️ قائمتي المحمية
 🛡️ Mes protégés	🛡️ محمياتي
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ لن نُنظف %1 دون التحقق من النسخة: علّم الخانة الأولى أولًا.
 🛡️ Protéger	🛡️ حماية

@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	Kartu SD, flashdisk USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	File ini sudah disalin dan diperiksa. Mengulanginya tidak membuat duplikat, tetapi tidak perlu.\n\nMungkin maksudmu yang berikutnya (%1).
 Ce mois-ci	Bulan ini
 Ce que je nettoie tout seul	Yang saya bersihkan sendiri
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	Yang tidak akan pernah disentuh: tambah dan hapus di sini.
 Ces 6 mois : %1	6 bulan ini: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Kontak ini mungkin berguna: Anda yang memilih mana yang dihapus. Tidak ada yang dihapus tanpa persetujuan Anda.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Email ini masuk ke tempat sampah akunmu, bisa dipulihkan sekitar 30 hari.
@@ -430,6 +431,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	Email lebih dari %1 tahun masuk ke tempat sampah emailmu. Yang penting disimpan.
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	Email lebih dari 2 tahun masuk ke tempat sampah emailmu.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	Email di atas 5 MB masuk ke tempat sampah emailmu.
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	Email dari instansi, bank, perjalanan, kesehatan, dan asuransi sudah terlindungi; daftar Anda ditambahkan.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Email penting (bank, pajak, kesehatan…) tidak pernah disentuh.
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Email yang terhapus karena salah tersimpan di sini selama 30 hari. Ketuk untuk mengembalikannya ke kotak masuk.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	Buletin, iklan, notifikasi, dan email ganda masuk ke tempat sampah emailmu (seluruh kotak masuk).\n\nEmail penting tidak pernah disentuh.
@@ -725,6 +727,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Ketuk foto yang akan dihapus. Foto masuk ke tempat sampah Android (30 hari). Foto yang dilindungi tidak bisa dihapus: lepas dulu perlindungannya.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Sentuh foto yang mau dibuang. Semua yang lain disimpan. Tekan lama: lihat ukuran penuh.
 Touche pour fermer	Sentuh untuk menutup
+Touche pour retirer	Ketuk untuk menghapus
 Touche pour vérifier à nouveau	Sentuh untuk memeriksa lagi
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Cukup ketuk link «Unduh» di email Google. Clean Smart menyalin setiap file ke disk begitu tiba di Download, bahkan saat yang lain masih diunduh.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Ketuk pengirim: selalu buang, selalu simpan, beri tahu saya, berhenti berlangganan.
@@ -745,6 +748,7 @@ Tous les fichiers sont traités ?	Semua file sudah diproses?
 Tous les mails avec un PDF	Semua email dengan PDF
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	Semua email dari %1 (minimal %2 email) masuk ke tempat sampah emailmu.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	Semua email dari %1 pengirim buletin masuk ke tempat sampah emailmu (seluruh kotak masuk, bukan hanya yang dianalisis).\n\nKamu bisa memulihkannya dari tempat sampah.
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	Semua yang ada di sini tidak akan pernah disentuh saat membersihkan email.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	Semua yang dihapus ada di sampah selama 30 hari. Kamu bisa mengembalikan semuanya sekali sentuh.
 Tout cocher	Centang semua
 Tout décocher	Hapus semua centang
@@ -790,7 +794,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	Ponsel, foto, dan email: saya pandu, satu layar demi satu layar
 Un bouton, et c'est trié	Satu tombol, dan beres
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Cache adalah salinan sementara yang disimpan aplikasi agar lebih cepat (gambar Facebook, media WhatsApp, halaman Chrome…). Cache dibuat ulang sendiri: kamu tidak kehilangan foto, pesan, atau kata sandi. Pembukaan pertama sebuah aplikasi hanya sedikit lebih lambat.
+Un mot	Satu kata
 Un souci ? Écris-moi	Ada masalah? Tulis padaku
+Une adresse ou un nom	Alamat atau nama
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Satu kartu per pengirim: geser ke kiri untuk membuang SEMUA emailnya, ke kanan untuk menyimpannya.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Satu kartu per pengirim: geser ke kiri untuk membuang SEMUA emailnya, ke kanan untuk menyimpannya.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Salinan hal penting, di kartu SD, flashdisk, atau Google Drive. Hanya foto bagus: tidak pernah duplikat atau yang gagal.
@@ -1053,6 +1059,8 @@ vieux mails	email lama
 ❓ Numéros sans nom	❓ Nomor tanpa nama
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Tanda "?" kecil di atas setiap layar menjelaskan fungsinya.
 ❤️ Santé du téléphone : %1 / 100	❤️ Kesehatan ponsel: %1 / 100
+➕ Ajouter ce mot	➕ Tambah kata ini
+➕ Ajouter cet expéditeur	➕ Tambah pengirim ini
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Geser ke kiri: semua emailnya ke tempat sampah   ·   Geser ke kanan: disimpan ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Geser ke kiri untuk membuang   ·   Geser ke kanan untuk menyimpan ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 sedang berlangsung: penyalinan dimulai begitu selesai.
@@ -1092,6 +1100,7 @@ vieux mails	email lama
 👉 À faire maintenant	👉 Yang harus dilakukan sekarang
 👉 à télécharger puis traiter	👉 unduh lalu proses
 👍 Tu as déjà la dernière version (%1)	👍 Kamu sudah punya versi terbaru (%1)
+👤 Expéditeurs	👤 Pengirim
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 File duplikat (dokumen, musik…), “📈 Riwayatku” ruang yang didapat, dan pencadangan ke cloud.
 👯 Mails en double	👯 Email ganda
 💡 Aide	💡 Bantuan
@@ -1160,6 +1169,7 @@ vieux mails	email lama
 🔔 Mail de %1	🔔 Email dari %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Kamu akan diberi tahu saat dia mengirim email
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Pengingat sebulan sekali jika cache lebih dari 1 GB, dan tombol “🧊 Cache” di widget.
+🔤 Mots dans un mail	🔤 Kata dalam email
 🕰️ Vieux mails	🕰️ Email lama
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Email lama (yang penting disimpan)
 🗑️ Bientôt effacées pour de bon	🗑️ Segera terhapus permanen
@@ -1197,6 +1207,7 @@ vieux mails	email lama
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ Pengirim penting (bank, pemerintahan, kesehatan…): emailnya tidak pernah dibuang.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ Tombol hapus muncul saat salinan lengkap dan kotak 1 dan 2 dicentang.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Email dari bank, pemerintahan, atau kesehatan tidak pernah masuk ke tempat sampah.
+🛡️ Ma liste protégée	🛡️ Daftar terlindungi saya
 🛡️ Mes protégés	🛡️ Yang kulindungi
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ %1 tidak pernah dikosongkan sebelum salinan diperiksa: centang dulu kotak pertama.
 🛡️ Protéger	🛡️ Lindungi

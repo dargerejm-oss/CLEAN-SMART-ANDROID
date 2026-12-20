@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	Thẻ SD, USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Tệp này đã được sao chép và kiểm tra. Làm lại không tạo bản trùng, nhưng không cần thiết.\n\nCó lẽ bạn muốn tệp tiếp theo (%1).
 Ce mois-ci	Tháng này
 Ce que je nettoie tout seul	Những gì tôi tự dọn
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	Những gì sẽ không bao giờ bị đụng tới: thêm và bỏ ở đây.
 Ces 6 mois : %1	6 tháng này: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Những mục này có thể hữu ích: bạn chọn mục nào cần xóa. Không có gì bị xóa nếu bạn chưa đồng ý.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Các thư này vào thùng rác của tài khoản, có thể khôi phục khoảng 30 ngày.
@@ -430,6 +431,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	Email cũ hơn %1 năm vào thùng rác email. Email quan trọng được giữ lại.
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	Email cũ hơn 2 năm vào thùng rác email.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	Email trên 5 MB vào thùng rác email.
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	Email từ cơ quan hành chính, ngân hàng, du lịch, y tế và bảo hiểm đã được bảo vệ; danh sách của bạn được thêm vào đó.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Thư quan trọng (ngân hàng, thuế, sức khỏe…) không bao giờ bị động đến.
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Thư xóa nhầm nằm ở đây 30 ngày. Chạm vào để đưa lại vào hộp thư.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	Bản tin, quảng cáo, thông báo và email trùng vào thùng rác email (toàn bộ hộp thư đến).\n\nEmail quan trọng không bao giờ bị đụng tới.
@@ -725,6 +727,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Chạm vào các ảnh cần xóa. Chúng vào thùng rác Android (30 ngày). Ảnh đã bảo vệ không thể xóa: hãy bỏ bảo vệ trước.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Chạm vào ảnh muốn xóa. Tất cả ảnh khác được giữ lại. Nhấn giữ: xem ảnh lớn.
 Touche pour fermer	Chạm để đóng
+Touche pour retirer	Chạm để xóa
 Touche pour vérifier à nouveau	Chạm để kiểm tra lại
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Chỉ cần chạm vào các liên kết «Tải xuống» trong email của Google. Clean Smart sao chép từng tệp vào ổ đĩa ngay khi nó vào Download, kể cả khi các tệp khác đang tải.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Chạm vào người gửi: luôn bỏ, luôn giữ, báo cho tôi, hủy đăng ký.
@@ -745,6 +748,7 @@ Tous les fichiers sont traités ?	Đã xử lý tất cả tệp chưa?
 Tous les mails avec un PDF	Tất cả thư có PDF
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	Mọi email của %1 (ít nhất %2 email) vào thùng rác email.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	Mọi email của %1 người gửi bản tin vào thùng rác email (toàn bộ hộp thư đến, không chỉ những email đã phân tích).\n\nBạn có thể khôi phục từ thùng rác.
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	Mọi thứ ở đây sẽ không bao giờ bị động tới khi dọn email.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	Mọi thứ đã xóa nằm trong thùng rác 30 ngày. Bạn có thể khôi phục tất cả chỉ với một chạm.
 Tout cocher	Chọn tất cả
 Tout décocher	Bỏ chọn tất cả
@@ -790,7 +794,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	Điện thoại, ảnh và thư: tôi hướng dẫn bạn từng màn hình
 Un bouton, et c'est trié	Một nút, thế là gọn
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Bộ nhớ đệm là các bản sao tạm thời mà ứng dụng giữ lại để chạy nhanh hơn (ảnh Facebook, tệp WhatsApp, trang Chrome…). Chúng tự tạo lại: bạn không mất ảnh, tin nhắn hay mật khẩu nào. Lần mở đầu tiên của ứng dụng chỉ chậm hơn một chút.
+Un mot	Một từ
 Un souci ? Écris-moi	Gặp sự cố? Hãy viết cho tôi
+Une adresse ou un nom	Một địa chỉ hoặc một tên
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Một thẻ cho mỗi người gửi: vuốt trái để bỏ TẤT CẢ email của họ, vuốt phải để giữ.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Mỗi người gửi một thẻ: vuốt trái để bỏ TẤT CẢ thư của họ, vuốt phải để giữ.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Bản sao những gì quan trọng, trên thẻ SD, USB hoặc Google Drive. Chỉ ảnh đẹp: không bao giờ có ảnh trùng hay ảnh hỏng.
@@ -1053,6 +1059,8 @@ vieux mails	email cũ
 ❓ Numéros sans nom	❓ Số không tên
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Dấu "?" nhỏ ở đầu mỗi màn hình giải thích màn hình đó dùng để làm gì.
 ❤️ Santé du téléphone : %1 / 100	❤️ Sức khỏe điện thoại: %1 / 100
+➕ Ajouter ce mot	➕ Thêm từ này
+➕ Ajouter cet expéditeur	➕ Thêm người gửi này
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Vuốt trái: mọi email của họ vào thùng rác   ·   Vuốt phải: giữ lại ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Vuốt trái để bỏ   ·   Vuốt phải để giữ ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 đang tải: việc sao chép sẽ bắt đầu ngay khi xong.
@@ -1092,6 +1100,7 @@ vieux mails	email cũ
 👉 À faire maintenant	👉 Việc cần làm ngay
 👉 à télécharger puis traiter	👉 cần tải rồi xử lý
 👍 Tu as déjà la dernière version (%1)	👍 Bạn đã có phiên bản mới nhất (%1)
+👤 Expéditeurs	👤 Người gửi
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 Tệp trùng lặp (tài liệu, nhạc…), “📈 Lịch sử của tôi” về dung lượng đã thu hồi và sao lưu lên đám mây.
 👯 Mails en double	👯 Email trùng
 💡 Aide	💡 Trợ giúp
@@ -1160,6 +1169,7 @@ vieux mails	email cũ
 🔔 Mail de %1	🔔 Email từ %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Bạn sẽ được báo khi người này gửi email
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Nhắc mỗi tháng một lần nếu bộ nhớ đệm vượt 1 GB, và nút “🧊 Bộ nhớ đệm” trên widget.
+🔤 Mots dans un mail	🔤 Từ trong email
 🕰️ Vieux mails	🕰️ Email cũ
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Email cũ (giữ email quan trọng)
 🗑️ Bientôt effacées pour de bon	🗑️ Sắp bị xóa vĩnh viễn
@@ -1197,6 +1207,7 @@ vieux mails	email cũ
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ Người gửi quan trọng (ngân hàng, cơ quan nhà nước, y tế…): email của họ không bao giờ bị bỏ.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ Nút xóa xuất hiện khi bản sao đầy đủ và ô 1, ô 2 đã được chọn.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Email từ ngân hàng, cơ quan nhà nước hay y tế không bao giờ vào thùng rác.
+🛡️ Ma liste protégée	🛡️ Danh sách được bảo vệ của tôi
 🛡️ Mes protégés	🛡️ Mục đã bảo vệ
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ Không bao giờ giải phóng %1 trước khi kiểm tra bản sao: hãy chọn ô đầu tiên trước.
 🛡️ Protéger	🛡️ Bảo vệ

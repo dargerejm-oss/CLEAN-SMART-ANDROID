@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	SD kart, USB bellek, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Bu dosya zaten kopyalandı ve doğrulandı. Tekrarlamak kopya oluşturmaz ama gereksizdir.\n\nMuhtemelen sonrakini (%1) istedin.
 Ce mois-ci	Bu ay
 Ce que je nettoie tout seul	Kendi başıma temizlediklerim
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	Asla dokunulmayacaklar: buradan ekle ve çıkar.
 Ces 6 mois : %1	Bu 6 ay: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Bu kayıtlar işe yarayabilir: hangilerinin silineceğini sen seçersin. Onayın olmadan hiçbir şey gitmez.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Bu e-postalar hesabının çöp kutusuna gider, yaklaşık 30 gün geri alınabilir.
@@ -430,6 +431,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	%1 yıldan eski e-postalar e-posta çöp kutuna gider. Önemliler korunur.
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	2 yıldan eski e-postalar e-posta çöp kutuna gider.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	5 MB'tan büyük e-postalar e-posta çöp kutuna gider.
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	Kurum, banka, seyahat, sağlık ve sigorta e-postaları zaten korunuyor; listen bunlara eklenir.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Önemli e-postalara (banka, vergi, sağlık…) asla dokunulmaz.
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Yanlışlıkla silinen postalar burada 30 gün durur. Posta kutuna geri koymak için dokun.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	Bültenler, reklamlar, bildirimler ve kopya e-postalar e-posta çöp kutuna gider (tüm gelen kutusu).\n\nÖnemli e-postalara asla dokunulmaz.
@@ -725,6 +727,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Silinecek fotoğraflara dokun. Android çöp kutusuna gider (30 gün). Korunan fotoğraf silinemez: önce korumayı kaldır.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Atılacak fotoğraflara dokun. Diğerlerinin hepsi saklanır. Uzun bas: büyük gör.
 Touche pour fermer	Kapatmak için dokun
+Touche pour retirer	Kaldırmak için dokun
 Touche pour vérifier à nouveau	Tekrar kontrol için dokun
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Google e-postasındaki «İndir» bağlantılarına dokunman yeterli. Clean Smart her dosyayı Download'a ulaşır ulaşmaz diske kopyalar, diğerleri inerken bile.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Bir gönderene dokun: her zaman at, her zaman tut, bana haber ver, abonelikten çık.
@@ -745,6 +748,7 @@ Tous les fichiers sont traités ?	Tüm dosyalar işlendi mi?
 Tous les mails avec un PDF	PDF içeren tüm e-postalar
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	%1 gönderenin tüm e-postaları (en az %2 e-posta) e-posta çöp kutuna gider.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	%1 bülten gönderenin tüm e-postaları e-posta çöp kutuna gider (yalnızca incelenenler değil, tüm gelen kutusu).\n\nÇöp kutusundan geri alabilirsin.
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	Buradaki her şeye e-posta temizliğinde asla dokunulmaz.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	Giden her şey 30 gün çöp kutusunda. Hepsini tek dokunuşla geri koyabilirsin.
 Tout cocher	Tümünü işaretle
 Tout décocher	Tüm işaretleri kaldır
@@ -790,7 +794,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	Telefon, fotoğraflar ve e-postalar: sana ekran ekran rehberlik ederim
 Un bouton, et c'est trié	Tek düğme, ve ayıklandı
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Önbellek, uygulamaların daha hızlı çalışmak için sakladığı geçici kopyalardır (Facebook görselleri, WhatsApp medyaları, Chrome sayfaları…). Kendiliğinden yeniden oluşur: ne fotoğraf, ne mesaj, ne de şifre kaybedersin. Bir uygulamanın ilk açılışı sadece biraz daha yavaştır.
+Un mot	Bir kelime
 Un souci ? Écris-moi	Bir sorun mu var? Bana yaz
+Une adresse ou un nom	Bir adres ya da bir isim
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Her gönderen için bir kart: TÜM e-postalarını atmak için sola, tutmak için sağa kaydır.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Gönderici başına bir kart: tüm postalarını atmak için sola, tutmak için sağa kaydır.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Önemli olanın bir kopyası SD kart, USB bellek ya da Google Drive'a. Sadece iyi fotoğraflar: asla kopyalar ya da kötüler değil.
@@ -1053,6 +1059,8 @@ vieux mails	eski e-posta
 ❓ Numéros sans nom	❓ İsimsiz numaralar
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Her ekranın üstündeki küçük "?" ne işe yaradığını açıklar.
 ❤️ Santé du téléphone : %1 / 100	❤️ Telefon sağlığı: %1 / 100
+➕ Ajouter ce mot	➕ Bu kelimeyi ekle
+➕ Ajouter cet expéditeur	➕ Bu göndereni ekle
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Sola kaydır: tüm e-postaları çöp kutusuna   ·   Sağa kaydır: tutulur ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Atmak için sola kaydır   ·   Tutmak için sağa kaydır ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 sürüyor: bitince kopyalama başlayacak.
@@ -1092,6 +1100,7 @@ vieux mails	eski e-posta
 👉 À faire maintenant	👉 Şimdi yapılacak
 👉 à télécharger puis traiter	👉 indirilip işlenecek
 👍 Tu as déjà la dernière version (%1)	👍 Zaten en son sürüm sende (%1)
+👤 Expéditeurs	👤 Gönderenler
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 Yinelenen dosyalar (belgeler, müzik…), kazanılan alanın “📈 Geçmişim”i ve buluta yedekleme.
 👯 Mails en double	👯 Kopya e-postalar
 💡 Aide	💡 Yardım
@@ -1160,6 +1169,7 @@ vieux mails	eski e-posta
 🔔 Mail de %1	🔔 %1 e-postası
 🔔 Tu seras prévenu quand il t'écrit	🔔 Sana yazdığında haber verilecek
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Önbellekler 1 GB’ı aşarsa ayda bir hatırlatma ve widget’ta “🧊 Önbellek” düğmesi.
+🔤 Mots dans un mail	🔤 E-postada geçen kelimeler
 🕰️ Vieux mails	🕰️ Eski e-postalar
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Eski e-postalar (önemliler korunur)
 🗑️ Bientôt effacées pour de bon	🗑️ Yakında kalıcı olarak silinecek
@@ -1197,6 +1207,7 @@ vieux mails	eski e-posta
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ Önemli gönderen (banka, resmi kurum, sağlık…): e-postaları asla atılmaz.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ Silme düğmesi, kopya tamamlandığında ve 1 ile 2 numaralı kutular işaretlendiğinde görünür.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Bankandan, resmi kurumlardan veya sağlıktan gelen e-postalar asla çöp kutusuna gitmez.
+🛡️ Ma liste protégée	🛡️ Korunan listem
 🛡️ Mes protégés	🛡️ Korunanlarım
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ Kopya kontrol edilmeden %1 asla boşaltılmaz: önce ilk kutuyu işaretle.
 🛡️ Protéger	🛡️ Koru

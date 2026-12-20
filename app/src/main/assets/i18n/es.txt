@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	Tarjeta SD, memoria USB, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	Este archivo ya está copiado y verificado. Repetirlo no crea duplicados, pero es inútil.\n\nSeguramente querías el siguiente (%1).
 Ce mois-ci	Este mes
 Ce que je nettoie tout seul	Lo que limpio solo
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	Lo que nunca se tocará: añade y quita aquí.
 Ces 6 mois : %1	Estos 6 meses: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	Estas fichas pueden ser útiles: tú eliges las que se eliminan. No se va nada sin tu acuerdo.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	Estos correos irán a la papelera de tu cuenta, recuperables unos 30 días.
@@ -430,6 +431,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	Los correos de más de %1 años van a la papelera de tu correo. Los importantes se conservan.
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	Los correos de más de 2 años van a la papelera de tu correo.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	Los correos de más de 5 MB van a la papelera de tu correo.
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	Los correos de administraciones, bancos, viajes, salud y seguros ya están protegidos: tu lista se suma a ellos.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	Los correos importantes (banco, impuestos, salud…) nunca se tocan.
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	Los correos eliminados por error están aquí 30 días. Tócalos para devolverlos a tu buzón.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	Los boletines, la publicidad, las notificaciones y los correos duplicados van a la papelera de tu correo (toda la bandeja de entrada).\n\nLos correos importantes nunca se tocan.
@@ -725,6 +727,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	Toca las fotos que quieres borrar. Irán a la papelera de Android (30 días). Una foto protegida no se puede borrar: quítale antes la protección.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	Toca las fotos que quieras tirar. Todas las demás se conservan. Pulsación larga: verla en grande.
 Touche pour fermer	Toca para cerrar
+Touche pour retirer	Toca para quitar
 Touche pour vérifier à nouveau	Toca para revisar de nuevo
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Solo toca los enlaces «Descargar» del correo de Google. Clean Smart copia cada archivo al disco en cuanto llega a Download, incluso mientras se descargan los demás.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	Toca un remitente: tirar siempre, conservar siempre, avisarme, darme de baja.
@@ -745,6 +748,7 @@ Tous les fichiers sont traités ?	¿Todos los archivos están tratados?
 Tous les mails avec un PDF	Todos los correos con PDF
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	Todos los correos de %1 (al menos %2 correos) van a la papelera de tu correo.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	Todos los correos de %1 remitente(s) de boletines van a la papelera de tu correo (toda la bandeja de entrada, no solo los analizados).\n\nPuedes recuperarlos desde la papelera.
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	Todo lo de aquí no se tocará nunca al limpiar los correos.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	Todo lo que se fue está en una papelera durante 30 días. Puedes recuperarlo todo de un toque.
 Tout cocher	Marcar todo
 Tout décocher	Desmarcar todo
@@ -790,7 +794,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	Teléfono, fotos y correos: te guío, una pantalla tras otra
 Un bouton, et c'est trié	Un botón y está ordenado
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	Un caché son copias temporales que las aplicaciones guardan para ir más rápido (imágenes de Facebook, archivos de WhatsApp, páginas de Chrome…). Se vuelven a crear solas: no pierdes ni fotos, ni mensajes, ni contraseñas. La primera apertura de una aplicación es solo un poco más lenta.
+Un mot	Una palabra
 Un souci ? Écris-moi	¿Algún problema? Escríbeme
+Une adresse ou un nom	Una dirección o un nombre
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	Una tarjeta por remitente: desliza a la izquierda para tirar TODOS sus correos, a la derecha para conservarlo.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	Una tarjeta por remitente: desliza a la izquierda para tirar TODOS sus correos, a la derecha para conservarlos.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	Una copia de lo importante, en una tarjeta SD, un USB o Google Drive. Solo las buenas fotos: nunca duplicados ni fallidas.
@@ -1053,6 +1059,8 @@ vieux mails	correos antiguos
 ❓ Numéros sans nom	❓ Números sin nombre
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ Un pequeño "?" arriba de cada pantalla explica para qué sirve.
 ❤️ Santé du téléphone : %1 / 100	❤️ Salud del teléfono: %1 / 100
+➕ Ajouter ce mot	➕ Añadir esta palabra
+➕ Ajouter cet expéditeur	➕ Añadir este remitente
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ Desliza a la izquierda: todos sus correos a la papelera   ·   Desliza a la derecha: se conserva ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ Desliza a la izquierda para tirar   ·   Desliza a la derecha para conservar ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 en curso: la copia empezará en cuanto termine.
@@ -1092,6 +1100,7 @@ vieux mails	correos antiguos
 👉 À faire maintenant	👉 Para hacer ahora
 👉 à télécharger puis traiter	👉 para descargar y luego tratar
 👍 Tu as déjà la dernière version (%1)	👍 Ya tienes la última versión (%1)
+👤 Expéditeurs	👤 Remitentes
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 Los archivos duplicados (documentos, música…), «📈 Mi historial» del espacio ganado y la copia de seguridad en una nube.
 👯 Mails en double	👯 Correos duplicados
 💡 Aide	💡 Ayuda
@@ -1160,6 +1169,7 @@ vieux mails	correos antiguos
 🔔 Mail de %1	🔔 Correo de %1
 🔔 Tu seras prévenu quand il t'écrit	🔔 Te avisaremos cuando te escriba
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 Un aviso al mes si los cachés pesan más de 1 GB y un botón «🧊 Cachés» en el widget.
+🔤 Mots dans un mail	🔤 Palabras en un correo
 🕰️ Vieux mails	🕰️ Correos antiguos
 🕰️ Vieux mails (les importants sont gardés)	🕰️ Correos antiguos (se conservan los importantes)
 🗑️ Bientôt effacées pour de bon	🗑️ Pronto se borrarán para siempre
@@ -1197,6 +1207,7 @@ vieux mails	correos antiguos
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ Remitente importante (banco, administración, salud…): sus correos nunca se tiran.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ El botón para borrar aparece cuando la copia está completa y las casillas 1 y 2 están marcadas.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ Los correos de tu banco, de la administración o de salud nunca van a la papelera.
+🛡️ Ma liste protégée	🛡️ Mi lista protegida
 🛡️ Mes protégés	🛡️ Mis protegidos
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ Nunca se libera %1 antes de comprobar la copia: marca primero la primera casilla.
 🛡️ Protéger	🛡️ Proteger

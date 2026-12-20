@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	SD 卡、U 盘、Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	此文件已复制并核对。重新运行不会产生重复，但没有必要。\n\n你可能想处理下一个（%1）。
 Ce mois-ci	本月
 Ce que je nettoie tout seul	我自动清理的内容
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	永远不会被触碰的内容：在这里添加和删除。
 Ces 6 mois : %1	这 6 个月：%1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	这些联系人可能有用：删除哪些由你决定。未经你同意，什么都不会被删除。
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	这些邮件将进入账户回收站，约 30 天内可恢复。
@@ -430,6 +431,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	超过 %1 年的邮件进入邮箱回收站。重要邮件会保留。
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	超过 2 年的邮件进入邮箱回收站。
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	超过 5 MB 的邮件进入邮箱回收站。
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	来自政府机构、银行、旅行、医疗和保险的邮件已受保护，你的列表会加在其上。
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	重要邮件（银行、税务、医疗……）永远不会被动。
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	误删的邮件会在这里保留 30 天。点一下即可放回邮箱。
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	订阅邮件、广告、通知和重复邮件进入邮箱回收站（整个收件箱）。\n\n重要邮件永远不会被触碰。
@@ -725,6 +727,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	点按要删除的照片。它们会进入 Android 回收站（30 天）。受保护的照片无法删除：请先取消保护。
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	点选要删除的照片，其余全部保留。长按：查看大图。
 Touche pour fermer	点按关闭
+Touche pour retirer	点击即可删除
 Touche pour vérifier à nouveau	点击重新检查
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	只需点 Google 邮件中的「下载」链接。文件一到 Download，Clean Smart 就会复制到磁盘，即使其他文件还在下载。
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	点一个发件人：总是删除、总是保留、提醒我、退订。
@@ -745,6 +748,7 @@ Tous les fichiers sont traités ?	所有文件都处理完了吗？
 Tous les mails avec un PDF	所有带 PDF 的邮件
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	%1 的所有邮件（至少 %2 封）进入邮箱回收站。
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	%1 个订阅发件人的所有邮件进入邮箱回收站（整个收件箱，不只是已分析的）。\n\n可以从回收站恢复。
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	这里的所有内容在清理邮件时都不会被触碰。
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	移走的一切都在回收站保留 30 天。你可以一键全部恢复。
 Tout cocher	全部勾选
 Tout décocher	全部取消勾选
@@ -790,7 +794,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	手机、照片和邮件：我一屏一屏地带你完成
 Un bouton, et c'est trié	一个按钮，整理完毕
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	缓存是应用为了运行得更快而保存的临时副本（Facebook 图片、WhatsApp 媒体、Chrome 网页……）。它们会自动重新生成：你不会丢失任何照片、消息或密码。应用第一次打开时只是稍慢一点。
+Un mot	一个词
 Un souci ? Écris-moi	有问题？给我写信
+Une adresse ou un nom	一个地址或名字
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	每个发件人一张卡片：向左滑删除其全部邮件，向右滑保留。
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	每个发件人一张卡片：向左滑扔掉他的所有邮件，向右滑保留。
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	把重要内容复制到 SD 卡、U 盘或 Google Drive。只备份好照片：绝不备份重复或拍坏的。
@@ -1053,6 +1059,8 @@ vieux mails	封旧邮件
 ❓ Numéros sans nom	❓ 无姓名的号码
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ 每个屏幕顶部的小“?”会说明它的用途。
 ❤️ Santé du téléphone : %1 / 100	❤️ 手机健康：%1 / 100
+➕ Ajouter ce mot	➕ 添加这个词
+➕ Ajouter cet expéditeur	➕ 添加这个发件人
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ 向左滑：其全部邮件进入回收站   ·   向右滑：保留 ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ 向左滑删除   ·   向右滑保留 ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 进行中：完成后立即开始复制。
@@ -1092,6 +1100,7 @@ vieux mails	封旧邮件
 👉 À faire maintenant	👉 现在要做的
 👉 à télécharger puis traiter	👉 先下载再处理
 👍 Tu as déjà la dernière version (%1)	👍 你已经是最新版本（%1）
+👤 Expéditeurs	👤 发件人
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 重复文件（文档、音乐等）、已释放空间的“📈 我的历史”，以及备份到云端。
 👯 Mails en double	👯 重复邮件
 💡 Aide	💡 帮助
@@ -1160,6 +1169,7 @@ vieux mails	封旧邮件
 🔔 Mail de %1	🔔 来自 %1 的邮件
 🔔 Tu seras prévenu quand il t'écrit	🔔 对方来信时会提醒你
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 缓存超过 1 GB 时每月提醒一次，小部件上还有“🧊 缓存”按钮。
+🔤 Mots dans un mail	🔤 邮件中的词语
 🕰️ Vieux mails	🕰️ 旧邮件
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 旧邮件（保留重要邮件）
 🗑️ Bientôt effacées pour de bon	🗑️ 即将被永久删除
@@ -1197,6 +1207,7 @@ vieux mails	封旧邮件
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ 重要发件人（银行、政府、医疗…）：其邮件永不删除。
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ 当副本完整且已勾选第 1 和第 2 项时，删除按钮才会出现。
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ 银行、政府或医疗的邮件永远不会进入回收站。
+🛡️ Ma liste protégée	🛡️ 我的保护列表
 🛡️ Mes protégés	🛡️ 我保护的内容
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ 核对副本之前绝不清空 %1：请先勾选第一项。
 🛡️ Protéger	🛡️ 保护

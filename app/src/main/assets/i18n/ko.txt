@@ -168,6 +168,7 @@ Carte SD, clé USB, Google Drive…	SD 카드, USB 메모리, Google Drive…
 Ce fichier est déjà copié et vérifié. Le refaire ne crée aucun doublon, mais c'est inutile.\n\nTu voulais sans doute prendre le suivant (%1).	이 파일은 이미 복사 및 확인되었습니다. 다시 해도 중복은 생기지 않지만 필요 없습니다.\n\n아마 다음 파일(%1)을 원하셨을 거예요.
 Ce mois-ci	이번 달
 Ce que je nettoie tout seul	제가 알아서 정리하는 것
+Ce qui ne sera jamais touché : tu ajoutes et retires ici.	절대 건드리지 않을 항목: 여기서 추가하고 삭제하세요.
 Ces 6 mois : %1	최근 6개월: %1
 Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.	이 연락처들은 쓸모가 있을 수 있어요. 삭제할 것은 직접 고르세요. 동의 없이는 아무것도 지워지지 않아요.
 Ces mails iront dans la corbeille de ton compte, récupérables environ 30 jours.	이 메일은 계정 휴지통으로 이동하며 약 30일간 복구할 수 있어요.
@@ -430,6 +431,7 @@ Les fichiers déjà mis à la corbeille restent récupérables dans la Galerie.	
 Les mails de plus de %1 ans vont dans la corbeille de ta messagerie. Les importants sont gardés.	%1년이 지난 메일은 메일 휴지통으로 갑니다. 중요한 메일은 보관됩니다.
 Les mails de plus de 2 ans vont dans la corbeille de ta messagerie.	2년이 지난 메일은 메일 휴지통으로 갑니다.
 Les mails de plus de 5 Mo vont dans la corbeille de ta messagerie.	5MB가 넘는 메일은 메일 휴지통으로 갑니다.
+Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.	행정기관, 은행, 여행, 건강, 보험 메일은 이미 보호되며, 내 목록은 그에 더해집니다.
 Les mails importants (banque, impôts, santé…) ne sont jamais touchés.	중요한 메일(은행, 세금, 건강…)은 절대 건드리지 않아요.
 Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.	실수로 삭제한 메일은 여기에 30일간 있습니다. 눌러서 메일함으로 되돌리세요.
 Les newsletters, pubs, notifications et mails en double vont dans la corbeille de ta messagerie (toute la boîte de réception).\n\nLes mails importants ne sont jamais touchés.	뉴스레터, 광고, 알림, 중복 메일은 메일 휴지통으로 갑니다(받은편지함 전체).\n\n중요한 메일은 절대 건드리지 않습니다.
@@ -725,6 +727,7 @@ Touche les mails à effacer. Ils iront dans la corbeille de ton compte (30 jours
 Touche les photos à effacer. Elles iront dans la corbeille d'Android (30 jours). Une photo protégée ne peut pas être effacée : retire d'abord sa protection.	삭제할 사진을 누르세요. Android 휴지통(30일)으로 이동해요. 보호한 사진은 삭제할 수 없어요. 먼저 보호를 해제하세요.
 Touche les photos à jeter. Toutes les autres sont gardées. Appui long : la voir en grand.	버릴 사진을 누르세요. 나머지는 모두 보관됩니다. 길게 누르기: 크게 보기.
 Touche pour fermer	눌러서 닫기
+Touche pour retirer	눌러서 삭제
 Touche pour vérifier à nouveau	다시 확인하려면 누르세요
 Touche simplement les liens « Télécharger » du mail de Google. Clean Smart copie chaque fichier sur le disque dès qu'il est arrivé dans Download, même pendant que les autres se téléchargent.	Google 메일의 「다운로드」 링크를 탭하기만 하세요. Clean Smart가 Download에 도착한 파일을 바로 디스크로 복사합니다. 다른 파일이 다운로드 중이어도 괜찮습니다.
 Touche un expéditeur : toujours jeter, toujours garder, me prévenir, se désabonner.	보낸 사람 탭: 항상 버리기, 항상 보관, 알림 받기, 구독 취소.
@@ -745,6 +748,7 @@ Tous les fichiers sont traités ?	모든 파일을 처리했나요?
 Tous les mails avec un PDF	PDF가 있는 모든 메일
 Tous les mails de %1 (au moins %2 mails) vont dans la corbeille de ta messagerie.	%1의 모든 메일(최소 %2통)이 메일 휴지통으로 갑니다.
 Tous les mails de %1 expéditeur(s) de newsletters vont dans la corbeille de ta messagerie (toute la boîte de réception, pas seulement les mails analysés).\n\nTu peux les récupérer depuis la corbeille.	뉴스레터 보낸 사람 %1명의 모든 메일이 메일 휴지통으로 갑니다(분석한 메일만이 아니라 받은편지함 전체).\n\n휴지통에서 되돌릴 수 있습니다.
+Tout ce qui est ici ne sera jamais touché par le ménage des mails.	여기 있는 항목은 메일 정리에서 절대 건드리지 않습니다.
 Tout ce qui est parti est dans une corbeille pendant 30 jours. Tu peux tout remettre d'un geste.	지운 건 모두 30일 동안 휴지통에 있어요. 한 번에 모두 되돌릴 수 있어요.
 Tout cocher	모두 체크
 Tout décocher	모두 체크 해제
@@ -790,7 +794,9 @@ Téléphone plein : vide la corbeille de la Galerie, supprime les ZIP déjà tra
 Téléphone, photos et mails : je te guide, un écran après l'autre	휴대폰, 사진, 메일: 한 화면씩 안내해 드릴게요
 Un bouton, et c'est trié	버튼 하나로 정리 끝
 Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente.	캐시는 앱이 더 빠르게 동작하려고 보관하는 임시 복사본입니다(Facebook 이미지, WhatsApp 미디어, Chrome 페이지 등). 저절로 다시 만들어지므로 사진, 메시지, 비밀번호는 사라지지 않아요. 앱을 처음 열 때만 조금 느립니다.
+Un mot	단어 하나
 Un souci ? Écris-moi	문제가 있나요? 연락 주세요
+Une adresse ou un nom	주소 또는 이름
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour le garder.	보낸 사람마다 카드 한 장: 왼쪽으로 밀면 그 사람의 메일을 모두 버리고, 오른쪽으로 밀면 보관.
 Une carte par expéditeur : glisse à gauche pour jeter TOUS ses mails, à droite pour les garder.	보낸 사람마다 카드 한 장: 왼쪽으로 밀면 그 사람의 메일을 모두 버리고, 오른쪽은 보관합니다.
 Une copie de ce qui compte, sur une carte SD, une clé USB ou Google Drive. Seulement les bonnes photos : jamais les doublons ni les ratées.	중요한 것을 SD 카드, USB, Google 드라이브에 복사해요. 좋은 사진만: 중복이나 실패한 사진은 절대 안 넣어요.
@@ -1053,6 +1059,8 @@ vieux mails	통 오래된 메일
 ❓ Numéros sans nom	❓ 이름 없는 번호
 ❓ Un petit « ? » en haut de chaque écran explique à quoi il sert.	❓ 각 화면 위의 작은 "?"가 그 화면의 용도를 설명합니다.
 ❤️ Santé du téléphone : %1 / 100	❤️ 휴대폰 건강: %1 / 100
+➕ Ajouter ce mot	➕ 이 단어 추가
+➕ Ajouter cet expéditeur	➕ 이 보낸 사람 추가
 ⬅ Glisse à gauche : tous ses mails à la corbeille   ·   Glisse à droite : on garde ➡	⬅ 왼쪽으로 밀기: 그 사람 메일 모두 휴지통으로   ·   오른쪽으로 밀기: 보관 ➡
 ⬅ Glisse à gauche pour jeter   ·   Glisse à droite pour garder ➡	⬅ 왼쪽으로 밀어 버리기   ·   오른쪽으로 밀어 보관 ➡
 ⬇️ %1 en cours : la copie commencera dès qu'il sera fini.	⬇️ %1 진행 중: 끝나는 대로 복사를 시작합니다.
@@ -1092,6 +1100,7 @@ vieux mails	통 오래된 메일
 👉 À faire maintenant	👉 지금 할 일
 👉 à télécharger puis traiter	👉 다운로드 후 처리
 👍 Tu as déjà la dernière version (%1)	👍 이미 최신 버전입니다(%1)
+👤 Expéditeurs	👤 보낸 사람
 👯 Les doublons de fichiers (documents, musiques…), « 📈 Mon historique » de la place gagnée et la sauvegarde vers un cloud.	👯 중복 파일(문서, 음악 등), 확보한 공간의 ‘📈 내 기록’, 클라우드 백업.
 👯 Mails en double	👯 중복 메일
 💡 Aide	💡 도움말
@@ -1160,6 +1169,7 @@ vieux mails	통 오래된 메일
 🔔 Mail de %1	🔔 %1의 메일
 🔔 Tu seras prévenu quand il t'écrit	🔔 이 사람이 메일을 보내면 알려 드립니다
 🔔 Un rappel par mois si les caches pèsent plus d'1 Go, et un bouton « 🧊 Caches » sur le widget.	🔔 캐시가 1GB를 넘으면 한 달에 한 번 알려 드리고, 위젯에 ‘🧊 캐시’ 버튼이 생겼어요.
+🔤 Mots dans un mail	🔤 메일 속 단어
 🕰️ Vieux mails	🕰️ 오래된 메일
 🕰️ Vieux mails (les importants sont gardés)	🕰️ 오래된 메일(중요한 메일은 보관)
 🗑️ Bientôt effacées pour de bon	🗑️ 곧 영구 삭제됩니다
@@ -1197,6 +1207,7 @@ vieux mails	통 오래된 메일
 🛡️ Expéditeur important (banque, administration, santé…) : ses mails ne sont jamais jetés.	🛡️ 중요한 보낸 사람(은행, 관공서, 건강 등): 메일을 절대 버리지 않습니다.
 🛡️ Le bouton pour effacer apparaît quand la copie est complète et que les cases 1 et 2 sont cochées.	🛡️ 사본이 완전하고 1번과 2번이 체크되면 삭제 버튼이 나타납니다.
 🛡️ Les mails de ta banque, de l'administration ou de santé ne sont jamais mis à la corbeille.	🛡️ 은행, 관공서, 건강 관련 메일은 절대 휴지통으로 가지 않습니다.
+🛡️ Ma liste protégée	🛡️ 내 보호 목록
 🛡️ Mes protégés	🛡️ 보호한 항목
 🛡️ On ne libère jamais %1 avant d'avoir vérifié la copie : coche d'abord la première case.	🛡️ 사본을 확인하기 전에는 %1을(를) 비우지 않습니다: 먼저 첫 번째 항목을 체크하세요.
 🛡️ Protéger	🛡️ 보호

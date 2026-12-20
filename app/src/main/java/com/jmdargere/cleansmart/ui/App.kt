@@ -78,7 +78,7 @@ import com.jmdargere.cleansmart.data.fmtNum
 import com.jmdargere.cleansmart.data.plural
 
 /** Les ecrans de l'appli (navigation simple, sans bibliotheque). */
-private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS, CACHES, ABRI, PLACE }
+private enum class Ecran { ACCUEIL, PARCOURS, GUIDE, GOOGLE, CATEGORIE, TRI, MAILS, MAIL_GUIDE, MAIL_TRI, MAILS_SAUVER, MAILS_CORBEILLE, OPTIONS, MANUEL, INUTILES, PHOTOS, APPLIS, CACHES, ABRI, PLACE, MA_LISTE }
 
 private fun mediaPerms(): Array<String> =
     if (Build.VERSION.SDK_INT >= 33) arrayOf(Manifest.permission.READ_MEDIA_IMAGES, Manifest.permission.READ_MEDIA_VIDEO)
@@ -328,6 +328,7 @@ fun CleanSmartApp(vm: AppViewModel) {
                         Ecran.CACHES -> Tr.t("🧊 Vider les caches")
                         Ecran.ABRI -> Tr.t("🛟 Mettre à l'abri")
                         Ecran.PLACE -> Tr.t("📊 Où part ma place ?")
+                        Ecran.MA_LISTE -> Tr.t("🛡️ Ma liste protégée")
                     }, fontWeight = FontWeight.ExtraBold)
                 },
                 navigationIcon = {
@@ -432,7 +433,9 @@ fun CleanSmartApp(vm: AppViewModel) {
                 Ecran.MAIL_TRI -> MailTri(vm, ask = { confirm = it })
                 Ecran.MAILS_CORBEILLE -> MailsCorbeille(vm)
                 Ecran.MAILS_SAUVER -> MailsSauver(vm, chooseFolder = { folderLauncher.launch(null) })
-                Ecran.OPTIONS -> Options(vm, chooseFolder = { folderLauncher.launch(null) }, openManual = { ecran = Ecran.MANUEL })
+                Ecran.OPTIONS -> Options(vm, chooseFolder = { folderLauncher.launch(null) }, openManual = { ecran = Ecran.MANUEL },
+                    openMaListe = { ecran = Ecran.MA_LISTE })
+                Ecran.MA_LISTE -> MaListeEcran()
                 Ecran.MANUEL -> Manual()
                 Ecran.INUTILES -> Inutiles(vm, ask = { confirm = it }, openApplis = { ecran = Ecran.APPLIS }, openCaches = { ecran = Ecran.CACHES })
                 Ecran.APPLIS -> Applis(vm)
@@ -1407,7 +1410,7 @@ private fun MailAction(emoji: String, title: String, sub: String, enabled: Boole
 // =====================================================================================
 
 @Composable
-private fun Options(vm: AppViewModel, chooseFolder: () -> Unit, openManual: () -> Unit) {
+private fun Options(vm: AppViewModel, chooseFolder: () -> Unit, openManual: () -> Unit, openMaListe: () -> Unit) {
     val s = vm.settings
     val ctx = LocalContext.current
     val notifLauncher = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { }
@@ -1460,6 +1463,7 @@ private fun Options(vm: AppViewModel, chooseFolder: () -> Unit, openManual: () -
             // 2. le reste, replie
             Gap(6)
             BoxCard {
+                InfoRow("🛡️", Tr.t("🛡️ Ma liste protégée"), Tr.t("Ce qui ne sera jamais touché : tu ajoutes et retires ici."), onClick = openMaListe)
                 InfoRow("🔧", Tr.t("Réglages avancés"), if (avance) "" else Tr.t("Sécurité, photos ratées, démonstration…"), onClick = { avance = !avance })
                 if (avance) {
                     OptionSwitch(Tr.t("Sauvegarder avant de supprimer"),

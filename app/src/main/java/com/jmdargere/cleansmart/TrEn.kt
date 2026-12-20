@@ -1263,5 +1263,16 @@ object TrEn {
         put("Ces fiches peuvent être utiles : tu choisis celles à supprimer. Rien ne part sans ton accord.", "These contacts may be useful: you choose which ones to delete. Nothing goes without your approval.")
         put("⚠ Android n'a supprimé aucune fiche. Ouvre l'appli Contacts d'Android pour les supprimer à la main.", "⚠ Android did not delete any entry. Open Android's Contacts app to delete them by hand.")
         put("👁️ Lire", "👁️ Read")
+        put("🛡️ Ma liste protégée", "🛡️ My protected list")
+        put("Ce qui ne sera jamais touché : tu ajoutes et retires ici.", "What will never be touched: add and remove items here.")
+        put("Tout ce qui est ici ne sera jamais touché par le ménage des mails.", "Anything listed here will never be touched by the email clean-up.")
+        put("🔤 Mots dans un mail", "🔤 Words in an email")
+        put("👤 Expéditeurs", "👤 Senders")
+        put("Touche pour retirer", "Tap to remove")
+        put("Un mot", "A word")
+        put("➕ Ajouter ce mot", "➕ Add this word")
+        put("Une adresse ou un nom", "An address or a name")
+        put("➕ Ajouter cet expéditeur", "➕ Add this sender")
+        put("Les mails des administrations, banques, voyages, santé et assurances sont déjà protégés : ta liste s'y ajoute.", "Emails from administrations, banks, travel, health and insurance are already protected: your list is added to them.")
     } }
 }
