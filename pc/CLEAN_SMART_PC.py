@@ -320,10 +320,41 @@ class App(tk.Tk):
     # ------------------------------------------------------------------ historique
 
     def historique(self):
-        h = self.reglages.get("historique", {})
-        mois = sorted(h)[-6:]
-        lignes = [T("%1 : %2 libérés", m, fmt_octets(h[m])) for m in reversed(mois)] or [T("Rien de libéré pour l'instant : lance un ménage !")]
-        fenetre_resume(self, T("📈 Mon historique"), lignes)
+        """2.2.6 : histogramme des 6 derniers mois (une barre par mois, valeur au-dessus)."""
+        h = self.reglages.get("historique", {}) or {}
+        corps = self.nouvel_ecran(T("📈 Mon historique"))
+        c = carte(corps)
+        if not h:
+            tk.Label(c, text=T("Rien de libéré pour l'instant : lance un ménage !"), bg=U.CARTE, fg=U.GRIS, font=police(13), anchor="w").pack(fill="x")
+        else:
+            tk.Label(c, text=T("Place libérée, mois par mois (6 derniers mois)"), bg=U.CARTE, fg=U.TEXTE, font=police(13, True), anchor="w").pack(fill="x", pady=(0, 6))
+            annees = time.localtime().tm_year, time.localtime().tm_mon
+            cles = []
+            y, m = annees
+            for _ in range(6):
+                cles.append("%04d-%02d" % (y, m))
+                m -= 1
+                if m == 0:
+                    m, y = 12, y - 1
+            cles.reverse()
+            valeurs = [int(h.get(k, 0)) for k in cles]
+            maxi = max(valeurs) or 1
+            larg, haut = 820, 300
+            cv = tk.Canvas(c, width=larg, height=haut + 60, bg=U.CARTE, highlightthickness=0)
+            cv.pack(fill="x", padx=10, pady=8)
+            espace = larg / 6.0
+            for i, (k, v) in enumerate(zip(cles, valeurs)):
+                x0 = i * espace + espace * 0.22
+                x1 = (i + 1) * espace - espace * 0.22
+                hauteur = (v / maxi) * (haut - 30) if v else 2
+                y0 = haut - hauteur
+                cv.create_rectangle(x0, y0, x1, haut, fill=U.VERT if v else "#D9DDE8", outline="")
+                cv.create_text((x0 + x1) / 2, y0 - 10, text=fmt_octets(v) if v else "0", fill=U.TEXTE, font=police(11, True))
+                mm, aa = k[5:7], k[0:4]
+                cv.create_text((x0 + x1) / 2, haut + 18, text="%s/%s" % (mm, aa[2:]), fill=U.GRIS, font=police(11))
+            total = sum(int(v) for v in h.values())
+            tk.Label(c, text=T("Total depuis le début : %1", fmt_octets(total)), bg=U.CARTE, fg=U.TEXTE, font=police(13, True), anchor="w").pack(fill="x", pady=(6, 0))
+        GrosBouton(corps, T("✓ Terminé"), self.accueil, U.VERT).pack(fill="x", pady=(14, 0))
 
     # ------------------------------------------------------------------ caches
 
