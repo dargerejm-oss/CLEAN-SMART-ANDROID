@@ -227,6 +227,7 @@ class App(tk.Tk):
             tk.Label(c, text=T("✅ Tout est parfait"), bg=U.CARTE, fg=U.VERT, font=police(13, True)).pack(pady=(10, 0))
         # le gros bouton vert : même rôle que sur l'Android
         GrosBouton(corps, T("✨ Ménage complet"), self.menage_complet, U.VERT, taille=24).pack(fill="x", pady=(12, 0), ipady=10)
+        GrosBouton(corps, T("⚡ Fais tout pour moi"), self.fais_tout, U.BLEU, taille=16).pack(fill="x", pady=(8, 0), ipady=6)
         tk.Label(corps, text=T("Fichiers, photos et mails : je te guide, un écran après l'autre"), bg=U.FOND, fg=U.GRIS,
                  font=police(11)).pack(pady=(4, 8))
         GrosBouton(corps, T("🛟 Mettre à l'abri ce qui compte"), self.abri, U.BLEU, taille=16).pack(fill="x")
@@ -1240,6 +1241,40 @@ class App(tk.Tk):
         GrosBouton(corps, T("🔍 Commencer"), self._menage_1, U.VERT, taille=20).pack(fill="x", pady=(14, 0), ipady=8)
         tk.Label(corps, text=T("Tu peux arrêter à tout moment : rien n'est jeté sans ton accord."), bg=U.FOND,
                  fg=U.GRIS, font=police(11)).pack(pady=(8, 0))
+
+    # ------------------------------------------------------------------ fais tout pour moi (2.3.13, comme sur l'Android)
+
+    def fais_tout(self):
+        """Seul le sans-risque part tout seul : caches du navigateur et de Windows, fichiers temporaires oubliés (à la corbeille).
+        Tes photos, documents, mails, doublons et « Ma liste protégée » ne sont jamais touchés."""
+        self.libere_session = 0
+        self.menage_etape = None
+        self.lancer(T("⚡ Fais tout pour moi"), self._fais_tout_travail, (self.reglages,), self._fais_tout_fin, attente_fin=0.5)
+
+    def _fais_tout_travail(self, t, reglages):
+        out = {"caches": 0, "tmp": 0, "tmp_n": 0, "erreurs": 0}
+        choix = S.mesurer_caches(t) or []
+        if choix and not t.est_arrete():
+            out["caches"] = S.vider_caches(t, choix) or 0
+        groupes = S.chercher_inutiles(t, reglages) or []
+        chemins = [f.chemin for g in groupes if g.cle == "tmp" for f in g.fichiers]
+        if chemins and not t.est_arrete():
+            n, octets, echecs = S.envoyer_corbeille(t, chemins, reglages)
+            out.update(tmp=octets, tmp_n=n, erreurs=echecs)
+        return out
+
+    def _fais_tout_fin(self, t):
+        r = t.resultat or {}
+        libere = r.get("caches", 0) + r.get("tmp", 0)
+        C.noter_libere(self.reglages, libere)
+        self.libere_session = libere
+        lignes = [T("🧊 Caches vidés : %1", fmt_octets(r.get("caches", 0))),
+                  T("🧽 Fichiers temporaires mis à la corbeille : %1 (%2)", fmt_nombre(r.get("tmp_n", 0)), fmt_octets(r.get("tmp", 0)))]
+        if r.get("erreurs"):
+            lignes.append(T("⚠ %1 fichiers n'ont pas pu être mis à la corbeille.", fmt_nombre(r["erreurs"])))
+        lignes.append(T("Rien d'autre n'a été touché : tes photos, documents, mails et doublons attendent ton choix."))
+        lignes.append(T("Ce qui est dans « Ma liste protégée » n'a pas été touché."))
+        self.resume(T("⚡ Fais tout pour moi : fait"), lignes, self.accueil)
 
     def _menage_1(self):
         self.menage_etape = 2
