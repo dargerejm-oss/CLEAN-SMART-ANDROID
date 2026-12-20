@@ -59,9 +59,9 @@ fun texteAide(code: String): String = when (code) {
     "MAILS_SAUVER" -> Tr.t("Coche les mails à garder : ils sont copiés avec leurs pièces jointes dans ton dossier de sauvegarde. Si ça s'arrête, la fois suivante reprend là où c'était.")
     "MAILS_CORBEILLE" -> Tr.t("Les mails jetés par erreur sont ici pendant 30 jours. Touche-les pour les remettre dans ta boîte.")
     "OPTIONS" -> Tr.t("Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.")
-    "INUTILES" -> Tr.t("Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.")
+    "INUTILES" -> Tr.t("Clean Smart cherche les fichiers temporaires et inutiles. Ce qui est sûr part tout de suite. Le reste (enregistrements d'écran, photos RAW + JPEG en double, gros fichiers…) n'est jamais coché : tu décides, et ça attend 7 jours dans une corbeille.")
     "PHOTOS" -> Tr.t("Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».")
-    "APPLIS" -> Tr.t("Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.")
+    "APPLIS" -> Tr.t("Les applis qui prennent le plus de place, celles que tu n'ouvres plus, et celles livrées avec le téléphone. Touche-en une pour la désinstaller ou la désactiver, si tu le veux.")
     else -> ""
 }
 
@@ -75,11 +75,9 @@ fun NouveautesDialog(onClose: () -> Unit) {
                     color = Bleu, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(12.dp))
                 listOf(
-                    Tr.t("👉 Un conseil touchable sous l'anneau de santé : tu le touches, je t'emmène au bon écran pour gagner des points."),
-                    Tr.t("📊 Nouveau : « Où part ma place ? ». Un anneau et des barres : photos, vidéos, applis, caches… Touche une ligne pour la nettoyer."),
-                    Tr.t("🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom."),
-                    Tr.t("🛟 Nouveau : « Mettre à l'abri ». Tu choisis tes photos et tes mails à protéger, même des autres applis, avec un bouclier 🛡️ pour ne jamais les effacer."),
-                    Tr.t("🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place."),
+                    Tr.t("🧹 Ménage plus complet : enregistrements d'écran, photos RAW + JPEG en double, plus gros fichiers et corbeille de la Galerie Xiaomi. Rien n'est coché d'office : tu décides."),
+                    Tr.t("💬 Les photos et vidéos de LINE, Instagram, TikTok, Facebook, Snapchat… rejoignent « Médias des messageries »."),
+                    Tr.t("🏭 Mes applis : un nouvel onglet pour les applis livrées avec le téléphone que tu n'ouvres jamais."),
                 ).forEach {
                     Text(it, color = Texte, fontSize = 15.sp, lineHeight = 21.sp, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
                 }

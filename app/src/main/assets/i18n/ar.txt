@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	طبّق «احذف دائمًا» ا�
 Applis	التطبيقات
 Appui long sur un mail : le lire.	اضغط مطولًا على رسالة لقراءتها.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	بعد النسخ، أزل من الهاتف ما نُسخ بأمان (ليس أبدًا عناصر 🛡️ ولا جهات اتصالك ولا الرسائل المهمة)
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	أرشيفات وملفات PDF وملفات تثبيت… أكبر من 100 ميغابايت، الأثقل أولاً. تحقق قبل أن تحدد.
 Arrêt après le fichier en cours…	سيتوقف بعد الملف الحالي…
 Arrêter	إيقاف
 Arrêter le mode automatique ?	إيقاف الوضع التلقائي؟
@@ -180,6 +181,8 @@ Changer de dossier	تغيير المجلد
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	كل يوم أحد تُنظف الملفات غير المفيدة الآمنة والرسائل المزعجة تلقائيًا. يخبرك إشعار بالمساحة المحررة وما إذا كانت هناك صور للفرز.
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	كل يوم أحد تُحذف تلقائيًا الملفات غير المفيدة الآمنة والرسائل المزعجة والإعلانات والنشرات (قابلة للاسترجاع 30 يومًا). يخبرك إشعار بالمساحة المحررة وإن كانت هناك صور للفرز.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	كل رسالة مختارة تُحفظ في مجلد النسخ الاحتياطي:
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	كل صورة موجودة بصيغتي RAW وJPEG. حدّد هذا للاحتفاظ بـ JPEG فقط (سلة Clean Smart، 7 أيام). حدّد قائمة واحدة فقط من القائمتين.
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	كل صورة موجودة بصيغتي RAW وJPEG. حدّد هذا للاحتفاظ بـ RAW فقط (سلة Clean Smart، 7 أيام). حدّد قائمة واحدة فقط من القائمتين.
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	يُعاد إنشاء كل فيديو بدقة 720p، غالبًا أصغر بـ 3 إلى 5 مرات، ويُحفظ في Movies / Clean Smart.
 Chercher un expéditeur	ابحث عن مرسل
 Choisir	اختر
@@ -201,6 +204,7 @@ Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que 
 Choix des plus belles photos…	اختيار أجمل الصور…
 Clean Smart : copie automatique	Clean Smart: نسخ تلقائي
 Clean Smart attend les fichiers dans Download…	Clean Smart ينتظر ملفًا في Download…
+Clean Smart cherche les fichiers temporaires et inutiles. Ce qui est sûr part tout de suite. Le reste (enregistrements d'écran, photos RAW + JPEG en double, gros fichiers…) n'est jamais coché : tu décides, et ça attend 7 jours dans une corbeille.	يبحث Clean Smart عن الملفات المؤقتة وغير المفيدة. ما هو آمن يُزال فوراً. أما الباقي (تسجيلات الشاشة وصور RAW + JPEG المكررة والملفات الكبيرة…) فلا يُحدَّد مسبقاً أبداً: القرار لك، ويبقى 7 أيام في سلة.
 Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	يبحث Clean Smart عن الملفات المؤقتة وغير المفيدة. صورك ومقاطع الفيديو والموسيقى لا تُمَس أبدًا. المشكوك فيه ينتظر 7 أيام في سلة.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	يقرأ Clean Smart آخر 3,000 رسالة (لا يحذف شيئًا).
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	لا يحذف Clean Smart شيئًا دون موافقتك: كل شيء يمر عبر سلة، وما تحميه لا يُقترح حذفه أبدًا.
@@ -242,6 +246,7 @@ Copies identiques — l'original est gardé	نسخ متطابقة — يُحتف
 Corbeille	السلة
 Corbeille : %1	السلة: %1
 Corbeille Clean Smart	سلة Clean Smart
+Corbeille de la Galerie Xiaomi	سلة مهملات معرض Xiaomi
 Corbeille de la messagerie	سلة البريد
 Correct, mais peut mieux faire	جيد، لكن يمكن تحسينه
 Créer une exportation	إنشاء تصدير
@@ -258,6 +263,7 @@ Dernier ménage il y a %1	آخر تنظيف منذ %1
 Dernière : %1 (%2)	الأخير: %1 (%2)
 Dernière nouvelle	آخر تحديث
 Dernière vérification	آخر فحص
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	تطبيقات جاءت مع الهاتف ولم تفتحها قط. المس أحدها ثم « تعطيل » في صفحة Android: يختفي ولا يستهلك مساحة أو بطارية. يمكنك إعادة تفعيله.
 Des applis téléchargées mais pas installées. À vérifier.	تطبيقات مُنزّلة لكن غير مثبتة، للمراجعة.
 Disque	القرص
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	القرص غير معروف: استخدم محول USB-C (OTG). ذاكرة USB بتنسيق exFAT تعمل في كل مكان (FAT32 يرفض الملفات فوق 4 GB).
@@ -292,6 +298,7 @@ Elles sont déjà toutes en favori 👍	كل الصور مفضلة بالفعل 
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	في وضع العرض لا تتم معالجة أي ملف. اخرج من وضع العرض (الخيارات) للعمل الحقيقي.
 En pleine forme	بحالة ممتازة
 Enlever du téléphone ?	إزالة من الهاتف؟
+Enregistrements d'écran	تسجيلات الشاشة
 Envoyer %1	أرسل %1
 Envoyer le PDF souvenir	أرسل PDF الذكريات
 Envoyer le lien par e-mail · Exporter une fois	يرسل رابط تنزيل بالبريد · تصدير لمرة واحدة
@@ -315,6 +322,7 @@ Fichier %1	الملف %1
 Fichier %1 déjà fait	الملف %1 مكتمل
 Fichier illisible	ملف غير قابل للقراءة
 Fichiers d'installation déjà installés	ملفات تثبيت لتطبيقات مثبتة بالفعل.
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	ملفات تشخيص يكتبها MIUI تلقائياً. لا فائدة منها.
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	ملفات عمل التطبيقات في تخزين الهاتف، يُعاد إنشاؤها عند الحاجة.
 Fichiers inutiles	ملفات غير مفيدة
 Fichiers mis de côté, vidée toute seule après 7 jours	ملفات موضوعة جانبًا، تُنظف تلقائيًا بعد 7 أيام.
@@ -381,6 +389,7 @@ Jeter les newsletters ?	حذف النشرات؟
 Jeter les originaux ?	حذف الأصول؟
 Jeter les vieux mails ?	حذف الرسائل القديمة؟
 Journal	السجل
+Journaux du système Xiaomi	سجلات نظام Xiaomi
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	سجلات، نسخ مؤقتة، تنزيلات معلقة. لم تعد مفيدة.
 L'adresse et le mot de passe seront effacés du téléphone.	سيُحذف العنوان وكلمة المرور من الهاتف.
 L'important est à l'abri, le reste est parti	المهم في أمان، والباقي مرتب.
@@ -422,6 +431,7 @@ Les .apk d'applis déjà installées : ils ne servent plus.	ملفات ‎.apk �
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	آخر 200 رسالة في سلة البريد. اختر ما تريد إعادته إلى صندوق الوارد.
 Les 30 photos et vidéos qui prennent le plus de place	الصور والفيديوهات الـ 30 الأكثر استهلاكًا للمساحة
 Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	تُظهر الدوائر الخمس في الأعلى أين وصلت. المس الزر الكبير للمتابعة، ويمكنك تخطي أي خطوة.
+Les applis qui prennent le plus de place, celles que tu n'ouvres plus, et celles livrées avec le téléphone. Touche-en une pour la désinstaller ou la désactiver, si tu le veux.	التطبيقات التي تأخذ أكبر مساحة، والتي لم تعد تفتحها، والتي جاءت مع الهاتف. المس تطبيقاً لإلغاء تثبيته أو تعطيله إن أردت.
 Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	التطبيقات الأكثر استهلاكًا للمساحة، وتلك التي لم تعد تفتحها. المس تطبيقًا لإزالته إن شئت.
 Les autres cases : inutile	البطاقات الأخرى: غير مفيدة
 Les favoris vont aussi dans « Mes meilleures ».	المفضلة تذهب أيضًا إلى «أفضل صوري».
@@ -445,6 +455,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	أجمل 
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	أكبر التطبيقات وتلك التي لم تعد تفتحها: إلغاء التثبيت بلمسة.
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	تبقى الإعدادات بسيطة. القليلة الاستخدام في «الإعدادات المتقدمة». هل من مشكلة؟ «إرسال التقرير» يكتب لي رسالة جاهزة.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	الرسائل المزعجة تذهب إلى سلة البريد. أزل العلامة إذا لم تكن الرسالة مزعجة.
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	فيديوهات شاشتك، غالباً منسية وثقيلة. تحقق قبل أن تحدد: تذهب إلى سلة Clean Smart (7 أيام).
 Libérer	تحرير
 Libérer %1 ?	تحرير %1؟
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	تنظيف %1 اختياري. %2 لا يسمح لأي تطبيق بحذف صورك: أنت من يحذف عندما تكون متأكدًا.
@@ -470,6 +481,7 @@ Mes applis	تطبيقاتي
 Mes bonnes photos	صوري الجيدة
 Mes mails importants	رسائلي المهمة
 Mes plus gros fichiers	أكبر ملفاتي
+Mes plus gros fichiers (hors photos et vidéos)	أكبر ملفاتي (بدون الصور والفيديو)
 Mes règles	قواعدي
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	انقل إلى السلة الصور الأقدم من %1 أشهر المنسوخة احتياطيًا
 Mettre à l'abri	ضع في أمان
@@ -489,6 +501,7 @@ Mot de passe (vide = garder l'actuel)	كلمة المرور (فارغة = الإ
 Mot de passe d'application	كلمة مرور التطبيق
 Musiques et audio	الموسيقى والصوت
 Médias WhatsApp	وسائط WhatsApp
+Médias des messageries	وسائط تطبيقات المراسلة
 Ménage complet	تنظيف شامل
 Ménage fait aujourd'hui	تم التنظيف اليوم
 Ménage fait il y a %1	تم التنظيف منذ %1
@@ -513,6 +526,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	لا اسم ولا رقم و
 Nombre de fichiers dans le mail	عدد الملفات في الرسالة
 Normale	عادي
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	ملاحظات صوتية وملفات صوتية ومستندات وصلتك عبر واتساب أو تيليغرام قبل أكثر من 6 أشهر. الصور والفيديوهات في «وسائط واتساب». للمراجعة.
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	ملاحظات صوتية وملفات صوت ومستندات استلمتها عبر WhatsApp أو Telegram قبل أكثر من 6 أشهر. الصور والفيديو في « وسائط تطبيقات المراسلة ». للتحقق.
 Nouveautés de la version %1	جديد الإصدار %1
 Nouvelle version %1 disponible	إصدار جديد %1 متاح
 Oublier	حذف الحساب
@@ -553,7 +567,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	ن
 Photos	الصور
 Photos : %1 · vidéos : %2 · doublons écartés : %3	صور: %1 · فيديو: %2 · مكررات مستبعدة: %3
 Photos du week-end	صور عطلة نهاية الأسبوع
+Photos en double : garder le JPEG, jeter le RAW	صور مكررة: احتفظ بـ JPEG وتخلّص من RAW
+Photos en double : garder le RAW, jeter le JPEG	صور مكررة: احتفظ بـ RAW وتخلّص من JPEG
+Photos en double RAW + JPEG…	صور RAW + JPEG المكررة…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	مكررات، متتابعات، صور فاشلة، فيديوهات ثقيلة، رسائل غير مفيدة… كلها تستهلك المساحة.
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	صور وفيديوهات سبق أن رميتها في المعرض. تذهب إلى سلة Clean Smart (7 أيام): يمكنك استرجاعها.
 Photos et vidéos reçues ou envoyées	صور وفيديوهات مستلمة أو مرسلة.
 Photos floues ou ratées	صور ضبابية أو فاشلة
 Photos iCloud	صور iCloud
@@ -840,6 +858,7 @@ Vérification de la sauvegarde	التحقق من النسخة الاحتياطي
 Vérification du disque	التحقق من القرص
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	تحقق في رسالة Google من أن كل ملف (001، 002، 003…) قد عولج.
 Vérifier, puis libérer %1 (si tu veux)	تحقق، ثم نظّف %1 (إن أردت)
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp وLINE وInstagram وTikTok…: الصور والفيديوهات المستلمة أو المرسلة
 Yeux fermés	عيون مغمضة
 appli	تطبيق
 applis	تطبيقات
@@ -966,6 +985,7 @@ vieux mails	رسائل قديمة
 ⏳ En attente du prochain fichier dans Download…	⏳ بانتظار الملف التالي في Download…
 ⏳ copie en cours…	⏳ جارٍ النسخ…
 ⏳ plus tard	⏳ لاحقًا
+⏸️ Désactiver (page d'Android)	⏸️ تعطيل (صفحة Android)
 ⏹ Arrêter	⏹ إيقاف
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ مجلد في السحابة (%1): تُرسَل النسخة عبر تطبيق %1. أبقِ الواي فاي مفعّلًا ودعها تنتهي: الأمر أبطأ من قرص USB.
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ السحابة تصلح أيضًا: في النافذة التي تُفتح اختر مجلدًا من OneDrive أو Dropbox أو Google Drive أو Nextcloud (إن كان متاحًا).
@@ -1083,6 +1103,8 @@ vieux mails	رسائل قديمة
 🎬 Démonstration	🎬 عرض
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 وضع العرض: لا يُلمس شيء على الهاتف
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 وضع العرض: لا يُلمس شيء على الهاتف.
+🏭 Livrées avec le téléphone	🏭 جاءت مع الهاتف
+🏭 Mes applis : un nouvel onglet pour les applis livrées avec le téléphone que tu n'ouvres jamais.	🏭 تطبيقاتي: تبويب جديد للتطبيقات التي جاءت مع الهاتف ولا تفتحها أبداً.
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 كل زر يعرض قائمة الرسائل أولًا: أزل العلامة عما تريد الاحتفاظ به، ثم أكّد.
 👀 Voir et jeter ses mails maintenant	👀 اعرض رسائله واحذفها الآن
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ قبل إفراغ سلة المحذوفات، يمكنك رؤية ما بداخلها.
@@ -1106,6 +1128,7 @@ vieux mails	رسائل قديمة
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 نصيحة: ألغِ الاشتراك كي لا تستلمها بعد الآن (زر في قائمة «من يراسلك أكثر»).
 💡 Si ça bloque	💡 إذا تعطل شيء
 💡 Si ça bloque : tous les conseils	💡 إذا تعطل شيء: الدليل الكامل
+💬 Les photos et vidéos de LINE, Instagram, TikTok, Facebook, Snapchat… rejoignent « Médias des messageries ».	💬 صور وفيديوهات LINE وInstagram وTikTok وFacebook وSnapchat… أصبحت ضمن « وسائط تطبيقات المراسلة ».
 💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 ملفات المراسلة القديمة (واتساب، تيليغرام) تظهر الآن في «الهاتف».
 💬 Un souci ? Écris-moi	💬 مشكلة؟ راسلني
 💾 %1 sur « %2 »	💾 %1 على «%2»
@@ -1238,6 +1261,7 @@ vieux mails	رسائل قديمة
 🧹 Le ménage sûr	🧹 التنظيف الآمن
 🧹 Mails triés cette nuit	🧹 تم فرز الرسائل الليلة
 🧹 Mettre %1 à la corbeille	🧹 انقل %1 إلى السلة
+🧹 Ménage plus complet : enregistrements d'écran, photos RAW + JPEG en double, plus gros fichiers et corbeille de la Galerie Xiaomi. Rien n'est coché d'office : tu décides.	🧹 تنظيف أشمل: تسجيلات الشاشة وصور RAW + JPEG المكررة وأكبر الملفات وسلة معرض Xiaomi. لا شيء محدد مسبقاً: القرار لك.
 🧹 Ménage sûr	🧹 تنظيف آمن
 🧹 Ménage sûr : newsletters, notifications, doublons	🧹 تنظيف آمن: نشرات، إشعارات، مكررات
 🧹 Nettoyer tout ça	🧹 نظّف كل هذا

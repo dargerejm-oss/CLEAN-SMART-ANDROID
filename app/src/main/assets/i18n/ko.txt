@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	「항상 버리기」 지금 적용
 Applis	앱
 Appui long sur un mail : le lire.	메일을 길게 누르면 읽을 수 있어요.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	복사 후 안전하게 복사된 항목을 휴대폰에서 제거 (🛡️ 항목, 연락처, 중요한 메일은 제외)
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	100MB가 넘는 압축 파일, PDF, 설치 파일… 큰 것부터 보여 줍니다. 체크하기 전에 확인하세요.
 Arrêt après le fichier en cours…	현재 파일 이후 중지합니다…
 Arrêter	중지
 Arrêter le mode automatique ?	자동 모드를 중지할까요?
@@ -180,6 +181,8 @@ Changer de dossier	폴더 변경
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	매주 일요일, 안전한 불필요 파일과 스팸이 자동으로 정리됩니다. 확보한 공간과 정리할 사진이 있는지 알림으로 알려 드립니다.
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	매주 일요일, 안전한 불필요 파일, 스팸, 광고, 뉴스레터가 자동으로 정리돼요 (30일간 복구 가능). 확보된 공간과 정리할 사진이 있는지 알림으로 알려 드려요.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	선택한 각 메일은 백업 폴더에 저장됩니다:
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	각 사진이 RAW와 JPEG로 모두 있습니다. JPEG만 남기려면 체크하세요(Clean Smart 휴지통, 7일). 두 목록 중 하나만 체크하세요.
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	각 사진이 RAW와 JPEG로 모두 있습니다. RAW만 남기려면 체크하세요(Clean Smart 휴지통, 7일). 두 목록 중 하나만 체크하세요.
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	각 동영상을 720p로 다시 만들어(보통 3~5배 가벼움) 동영상 / Clean Smart에 저장합니다.
 Chercher un expéditeur	보낸 사람 검색
 Choisir	선택
@@ -201,6 +204,7 @@ Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que 
 Choix des plus belles photos…	가장 멋진 사진을 고르는 중…
 Clean Smart : copie automatique	Clean Smart: 자동 복사
 Clean Smart attend les fichiers dans Download…	Clean Smart가 Download의 파일을 기다리는 중…
+Clean Smart cherche les fichiers temporaires et inutiles. Ce qui est sûr part tout de suite. Le reste (enregistrements d'écran, photos RAW + JPEG en double, gros fichiers…) n'est jamais coché : tu décides, et ça attend 7 jours dans une corbeille.	Clean Smart는 임시 파일과 불필요한 파일을 찾습니다. 안전한 것은 바로 지워집니다. 나머지(화면 녹화, RAW + JPEG 중복 사진, 큰 파일 등)는 미리 체크되지 않으며 직접 결정하고, 휴지통에서 7일간 기다립니다.
 Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart는 임시 파일과 불필요한 파일을 찾습니다. 사진, 동영상, 음악은 절대 건드리지 않습니다. 애매한 파일은 휴지통에서 7일 기다립니다.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart가 최근 메일 3,000통을 읽습니다(아무것도 삭제하지 않음).
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart는 동의 없이 아무것도 삭제하지 않습니다. 모두 휴지통을 거치며, 보호한 항목은 삭제 대상으로 제안되지 않아요.
@@ -242,6 +246,7 @@ Copies identiques — l'original est gardé	동일한 사본 — 원본은 유�
 Corbeille	휴지통
 Corbeille : %1	휴지통: %1
 Corbeille Clean Smart	Clean Smart 휴지통
+Corbeille de la Galerie Xiaomi	샤오미 갤러리 휴지통
 Corbeille de la messagerie	메일 휴지통
 Correct, mais peut mieux faire	괜찮지만 더 좋아질 수 있어요
 Créer une exportation	내보내기 만들기
@@ -258,6 +263,7 @@ Dernier ménage il y a %1	마지막 정리는 %1 전
 Dernière : %1 (%2)	마지막: %1(%2)
 Dernière nouvelle	마지막 업데이트
 Dernière vérification	마지막 확인
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	기기에 기본으로 들어 있고 한 번도 열지 않은 앱입니다. 앱을 누른 다음 Android 페이지에서 « 사용 중지 »를 누르세요. 앱이 사라지고 공간과 배터리를 쓰지 않습니다. 다시 사용 설정할 수 있습니다.
 Des applis téléchargées mais pas installées. À vérifier.	다운로드했지만 설치하지 않은 앱. 확인 필요.
 Disque	디스크
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	디스크를 인식하지 못합니다: USB-C(OTG) 어댑터를 사용하세요. exFAT로 포맷한 메모리는 어디서나 작동합니다(FAT32는 4GB 넘는 파일 불가).
@@ -292,6 +298,7 @@ Elles sont déjà toutes en favori 👍	이미 모두 즐겨찾기입니다 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	데모 모드에서는 파일을 처리하지 않습니다. 실제로 하려면 데모를 종료하세요(옵션).
 En pleine forme	최상의 상태
 Enlever du téléphone ?	휴대폰에서 제거할까요?
+Enregistrements d'écran	화면 녹화
 Envoyer %1	%1 보내기
 Envoyer le PDF souvenir	추억 PDF 보내기
 Envoyer le lien par e-mail · Exporter une fois	이메일로 다운로드 링크 보내기 · 한 번 내보내기
@@ -315,6 +322,7 @@ Fichier %1	파일 %1
 Fichier %1 déjà fait	파일 %1 이미 완료
 Fichier illisible	읽을 수 없는 파일
 Fichiers d'installation déjà installés	이미 설치된 앱의 설치 파일
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	MIUI가 스스로 기록하는 진단 파일입니다. 필요 없습니다.
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	휴대폰 저장공간에 있는 앱 작업 파일. 필요하면 다시 만들어집니다.
 Fichiers inutiles	불필요한 파일
 Fichiers mis de côté, vidée toute seule après 7 jours	따로 보관한 파일, 7일 후 자동으로 비워짐
@@ -382,6 +390,7 @@ Jeter les newsletters ?	뉴스레터를 버릴까요?
 Jeter les originaux ?	원본을 버릴까요?
 Jeter les vieux mails ?	오래된 메일을 버릴까요?
 Journal	기록
+Journaux du système Xiaomi	샤오미 시스템 로그
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	로그, 임시 백업, 중단된 다운로드. 더 이상 필요 없습니다.
 L'adresse et le mot de passe seront effacés du téléphone.	주소와 비밀번호가 휴대폰에서 지워집니다.
 L'important est à l'abri, le reste est parti	중요한 것은 안전하고, 나머지는 정리되었습니다
@@ -423,6 +432,7 @@ Les .apk d'applis déjà installées : ils ne servent plus.	이미 설치된 앱
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	메일 휴지통의 최근 메일 200통. 받은편지함으로 되돌릴 메일을 체크하세요.
 Les 30 photos et vidéos qui prennent le plus de place	가장 많은 공간을 차지하는 사진과 동영상 30개
 Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	위의 원 5개는 현재 위치를 보여 줍니다. 큰 버튼을 눌러 계속하세요. 단계는 건너뛸 수 있습니다.
+Les applis qui prennent le plus de place, celles que tu n'ouvres plus, et celles livrées avec le téléphone. Touche-en une pour la désinstaller ou la désactiver, si tu le veux.	공간을 가장 많이 차지하는 앱, 더 이상 열지 않는 앱, 기본 설치된 앱입니다. 원하면 앱을 눌러 삭제하거나 사용 중지할 수 있습니다.
 Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	공간을 가장 많이 차지하는 앱과 더 이상 열지 않는 앱입니다. 원하면 눌러서 삭제하세요.
 Les autres cases : inutile	다른 항목: 필요 없음
 Les favoris vont aussi dans « Mes meilleures ».	즐겨찾기는 “내 베스트”에도 들어가요.
@@ -446,6 +456,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	이달이
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	가장 큰 앱과 더 이상 열지 않는 앱: 한 번에 제거
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	설정은 간단하게 유지됩니다. 드문 설정은 "고급 설정"에 있습니다. 문제가 있나요? "보고서 보내기"는 미리 작성된 메일을 만들어 줍니다.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	스팸은 메일 휴지통으로 갑니다. 스팸이 아니면 체크를 해제하세요.
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	화면을 녹화한 동영상으로, 잊히기 쉽고 용량이 큽니다. 체크하기 전에 확인하세요. Clean Smart 휴지통(7일)으로 이동합니다.
 Libérer	확보
 Libérer %1 ?	%1 확보할까요?
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	%1 비우기는 선택 사항입니다. %2은(는) 어떤 앱도 사진을 지우도록 허용하지 않습니다: 확신이 들 때 직접 하세요.
@@ -471,6 +482,7 @@ Mes applis	내 앱
 Mes bonnes photos	내 좋은 사진
 Mes mails importants	내 중요한 메일
 Mes plus gros fichiers	가장 큰 파일
+Mes plus gros fichiers (hors photos et vidéos)	내 가장 큰 파일(사진·동영상 제외)
 Mes règles	내 규칙
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	이미 백업된 %1개월 지난 사진을 휴지통으로 보냅니다
 Mettre à l'abri	안전하게 보관
@@ -490,6 +502,7 @@ Mot de passe (vide = garder l'actuel)	비밀번호(비워 두면 현재 것 유�
 Mot de passe d'application	앱 비밀번호
 Musiques et audio	음악과 오디오
 Médias WhatsApp	WhatsApp 미디어
+Médias des messageries	메신저 미디어
 Ménage complet	전체 정리
 Ménage fait aujourd'hui	오늘 정리 완료
 Ménage fait il y a %1	%1 전에 정리했어요
@@ -514,6 +527,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	이름도 번호도 메일�
 Nombre de fichiers dans le mail	메일의 파일 수
 Normale	보통
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6개월 넘게 전에 WhatsApp이나 Telegram으로 받은 음성 메모, 오디오, 문서입니다. 사진과 동영상은 ‘WhatsApp 미디어’에 있어요. 확인이 필요해요.
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	6개월도 더 전에 WhatsApp 또는 Telegram으로 받은 음성 메모, 오디오, 문서입니다. 사진과 동영상은 « 메신저 미디어 »에 있습니다. 확인이 필요합니다.
 Nouveautés de la version %1	버전 %1의 새 소식
 Nouvelle version %1 disponible	새 버전 %1 이용 가능
 Oublier	삭제
@@ -554,7 +568,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	�
 Photos	사진
 Photos : %1 · vidéos : %2 · doublons écartés : %3	사진: %1 · 동영상: %2 · 제외한 중복: %3
 Photos du week-end	주말 사진
+Photos en double : garder le JPEG, jeter le RAW	중복 사진: JPEG 유지, RAW 삭제
+Photos en double : garder le RAW, jeter le JPEG	중복 사진: RAW 유지, JPEG 삭제
+Photos en double RAW + JPEG…	RAW + JPEG 중복 사진…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	중복 사진, 연속 촬영, 실패한 사진, 큰 동영상, 불필요한 메일… 모두 공간을 차지합니다.
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	갤러리에서 이미 버린 사진과 동영상입니다. Clean Smart 휴지통(7일)으로 이동하며 되돌릴 수 있습니다.
 Photos et vidéos reçues ou envoyées	받거나 보낸 사진과 동영상
 Photos floues ou ratées	흐리거나 실패한 사진
 Photos iCloud	iCloud 사진
@@ -841,6 +859,7 @@ Vérification de la sauvegarde	백업 확인 중
 Vérification du disque	디스크 확인 중
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	Google 메일에서 각 파일(001, 002, 003…)이 처리되었는지 확인하세요.
 Vérifier, puis libérer %1 (si tu veux)	확인한 후 %1 비우기(원하면)
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp, LINE, Instagram, TikTok…: 받거나 보낸 사진과 동영상
 Yeux fermés	눈 감음
 appli	앱
 applis	앱
@@ -967,6 +986,7 @@ vieux mails	통 오래된 메일
 ⏳ En attente du prochain fichier dans Download…	⏳ Download에서 다음 파일을 기다리는 중…
 ⏳ copie en cours…	⏳ 복사 중…
 ⏳ plus tard	⏳ 나중에
+⏸️ Désactiver (page d'Android)	⏸️ 사용 중지(Android 페이지)
 ⏹ Arrêter	⏹ 중지
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ 클라우드 폴더(%1): 복사본은 %1 앱이 전송합니다. Wi-Fi를 켜 두고 끝날 때까지 기다리세요. USB보다 느려요.
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ 클라우드도 가능해요. 열리는 창에서 OneDrive, Dropbox, Google Drive 또는 Nextcloud 폴더를 선택하세요(표시되는 경우).
@@ -1084,6 +1104,8 @@ vieux mails	통 오래된 메일
 🎬 Démonstration	🎬 데모
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 데모 모드: 휴대폰에는 아무것도 건드리지 않습니다
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 데모 모드: 휴대폰에는 아무것도 건드리지 않습니다
+🏭 Livrées avec le téléphone	🏭 기본 설치 앱
+🏭 Mes applis : un nouvel onglet pour les applis livrées avec le téléphone que tu n'ouvres jamais.	🏭 내 앱: 기본 설치되어 있고 한 번도 열지 않는 앱을 위한 새 탭.
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 각 버튼은 먼저 메일 목록을 보여줍니다: 보관할 메일의 체크를 해제한 후 확인하세요.
 👀 Voir et jeter ses mails maintenant	👀 이 사람의 메일을 지금 보고 버리기
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ 휴지통을 비우기 전에 안에 무엇이 있는지 볼 수 있습니다.
@@ -1107,6 +1129,7 @@ vieux mails	통 오래된 메일
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 팁: 구독을 취소하면 더 이상 받지 않습니다(「나에게 가장 많이 보내는 사람」 목록의 버튼).
 💡 Si ça bloque	💡 막힐 때
 💡 Si ça bloque : tous les conseils	💡 막힐 때: 모든 팁
+💬 Les photos et vidéos de LINE, Instagram, TikTok, Facebook, Snapchat… rejoignent « Médias des messageries ».	💬 LINE, Instagram, TikTok, Facebook, Snapchat… 의 사진과 동영상이 « 메신저 미디어 »에 포함됩니다.
 💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 오래된 메신저 파일(WhatsApp, Telegram)이 ‘휴대폰’에 표시됩니다.
 💬 Un souci ? Écris-moi	💬 문제가 있나요? 연락 주세요
 💾 %1 sur « %2 »	💾 「%2」에 %1
@@ -1239,6 +1262,7 @@ vieux mails	통 오래된 메일
 🧹 Le ménage sûr	🧹 안전한 정리
 🧹 Mails triés cette nuit	🧹 오늘 밤 메일 정리됨
 🧹 Mettre %1 à la corbeille	🧹 %1 휴지통으로
+🧹 Ménage plus complet : enregistrements d'écran, photos RAW + JPEG en double, plus gros fichiers et corbeille de la Galerie Xiaomi. Rien n'est coché d'office : tu décides.	🧹 더 완전한 청소: 화면 녹화, RAW + JPEG 중복 사진, 큰 파일, 샤오미 갤러리 휴지통. 미리 체크되는 것은 없으며 직접 결정합니다.
 🧹 Ménage sûr	🧹 안전한 정리
 🧹 Ménage sûr : newsletters, notifications, doublons	🧹 안전한 정리: 뉴스레터, 알림, 중복
 🧹 Nettoyer tout ça	🧹 모두 정리하기

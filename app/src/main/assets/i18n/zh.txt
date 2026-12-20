@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	立即执行「总是删除」
 Applis	应用
 Appui long sur un mail : le lire.	长按邮件即可阅读。
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	复制后，从手机中移除已安全复制的内容（绝不包括 🛡️ 项目、你的联系人和重要邮件）
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	超过 100 MB 的压缩包、PDF、安装包……最大的排在前面。勾选前请先查看。
 Arrêt après le fichier en cours…	当前文件完成后停止…
 Arrêter	停止
 Arrêter le mode automatique ?	停止自动模式？
@@ -180,6 +181,8 @@ Changer de dossier	更换文件夹
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	每个星期日，安全的无用文件和垃圾邮件会自动清除。通知会告诉你释放了多少空间，以及是否有照片需要整理。
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	每个星期天，安全的无用文件、垃圾邮件、广告和订阅邮件会自动清除（30 天内可恢复）。通知会告诉你释放了多少空间，以及是否有照片要整理。
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	每封选中的邮件都会保存到你的备份文件夹：
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	每张照片都有 RAW 和 JPEG 两份。勾选此项只保留 JPEG(Clean Smart 回收站,7 天)。两个列表只能勾选一个。
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	每张照片都有 RAW 和 JPEG 两份。勾选此项只保留 RAW(Clean Smart 回收站,7 天)。两个列表只能勾选一个。
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	每个视频以 720p 重新生成，通常小 3 到 5 倍，保存在 影片 / Clean Smart。
 Chercher un expéditeur	搜索发件人
 Choisir	选择
@@ -201,6 +204,7 @@ Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que 
 Choix des plus belles photos…	正在挑选最美的照片…
 Clean Smart : copie automatique	Clean Smart：自动复制
 Clean Smart attend les fichiers dans Download…	Clean Smart 正在等待 Download 中的文件…
+Clean Smart cherche les fichiers temporaires et inutiles. Ce qui est sûr part tout de suite. Le reste (enregistrements d'écran, photos RAW + JPEG en double, gros fichiers…) n'est jamais coché : tu décides, et ça attend 7 jours dans une corbeille.	Clean Smart 会查找临时文件和无用文件。安全的会立即清除;其余(屏幕录制、重复的 RAW + JPEG 照片、大文件……)从不预先勾选:由你决定,并在回收站保留 7 天。
 Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart 会查找临时和无用文件。你的照片、视频和音乐绝不会被动。存疑的文件会在回收站等 7 天。
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart 读取最近的 3,000 封邮件（不会删除任何内容）。
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart 未经你同意不会删除任何内容：一切先进回收站，你保护的内容绝不会被建议删除。
@@ -242,6 +246,7 @@ Copies identiques — l'original est gardé	完全相同的副本 — 保留原�
 Corbeille	回收站
 Corbeille : %1	回收站：%1
 Corbeille Clean Smart	Clean Smart 回收站
+Corbeille de la Galerie Xiaomi	小米相册回收站
 Corbeille de la messagerie	邮箱回收站
 Correct, mais peut mieux faire	还行，但可以更好
 Créer une exportation	创建导出
@@ -258,6 +263,7 @@ Dernier ménage il y a %1	上次清理是 %1前
 Dernière : %1 (%2)	最后一个：%1（%2）
 Dernière nouvelle	最近更新
 Dernière vérification	最后检查
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	手机自带但你从未打开过的应用。点一个,然后在 Android 页面点“停用”:它会消失,不再占用空间和电量。你可以随时重新启用。
 Des applis téléchargées mais pas installées. À vérifier.	已下载但未安装的应用。待检查。
 Disque	磁盘
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	无法识别磁盘：请使用 USB-C（OTG）转接头。exFAT 格式的 U 盘到处可用（FAT32 不支持超过 4 GB 的文件）。
@@ -292,6 +298,7 @@ Elles sont déjà toutes en favori 👍	它们都已是收藏 👍
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	演示模式下不会处理任何文件。退出演示（选项）后才能真正执行。
 En pleine forme	状态极佳
 Enlever du téléphone ?	从手机中移除？
+Enregistrements d'écran	屏幕录制
 Envoyer %1	发送 %1
 Envoyer le PDF souvenir	发送纪念 PDF
 Envoyer le lien par e-mail · Exporter une fois	通过电子邮件发送下载链接 · 导出一次
@@ -315,6 +322,7 @@ Fichier %1	文件 %1
 Fichier %1 déjà fait	文件 %1 已完成
 Fichier illisible	无法读取的文件
 Fichiers d'installation déjà installés	已安装应用的安装文件
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	MIUI 自动写入的诊断文件,没有任何用处。
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	应用在手机存储中的工作文件。需要时会重新生成。
 Fichiers inutiles	无用文件
 Fichiers mis de côté, vidée toute seule après 7 jours	暂存的文件，7 天后自动清空
@@ -382,6 +390,7 @@ Jeter les newsletters ?	删除订阅邮件？
 Jeter les originaux ?	删除原文件？
 Jeter les vieux mails ?	删除旧邮件？
 Journal	日志
+Journaux du système Xiaomi	小米系统日志
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	日志、临时备份、中断的下载。已不再需要。
 L'adresse et le mot de passe seront effacés du téléphone.	地址和密码将从手机上删除。
 L'important est à l'abri, le reste est parti	重要的已安全，其他的已清走
@@ -423,6 +432,7 @@ Les .apk d'applis déjà installées : ils ne servent plus.	已安装应用的 .
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	邮箱回收站中最近的 200 封邮件。勾选要放回收件箱的邮件。
 Les 30 photos et vidéos qui prennent le plus de place	占用空间最多的 30 张照片和视频
 Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	顶部的 5 个圆圈显示你的进度。点击大按钮继续，也可以跳过某一步。
+Les applis qui prennent le plus de place, celles que tu n'ouvres plus, et celles livrées avec le téléphone. Touche-en une pour la désinstaller ou la désactiver, si tu le veux.	占用空间最多的应用、不再打开的应用,以及手机自带的应用。如果愿意,点一个即可卸载或停用。
 Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	占用空间最多的应用，以及你不再打开的应用。需要的话，点一个即可卸载。
 Les autres cases : inutile	其他选项：不需要
 Les favoris vont aussi dans « Mes meilleures ».	收藏的照片也会放进“我的精选”。
@@ -446,6 +456,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	本月或
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	最大的和不再打开的应用：一键卸载
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	设置保持简单。不常用的在“高级设置”里。有问题？“发送报告”会给我写一封已填好的邮件。
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	垃圾邮件进入邮箱回收站。如果某封不是垃圾邮件，请取消勾选。
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	你的屏幕录像,常被遗忘而且很占空间。勾选前请先查看:它们会进入 Clean Smart 回收站(7 天)。
 Libérer	释放
 Libérer %1 ?	释放 %1？
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	清空 %1 是可选的。%2 不允许任何应用删除你的照片：确认无误后由你自己操作。
@@ -471,6 +482,7 @@ Mes applis	我的应用
 Mes bonnes photos	我的好照片
 Mes mails importants	我的重要邮件
 Mes plus gros fichiers	我最大的文件
+Mes plus gros fichiers (hors photos et vidéos)	我最大的文件(不含照片和视频)
 Mes règles	我的规则
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	把已备份的超过 %1 个月的照片放入回收站
 Mettre à l'abri	妥善保存
@@ -490,6 +502,7 @@ Mot de passe (vide = garder l'actuel)	密码（留空 = 保留当前密码）
 Mot de passe d'application	应用专用密码
 Musiques et audio	音乐和音频
 Médias WhatsApp	WhatsApp 媒体
+Médias des messageries	通讯应用媒体
 Ménage complet	全面清理
 Ménage fait aujourd'hui	今天已清理
 Ménage fait il y a %1	%1前已清理
@@ -514,6 +527,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	没有姓名、号码和邮�
 Nombre de fichiers dans le mail	邮件中的文件数
 Normale	正常
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	6 个月前通过 WhatsApp 或 Telegram 收到的语音、音频和文档。照片和视频在“WhatsApp 媒体”中。需要确认。
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	6 个月前通过 WhatsApp 或 Telegram 收到的语音、音频和文档。照片和视频在“通讯应用媒体”里。请先检查。
 Nouveautés de la version %1	版本 %1 的新功能
 Nouvelle version %1 disponible	新版本 %1 可用
 Oublier	移除
@@ -554,7 +568,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	�
 Photos	照片
 Photos : %1 · vidéos : %2 · doublons écartés : %3	照片：%1 · 视频：%2 · 已排除重复：%3
 Photos du week-end	周末照片
+Photos en double : garder le JPEG, jeter le RAW	重复照片:保留 JPEG,删除 RAW
+Photos en double : garder le RAW, jeter le JPEG	重复照片:保留 RAW,删除 JPEG
+Photos en double RAW + JPEG…	重复的 RAW + JPEG 照片…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	重复照片、连拍、失败照片、大视频、无用邮件… 都在占用空间。
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	你已在相册里删除的照片和视频。它们会进入 Clean Smart 回收站(7 天):可以恢复。
 Photos et vidéos reçues ou envoyées	收到或发送的照片和视频
 Photos floues ou ratées	模糊或失败的照片
 Photos iCloud	iCloud 照片
@@ -841,6 +859,7 @@ Vérification de la sauvegarde	正在检查备份
 Vérification du disque	正在检查磁盘
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	在 Google 邮件中确认每个文件（001、002、003…）都已处理。
 Vérifier, puis libérer %1 (si tu veux)	检查后再清空 %1（如果你愿意）
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp、LINE、Instagram、TikTok……:收到或发送的照片和视频
 Yeux fermés	闭眼
 appli	个应用
 applis	个应用
@@ -967,6 +986,7 @@ vieux mails	封旧邮件
 ⏳ En attente du prochain fichier dans Download…	⏳ 正在 Download 中等待下一个文件…
 ⏳ copie en cours…	⏳ 复制中…
 ⏳ plus tard	⏳ 稍后
+⏸️ Désactiver (page d'Android)	⏸️ 停用(Android 页面)
 ⏹ Arrêter	⏹ 停止
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ 云端文件夹（%1）：备份由 %1 应用发送。请保持 Wi-Fi 连接并等待完成：比 U 盘慢。
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ 云盘也可以：在弹出的窗口中选择 OneDrive、Dropbox、Google Drive 或 Nextcloud 的文件夹（如果有提供）。
@@ -1084,6 +1104,8 @@ vieux mails	封旧邮件
 🎬 Démonstration	🎬 演示
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 演示模式：不会触碰手机上的任何内容
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 演示模式：不会触碰手机上的任何内容
+🏭 Livrées avec le téléphone	🏭 手机自带
+🏭 Mes applis : un nouvel onglet pour les applis livrées avec le téléphone que tu n'ouvres jamais.	🏭 我的应用:新增一个标签页,显示手机自带但你从不打开的应用。
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 每个按钮都会先显示邮件列表：取消勾选要保留的，然后确认。
 👀 Voir et jeter ses mails maintenant	👀 立即查看并删除其邮件
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ 清空回收站之前，可以先看看里面有什么。
@@ -1107,6 +1129,7 @@ vieux mails	封旧邮件
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 提示：退订后就不会再收到（「给你发邮件最多的人」列表中的按钮）。
 💡 Si ça bloque	💡 遇到问题时
 💡 Si ça bloque : tous les conseils	💡 遇到问题时：所有建议
+💬 Les photos et vidéos de LINE, Instagram, TikTok, Facebook, Snapchat… rejoignent « Médias des messageries ».	💬 LINE、Instagram、TikTok、Facebook、Snapchat……的照片和视频现在归入“通讯应用媒体”。
 💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 旧的聊天文件（WhatsApp、Telegram）现在会显示在“手机”中。
 💬 Un souci ? Écris-moi	💬 有问题？给我写信
 💾 %1 sur « %2 »	💾 %1 在「%2」上
@@ -1239,6 +1262,7 @@ vieux mails	封旧邮件
 🧹 Le ménage sûr	🧹 安全清理
 🧹 Mails triés cette nuit	🧹 今晚已整理邮件
 🧹 Mettre %1 à la corbeille	🧹 把 %1 放入回收站
+🧹 Ménage plus complet : enregistrements d'écran, photos RAW + JPEG en double, plus gros fichiers et corbeille de la Galerie Xiaomi. Rien n'est coché d'office : tu décides.	🧹 更完整的清理:屏幕录制、重复的 RAW + JPEG 照片、最大的文件和小米相册回收站。不会预先勾选任何项目:由你决定。
 🧹 Ménage sûr	🧹 安全清理
 🧹 Ménage sûr : newsletters, notifications, doublons	🧹 安全清理：订阅邮件、通知、重复
 🧹 Nettoyer tout ça	🧹 全部清理

@@ -74,8 +74,11 @@ fun Applis(vm: AppViewModel) {
 
     val troisMois = System.currentTimeMillis() - 90L * 86_400_000
     val toutes = vm.applis ?: emptyList()
-    val liste = if (filtre == 0 && acces) toutes.filter { it.dernierUsage in 1 until troisMois || (it.dernierUsage == 0L && it.installee < troisMois) }
-                else toutes
+    // 2.4.0 : les applis livrees avec le telephone ne sont dans aucune des 2 premieres listes (on ne les desinstalle pas)
+    val perso = toutes.filter { !it.preinstallee }
+    val liste = if (filtre == 2) toutes.filter { it.preinstallee && it.dernierUsage == 0L }
+                else if (filtre == 0 && acces) perso.filter { it.dernierUsage in 1 until troisMois || (it.dernierUsage == 0L && it.installee < troisMois) }
+                else perso
 
     LazyColumn(contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 24.dp)) {
         item {
@@ -92,12 +95,14 @@ fun Applis(vm: AppViewModel) {
                 }
             } else {
                 Row(Modifier.fillMaxWidth().padding(bottom = 6.dp)) {
-                    listOf(Tr.t("😴 Pas ouvertes depuis 3 mois"), Tr.t("📦 Les plus grosses")).forEachIndexed { i, l ->
+                    listOf(Tr.t("😴 Pas ouvertes depuis 3 mois"), Tr.t("📦 Les plus grosses"), Tr.t("🏭 Livrées avec le téléphone")).forEachIndexed { i, l ->
                         FilterChip(selected = filtre == i, onClick = { filtre = i }, label = { Text(l) }, modifier = Modifier.padding(end = 6.dp),
                             colors = FilterChipDefaults.filterChipColors(selectedContainerColor = Violet, selectedLabelColor = Color.White))
                     }
                 }
             }
+            if (filtre == 2 && acces) Text(Tr.t("Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver."),
+                color = Texte, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(4.dp))
             if (vm.applis != null) Text(Tr.t("%1 · %2 au total. Touche une appli pour la désinstaller ou vider son cache.",
                 plural(liste.size, Tr.t("appli")), fmtBytes(liste.sumOf { it.taille })), color = Gris, fontSize = 13.sp, modifier = Modifier.padding(4.dp))
             if (vm.applis != null && liste.isEmpty()) BoxCard { Text(Tr.t("🎉 Aucune appli oubliée : tu les utilises toutes !"), color = Gris) }
@@ -113,13 +118,22 @@ fun Applis(vm: AppViewModel) {
                 Column {
                     Text(Tr.t("Place prise : %1", fmtBytes(a.taille)) + "\n" + derniereFois(a, acces), color = Gris, fontSize = 14.sp)
                     Gap(10)
-                    BigButton(Tr.t("🗑️ Désinstaller"), color = Rouge) {
-                        choisie = null
-                        // Repli : si Android refuse la desinstallation directe (appli du systeme...), ouvrir sa page.
-                        runCatching { ctx.startActivity(Intent(Intent.ACTION_DELETE, Uri.parse("package:" + a.pkg))) }
-                            .onFailure { runCatching { ctx.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + a.pkg))) } }
+                    if (!a.preinstallee) {
+                        BigButton(Tr.t("🗑️ Désinstaller"), color = Rouge) {
+                            choisie = null
+                            // Repli : si Android refuse la desinstallation directe (appli du systeme...), ouvrir sa page.
+                            runCatching { ctx.startActivity(Intent(Intent.ACTION_DELETE, Uri.parse("package:" + a.pkg))) }
+                                .onFailure { runCatching { ctx.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + a.pkg))) } }
+                        }
+                        Gap(6)
                     }
-                    Gap(6)
+                    if (a.preinstallee) {
+                        BigButton(Tr.t("⏸️ Désactiver (page d'Android)"), color = Orange) {
+                            choisie = null
+                            runCatching { ctx.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + a.pkg))) }
+                        }
+                        Gap(6)
+                    }
                     BigButton(Tr.t("🧊 Vider son cache"), color = Carte2) {
                         choisie = null
                         runCatching { ctx.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + a.pkg))) }

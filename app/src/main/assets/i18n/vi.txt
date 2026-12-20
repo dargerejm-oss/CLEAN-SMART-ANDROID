@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	Áp dụng «luôn bỏ» ngay
 Applis	Ứng dụng
 Appui long sur un mail : le lire.	Nhấn giữ một thư để đọc.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Sau khi sao chép, gỡ khỏi điện thoại những gì đã sao chép an toàn (không bao giờ mục 🛡️, danh bạ hay thư quan trọng)
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	Tệp nén, PDF, bộ cài… trên 100 MB, nặng nhất trước. Hãy xem trước khi đánh dấu.
 Arrêt après le fichier en cours…	Dừng sau tệp hiện tại…
 Arrêter	Dừng
 Arrêter le mode automatique ?	Dừng chế độ tự động?
@@ -180,6 +181,8 @@ Changer de dossier	Đổi thư mục
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	Mỗi Chủ nhật, các tệp vô ích an toàn và thư rác tự biến mất. Một thông báo cho bạn biết đã giải phóng bao nhiêu và có ảnh nào cần sắp xếp không.
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	Mỗi Chủ nhật, tệp rác an toàn, thư rác, quảng cáo và bản tin tự đi (khôi phục được trong 30 ngày). Một thông báo cho bạn biết đã giải phóng bao nhiêu dung lượng và có ảnh cần sắp xếp không.
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	Mỗi email được chọn được lưu vào thư mục sao lưu của bạn:
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	Mỗi ảnh có cả RAW và JPEG. Đánh dấu để chỉ giữ JPEG (thùng rác Clean Smart, 7 ngày). Chỉ đánh dấu một trong hai danh sách.
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	Mỗi ảnh có cả RAW và JPEG. Đánh dấu để chỉ giữ RAW (thùng rác Clean Smart, 7 ngày). Chỉ đánh dấu một trong hai danh sách.
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	Mỗi video được làm lại ở 720p, thường nhẹ hơn 3 đến 5 lần, và lưu vào Phim / Clean Smart.
 Chercher un expéditeur	Tìm người gửi
 Choisir	Chọn
@@ -201,6 +204,7 @@ Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que 
 Choix des plus belles photos…	Đang chọn những ảnh đẹp nhất…
 Clean Smart : copie automatique	Clean Smart: sao chép tự động
 Clean Smart attend les fichiers dans Download…	Clean Smart đang chờ tệp trong Download…
+Clean Smart cherche les fichiers temporaires et inutiles. Ce qui est sûr part tout de suite. Le reste (enregistrements d'écran, photos RAW + JPEG en double, gros fichiers…) n'est jamais coché : tu décides, et ça attend 7 jours dans une corbeille.	Clean Smart tìm các tệp tạm và vô ích. Thứ an toàn sẽ được xóa ngay. Phần còn lại (bản ghi màn hình, ảnh trùng RAW + JPEG, tệp lớn…) không bao giờ được đánh dấu sẵn: bạn quyết định, và chúng chờ 7 ngày trong thùng rác.
 Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart tìm các tệp tạm và vô ích. Ảnh, video và nhạc của bạn không bao giờ bị đụng đến. Tệp còn nghi ngờ chờ 7 ngày trong thùng rác.
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart đọc 3.000 email gần nhất (không xóa gì cả).
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart không xóa gì khi chưa có sự đồng ý của bạn: mọi thứ đều qua thùng rác, và những gì bạn bảo vệ không bao giờ được đề xuất xóa.
@@ -242,6 +246,7 @@ Copies identiques — l'original est gardé	Bản sao giống hệt — bản g�
 Corbeille	Thùng rác
 Corbeille : %1	Thùng rác: %1
 Corbeille Clean Smart	Thùng rác Clean Smart
+Corbeille de la Galerie Xiaomi	Thùng rác Thư viện Xiaomi
 Corbeille de la messagerie	Thùng rác email
 Correct, mais peut mieux faire	Tạm được, nhưng có thể tốt hơn
 Créer une exportation	Tạo bản xuất
@@ -258,6 +263,7 @@ Dernier ménage il y a %1	Lần dọn gần nhất %1 trước
 Dernière : %1 (%2)	Gần nhất: %1 (%2)
 Dernière nouvelle	Cập nhật gần nhất
 Dernière vérification	Kiểm tra lần cuối
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	Ứng dụng cài sẵn trên máy mà bạn chưa từng mở. Chạm vào một ứng dụng, rồi chọn « Tắt » trên trang của Android: ứng dụng biến mất và không còn chiếm dung lượng hay pin. Bạn có thể bật lại.
 Des applis téléchargées mais pas installées. À vérifier.	Ứng dụng đã tải nhưng chưa cài. Cần kiểm tra.
 Disque	Ổ đĩa
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	Không nhận ổ đĩa: hãy dùng bộ chuyển USB-C (OTG). USB định dạng exFAT dùng được ở mọi nơi (FAT32 không nhận tệp trên 4 GB).
@@ -292,6 +298,7 @@ Elles sont déjà toutes en favori 👍	Tất cả đã là ảnh yêu thích �
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	Ở chế độ minh họa, không tệp nào được xử lý. Hãy thoát minh họa (Tùy chọn) để làm thật.
 En pleine forme	Rất khỏe
 Enlever du téléphone ?	Gỡ khỏi điện thoại?
+Enregistrements d'écran	Bản ghi màn hình
 Envoyer %1	Gửi %1
 Envoyer le PDF souvenir	Gửi tệp PDF kỷ niệm
 Envoyer le lien par e-mail · Exporter une fois	Gửi liên kết tải xuống qua email · Xuất một lần
@@ -315,6 +322,7 @@ Fichier %1	Tệp %1
 Fichier %1 déjà fait	Tệp %1 đã xong
 Fichier illisible	Tệp không đọc được
 Fichiers d'installation déjà installés	Tệp cài đặt của ứng dụng đã cài
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	Tệp chẩn đoán mà MIUI tự ghi. Không có tác dụng gì.
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	Tệp làm việc của ứng dụng trong bộ nhớ điện thoại. Chúng tự tạo lại khi cần.
 Fichiers inutiles	Tệp vô ích
 Fichiers mis de côté, vidée toute seule après 7 jours	Tệp được để riêng, tự xóa sau 7 ngày
@@ -382,6 +390,7 @@ Jeter les newsletters ?	Bỏ các bản tin?
 Jeter les originaux ?	Bỏ các bản gốc?
 Jeter les vieux mails ?	Bỏ các email cũ?
 Journal	Nhật ký
+Journaux du système Xiaomi	Nhật ký hệ thống Xiaomi
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	Nhật ký, bản sao lưu tạm, tải xuống bị bỏ dở. Không còn cần.
 L'adresse et le mot de passe seront effacés du téléphone.	Địa chỉ và mật khẩu sẽ bị xóa khỏi điện thoại.
 L'important est à l'abri, le reste est parti	Những gì quan trọng đã an toàn, phần còn lại đã đi
@@ -423,6 +432,7 @@ Les .apk d'applis déjà installées : ils ne servent plus.	Các tệp .apk củ
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	200 email gần nhất trong thùng rác email. Chọn những email muốn đưa lại hộp thư đến.
 Les 30 photos et vidéos qui prennent le plus de place	30 ảnh và video chiếm nhiều chỗ nhất
 Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	5 vòng tròn ở trên cho biết bạn đang ở đâu. Chạm nút lớn để tiếp tục; bạn có thể bỏ qua một bước.
+Les applis qui prennent le plus de place, celles que tu n'ouvres plus, et celles livrées avec le téléphone. Touche-en une pour la désinstaller ou la désactiver, si tu le veux.	Các ứng dụng chiếm nhiều dung lượng nhất, những ứng dụng bạn không còn mở và những ứng dụng cài sẵn. Chạm vào một ứng dụng để gỡ cài đặt hoặc tắt nếu bạn muốn.
 Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	Các ứng dụng chiếm nhiều dung lượng nhất và những ứng dụng bạn không còn mở. Chạm vào một ứng dụng để gỡ nếu muốn.
 Les autres cases : inutile	Các ô khác: không cần
 Les favoris vont aussi dans « Mes meilleures ».	Ảnh yêu thích cũng vào “Ảnh đẹp nhất”.
@@ -446,6 +456,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	Những �
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	Những ứng dụng lớn nhất và ít mở nhất: gỡ cài đặt chỉ với một chạm
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	Cài đặt vẫn đơn giản. Những mục ít dùng nằm trong "Cài đặt nâng cao". Có sự cố? "Gửi báo cáo" sẽ soạn sẵn một thư cho tôi.
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	Thư rác vào thùng rác email. Bỏ chọn nếu email không phải thư rác.
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	Video ghi màn hình của bạn, thường bị quên và nặng. Hãy xem trước khi đánh dấu: chúng vào thùng rác Clean Smart (7 ngày).
 Libérer	Giải phóng
 Libérer %1 ?	Giải phóng %1?
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	Giải phóng %1 là tùy chọn. %2 không cho ứng dụng nào xóa ảnh của bạn: bạn tự làm, khi đã chắc chắn.
@@ -471,6 +482,7 @@ Mes applis	Ứng dụng của tôi
 Mes bonnes photos	Ảnh đẹp của tôi
 Mes mails importants	Thư quan trọng của tôi
 Mes plus gros fichiers	Tệp lớn nhất của tôi
+Mes plus gros fichiers (hors photos et vidéos)	Tệp lớn nhất của tôi (không gồm ảnh và video)
 Mes règles	Quy tắc của tôi
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	Bỏ vào thùng rác ảnh cũ hơn %1 tháng đã sao lưu
 Mettre à l'abri	Cất giữ
@@ -490,6 +502,7 @@ Mot de passe (vide = garder l'actuel)	Mật khẩu (để trống = giữ mật 
 Mot de passe d'application	Mật khẩu ứng dụng
 Musiques et audio	Nhạc và âm thanh
 Médias WhatsApp	Tệp WhatsApp
+Médias des messageries	Phương tiện từ ứng dụng nhắn tin
 Ménage complet	Dọn dẹp toàn bộ
 Ménage fait aujourd'hui	Đã dọn hôm nay
 Ménage fait il y a %1	Đã dọn %1 trước
@@ -514,6 +527,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	Không tên, không số, kh
 Nombre de fichiers dans le mail	Số tệp trong email
 Normale	Bình thường
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	Ghi chú thoại, âm thanh và tài liệu nhận qua WhatsApp hoặc Telegram cách đây hơn 6 tháng. Ảnh và video nằm trong “Phương tiện WhatsApp”. Cần kiểm tra.
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	Ghi chú thoại, âm thanh và tài liệu nhận qua WhatsApp hoặc Telegram cách đây hơn 6 tháng. Ảnh và video nằm trong « Phương tiện từ ứng dụng nhắn tin ». Cần kiểm tra.
 Nouveautés de la version %1	Có gì mới ở phiên bản %1
 Nouvelle version %1 disponible	Có phiên bản mới %1
 Oublier	Quên
@@ -554,7 +568,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	B�
 Photos	Ảnh
 Photos : %1 · vidéos : %2 · doublons écartés : %3	Ảnh: %1 · video: %2 · ảnh trùng đã loại: %3
 Photos du week-end	Ảnh cuối tuần
+Photos en double : garder le JPEG, jeter le RAW	Ảnh trùng: giữ JPEG, bỏ RAW
+Photos en double : garder le RAW, jeter le JPEG	Ảnh trùng: giữ RAW, bỏ JPEG
+Photos en double RAW + JPEG…	Ảnh trùng RAW + JPEG…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	Ảnh trùng, ảnh liên tiếp, ảnh hỏng, video lớn, email vô ích… tất cả đều chiếm chỗ.
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	Ảnh và video bạn đã xóa trong Thư viện. Chúng vào thùng rác Clean Smart (7 ngày): bạn có thể khôi phục.
 Photos et vidéos reçues ou envoyées	Ảnh và video đã nhận hoặc đã gửi
 Photos floues ou ratées	Ảnh mờ hoặc hỏng
 Photos iCloud	Ảnh iCloud
@@ -841,6 +859,7 @@ Vérification de la sauvegarde	Đang kiểm tra bản sao lưu
 Vérification du disque	Đang kiểm tra ổ đĩa
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	Kiểm tra trong email của Google rằng mỗi tệp (001, 002, 003…) đã được xử lý.
 Vérifier, puis libérer %1 (si tu veux)	Kiểm tra, rồi giải phóng %1 (nếu muốn)
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp, LINE, Instagram, TikTok…: ảnh và video đã nhận hoặc gửi
 Yeux fermés	Nhắm mắt
 appli	ứng dụng
 applis	ứng dụng
@@ -967,6 +986,7 @@ vieux mails	email cũ
 ⏳ En attente du prochain fichier dans Download…	⏳ Đang chờ tệp tiếp theo trong Download…
 ⏳ copie en cours…	⏳ đang sao chép…
 ⏳ plus tard	⏳ sau
+⏸️ Désactiver (page d'Android)	⏸️ Tắt (trang của Android)
 ⏹ Arrêter	⏹ Dừng
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ Thư mục đám mây (%1): bản sao được ứng dụng %1 gửi đi. Hãy bật Wi-Fi và để nó chạy xong: chậm hơn USB.
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ Đám mây cũng được: trong cửa sổ mở ra, chọn thư mục OneDrive, Dropbox, Google Drive hoặc Nextcloud (nếu có).
@@ -1084,6 +1104,8 @@ vieux mails	email cũ
 🎬 Démonstration	🎬 Minh họa
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 CHẾ ĐỘ MINH HỌA: không đụng tới gì trên điện thoại
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 Chế độ minh họa: không đụng tới gì trên điện thoại
+🏭 Livrées avec le téléphone	🏭 Cài sẵn trên máy
+🏭 Mes applis : un nouvel onglet pour les applis livrées avec le téléphone que tu n'ouvres jamais.	🏭 Ứng dụng của tôi: tab mới cho các ứng dụng cài sẵn mà bạn không bao giờ mở.
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 Mỗi nút hiển thị trước danh sách email: bạn bỏ chọn những email muốn giữ, rồi xác nhận.
 👀 Voir et jeter ses mails maintenant	👀 Xem và bỏ email của họ ngay
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ Trước khi dọn thùng rác, bạn có thể xem bên trong có gì.
@@ -1107,6 +1129,7 @@ vieux mails	email cũ
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 Mẹo: hủy đăng ký để không nhận nữa (nút trong danh sách «Ai gửi email cho bạn nhiều nhất»).
 💡 Si ça bloque	💡 Nếu bị kẹt
 💡 Si ça bloque : tous les conseils	💡 Nếu bị kẹt: mọi lời khuyên
+💬 Les photos et vidéos de LINE, Instagram, TikTok, Facebook, Snapchat… rejoignent « Médias des messageries ».	💬 Ảnh và video từ LINE, Instagram, TikTok, Facebook, Snapchat… nay nằm trong « Phương tiện từ ứng dụng nhắn tin ».
 💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 Các tệp tin nhắn cũ (WhatsApp, Telegram) giờ hiện trong “Điện thoại”.
 💬 Un souci ? Écris-moi	💬 Gặp sự cố? Hãy viết cho tôi
 💾 %1 sur « %2 »	💾 %1 trên «%2»
@@ -1239,6 +1262,7 @@ vieux mails	email cũ
 🧹 Le ménage sûr	🧹 Dọn dẹp an toàn
 🧹 Mails triés cette nuit	🧹 Đã sắp xếp email đêm nay
 🧹 Mettre %1 à la corbeille	🧹 Bỏ %1 vào thùng rác
+🧹 Ménage plus complet : enregistrements d'écran, photos RAW + JPEG en double, plus gros fichiers et corbeille de la Galerie Xiaomi. Rien n'est coché d'office : tu décides.	🧹 Dọn dẹp đầy đủ hơn: bản ghi màn hình, ảnh trùng RAW + JPEG, tệp lớn nhất và thùng rác Thư viện Xiaomi. Không có gì được đánh dấu sẵn: bạn quyết định.
 🧹 Ménage sûr	🧹 Dọn dẹp an toàn
 🧹 Ménage sûr : newsletters, notifications, doublons	🧹 Dọn dẹp an toàn: bản tin, thông báo, ảnh trùng
 🧹 Nettoyer tout ça	🧹 Dọn tất cả

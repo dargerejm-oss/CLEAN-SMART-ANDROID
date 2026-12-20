@@ -62,8 +62,8 @@
 61	Sonradan çoğu zaman gereksiz.
 62	Büyük videolar
 63	100 MB'tan büyük. «Sıkıştır» onları 3 ila 5 kat hafifletir.
-64	WhatsApp medyası
-65	Alınan veya gönderilen fotoğraf ve videolar.
+64	Mesajlaşma medyası
+65	WhatsApp, LINE, Instagram, TikTok…: alınan veya gönderilen fotoğraf ve videolar.
 66	Hızlı ayıklama
 67	Her seferinde bir fotoğraf: atmak için sola, saklamak için sağa kaydır.
 68	Koru veya gönder
@@ -72,70 +72,71 @@
 71	Geçici dosyalar, küçük resimler, boş klasörler, uygulama kalıntıları. Fotoğraflara, videolara ve müziğe asla dokunulmaz.
 72	Sadece bir kez: «Tüm dosyalara erişim» izni ver. Arama kendiliğinden başlar.
 73	Güvenli dosyalar hemen gider. «Kontrol edilecek» olanlar Clean Smart çöpünde 7 gün kalır.
-74	Uygulamalarım: en büyükleri ve 3 aydır açmadıkların.
+74	Uygulamalarım: en büyükler, 3 aydır açılmayanlar ve telefonla gelip hiç açılmayanlar (Android sayfasındaki « Devre dışı bırak » düğmesi).
 75	Önbellekleri temizle: Clean Smart Facebook, WhatsApp, Chrome… önbelleğini ölçer, sonra seni uygulama uygulama yönlendirir (2 dokunuş: Depolama, sonra Önbelleği temizle). Sonunda boş alanı öncesi ve sonrasıyla görürsün.
 76	Önbellekler 1 GB’ı aşarsa ayda bir hatırlatma ve widget’ta Önbellek düğmesi.
 77	Eski mesajlaşma dosyaları: 6 aydan eski WhatsApp veya Telegram sesli notları, ses dosyaları ve belgeleri. Kontrol edilir, sonra Clean Smart çöpünde 7 gün kalır.
 78	Yinelenen dosyalar: bit bit aynı olan belgeler, müzik ve arşivler. Biri tutulur, kopyalar 7 gün Clean Smart çöpüne gider. Fotoğraf ve videolar “Kopyalar”da kalır.
-79	Kişiler
-80	Daha fazla araç › Fotoğraflar içinde, Kişiler bölümünde. Senin onayın olmadan hiçbir şey silinmez; yedekleme açıksa önce bir .vcf kopyası yazılır.
-81	Birebir kopyalar: aynı kayıtlar. Yalnızca biri tutulur.
-82	Benzer kayıtlar: aynı numara, farklı adlar. Clean Smart hiçbir şeyi silmeden bunları BİRLEŞTİRİR. Ayırmak için kaydı Android Kişiler'de açıp «Ayır»a dokun.
-83	Boş kayıtlar: adı, numarası ve e-postası olmayanlar. Tek seferde silinebilenler yalnızca bunlardır.
-84	Adsız numaralar ve numarasız ya da e-postasız adlar: «Gör ve seç»e dokun, sonra yalnızca silinecek kayıtları işaretle. İşe yarayabilirler: onayın olmadan hiçbir şey gitmez.
-85	«Kişilerimi aç» düğmesi, bir kaydı elle düzeltmen için seni Android'in Kişiler uygulamasına götürür.
-86	E-postalar
-87	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
-88	Bağlan: Gmail, Yahoo ve iCloud bir UYGULAMA ŞİFRESİ (16 harf) ister. Clean Smart doğru sayfayı açar.
-89	Reklamlar, bültenler, bildirimler ve spam incelenmeden posta kutunun çöpüne gider (30 gün).
-90	Bankandan, vergi dairesinden veya sağlıkla ilgili e-postalara ASLA dokunulmaz.
-91	Bir göndericiye dokun: her zaman at, her zaman sakla veya yazdığında bana haber ver.
-92	«E-postaları geri getir» çöptekileri kurtarır. «E-postaları kaydet» e-postaları ve PDF'lerini saklar.
-93	Yedek yarıda kalırsa kaldığı yerden devam eder. Önemli bir posta yedeklenemezse kırmızı bir uyarı ve "Bunları yeniden dene" düğmesi çıkar.
-94	Google Fotoğraflar'dan veya iCloud'dan ayrıl
-95	Tüm fotoğrafların bir USB bellekte veya diskte, yıla göre sıralı, kopyasız.
-96	USB belleği veya diski tak (USB-C adaptör) ve üzerinde bir klasör seç.
-97	Kopyayı Google'dan (Takeout) veya Apple'dan (privacy.apple.com) iste: örnek neyin işaretleneceğini gösterir.
-98	Gelen dosyalara dokun: her biri kopyalanır, kontrol edilir ve yıla göre sıralanır.
-99	«Google'ı boşalt» ancak her şey kopyalanıp kontrol edildiğinde görünür. Silmeyi sen yaparsın.
-100	Yedek ve otomatik
-101	Clean Smart kendi başına da çalışabilir.
-102	Bir yedek klasörü seç: SD kart, USB bellek veya Google Drive.
-103	Her gece yedek: saat 2 civarında yeni fotoğraflar kopyalanır.
-104	Pazar temizliği: güvenli gereksiz dosyalar, spam ve reklamlar kendiliğinden gider; bir bildirim özet verir.
-105	Güncelleme: turuncu bir şerit görünür. Ona dokun: yeni sürüm iner ve kurulur.
-106	Seçenekler açıklandı
-107	Metin boyutu
-108	Normal, büyük veya çok büyük.
-109	Bilmekte fayda var: biraz daha kaydırmak gerekir.
-110	Dil
-111	Telefonla aynı ya da 16 dilden biri.
-112	Bilmekte fayda var: değişiklik hemen uygulanır.
-113	Favorilerimi koru
-114	Favori fotoğraflar asla önerilmez.
-115	Bilmekte fayda var: varsayılan olarak açık.
-116	Hassasiyet
-117	Temkinli: daha az fotoğraf önerilir. Katı: daha fazla.
-118	Bilmekte fayda var: değişiklikten sonra yeniden incele.
-119	Silmeden önce yedekle
-120	Her temizlikten önce fotoğrafları klasörüne kopyalar.
-121	Bilmekte fayda var: varsayılan olarak kapalı.
-122	Tanıtım modu
-123	Uygulamayı sahte fotoğraf ve e-postalarla gösterir.
-124	Bilmekte fayda var: telefonda hiçbir şeye dokunulmaz.
-125	Bir sorun mu var, ya da tam sürüm mü istiyorsun? Bana yaz: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
-126	Sık sorulan sorular
-127	Fotoğraflarım hemen silinir mi?
-128	Hayır. 30 gün boyunca çöpe giderler. «Geri al» onları geri koyar.
-129	Fotoğraflarım İnternet'e gider mi?
-130	Hayır. Her şey telefonda olur. Sadece yedek senin seçtiğin yere gider.
-131	Uygulama şifrem reddediliyor mu?
-132	16 harfi boşluksuz yaz, doğru Google hesabında oluşturulmuş olsun. Google şifreni değiştirmek eski kodları iptal eder.
-133	Temizlikten sonra yer geri gelmiyor mu?
-134	Çöp fotoğrafları 30 gün saklar. Ana ekranda «Çöpü boşalt»a dokun.
-135	En son sürümü nasıl alırım?
-136	Ana ekranda turuncu bir şerit görünür: ona dokun. Ya da Seçenekler › «Güncelleme ara».
-137	Kum saati yavaş: takıldı mı?
-138	Çubuğun altındaki küçük panele bak. Yeşil nokta yanıp söndükçe ve veriler arttıkça çalışıyor demektir. Posta yedeği birkaç dakika sürebilir.
-139	Bir sorun: sana nasıl haber vereyim?
-140	Seçenekler › Gelişmiş ayarlar › "Raporu geliştiriciye gönder": önceden doldurulmuş bir posta; fotoğrafların ve postalarının içeriği yok.
+79	Xiaomi günlükleri: hemen silinir. Ekran kayıtları, Xiaomi Galeri çöp kutusu, çift RAW + JPEG fotoğraflar ve en büyük dosyalar: asla önceden işaretlenmez, sen karar verirsin; Clean Smart çöp kutusunda 7 gün.
+80	Kişiler
+81	Daha fazla araç › Fotoğraflar içinde, Kişiler bölümünde. Senin onayın olmadan hiçbir şey silinmez; yedekleme açıksa önce bir .vcf kopyası yazılır.
+82	Birebir kopyalar: aynı kayıtlar. Yalnızca biri tutulur.
+83	Benzer kayıtlar: aynı numara, farklı adlar. Clean Smart hiçbir şeyi silmeden bunları BİRLEŞTİRİR. Ayırmak için kaydı Android Kişiler'de açıp «Ayır»a dokun.
+84	Boş kayıtlar: adı, numarası ve e-postası olmayanlar. Tek seferde silinebilenler yalnızca bunlardır.
+85	Adsız numaralar ve numarasız ya da e-postasız adlar: «Gör ve seç»e dokun, sonra yalnızca silinecek kayıtları işaretle. İşe yarayabilirler: onayın olmadan hiçbir şey gitmez.
+86	«Kişilerimi aç» düğmesi, bir kaydı elle düzeltmen için seni Android'in Kişiler uygulamasına götürür.
+87	E-postalar
+88	Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste…
+89	Bağlan: Gmail, Yahoo ve iCloud bir UYGULAMA ŞİFRESİ (16 harf) ister. Clean Smart doğru sayfayı açar.
+90	Reklamlar, bültenler, bildirimler ve spam incelenmeden posta kutunun çöpüne gider (30 gün).
+91	Bankandan, vergi dairesinden veya sağlıkla ilgili e-postalara ASLA dokunulmaz.
+92	Bir göndericiye dokun: her zaman at, her zaman sakla veya yazdığında bana haber ver.
+93	«E-postaları geri getir» çöptekileri kurtarır. «E-postaları kaydet» e-postaları ve PDF'lerini saklar.
+94	Yedek yarıda kalırsa kaldığı yerden devam eder. Önemli bir posta yedeklenemezse kırmızı bir uyarı ve "Bunları yeniden dene" düğmesi çıkar.
+95	Google Fotoğraflar'dan veya iCloud'dan ayrıl
+96	Tüm fotoğrafların bir USB bellekte veya diskte, yıla göre sıralı, kopyasız.
+97	USB belleği veya diski tak (USB-C adaptör) ve üzerinde bir klasör seç.
+98	Kopyayı Google'dan (Takeout) veya Apple'dan (privacy.apple.com) iste: örnek neyin işaretleneceğini gösterir.
+99	Gelen dosyalara dokun: her biri kopyalanır, kontrol edilir ve yıla göre sıralanır.
+100	«Google'ı boşalt» ancak her şey kopyalanıp kontrol edildiğinde görünür. Silmeyi sen yaparsın.
+101	Yedek ve otomatik
+102	Clean Smart kendi başına da çalışabilir.
+103	Bir yedek klasörü seç: SD kart, USB bellek veya Google Drive.
+104	Her gece yedek: saat 2 civarında yeni fotoğraflar kopyalanır.
+105	Pazar temizliği: güvenli gereksiz dosyalar, spam ve reklamlar kendiliğinden gider; bir bildirim özet verir.
+106	Güncelleme: turuncu bir şerit görünür. Ona dokun: yeni sürüm iner ve kurulur.
+107	Seçenekler açıklandı
+108	Metin boyutu
+109	Normal, büyük veya çok büyük.
+110	Bilmekte fayda var: biraz daha kaydırmak gerekir.
+111	Dil
+112	Telefonla aynı ya da 16 dilden biri.
+113	Bilmekte fayda var: değişiklik hemen uygulanır.
+114	Favorilerimi koru
+115	Favori fotoğraflar asla önerilmez.
+116	Bilmekte fayda var: varsayılan olarak açık.
+117	Hassasiyet
+118	Temkinli: daha az fotoğraf önerilir. Katı: daha fazla.
+119	Bilmekte fayda var: değişiklikten sonra yeniden incele.
+120	Silmeden önce yedekle
+121	Her temizlikten önce fotoğrafları klasörüne kopyalar.
+122	Bilmekte fayda var: varsayılan olarak kapalı.
+123	Tanıtım modu
+124	Uygulamayı sahte fotoğraf ve e-postalarla gösterir.
+125	Bilmekte fayda var: telefonda hiçbir şeye dokunulmaz.
+126	Bir sorun mu var, ya da tam sürüm mü istiyorsun? Bana yaz: dargerejm@gmail.com — Instagram @jean_michel_dargere — WhatsApp +33 6 13 37 10 42
+127	Sık sorulan sorular
+128	Fotoğraflarım hemen silinir mi?
+129	Hayır. 30 gün boyunca çöpe giderler. «Geri al» onları geri koyar.
+130	Fotoğraflarım İnternet'e gider mi?
+131	Hayır. Her şey telefonda olur. Sadece yedek senin seçtiğin yere gider.
+132	Uygulama şifrem reddediliyor mu?
+133	16 harfi boşluksuz yaz, doğru Google hesabında oluşturulmuş olsun. Google şifreni değiştirmek eski kodları iptal eder.
+134	Temizlikten sonra yer geri gelmiyor mu?
+135	Çöp fotoğrafları 30 gün saklar. Ana ekranda «Çöpü boşalt»a dokun.
+136	En son sürümü nasıl alırım?
+137	Ana ekranda turuncu bir şerit görünür: ona dokun. Ya da Seçenekler › «Güncelleme ara».
+138	Kum saati yavaş: takıldı mı?
+139	Çubuğun altındaki küçük panele bak. Yeşil nokta yanıp söndükçe ve veriler arttıkça çalışıyor demektir. Posta yedeği birkaç dakika sürebilir.
+140	Bir sorun: sana nasıl haber vereyim?
+141	Seçenekler › Gelişmiş ayarlar › "Raporu geliştiriciye gönder": önceden doldurulmuş bir posta; fotoğrafların ve postalarının içeriği yok.

@@ -4,13 +4,18 @@ import android.app.AppOpsManager
 import android.app.usage.StorageStatsManager
 import android.app.usage.UsageStatsManager
 import android.content.Context
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.Uri
 import android.content.pm.ApplicationInfo
 import android.os.Process
 import android.os.storage.StorageManager
 import java.io.File
 
 /** Une appli installee : nom, place prise, derniere ouverture (0 = inconnue). */
-data class Appli(val pkg: String, val nom: String, val taille: Long, val dernierUsage: Long, val installee: Long)
+data class Appli(val pkg: String, val nom: String, val taille: Long, val dernierUsage: Long, val installee: Long,
+                 /** 2.4.0 : livree avec le telephone (jamais proposee a la desinstallation, seulement a la desactivation). */
+                 val preinstallee: Boolean = false)
 
 /**
  * Gestionnaire d'applis (2.0, repris de Nettoyage Pro) : les applis les plus grosses et celles qu'on n'ouvre jamais.
@@ -35,9 +40,10 @@ class Applis(private val ctx: Context) {
                 .mapValues { it.value.lastTimeUsed }
         }.getOrDefault(emptyMap()) else emptyMap()
         val stats = if (acces) ctx.getSystemService(StorageStatsManager::class.java) else null
+        val dEmblee = essentielles()
         return pm.getInstalledApplications(0)
-            .filter { (it.flags and ApplicationInfo.FLAG_SYSTEM) == 0 && it.packageName != ctx.packageName &&
-                    pm.getLaunchIntentForPackage(it.packageName) != null }
+            .filter { it.packageName != ctx.packageName && pm.getLaunchIntentForPackage(it.packageName) != null &&
+                    ((it.flags and ApplicationInfo.FLAG_SYSTEM) == 0 || (it.packageName !in dEmblee && !essentielle(it.packageName))) }
             .map { ai ->
                 val taille = stats?.let { s ->
                     runCatching {
@@ -46,8 +52,26 @@ class Applis(private val ctx: Context) {
                     }.getOrNull()
                 } ?: runCatching { File(ai.sourceDir).length() }.getOrDefault(0L)
                 Appli(ai.packageName, pm.getApplicationLabel(ai).toString(), taille, usages[ai.packageName] ?: 0L,
-                    runCatching { pm.getPackageInfo(ai.packageName, 0).firstInstallTime }.getOrDefault(0L))
+                    runCatching { pm.getPackageInfo(ai.packageName, 0).firstInstallTime }.getOrDefault(0L),
+                    (ai.flags and ApplicationInfo.FLAG_SYSTEM) != 0)
             }
             .sortedByDescending { it.taille }
     }
+
+    /** 2.4.0 : les applis dont le telephone ne peut pas se passer (accueil, telephone, SMS, navigateur, appareil photo, reglages). */
+    private fun essentielles(): Set<String> {
+        val pm = ctx.packageManager
+        fun qui(i: Intent) = pm.queryIntentActivities(i, PackageManager.MATCH_DEFAULT_ONLY).map { it.activityInfo.packageName }
+        return (qui(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME)) +
+                qui(Intent(Intent.ACTION_DIAL)) +
+                qui(Intent(Intent.ACTION_SENDTO, Uri.parse("smsto:"))) +
+                qui(Intent(Intent.ACTION_VIEW, Uri.parse("https://example.com"))) +
+                qui(Intent(android.provider.MediaStore.ACTION_IMAGE_CAPTURE)) +
+                qui(Intent(android.provider.Settings.ACTION_SETTINGS))).toSet()
+    }
+
+    private fun essentielle(pkg: String) = pkg.startsWith("com.android.") || pkg.startsWith("com.google.android.gms") ||
+            pkg.startsWith("com.google.android.gsf") || pkg == "com.google.android.apps.nexuslauncher" ||
+            pkg.startsWith("com.miui.home") || pkg.startsWith("com.miui.securitycenter") || pkg.startsWith("com.xiaomi.finddevice") ||
+            pkg.startsWith("com.google.android.permissioncontroller") || pkg.startsWith("com.google.android.packageinstaller")
 }

@@ -116,6 +116,7 @@ Appliquer « toujours jeter » maintenant	ใช้ «ทิ้งเสมอ»
 Applis	แอป
 Appui long sur un mail : le lire.	กดค้างที่อีเมลเพื่ออ่าน
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	หลังคัดลอก ให้เอาสิ่งที่คัดลอกเรียบร้อยออกจากโทรศัพท์ (ไม่แตะรายการ 🛡️ ผู้ติดต่อ และอีเมลสำคัญ)
+Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	ไฟล์บีบอัด PDF ตัวติดตั้ง… ที่ใหญ่กว่า 100 MB เรียงจากใหญ่สุดก่อน ดูให้ดีก่อนติ๊ก
 Arrêt après le fichier en cours…	จะหยุดหลังไฟล์ปัจจุบัน…
 Arrêter	หยุด
 Arrêter le mode automatique ?	หยุดโหมดอัตโนมัติไหม?
@@ -180,6 +181,8 @@ Changer de dossier	เปลี่ยนโฟลเดอร์
 Chaque dimanche, les fichiers inutiles sûrs et le spam partent tout seuls. Une notification te dit combien de place est libérée et s'il y a des photos à trier.	ทุกวันอาทิตย์ ไฟล์ไม่จำเป็นที่ปลอดภัยและสแปมจะถูกล้างเอง การแจ้งเตือนจะบอกว่าได้พื้นที่เท่าไรและมีรูปให้จัดการหรือไม่
 Chaque dimanche, les fichiers inutiles sûrs, le spam, les pubs et les newsletters partent tout seuls (récupérables 30 jours). Une notification te dit combien de place est libérée et s'il y a des photos à trier.	ทุกวันอาทิตย์ ไฟล์ขยะที่ปลอดภัย สแปม โฆษณา และจดหมายข่าวจะถูกลบเอง (กู้คืนได้ 30 วัน) การแจ้งเตือนจะบอกพื้นที่ที่ได้คืนและมีรูปให้จัดหรือไม่
 Chaque mail choisi est enregistré dans ton dossier de sauvegarde :	อีเมลที่เลือกแต่ละฉบับจะถูกบันทึกในโฟลเดอร์สำรองข้อมูล:
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le JPEG (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	ภาพแต่ละภาพมีทั้ง RAW และ JPEG ติ๊กเพื่อเก็บไว้เฉพาะ JPEG (ถังขยะ Clean Smart 7 วัน) ติ๊กเพียงหนึ่งในสองรายการ
+Chaque photo existe en RAW et en JPEG. Coche ceci pour ne garder que le RAW (corbeille Clean Smart, 7 jours). Ne coche qu'une des deux listes.	ภาพแต่ละภาพมีทั้ง RAW และ JPEG ติ๊กเพื่อเก็บไว้เฉพาะ RAW (ถังขยะ Clean Smart 7 วัน) ติ๊กเพียงหนึ่งในสองรายการ
 Chaque vidéo est refaite en 720p, souvent 3 à 5 fois plus légère, et enregistrée dans Films / Clean Smart. 	วิดีโอแต่ละไฟล์จะถูกสร้างใหม่ที่ 720p มักเล็กลง 3 ถึง 5 เท่า และบันทึกใน ภาพยนตร์ / Clean Smart
 Chercher un expéditeur	ค้นหาผู้ส่ง
 Choisir	เลือก
@@ -201,6 +204,7 @@ Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que 
 Choix des plus belles photos…	กำลังเลือกรูปที่สวยที่สุด…
 Clean Smart : copie automatique	Clean Smart: คัดลอกอัตโนมัติ
 Clean Smart attend les fichiers dans Download…	Clean Smart กำลังรอไฟล์ใน Download…
+Clean Smart cherche les fichiers temporaires et inutiles. Ce qui est sûr part tout de suite. Le reste (enregistrements d'écran, photos RAW + JPEG en double, gros fichiers…) n'est jamais coché : tu décides, et ça attend 7 jours dans une corbeille.	Clean Smart ค้นหาไฟล์ชั่วคราวและไฟล์ที่ไม่จำเป็น สิ่งที่ปลอดภัยจะถูกลบทันที ส่วนที่เหลือ (การบันทึกหน้าจอ ภาพซ้ำ RAW + JPEG ไฟล์ใหญ่…) จะไม่ถูกติ๊กไว้ให้: คุณเป็นผู้ตัดสินใจ และจะรออยู่ในถังขยะ 7 วัน
 Clean Smart cherche les fichiers temporaires et inutiles. Tes photos, vidéos et musiques ne sont jamais touchées. Ce qui est douteux attend 7 jours dans une corbeille.	Clean Smart ค้นหาไฟล์ชั่วคราวและไฟล์ที่ไม่จำเป็น รูป วิดีโอ และเพลงของคุณจะไม่ถูกแตะต้อง ไฟล์ที่ไม่แน่ใจจะรอ 7 วันในถังขยะ
 Clean Smart lit les 3 000 derniers mails (rien n'est supprimé).	Clean Smart อ่านอีเมลล่าสุด 3,000 ฉบับ (ไม่ลบอะไร)
 Clean Smart n'efface rien sans ton accord : tout passe par une corbeille, et ce que tu protèges n'est jamais proposé à la suppression.	Clean Smart ไม่ลบอะไรโดยไม่ได้รับอนุญาต: ทุกอย่างผ่านถังขยะก่อน และสิ่งที่คุณปกป้องจะไม่ถูกเสนอให้ลบ
@@ -242,6 +246,7 @@ Copies identiques — l'original est gardé	สำเนาเหมือนก
 Corbeille	ถังขยะ
 Corbeille : %1	ถังขยะ: %1
 Corbeille Clean Smart	ถังขยะของ Clean Smart
+Corbeille de la Galerie Xiaomi	ถังขยะของแกลเลอรี Xiaomi
 Corbeille de la messagerie	ถังขยะอีเมล
 Correct, mais peut mieux faire	พอใช้ แต่ดีขึ้นได้
 Créer une exportation	สร้างการส่งออก
@@ -258,6 +263,7 @@ Dernier ménage il y a %1	ล้างครั้งล่าสุดเมื
 Dernière : %1 (%2)	ล่าสุด: %1 (%2)
 Dernière nouvelle	ความคืบหน้าล่าสุด
 Dernière vérification	ตรวจล่าสุด
+Des applis installées d'origine que tu n'as jamais ouvertes. Touche-en une, puis « Désactiver » sur la page d'Android : elle disparaît et ne prend plus de place ni de batterie. Tu pourras la réactiver.	แอปที่ติดมากับเครื่องและคุณไม่เคยเปิดเลย แตะแอป แล้วแตะ « ปิดใช้งาน » ในหน้าของ Android แอปจะหายไปและไม่กินพื้นที่หรือแบตเตอรี่อีก คุณเปิดใช้งานใหม่ได้
 Des applis téléchargées mais pas installées. À vérifier.	แอปที่ดาวน์โหลดแต่ไม่ได้ติดตั้ง ต้องตรวจ
 Disque	ดิสก์
 Disque non reconnu : utilise un adaptateur USB-C (OTG). Une clé formatée en exFAT marche partout (FAT32 refuse les fichiers de plus de 4 Go).	ไม่รู้จักดิสก์: ใช้อะแดปเตอร์ USB-C (OTG) แฟลชไดรฟ์ที่ฟอร์แมตเป็น exFAT ใช้ได้ทุกที่ (FAT32 ไม่รับไฟล์เกิน 4 GB)
@@ -292,6 +298,7 @@ Elles sont déjà toutes en favori 👍	ทุกรูปเป็นราย�
 En démonstration, aucun fichier n'est traité. Quitte la démonstration (Options) pour le faire vraiment.	ในโหมดสาธิตจะไม่มีการประมวลผลไฟล์ ออกจากโหมดสาธิต (ตัวเลือก) เพื่อทำจริง
 En pleine forme	สภาพดีเยี่ยม
 Enlever du téléphone ?	เอาออกจากโทรศัพท์?
+Enregistrements d'écran	การบันทึกหน้าจอ
 Envoyer %1	ส่ง %1
 Envoyer le PDF souvenir	ส่ง PDF ความทรงจำ
 Envoyer le lien par e-mail · Exporter une fois	ส่งลิงก์ดาวน์โหลดทางอีเมล · ส่งออกครั้งเดียว
@@ -315,6 +322,7 @@ Fichier %1	ไฟล์ %1
 Fichier %1 déjà fait	ไฟล์ %1 ทำแล้ว
 Fichier illisible	ไฟล์อ่านไม่ได้
 Fichiers d'installation déjà installés	ไฟล์ติดตั้งของแอปที่ติดตั้งแล้ว
+Fichiers de diagnostic que MIUI écrit tout seul. Ils ne servent à rien.	ไฟล์วินิจฉัยที่ MIUI เขียนขึ้นเอง ไม่มีประโยชน์
 Fichiers de travail des applis, dans le stockage du téléphone. Ils se recréent si besoin.	ไฟล์ทำงานของแอปในพื้นที่โทรศัพท์ สร้างใหม่ได้เมื่อจำเป็น
 Fichiers inutiles	ไฟล์ไม่จำเป็น
 Fichiers mis de côté, vidée toute seule après 7 jours	ไฟล์ที่พักไว้ จะล้างเองหลัง 7 วัน
@@ -381,6 +389,7 @@ Jeter les newsletters ?	ทิ้งจดหมายข่าวไหม?
 Jeter les originaux ?	ทิ้งต้นฉบับไหม?
 Jeter les vieux mails ?	ทิ้งอีเมลเก่าไหม?
 Journal	บันทึก
+Journaux du système Xiaomi	บันทึกระบบของ Xiaomi
 Journaux, sauvegardes temporaires, téléchargements abandonnés. Ne servent plus.	บันทึกการทำงาน สำรองชั่วคราว ดาวน์โหลดที่ค้างไว้ ไม่จำเป็นแล้ว
 L'adresse et le mot de passe seront effacés du téléphone.	ที่อยู่และรหัสผ่านจะถูกลบออกจากโทรศัพท์
 L'important est à l'abri, le reste est parti	ของสำคัญปลอดภัยแล้ว ที่เหลือจัดการเรียบร้อย
@@ -422,6 +431,7 @@ Les .apk d'applis déjà installées : ils ne servent plus.	ไฟล์ .apk �
 Les 200 derniers mails de la corbeille de ta messagerie. Coche ceux à remettre dans ta boîte de réception.	อีเมลล่าสุด 200 ฉบับในถังขยะอีเมล เลือกฉบับที่จะนำกลับไปกล่องจดหมายเข้า
 Les 30 photos et vidéos qui prennent le plus de place	รูปและวิดีโอ 30 รายการที่ใช้พื้นที่มากที่สุด
 Les 5 ronds en haut montrent où tu en es. Touche le gros bouton pour continuer ; tu peux passer une étape.	วงกลม 5 วงด้านบนบอกว่าคุณอยู่ขั้นไหน แตะปุ่มใหญ่เพื่อไปต่อ และข้ามบางขั้นได้
+Les applis qui prennent le plus de place, celles que tu n'ouvres plus, et celles livrées avec le téléphone. Touche-en une pour la désinstaller ou la désactiver, si tu le veux.	แอปที่กินพื้นที่มากที่สุด แอปที่คุณไม่เปิดอีกแล้ว และแอปที่ติดมากับเครื่อง แตะแอปเพื่อถอนการติดตั้งหรือปิดใช้งาน หากคุณต้องการ
 Les applis qui prennent le plus de place, et celles que tu n'ouvres plus. Touche-en une pour la désinstaller, si tu le veux.	แอปที่กินพื้นที่มากที่สุด และแอปที่คุณไม่ได้เปิดแล้ว แตะแอปเพื่อถอนการติดตั้งหากต้องการ
 Les autres cases : inutile	ช่องอื่นๆ: ไม่จำเป็น
 Les favoris vont aussi dans « Mes meilleures ».	รายการโปรดจะไปที่ “ที่ดีที่สุดของฉัน” ด้วย
@@ -445,6 +455,7 @@ Les plus belles photos du mois ou de l'année, à envoyer à un proche	รูป
 Les plus grosses et celles que tu n'ouvres plus : les désinstaller en un geste	แอปที่ใหญ่ที่สุดและแอปที่ไม่ได้เปิดแล้ว: ถอนการติดตั้งในแตะเดียว
 Les réglages restent simples. Ce qui est rare est dans « Réglages avancés ». Un souci ? « Envoyer le rapport » m'écrit un mail déjà rempli.	การตั้งค่าเรียบง่าย ส่วนที่ใช้น้อยอยู่ใน "การตั้งค่าขั้นสูง" มีปัญหา? "ส่งรายงาน" จะเขียนอีเมลที่กรอกไว้แล้วถึงผม
 Les spams vont dans la corbeille de ta messagerie. Décoche un mail s'il n'est pas un spam.	สแปมไปที่ถังขยะอีเมล ยกเลิกเครื่องหมายถ้าอีเมลไม่ใช่สแปม
+Les vidéos de ton écran, souvent oubliées et lourdes. Regarde avant de cocher : elles vont dans la corbeille Clean Smart (7 jours).	วิดีโอหน้าจอของคุณ ซึ่งมักถูกลืมและมีขนาดใหญ่ ดูก่อนติ๊ก: จะย้ายไปถังขยะ Clean Smart (7 วัน)
 Libérer	เพิ่มพื้นที่
 Libérer %1 ?	เพิ่มพื้นที่ %1 ไหม?
 Libérer %1 est facultatif. %2 n'autorise aucune appli à effacer tes photos : c'est toi qui le fais, quand tu es sûr.	การล้าง %1 เป็นทางเลือก %2 ไม่อนุญาตให้แอปใดลบรูปของคุณ: คุณลบเองเมื่อแน่ใจ
@@ -470,6 +481,7 @@ Mes applis	แอปของฉัน
 Mes bonnes photos	รูปดีๆ ของฉัน
 Mes mails importants	อีเมลสำคัญของฉัน
 Mes plus gros fichiers	ไฟล์ใหญ่ที่สุดของฉัน
+Mes plus gros fichiers (hors photos et vidéos)	ไฟล์ใหญ่ที่สุดของฉัน (ไม่รวมภาพและวิดีโอ)
 Mes règles	กฎของฉัน
 Met à la corbeille les photos de plus de %1 mois déjà sauvegardées	ทิ้งรูปที่เก่ากว่า %1 เดือนซึ่งสำรองแล้วลงถังขยะ
 Mettre à l'abri	เก็บให้ปลอดภัย
@@ -489,6 +501,7 @@ Mot de passe (vide = garder l'actuel)	รหัสผ่าน (เว้นว�
 Mot de passe d'application	รหัสผ่านสำหรับแอป
 Musiques et audio	เพลงและเสียง
 Médias WhatsApp	สื่อ WhatsApp
+Médias des messageries	สื่อจากแอปแชต
 Ménage complet	ล้างทั้งหมด
 Ménage fait aujourd'hui	ล้างแล้ววันนี้
 Ménage fait il y a %1	ล้างเมื่อ %1 ที่แล้ว
@@ -513,6 +526,7 @@ Ni nom, ni numéro, ni mail : il n'y a rien dedans.	ไม่มีชื่อ 
 Nombre de fichiers dans le mail	จำนวนไฟล์ในอีเมล
 Normale	ปกติ
 Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias WhatsApp ». À vérifier.	โน้ตเสียง ไฟล์เสียง และเอกสารที่ได้รับทาง WhatsApp หรือ Telegram เมื่อเกิน 6 เดือนก่อน รูปและวิดีโออยู่ใน “สื่อ WhatsApp” ควรตรวจสอบ
+Notes vocales, audios et documents reçus par WhatsApp ou Telegram il y a plus de 6 mois. Les photos et vidéos sont dans « Médias des messageries ». À vérifier.	ข้อความเสียง ไฟล์เสียง และเอกสารที่ได้รับทาง WhatsApp หรือ Telegram เมื่อมากกว่า 6 เดือนก่อน ภาพและวิดีโออยู่ใน « สื่อจากแอปแชต » ควรตรวจสอบ
 Nouveautés de la version %1	มีอะไรใหม่ในเวอร์ชัน %1
 Nouvelle version %1 disponible	มีเวอร์ชันใหม่ %1
 Oublier	ลบบัญชี
@@ -553,7 +567,11 @@ Petites copies des photos pour l'affichage. Elles se recréent toutes seules.	�
 Photos	รูป
 Photos : %1 · vidéos : %2 · doublons écartés : %3	รูป: %1 · วิดีโอ: %2 · คัดรูปซ้ำออก: %3
 Photos du week-end	รูปสุดสัปดาห์
+Photos en double : garder le JPEG, jeter le RAW	ภาพซ้ำ: เก็บ JPEG ทิ้ง RAW
+Photos en double : garder le RAW, jeter le JPEG	ภาพซ้ำ: เก็บ RAW ทิ้ง JPEG
+Photos en double RAW + JPEG…	ภาพซ้ำ RAW + JPEG…
 Photos en double, rafales, photos ratées, grosses vidéos, mails inutiles… tout prend de la place.	รูปซ้ำ ถ่ายต่อเนื่อง รูปเสีย วิดีโอใหญ่ อีเมลไม่จำเป็น… ทุกอย่างกินพื้นที่
+Photos et vidéos que tu avais déjà jetées dans la Galerie. Elles vont dans la corbeille Clean Smart (7 jours) : tu peux les remettre.	ภาพและวิดีโอที่คุณเคยทิ้งในแกลเลอรีแล้ว จะย้ายไปถังขยะ Clean Smart (7 วัน) คุณนำกลับมาได้
 Photos et vidéos reçues ou envoyées	รูปและวิดีโอที่ได้รับหรือส่ง
 Photos floues ou ratées	รูปเบลอหรือรูปเสีย
 Photos iCloud	รูปภาพ iCloud
@@ -840,6 +858,7 @@ Vérification de la sauvegarde	กำลังตรวจสำรองข้�
 Vérification du disque	กำลังตรวจดิสก์
 Vérifie dans le mail de Google que chaque fichier (001, 002, 003…) a bien été traité.	ตรวจในอีเมลของ Google ว่าแต่ละไฟล์ (001, 002, 003…) จัดการแล้ว
 Vérifier, puis libérer %1 (si tu veux)	ตรวจ แล้วค่อยล้าง %1 (ถ้าต้องการ)
+WhatsApp, LINE, Instagram, TikTok… : photos et vidéos reçues ou envoyées	WhatsApp, LINE, Instagram, TikTok…: ภาพและวิดีโอที่ได้รับหรือส่ง
 Yeux fermés	หลับตา
 appli	แอป
 applis	แอป
@@ -966,6 +985,7 @@ vieux mails	อีเมลเก่า
 ⏳ En attente du prochain fichier dans Download…	⏳ กำลังรอไฟล์ถัดไปใน Download…
 ⏳ copie en cours…	⏳ กำลังคัดลอก…
 ⏳ plus tard	⏳ ภายหลัง
+⏸️ Désactiver (page d'Android)	⏸️ ปิดใช้งาน (หน้าของ Android)
 ⏹ Arrêter	⏹ หยุด
 ☁️ Dossier dans le cloud (%1) : la copie est envoyée par l'appli %1. Garde le Wi-Fi et laisse-la finir : c'est plus lent qu'une clé USB.	☁️ โฟลเดอร์บนคลาวด์ (%1): การคัดลอกส่งผ่านแอป %1 เปิด Wi-Fi ไว้และรอให้เสร็จ ช้ากว่าแฟลชไดรฟ์ USB
 ☁️ Un cloud marche aussi : dans la fenêtre qui s'ouvre, choisis un dossier OneDrive, Dropbox, Google Drive ou Nextcloud (s'il est proposé).	☁️ คลาวด์ก็ใช้ได้: ในหน้าต่างที่เปิดขึ้น เลือกโฟลเดอร์ของ OneDrive, Dropbox, Google Drive หรือ Nextcloud (หากมีให้เลือก)
@@ -1083,6 +1103,8 @@ vieux mails	อีเมลเก่า
 🎬 Démonstration	🎬 สาธิต
 🎬 MODE DÉMONSTRATION : rien n'est touché sur le téléphone	🎬 โหมดสาธิต: ไม่แตะอะไรในโทรศัพท์
 🎬 Mode démonstration : rien n'est touché sur le téléphone	🎬 โหมดสาธิต: ไม่แตะอะไรในโทรศัพท์
+🏭 Livrées avec le téléphone	🏭 ติดมากับเครื่อง
+🏭 Mes applis : un nouvel onglet pour les applis livrées avec le téléphone que tu n'ouvres jamais.	🏭 แอปของฉัน: แท็บใหม่สำหรับแอปที่ติดมากับเครื่องและคุณไม่เคยเปิด
 👀 Chaque bouton montre d'abord la liste des mails : tu décoches ceux à garder, puis tu valides.	👀 ทุกปุ่มจะแสดงรายการอีเมลก่อน: ยกเลิกเครื่องหมายฉบับที่ต้องการเก็บ แล้วยืนยัน
 👀 Voir et jeter ses mails maintenant	👀 ดูและทิ้งอีเมลของเขาตอนนี้
 👁️ Avant de vider une corbeille, tu peux voir ce qu'il y a dedans.	👁️ ก่อนล้างถังขยะ คุณดูได้ว่ามีอะไรอยู่ข้างใน
@@ -1106,6 +1128,7 @@ vieux mails	อีเมลเก่า
 💡 Astuce : désabonne-toi pour ne plus les recevoir (bouton dans la liste « Qui t'écrit le plus »).	💡 เคล็ดลับ: ยกเลิกการติดตามเพื่อไม่ให้ได้รับอีก (ปุ่มในรายการ «ใครส่งอีเมลถึงคุณมากที่สุด»)
 💡 Si ça bloque	💡 ถ้าติดขัด
 💡 Si ça bloque : tous les conseils	💡 ถ้าติดขัด: คำแนะนำทั้งหมด
+💬 Les photos et vidéos de LINE, Instagram, TikTok, Facebook, Snapchat… rejoignent « Médias des messageries ».	💬 ภาพและวิดีโอจาก LINE, Instagram, TikTok, Facebook, Snapchat… อยู่ใน « สื่อจากแอปแชต » แล้ว
 💬 Les vieux fichiers de messagerie (WhatsApp, Telegram) apparaissent dans « Téléphone ».	💬 ไฟล์แชตเก่า (WhatsApp, Telegram) จะแสดงใน “โทรศัพท์”
 💬 Un souci ? Écris-moi	💬 มีปัญหา? เขียนถึงฉัน
 💾 %1 sur « %2 »	💾 %1 บน «%2»
@@ -1238,6 +1261,7 @@ vieux mails	อีเมลเก่า
 🧹 Le ménage sûr	🧹 การล้างแบบปลอดภัย
 🧹 Mails triés cette nuit	🧹 จัดอีเมลแล้วคืนนี้
 🧹 Mettre %1 à la corbeille	🧹 ทิ้ง %1 ลงถังขยะ
+🧹 Ménage plus complet : enregistrements d'écran, photos RAW + JPEG en double, plus gros fichiers et corbeille de la Galerie Xiaomi. Rien n'est coché d'office : tu décides.	🧹 ทำความสะอาดครบขึ้น: การบันทึกหน้าจอ ภาพซ้ำ RAW + JPEG ไฟล์ใหญ่ที่สุด และถังขยะแกลเลอรี Xiaomi ไม่มีอะไรถูกติ๊กไว้ให้ คุณเป็นผู้ตัดสินใจ
 🧹 Ménage sûr	🧹 ล้างแบบปลอดภัย
 🧹 Ménage sûr : newsletters, notifications, doublons	🧹 ล้างแบบปลอดภัย: จดหมายข่าว การแจ้งเตือน รายการซ้ำ
 🧹 Nettoyer tout ça	🧹 ล้างทั้งหมดนี้
