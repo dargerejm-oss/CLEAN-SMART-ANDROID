@@ -604,17 +604,34 @@ class App(tk.Tk):
         n = res.get("_n", 0) or 1
         self.reglages.set("ratio_photos", sum(len(v) for k, v in res.items() if not k.startswith("_") and k != "captures") / n)
         corps = self.nouvel_ecran(T("📸 Photos"))
-        vide = True
+        # comme l'Android : un seul total (chaque photo comptée une fois), puis des tuiles colorées
+        uniques = {}
+        items = []
         for cle, em, nom, defaut in self.CATS:
             liste = res.get(cle, [])
             if not liste:
                 continue
-            vide = False
-            c = carte(corps)
-            ligne_info(c, em, "%s · %s" % (T(nom), pluriel(len(liste), "photo")), fmt_octets(sum(f.taille for f, _ in liste)))
-            GrosBouton(c, T("👁️ Voir en vignettes"), lambda l=liste, nom=nom, d=defaut: self._mosaique(l, nom, d, ensuite), U.ORANGE, taille=13).pack(fill="x", pady=(8, 0))
-        if vide:
+            items.append((em, nom, defaut, liste))
+            for f, _ in liste:
+                uniques[f.chemin] = f.taille
+        if not items:
             return self.message(T("📸 Photos"), T("Tes photos sont en ordre : rien à jeter."), ensuite)
+        c = carte(corps)
+        tk.Label(c, text=T("Espace à récupérer"), bg=U.CARTE, fg=U.GRIS, font=police(13)).pack(fill="x")
+        tk.Label(c, text=fmt_octets(sum(uniques.values())), bg=U.CARTE, fg=U.VIOLET, font=police(34, True)).pack(fill="x")
+        tk.Label(c, text=T("%1 photos analysées", fmt_nombre(res.get("_n", 0))), bg=U.CARTE, fg=U.GRIS, font=police(12)).pack(fill="x")
+        titre_section(corps, T("PHOTOS ET VIDÉOS"))
+        grille = tk.Frame(corps, bg=U.FOND)
+        grille.pack(fill="x")
+        couleurs = [U.ORANGE, U.TURQUOISE, U.VIOLET, U.ROUGE, U.BLEU, "#5D6B82"]
+        for i, (em, nom, defaut, liste) in enumerate(items):
+            t = tk.Label(grille, text="%s\n%s\n%s · %s" % (em, T(nom), pluriel(len(liste), "photo"), fmt_octets(sum(f.taille for f, _ in liste))),
+                         bg=couleurs[i % len(couleurs)], fg="white", font=police(14, True), cursor="hand2", pady=16,
+                         wraplength=380, justify="center")
+            t.grid(row=i // 2, column=i % 2, sticky="nsew", padx=5, pady=5)
+            t.bind("<Button-1>", lambda e, l=liste, n=nom, d=defaut: self._mosaique(l, n, d, ensuite))
+        for k in range(2):
+            grille.grid_columnconfigure(k, weight=1, uniform="photo")
         GrosBouton(corps, T("✓ Terminé"), ensuite, U.VERT).pack(fill="x", pady=(14, 0))
 
     def _mosaique(self, liste, nom, defaut, ensuite):
