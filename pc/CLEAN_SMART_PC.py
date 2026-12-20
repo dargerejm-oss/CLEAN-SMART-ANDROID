@@ -157,6 +157,7 @@ class App(tk.Tk):
             tk.Label(d, text="🎉 " + T("%1 libérés au total", fmt_octets(lib)), bg=U.CARTE, fg=U.VERT, font=police(13, True), anchor="w").pack(fill="x")
         lien(d, T("📊 Où part ma place ?"), self.place, taille=13).pack(fill="x", pady=(6, 0))
         lien(d, T("📈 Mon historique"), self.historique, taille=13).pack(fill="x")
+        lien(d, T("🔍 Comparer deux dossiers"), self.comparer, taille=13).pack(fill="x")
         if action:
             suite = {"menage": self.menage_complet, "dossier_sauvegarde": self.abri, "abri": self.abri, "photos": self.photos,
                      "inutiles": self.inutiles, "mails": self.mails_ecran}[action]
@@ -748,9 +749,75 @@ class App(tk.Tk):
                 self.resume(T("✉️ Mails à la corbeille"), [T("%1 mails envoyés dans la corbeille de ton compte.", fmt_nombre(n)),
                                                            T("Ils y restent environ 30 jours : tu peux les remettre.")], ensuite)
             self.lancer(T("✉️ Je mets les mails à la corbeille"), lambda t: self.mails.jeter(t, uids), (), fin)
-        fenetre_choix(self, nom, T("Décoche ce que tu veux garder."), elements, defaut,
+        def lire(k):
+            # 2.2.6 : lire le mail avant de le jeter (double-clic sur la ligne ; pour un expéditeur : son dernier mail)
+            uid = tous[k][-1] if isinstance(k, str) and k in tous and cle == "newsletters" else k
+            try:
+                texte, pj = self.mails.lire(uid)
+            except Exception as e:
+                texte, pj = T("Je n'ai pas pu relire ce mail (%1).", str(e)[:80]), []
+            self._fenetre_texte(T("✉️ Lecture — rien n'est jeté"), texte or T("Mail vide ou illisible."), pj)
+
+        fenetre_choix(self, nom, T("Décoche ce que tu veux garder. Double-clic : relire le mail."), elements, defaut,
                       lambda n: T("🗑️ Mettre %1 à la corbeille", fmt_nombre(n)), valider,
-                      detail=lambda k: None, avertissement=T("Les mails vont à la corbeille de ton compte, pas effacés pour toujours."))
+                      detail=lire, avertissement=T("Les mails vont à la corbeille de ton compte, pas effacés pour toujours."))
+
+    def _fenetre_texte(self, titre, texte, pj=()):
+        """Fenêtre de lecture seule (mails, comparaisons)."""
+        w = tk.Toplevel(self)
+        w.title(titre)
+        w.configure(bg=U.FOND)
+        w.transient(self)
+        sw, sh = self.winfo_screenwidth(), self.winfo_screenheight()
+        w.geometry("%dx%d+%d+%d" % (min(900, int(sw * 0.7)), int(sh * 0.8), int(sw * 0.15), int(sh * 0.08)))
+        tete = tk.Frame(w, bg=U.BLEU, padx=14, pady=10)
+        tete.pack(fill="x")
+        tk.Label(tete, text=titre, bg=U.BLEU, fg="white", font=police(15, True), anchor="w").pack(fill="x")
+        if pj:
+            tk.Label(tete, text="📎 " + T("Pièces jointes : %1", ", ".join(pj)), bg=U.BLEU, fg="#FFE0B2", font=police(11), anchor="w", wraplength=820, justify="left").pack(fill="x")
+        bas = tk.Frame(w, bg=U.FOND, padx=14, pady=10)
+        bas.pack(side="bottom", fill="x")
+        GrosBouton(bas, T("Fermer"), w.destroy, U.VERT).pack(fill="x")
+        cadre = tk.Frame(w, bg=U.CARTE)
+        cadre.pack(fill="both", expand=True, padx=12, pady=12)
+        t = tk.Text(cadre, wrap="word", font=police(12), bg=U.CARTE, fg=U.TEXTE, relief="flat", padx=12, pady=10)
+        bar = tk.Scrollbar(cadre, command=t.yview)
+        t.configure(yscrollcommand=bar.set)
+        bar.pack(side="right", fill="y")
+        t.pack(side="left", fill="both", expand=True)
+        t.insert("1.0", texte)
+        t.configure(state="disabled")
+        w.grab_set()
+
+    def comparer(self, ensuite=None):
+        """2.2.6 : compare deux dossiers. Rien n'est modifié : on montre seulement les différences."""
+        ensuite = ensuite or self.accueil
+        a = filedialog.askdirectory(title=T("Premier dossier"), parent=self)
+        if not a:
+            return ensuite()
+        b = filedialog.askdirectory(title=T("Deuxième dossier"), parent=self)
+        if not b:
+            return ensuite()
+        self.lancer(T("🔍 Comparer deux dossiers"), lambda t: S.comparer_dossiers(a, b, t), (), lambda t: self._comparer_resultat(t, a, b, ensuite), attente_fin=0.3)
+
+    def _comparer_resultat(self, t, a, b, ensuite):
+        if t.erreur or not t.resultat:
+            return self.message(T("🔍 Comparer deux dossiers"), T("Je n'ai pas pu comparer ces dossiers."), ensuite)
+        seul_a, seul_b, ident, diff = t.resultat
+        corps = self.nouvel_ecran(T("🔍 Comparer deux dossiers"))
+        c = carte(corps)
+        tk.Label(c, text=T("Rien n'a été modifié. Je regarde seulement."), bg=U.CARTE, fg=U.GRIS, font=police(12), anchor="w").pack(fill="x", pady=(0, 8))
+        for etiquette, n in ((T("Seulement dans %1", os.path.basename(a) or a), len(seul_a)),
+                             (T("Seulement dans %1", os.path.basename(b) or b), len(seul_b)),
+                             (T("Identiques dans les deux"), len(ident)),
+                             (T("Même nom, contenu différent"), len(diff))):
+            ligne_info(c, "📁", etiquette, pluriel(n, "fichier"))
+        def voir(titre, liste, base):
+            self._fenetre_texte(titre, "\n".join(liste) if liste else T("Aucun fichier."), ())
+        GrosBouton(c, T("Voir ce qui n'est que dans le 1er"), lambda: voir(T("Seulement dans le 1er"), seul_a, a), U.BLEU, taille=13).pack(fill="x", pady=(10, 0))
+        GrosBouton(c, T("Voir ce qui n'est que dans le 2e"), lambda: voir(T("Seulement dans le 2e"), seul_b, b), U.BLEU, taille=13).pack(fill="x", pady=(6, 0))
+        GrosBouton(c, T("Voir les contenus différents"), lambda: voir(T("Contenus différents"), diff, a), U.BLEU, taille=13).pack(fill="x", pady=(6, 0))
+        GrosBouton(corps, T("✓ Terminé"), ensuite, U.VERT).pack(fill="x", pady=(14, 0))
 
     # ------------------------------------------------------------------ contacts (.vcf)
 

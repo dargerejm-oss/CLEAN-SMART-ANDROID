@@ -893,6 +893,38 @@ class Mails:
                     res["vieux"].append(msg)
         return res
 
+    def lire(self, uid, max_car=20000):
+        """2.2.6 : texte d'un mail, en lecture seule (BODY.PEEK : le mail n'est pas marqué « lu »). Retourne (texte, [pièces jointes])."""
+        import email
+        from email import policy
+        self.m.select("INBOX", readonly=True)
+        typ, data = self.m.uid("FETCH", str(uid), "(BODY.PEEK[])")
+        brut = None
+        for item in data or []:
+            if isinstance(item, tuple):
+                brut = item[1]
+                break
+        if not brut:
+            return "", []
+        msg = email.message_from_bytes(brut, policy=policy.default)
+        textes, pj = [], []
+        corps = msg.get_body(preferencelist=("plain", "html"))
+        for part in msg.walk():
+            nom = part.get_filename()
+            if nom:
+                pj.append(nom)
+        if corps is not None:
+            try:
+                txt = corps.get_content()
+            except Exception:
+                txt = ""
+            if corps.get_content_type() == "text/html":
+                txt = re.sub(r"(?is)<(script|style).*?</\1>", " ", txt)
+                txt = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</tr>", "\n", txt)
+                txt = re.sub(r"<[^>]+>", " ", txt)
+            textes.append(txt)
+        return "\n".join(textes).strip()[:max_car], pj
+
     def jeter(self, travail, uids):
         """Vers la corbeille DU COMPTE (récupérable). Si on ne trouve pas la corbeille, on ne fait rien."""
         if not self.corbeille:
@@ -1046,3 +1078,26 @@ def calculer_sante(reglages):
     if pire[0] <= 2:
         return note, 0, None, ""
     return note, pire[0], pire[1], pire[2]
+
+
+# ================================================================================================ comparer deux dossiers (2.2.6)
+
+def comparer_dossiers(a, b, travail=None):
+    """Compare deux dossiers par chemin relatif et taille. Retourne (seulement_a, seulement_b, identiques, differents) en listes de chemins relatifs."""
+    def liste(racine):
+        out = {}
+        for r, _dirs, fichiers in os.walk(racine):
+            for f in fichiers:
+                p = os.path.join(r, f)
+                try:
+                    out[os.path.relpath(p, racine)] = os.path.getsize(p)
+                except OSError:
+                    pass
+        return out
+    fa, fb = liste(a), liste(b)
+    seul_a = sorted(k for k in fa if k not in fb)
+    seul_b = sorted(k for k in fb if k not in fa)
+    communs = [k for k in fa if k in fb]
+    identiques = sorted(k for k in communs if fa[k] == fb[k])
+    differents = sorted(k for k in communs if fa[k] != fb[k])
+    return seul_a, seul_b, identiques, differents
