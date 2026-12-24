@@ -45,6 +45,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import com.jmdargere.cleansmart.AppViewModel
 import com.jmdargere.cleansmart.data.CacheAppli
+import com.jmdargere.cleansmart.data.CacheAuto
 import com.jmdargere.cleansmart.data.fmtBytes
 import kotlinx.coroutines.delay
 
@@ -63,7 +64,13 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
     fun ouvrir() {
         val a = vm.cachesCourante() ?: return
         vm.cachesLance = System.currentTimeMillis()
-        Toast.makeText(ctx, Tr.t("Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart."), Toast.LENGTH_LONG).show()
+        if (CacheAuto.actif(ctx)) {
+            CacheAuto.attendre(a.pkg, a.nom)
+            Toast.makeText(ctx, Tr.t("Je clique toute seule sur « Vider le cache »."), Toast.LENGTH_LONG).show()
+        } else {
+            CacheAuto.fini()
+            Toast.makeText(ctx, Tr.t("Touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart."), Toast.LENGTH_LONG).show()
+        }
         runCatching { ctx.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + a.pkg))) }
             .onFailure { vm.cachesPasser() }
     }
@@ -85,7 +92,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
         onDispose { vie.lifecycle.removeObserver(o) }
     }
     // on quitte l'écran en plein pas à pas (hors page Android) : on arrête, pour ne pas rouvrir une page toute seule plus tard
-    DisposableEffect(Unit) { onDispose { if (vm.cachesPhase == 1 && vm.cachesLance == 0L) vm.cachesArreter() } }
+    DisposableEffect(Unit) { onDispose { CacheAuto.fini(); if (vm.cachesPhase == 1 && vm.cachesLance == 0L) vm.cachesArreter() } }
     LaunchedEffect(acces) { if (acces && vm.cachesPhase == 0 && vm.caches == null) vm.cachesMesurer() }
 
     // après la première appli, la page de la suivante s'ouvre toute seule (après un petit temps pour lire le résultat)
@@ -146,6 +153,20 @@ private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>) {
             color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
         Gap(10)
         BigButton(Tr.t("🧊 Vider les caches pas à pas"), color = Vert) { vm.cachesDemarrer() }
+        Gap(8)
+        val ctx = LocalContext.current
+        if (CacheAuto.actif(ctx)) {
+            Text(Tr.t("Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici."), color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
+            Gap(6)
+            BigButton(Tr.t("⚡ Vider tout seul"), color = Vert) { vm.cachesDemarrerAuto() }
+        } else {
+            Text(Tr.t("Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton."),
+                color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
+            Gap(6)
+            BigButton(Tr.t("⚡ Activer le mode tout seul"), color = Vert) {
+                runCatching { ctx.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
+            }
+        }
     }
 }
 
