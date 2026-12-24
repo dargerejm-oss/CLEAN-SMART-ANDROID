@@ -365,6 +365,8 @@ J'ai demandé la copie	Kopyayı istedim
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	Diski bir bilgisayarda açtım ve fotoğraflarımı yıl yıl görüyorum.
 J'ai traité tous les fichiers	Tüm dosyaları işledim
 Jamais jetés, rangés dans « Protégés »	Asla atılmaz, «Korunanlar»a konur
+Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici.	Her uygulama için «Önbelleği temizle» düğmesine kendim dokunup buraya dönüyorum.
+Je clique toute seule sur « Vider le cache ».	«Önbelleği temizle» düğmesine kendim dokunacağım.
 Je libère la boîte	Kutuyu boşaltıyorum
 Je libère la place	Yer açıyorum
 Je lis le mail…	E-posta okunuyor…
@@ -589,6 +591,7 @@ Plus tard · Suivant ›	Sonra · İleri ›
 Pour gagner des points : %1.	Puan kazanmak için: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Clean Smart'ın tam sürümü için veya her türlü sorun için bana yaz:
 Pour obtenir la version complète, écris-moi :	Tam sürüm için bana yaz:
+Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Clean Smart'ın yerinize «Önbelleği temizle» düğmesine dokunması için Erişilebilirlik'te bir kez açın. Sadece o düğmeye dokunur.
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Gereksiz dosyaları bulmak için Clean Smart'ın telefon deposunu görebilmesi gerekir: «Tüm dosyalara erişim»e izin ver. Hiçbir şey hiçbir yere gönderilmez.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Başka bir hesap veya disk için. Diske kopyalanmış dosyalara dokunulmaz.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Her uygulamanın önbelleğini görmek için Clean Smart’ın “Kullanım verilerine erişim” iznine ihtiyacı var. Hiçbir şey hiçbir yere gönderilmez.
@@ -1012,8 +1015,10 @@ vieux mails	eski e-posta
 ⚠️ pas commencé	⚠️ başlamadı
 ⚠️ à relancer	⚠️ yeniden başlatılacak
 ⚠️ à relancer (%1)	⚠️ yeniden başlatılacak (%1)
+⚡ Activer le mode tout seul	⚡ Otomatik modu aç
 ⚡ Fais tout pour moi	⚡ Hepsini benim için yap
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Postalar daha hızlı yedekleniyor ve kum saati gerçekten hareket ediyor.
+⚡ Vider tout seul	⚡ Hepsini otomatik temizle
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Kopya tam değil (bozuk dosya, yeniden başlatılacak veya henüz kopyalanmadı). Önce kopyayı bitir: %1 tarafında hiçbir şey silme.
 ✅ %1 : %2 récupérés	✅ %1: %2 geri kazanıldı
 ✅ %1 : terminé et vérifié.\n	✅ %1: bitti ve doğrulandı.\n

@@ -1298,5 +1298,10 @@ object TrEn {
         put("🧹 Ménage plus complet : enregistrements d'écran, photos RAW + JPEG en double, plus gros fichiers et corbeille de la Galerie Xiaomi. Rien n'est coché d'office : tu décides.", "🧹 More complete cleaning: screen recordings, duplicate RAW + JPEG photos, biggest files and Xiaomi Gallery trash. Nothing is ticked for you: you decide.")
         put("💬 Les photos et vidéos de LINE, Instagram, TikTok, Facebook, Snapchat… rejoignent « Médias des messageries ».", "💬 Photos and videos from LINE, Instagram, TikTok, Facebook, Snapchat… join “Messaging media”.")
         put("🏭 Mes applis : un nouvel onglet pour les applis livrées avec le téléphone que tu n'ouvres jamais.", "🏭 My apps: a new tab for apps that came with the phone and that you never open.")
+        put("Je clique toute seule sur « Vider le cache ».", "I'll tap “Clear cache” myself.")
+        put("Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici.", "I tap “Clear cache” myself for each app, then I come back here.")
+        put("⚡ Vider tout seul", "⚡ Clear everything automatically")
+        put("Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.", "So Clean Smart can tap “Clear cache” for you, turn it on once in Accessibility. It only touches that button.")
+        put("⚡ Activer le mode tout seul", "⚡ Turn on automatic mode")
     } }
 }

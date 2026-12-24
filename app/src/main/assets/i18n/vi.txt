@@ -365,6 +365,8 @@ J'ai demandé la copie	Tôi đã yêu cầu bản sao
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	Tôi đã mở ổ đĩa trên máy tính và thấy rõ ảnh của mình, theo từng năm.
 J'ai traité tous les fichiers	Tôi đã xử lý tất cả các tệp
 Jamais jetés, rangés dans « Protégés »	Không bao giờ bỏ, xếp vào «Được bảo vệ»
+Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici.	Với mỗi ứng dụng, tôi tự nhấn «Xóa bộ nhớ đệm», rồi quay lại đây.
+Je clique toute seule sur « Vider le cache ».	Tôi sẽ tự nhấn «Xóa bộ nhớ đệm».
 Je libère la boîte	Tôi dọn hộp thư
 Je libère la place	Tôi giải phóng dung lượng
 Je lis le mail…	Đang đọc thư…
@@ -589,6 +591,7 @@ Plus tard · Suivant ›	Để sau · Tiếp ›
 Pour gagner des points : %1.	Để được thêm điểm: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Để có bản đầy đủ của Clean Smart, hoặc cho mọi câu hỏi, hãy viết cho tôi:
 Pour obtenir la version complète, écris-moi :	Để có bản đầy đủ, hãy viết cho tôi:
+Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Để Clean Smart tự nhấn «Xóa bộ nhớ đệm» giúp bạn, hãy bật một lần trong Trợ năng. Ứng dụng chỉ chạm vào nút đó.
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Để tìm tệp vô ích, Clean Smart cần xem bộ nhớ điện thoại: hãy cho phép «Truy cập tất cả tệp». Không gì được gửi đi đâu cả.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Cho tài khoản hoặc ổ đĩa khác. Các tệp đã sao chép trên ổ đĩa không bị đụng tới.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Để xem bộ nhớ đệm của từng ứng dụng, Clean Smart cần “Quyền truy cập dữ liệu sử dụng”. Không có gì được gửi đi đâu cả.
@@ -1012,8 +1015,10 @@ vieux mails	email cũ
 ⚠️ pas commencé	⚠️ chưa bắt đầu
 ⚠️ à relancer	⚠️ cần chạy lại
 ⚠️ à relancer (%1)	⚠️ cần chạy lại (%1)
+⚡ Activer le mode tout seul	⚡ Bật chế độ tự động
 ⚡ Fais tout pour moi	⚡ Làm hết giúp tôi
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Sao lưu thư nhanh hơn và đồng hồ cát thật sự chuyển động.
+⚡ Vider tout seul	⚡ Tự động xóa tất cả
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Bản sao chưa đầy đủ (tệp hỏng, cần chạy lại hoặc chưa sao chép). Hãy hoàn tất bản sao trước: đừng xóa gì trên %1.
 ✅ %1 : %2 récupérés	✅ %1: đã thu hồi %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: xong và đã kiểm tra.\n

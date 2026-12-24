@@ -364,6 +364,8 @@ J'ai demandé la copie	طلبت النسخة
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	فتحت القرص على حاسوب ورأيت صوري مرتبة حسب السنة
 J'ai traité tous les fichiers	عالجت كل الملفات
 Jamais jetés, rangés dans « Protégés »	لا تُحذف أبدًا، تُرتب في «محمية».
+Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici.	أنقر بنفسي على «مسح ذاكرة التخزين المؤقت» لكل تطبيق، ثم أعود إلى هنا.
+Je clique toute seule sur « Vider le cache ».	أنقر بنفسي على «مسح ذاكرة التخزين المؤقت».
 Je libère la boîte	أنظف صندوق البريد
 Je libère la place	أحرر المساحة
 Je lis le mail…	أقرأ الرسالة…
@@ -588,6 +590,7 @@ Plus tard · Suivant ›	لاحقًا · التالي ›
 Pour gagner des points : %1.	لرفع النتيجة: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	للحصول على النسخة الكاملة من Clean Smart أو لطرح سؤال، راسلني:
 Pour obtenir la version complète, écris-moi :	للحصول على النسخة الكاملة، راسلني:
+Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	لكي ينقر Clean Smart على «مسح ذاكرة التخزين المؤقت» بدلًا منك، فعّله مرة واحدة من إمكانية الوصول. لا يلمس إلا هذا الزر.
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	للعثور على الملفات غير المفيدة يجب أن يرى Clean Smart تخزين الهاتف: اسمح بـ «الوصول إلى جميع الملفات». لا يُرسل شيء إلى أي مكان.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	لحساب آخر أو قرص آخر. الملفات المنسوخة على القرص لا تُلمس.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	لعرض ذاكرة التخزين المؤقت لكل تطبيق، يحتاج Clean Smart إلى «الوصول إلى بيانات الاستخدام». لا يُرسَل أي شيء إلى أي مكان.
@@ -1011,8 +1014,10 @@ vieux mails	رسائل قديمة
 ⚠️ pas commencé	⚠️ لم يبدأ
 ⚠️ à relancer	⚠️ أعد الفتح
 ⚠️ à relancer (%1)	⚠️ أعد الفتح (%1)
+⚡ Activer le mode tout seul	⚡ تفعيل الوضع التلقائي
 ⚡ Fais tout pour moi	⚡ افعل كل شيء نيابةً عني
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ يتم حفظ الرسائل أسرع، والساعة الرملية تتحرك فعلًا.
+⚡ Vider tout seul	⚡ مسح الكل تلقائيًا
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ النسخة غير مكتملة (ملفات تالفة، أو يجب إعادة فتحها، أو لم تُنسخ بعد). أكمل النسخ أولًا: لا تحذف شيئًا من %1.
 ✅ %1 : %2 récupérés	✅ %1: تم استرجاع %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: مكتمل وتم التحقق منه\n

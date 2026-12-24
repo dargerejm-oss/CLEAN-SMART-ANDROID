@@ -154,8 +154,8 @@ private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>) {
         Gap(10)
         BigButton(Tr.t("🧊 Vider les caches pas à pas"), color = Vert) { vm.cachesDemarrer() }
         Gap(8)
-        val ctx = LocalContext.current
-        if (CacheAuto.actif(ctx)) {
+        val contexte = LocalContext.current
+        if (CacheAuto.actif(contexte)) {
             Text(Tr.t("Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici."), color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
             Gap(6)
             BigButton(Tr.t("⚡ Vider tout seul"), color = Vert) { vm.cachesDemarrerAuto() }
@@ -164,7 +164,7 @@ private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>) {
                 color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
             Gap(6)
             BigButton(Tr.t("⚡ Activer le mode tout seul"), color = Vert) {
-                runCatching { ctx.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
+                runCatching { contexte.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
             }
         }
     }

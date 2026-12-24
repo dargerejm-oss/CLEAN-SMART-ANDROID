@@ -365,6 +365,8 @@ J'ai demandé la copie	사본을 요청했습니다
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	PC에서 디스크를 열어 사진이 연도별로 잘 보이는 것을 확인했습니다.
 J'ai traité tous les fichiers	모든 파일을 처리했습니다
 Jamais jetés, rangés dans « Protégés »	절대 버리지 않고 「보호됨」에 정리
+Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici.	앱마다 「캐시 지우기」를 직접 누른 뒤 여기로 돌아옵니다.
+Je clique toute seule sur « Vider le cache ».	「캐시 지우기」를 자동으로 누릅니다.
 Je libère la boîte	메일함 비우기
 Je libère la place	공간 확보
 Je lis le mail…	메일을 읽는 중…
@@ -589,6 +591,7 @@ Plus tard · Suivant ›	나중에 · 다음 ›
 Pour gagner des points : %1.	점수를 올리려면: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Clean Smart 정식 버전이나 문의는 여기로 연락하세요:
 Pour obtenir la version complète, écris-moi :	정식 버전은 여기로 연락하세요:
+Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Clean Smart가 대신 「캐시 지우기」를 누르게 하려면 접근성에서 한 번만 켜세요. 그 버튼만 누릅니다.
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	불필요한 파일을 찾으려면 Clean Smart가 휴대폰 저장공간을 볼 수 있어야 합니다: 「모든 파일에 대한 접근」을 허용하세요. 아무것도 전송되지 않습니다.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	다른 계정이나 다른 디스크용. 디스크에 이미 복사된 파일은 건드리지 않습니다.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	각 앱의 캐시를 보려면 Clean Smart에 ‘사용 기록 접근’ 권한이 필요합니다. 어디로도 전송되지 않습니다.
@@ -1012,8 +1015,10 @@ vieux mails	통 오래된 메일
 ⚠️ pas commencé	⚠️ 시작 안 함
 ⚠️ à relancer	⚠️ 다시 실행 필요
 ⚠️ à relancer (%1)	⚠️ 다시 실행 필요(%1)
+⚡ Activer le mode tout seul	⚡ 자동 모드 켜기
 ⚡ Fais tout pour moi	⚡ 모두 알아서 해 줘
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ 메일 백업이 더 빨라지고, 모래시계도 실제로 움직입니다.
+⚡ Vider tout seul	⚡ 자동으로 모두 지우기
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ 사본이 완전하지 않습니다(손상, 다시 실행 필요 또는 아직 복사 안 됨). 먼저 복사를 끝내세요: %1에서는 아무것도 지우지 마세요.
 ✅ %1 : %2 récupérés	✅ %1: %2 확보
 ✅ %1 : terminé et vérifié.\n	✅ %1: 완료 및 확인.\n

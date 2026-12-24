@@ -365,6 +365,8 @@ J'ai demandé la copie	我已申请副本
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	我已在电脑上打开磁盘，能按年份看到我的照片。
 J'ai traité tous les fichiers	我已处理所有文件
 Jamais jetés, rangés dans « Protégés »	永不删除，归入「受保护」
+Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici.	每个应用我都自己点“清除缓存”，然后回到这里。
+Je clique toute seule sur « Vider le cache ».	我会自动点击“清除缓存”。
 Je libère la boîte	我清空邮箱
 Je libère la place	我释放空间
 Je lis le mail…	正在读取邮件…
@@ -589,6 +591,7 @@ Plus tard · Suivant ›	以后再说 · 下一步 ›
 Pour gagner des points : %1.	想得更高分：%1。
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	获取 Clean Smart 完整版或有任何问题，请联系我：
 Pour obtenir la version complète, écris-moi :	获取完整版，请联系我：
+Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	要让 Clean Smart 代你点击“清除缓存”，请在无障碍中开启一次。它只会点击这个按钮。
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	要找到无用文件，Clean Smart 需要查看手机存储：请允许「所有文件访问权限」。不会向任何地方发送任何内容。
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	用于其他账号或其他磁盘。已复制到磁盘的文件不会被触碰。
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	要查看每个应用的缓存，Clean Smart 需要“使用情况访问权限”。不会向任何地方发送任何内容。
@@ -1012,8 +1015,10 @@ vieux mails	封旧邮件
 ⚠️ pas commencé	⚠️ 未开始
 ⚠️ à relancer	⚠️ 需重新运行
 ⚠️ à relancer (%1)	⚠️ 需重新运行（%1）
+⚡ Activer le mode tout seul	⚡ 开启自动模式
 ⚡ Fais tout pour moi	⚡ 全部帮我做
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ 邮件备份更快，沙漏也真的会动了。
+⚡ Vider tout seul	⚡ 自动全部清除
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ 副本不完整（文件损坏、需重新运行或尚未复制）。请先完成复制：不要在 %1 删除任何内容。
 ✅ %1 : %2 récupérés	✅ %1：已收回 %2
 ✅ %1 : terminé et vérifié.\n	✅ %1：已完成并核对。\n

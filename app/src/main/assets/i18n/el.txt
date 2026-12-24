@@ -364,6 +364,8 @@ J'ai demandé la copie	Ζήτησα το αντίγραφο
 J'ai ouvert le disque sur un PC et je vois bien mes photos, année par année.	Άνοιξα τον δίσκο σε υπολογιστή και βλέπω τις φωτογραφίες μου, χρονιά προς χρονιά.
 J'ai traité tous les fichiers	Επεξεργάστηκα όλα τα αρχεία
 Jamais jetés, rangés dans « Protégés »	Δεν πετιούνται ποτέ, μπαίνουν στα «Προστατευμένα»
+Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici.	Για κάθε εφαρμογή πατάω μόνος μου «Εκκαθάριση προσωρινής μνήμης» και μετά γυρίζω εδώ.
+Je clique toute seule sur « Vider le cache ».	Πατάω μόνος μου «Εκκαθάριση προσωρινής μνήμης».
 Je libère la boîte	Αδειάζω το γραμματοκιβώτιο
 Je libère la place	Ελευθερώνω χώρο
 Je lis le mail…	Διαβάζω το email…
@@ -588,6 +590,7 @@ Plus tard · Suivant ›	Αργότερα · Επόμενο ›
 Pour gagner des points : %1.	Για να κερδίσεις πόντους: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Για την πλήρη έκδοση του Clean Smart, ή για κάθε ερώτηση, γράψε μου:
 Pour obtenir la version complète, écris-moi :	Για την πλήρη έκδοση, γράψε μου:
+Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Για να πατάει το Clean Smart το «Εκκαθάριση προσωρινής μνήμης» στη θέση σας, ενεργοποιήστε το μία φορά στην Προσβασιμότητα. Αγγίζει μόνο αυτό το κουμπί.
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Για να βρει τα άχρηστα αρχεία, το Clean Smart πρέπει να βλέπει τον χώρο του τηλεφώνου: επίτρεψε την «Πρόσβαση σε όλα τα αρχεία». Τίποτα δεν στέλνεται πουθενά.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Για άλλον λογαριασμό ή άλλο δίσκο. Τα αρχεία που ήδη αντιγράφηκαν στον δίσκο δεν αγγίζονται.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Για να δει την προσωρινή μνήμη κάθε εφαρμογής, το Clean Smart χρειάζεται «Πρόσβαση σε δεδομένα χρήσης». Τίποτα δεν στέλνεται πουθενά.
@@ -1011,8 +1014,10 @@ vieux mails	παλιά email
 ⚠️ pas commencé	⚠️ δεν ξεκίνησε
 ⚠️ à relancer	⚠️ για επανεκκίνηση
 ⚠️ à relancer (%1)	⚠️ για επανεκκίνηση (%1)
+⚡ Activer le mode tout seul	⚡ Ενεργοποίηση αυτόματης λειτουργίας
 ⚡ Fais tout pour moi	⚡ Κάν' τα όλα για μένα
 ⚡ Les mails se sauvegardent plus vite, et le sablier bouge pour de bon.	⚡ Τα email αντιγράφονται πιο γρήγορα και η κλεψύδρα κινείται πραγματικά.
+⚡ Vider tout seul	⚡ Αυτόματη εκκαθάριση όλων
 ⛔ La copie n'est pas complète (fichier abîmé, à relancer ou pas encore copié). Termine d'abord la copie : n'efface rien chez %1.	⛔ Το αντίγραφο δεν είναι πλήρες (κατεστραμμένο αρχείο, για επανεκκίνηση ή όχι ακόμα αντιγραμμένο). Τελείωσε πρώτα το αντίγραφο: μη σβήσεις τίποτα στο %1.
 ✅ %1 : %2 récupérés	✅ %1: ανακτήθηκαν %2
 ✅ %1 : terminé et vérifié.\n	✅ %1: ολοκληρώθηκε και ελέγχθηκε.\n
