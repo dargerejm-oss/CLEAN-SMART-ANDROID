@@ -17,7 +17,7 @@ class CacheAccessibility : AccessibilityService() {
     private val main = Handler(Looper.getMainLooper())
 
     override fun onAccessibilityEvent(event: AccessibilityEvent?) {
-        if (CacheAuto.pkg == null) return
+        if (CacheAuto.pkg == null || CacheAuto.nom.isEmpty()) return
         val racine = rootInActiveWindow ?: return
         // Sécurité : la page affichée doit être celle de l'appli attendue.
         if (racine.findAccessibilityNodeInfosByText(CacheAuto.nom).isEmpty()) return
