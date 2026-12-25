@@ -327,6 +327,12 @@ private fun Etape5(vm: AppViewModel, a: ParcoursActions) {
     LaunchedEffect(Unit) { if (vm.cachesAcces() && vm.caches == null) vm.cachesMesurer() }
     var bonusCache by remember { mutableStateOf(true) }
     val cachesListe = vm.caches
+    // 2.4.4 : rien a vider : on le dit (au lieu de faire disparaitre le bonus)
+    if (vm.cachesAcces() && cachesListe != null && cachesListe.isEmpty())
+        BoxCard(onClick = a.viderCaches) {
+            Text(Tr.t("🧊 Les caches de tes applis"), fontWeight = FontWeight.ExtraBold, color = Bleu, fontSize = 16.sp)
+            Text(Tr.t("🎉 Aucun cache ne dépasse 50 Mo : il n'y a rien à vider."), color = Texte, fontSize = 14.sp)
+        }
     if (bonusCache && (!vm.cachesAcces() || !cachesListe.isNullOrEmpty())) {
         Gap(10)
         Column(Modifier.fillMaxWidth().background(Bleu.copy(alpha = 0.10f), RoundedCornerShape(16.dp)).border(2.dp, Bleu, RoundedCornerShape(16.dp)).padding(14.dp)) {

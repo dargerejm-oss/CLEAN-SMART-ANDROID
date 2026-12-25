@@ -122,18 +122,20 @@ fun CleanSmartApp(vm: AppViewModel) {
     var depuisGuide by rememberSaveable { mutableStateOf(false) }
     var depuisParcours by rememberSaveable { mutableStateOf(false) }
     var revueSure by rememberSaveable { mutableStateOf(false) }
+    var cachesAccueil by rememberSaveable { mutableStateOf(false) }   // « Vider les caches » ouvert depuis l'accueil : on y revient
     fun retour() {
         ecran = when {
             (ecran == Ecran.TRI || ecran == Ecran.MAIL_TRI || ecran == Ecran.INUTILES || ecran == Ecran.MAILS || ecran == Ecran.CACHES || ecran == Ecran.ABRI) && depuisParcours -> Ecran.PARCOURS
             ecran == Ecran.TRI && depuisGuide -> Ecran.GUIDE
             ecran == Ecran.TRI || ecran == Ecran.CATEGORIE -> Ecran.PHOTOS
+            ecran == Ecran.CACHES && cachesAccueil -> Ecran.ACCUEIL
             ecran == Ecran.APPLIS || ecran == Ecran.CACHES -> Ecran.INUTILES
             ecran == Ecran.MAIL_TRI -> Ecran.MAIL_GUIDE
             ecran == Ecran.MAILS_SAUVER || ecran == Ecran.MAILS_CORBEILLE || ecran == Ecran.MAIL_GUIDE -> Ecran.MAILS
             else -> Ecran.ACCUEIL
         }
         if (ecran != Ecran.TRI) depuisGuide = false
-        if (ecran == Ecran.PARCOURS || ecran == Ecran.ACCUEIL) depuisParcours = false
+        if (ecran == Ecran.PARCOURS || ecran == Ecran.ACCUEIL) { depuisParcours = false; cachesAccueil = false }
     }
     BackHandler(enabled = ecran != Ecran.ACCUEIL) { retour() }
 
@@ -157,7 +159,7 @@ fun CleanSmartApp(vm: AppViewModel) {
         ecran = Ecran.PARCOURS
     }
     LaunchedEffect(vm.ouvrirGuide) { if (vm.ouvrirGuide) { ouvrirParcours(); vm.ouvrirGuide = false } }
-    LaunchedEffect(vm.ouvrirCaches) { if (vm.ouvrirCaches) { depuisParcours = false; ecran = Ecran.CACHES; vm.ouvrirCaches = false } }
+    LaunchedEffect(vm.ouvrirCaches) { if (vm.ouvrirCaches) { depuisParcours = false; cachesAccueil = true; ecran = Ecran.CACHES; vm.ouvrirCaches = false } }
     fun parcoursAnalyser() {
         if (granted(ctx, mediaPerms()) && granted(ctx, contactPerms)) vm.parcoursAnalyser(true, true)
         else { parcoursApresPerm = true; permLauncher.launch(mediaPerms() + contactPerms) }
@@ -598,6 +600,9 @@ private fun Accueil(
                 if (ouvert) {
                     InfoRow("📸", Tr.t("Photos"), if (m == null) Tr.t("Doublons, rafales, floues") else Tr.t("%1 analysées", fmtNum(m.photoCount)), onClick = openPhotos)
                     InfoRow("🧹", Tr.t("Téléphone"), Tr.t("Fichiers inutiles"), onClick = openInutiles)
+                    // 2.4.4 : toujours visible, meme quand il n'y a rien a vider
+                    InfoRow("🧊", Tr.t("Vider les caches"), Tr.t("Facebook, WhatsApp, Chrome… : je te guide appli par appli pour récupérer de la place"),
+                        onClick = { vm.ouvrirCaches = true })
                     InfoRow("✉️", Tr.t("Mails"), if (vm.mailAccount.ready) Tr.t("Trier, protéger") else Tr.t("Connecter"), onClick = openMail)
                     val ok = vm.backupReady()
                     InfoRow("💾", if (ok) Tr.t("💾 Sauvegarder toutes mes photos") else Tr.t("Aucun dossier de sauvegarde"),
