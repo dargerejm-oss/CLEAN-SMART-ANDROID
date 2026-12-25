@@ -687,590 +687,592 @@
 703	Yalnızca iyi fotoğraflar yedeklenir; USB bellek, disk veya Google Drive'a. Google Fotoğraflar bile geri alınabilir.
 704	Her seferinde yalnızca yeni fotoğraflar kopyalanır.
 705	Yalnızca ilk 20 dosya gönderilir.
-706	Bağlantı reddedilirse, Microsoft hesabının güvenlik bölümünde bir uygulama şifresi oluştur (2 adımlı doğrulama gerekir).
-707	Bir şey takılırsa: süreleri ve sorunları içeren önceden doldurulmuş bir posta; fotoğrafların ya da postaların içeriği asla yok. Göndermeden önce okursun.
-708	Yoksa iPhone fotoğrafları yeniden iCloud'a gönderir ve iCloud'da silmek onları iPhone'dan da silebilir.
-709	Yoksa telefon fotoğrafları yeniden Google'a gönderir ve Google'da silmek onları bu telefondan da silebilir.
-710	Kış indirimleri
-711	Sonradan çoğu zaman gereksiz
-713	Telefon deposu
-714	Katı
-715	Adımları sırayla izle. Her adım, yapmadan önce ne yapacağını söyler.
-716	İleri
-717	İleri ›
-718	Yer açmak için bu dosyayı İndirilenler'den kendin sil.
-719	Sil
-720	%1 silinsin mi?
-721	Bu dosya telefondan silinsin mi?
-722	Her dosyayı kopyalanıp doğrulandıktan sonra telefondan sil (önerilen: yer açık kalır)
-723	Kopyaları sil
-724	Boş kayıtları sil
-725	Gmail'de gelen kutusunda kalırlar ve «Korunanlar» etiketi alırlar. Her gece yeniden.
-726	Google Takeout'ta, 1 dakikada
-727	account.apple.com → Uygulamaya özel parolalar → bir tane oluştur.
-728	iPhone'da: Ayarlar › adın › iCloud: «Fotoğraflar»ın kullandığı yer görünür. Ya da icloud.com'a bak. Buraya yaz (GB olarak).
-729	iPhone'da veya icloud.com/photos'ta: fotoğrafları seç, sonra «Sil». «Son Silinenler» albümü onları 30 gün saklar.
-730	Her uygulamanın sayfasında “Depolama”ya, sonra “Önbelleği temizle”ye dokunman gerekir. İstediğin zaman yeniden başlayabilirsin.
-731	Açılan sayfada: Depolama › «Önbelleği temizle». Android bunu ister, Clean Smart senin yerine yapamaz.
-732	Açılan sayfada: “Depolama”ya, sonra “Önbelleği temizle”ye dokun, sonra Clean Smart’a dön.
-733	Telefonda 2-3 GB boş yer yeter: bir seferde tek dosya. Şu an boş: %1.
-734	privacy.apple.com'da, 2 dakikada
-735	privacy.apple.com'da dosyaların adı «iCloud Photos Part 1 of 12»: son sayı (burada 12) dosya sayısıdır. Clean Smart bunu kendisi de okur.
-736	Hesap güvenliği → Uygulama şifresi oluştur, sonra buraya yapıştır.
-737	Güvenlik, başarısız fotoğraflar, tanıtım…
-738	Katılık
-739	BİTTİ
-740	E-posta sağlayıcın
-741	30 günlük deneme süren bitti.
-742	%1 boyutu (GB)
-743	Yazı boyutu
-744	En büyük dosya boyutu: 1 GB veya 2 GB
-745	Geçen süre
-746	Kalan süre
-747	Bitir
-748	Talebi tamamla
-749	Bitti
-750	Kişilerin, bankalar, kamu kurumları, sağlık ve korunan gönderenler baştan işaretli. Diğerlerini işaretle ya da kaldır. Kalkan 🛡️ göndereni sonsuza dek tutar.
-751	iPhone fotoğrafların USB bellekte veya diskte, yıla göre, kopyasız
-752	Son 2 ayın fotoğrafları henüz diskte değil. Google Takeout'tan yeni bir kopya iste, otomatik mod yalnızca yeni fotoğrafları ekler, kopyasız.
-753	Son 2 ayın fotoğrafları henüz diskte değil. Apple'dan yeni bir kopya iste: Clean Smart yalnızca yeni fotoğrafları ekler, kopyasız.
-754	Fotoğrafların güvende
-755	Ayarların ve posta kutun korunacak.
-756	Mesajında uygulamanın adı, sürümü ve telefon modelin zaten var: sadece sorununu yaz. Fransızca yanıt veririm (yanıtımı okumak için çeviri kullan).
-757	Telefonun dolu mu?
-758	Telefonun temiz, fotoğrafların güvende
-759	Telefonun ve posta kutun temiz, fotoğrafların güvende
-760	Buraya dokun: kendisi iner ve kurulur (Android sadece “Güncelle” der)
-761	İndirmek için buraya dokun, sonra kurmak için dosyayı aç
-762	Tam sürüm veya bir soru için buraya dokun
-763	Büyük yeşil düğmeye dokun: Clean Smart seni ekran ekran yönlendirir. 30 gün dolmadan hiçbir şey kalıcı olarak silinmez.
-764	Silinecek e-postalara dokun. Hesabının çöp kutusuna gider (30 gün). Korunan e-posta silinemez.
-765	Silinecek fotoğraflara dokun. Android çöp kutusuna gider (30 gün). Korunan fotoğraf silinemez: önce korumayı kaldır.
-766	Atılacak fotoğraflara dokun. Diğerlerinin hepsi saklanır. Uzun bas: büyük gör.
-767	Kapatmak için dokun
-768	Kaldırmak için dokun
-769	Tekrar kontrol için dokun
-770	Google e-postasındaki «İndir» bağlantılarına dokunman yeterli. Clean Smart her dosyayı Download'a ulaşır ulaşmaz diske kopyalar, diğerleri inerken bile.
-771	Bir gönderene dokun: her zaman at, her zaman tut, bana haber ver, abonelikten çık.
-772	Seçmek için «Sana en çok kim yazıyor» bölümünde bir gönderene dokun
-773	Açmak için bir dosyaya dokun. Saklamak istediklerinin işaretini kaldır.
-774	Saklamak için bir e-postaya dokun.
-775	Korumak (🛡️) veya korumayı kaldırmak için bir e-postaya dokun.
-776	İşaretlemek için bir resme dokun · büyük görmek için uzun bas
-777	Temizlemek için bir satıra dokun. Burada yalnızca bakılır: hiçbir şey değişmez.
-778	Bir fotoğrafa dokunup işaretle, sonra "Temizle". Uzun basınca büyük görünür. Her şey çöpe gider ve geri alabilirsin.
-779	Korumak (🛡️) veya korumayı kaldırmak için bir fotoğrafa dokun. Uzun bas: büyüt.
-780	“Depolama”ya, sonra “Önbelleği temizle”ye dokun, sonra Clean Smart’a dön.
-781	İncelemek için dokun
-782	Görmek için dokun
-783	Her zaman tut
-784	Her zaman at
-785	Tüm dosyalar işlendi mi?
-786	PDF içeren tüm e-postalar
-787	%1 gönderenin tüm e-postaları (en az %2 e-posta) e-posta çöp kutuna gider.
-788	%1 bülten gönderenin tüm e-postaları e-posta çöp kutuna gider (yalnızca incelenenler değil, tüm gelen kutusu).\n\nÇöp kutusundan geri alabilirsin.
-789	Buradaki her şeye e-posta temizliğinde asla dokunulmaz.
-790	Giden her şey 30 gün çöp kutusunda. Hepsini tek dokunuşla geri koyabilirsin.
-791	Tümünü işaretle
-792	Tüm işaretleri kaldır
-793	Seçimi kaldır
-794	Her şey temiz
-795	Hepsini çöp kutusuna at
-796	Hepsini temizle
-797	Her şey çöp kutusundan geçer: geri almak için 30 gün. Ve «Hata yaptım» tek dokunuşla geri alır.
-798	Her şeye baştan başla
-799	Her şeye baştan başlansın mı?
-800	Hepsini geri koy
-801	Hepsini kaydet (tüm gelen kutusu)
-802	Tüm içeriği diske kopyalandı ve doğrulandı. Silmek sonraki için yer açar.\n\nFotoğrafların Google Fotoğraflar'da da kalır.
-803	Her şey yolunda, böyle devam!
-804	Her şey zaten yedeklenmişti 👍
-805	Tüm fotoğrafların USB bellekte veya diskte, yıla göre, kopyasız
-806	Yedeklemeden önce ayıklama
-807	Gönderenler ayıklanıyor
-808	Hızlı ayıklama
-809	Ayıklama bitti!
-810	Ayıkla
-811	Önce ayıkla, en iyisini tut, yalnızca iyi fotoğrafları yedekle, yer aç, sonra e-postaları temizle.
-812	Önce ayıkla, en iyisini tut, yalnızca iyi fotoğrafları yedekle, sonra yer aç.
-813	Önce ayıkla, önemlileri güvene al, sonra kutuyu boşalt. Banka, resmi kurum veya sağlık e-postaları asla atılmaz.
-814	Kaydırarak ayıkla
-815	Gönderenleri ayıkla
-816	Ayıkla, tut, yedekle, yer aç
-817	Ayıkla, önemlileri güvene al, kutuyu boşalt
-818	Ayıkla, koru
-819	Çok aydınlık
-820	Çok küçük
-821	Çok karanlık
-822	Çok büyük
-823	Diskteki kopyanı sildin ve artık hiçbir şey kopyalanmıyor mu? Ekranın altındaki «Her şeye baştan başla (kopyamı sildim)»e dokun, sonra ZIP dosyalarını yeniden başlat.
-824	iPhone'un mu vardı? iCloud fotoğrafların USB bellekte veya diskte
-825	Bağlantılara dokunmak için uygulamadan çıkabilirsin: kopyalama devam eder («Otomatik kopya» bildirimi).
-826	Tür: .zip   ·   Boyut: 2 GB
-827	Bir seferde yalnızca TEK ZIP indir, Wi-Fi'de. İşle, sil, sonra sonrakini indir.
-828	Dosyaları privacy.apple.com'dan indirmen yeterli. Clean Smart her dosyayı Download'a ulaşır ulaşmaz diske kopyalar.
-829	İndiriliyor: %1 / %2
-830	Telefon
-831	Telefon dolu: Galeri çöp kutusunu boşalt, işlenmiş ZIP'leri sil, rehberli temizliği yap. En az 300 MB boş yer gerekir.
-832	Telefon, fotoğraflar ve e-postalar: sana ekran ekran rehberlik ederim
-833	Tek düğme, ve ayıklandı
-834	Önbellek, uygulamaların daha hızlı çalışmak için sakladığı geçici kopyalardır (Facebook görselleri, WhatsApp medyaları, Chrome sayfaları…). Kendiliğinden yeniden oluşur: ne fotoğraf, ne mesaj, ne de şifre kaybedersin. Bir uygulamanın ilk açılışı sadece biraz daha yavaştır.
-835	Bir kelime
-836	Bir sorun mu var? Bana yaz
-837	Bir adres ya da bir isim
-838	Her gönderen için bir kart: TÜM e-postalarını atmak için sola, tutmak için sağa kaydır.
-839	Gönderici başına bir kart: tüm postalarını atmak için sola, tutmak için sağa kaydır.
-840	Önemli olanın bir kopyası SD kart, USB bellek ya da Google Drive'a. Sadece iyi fotoğraflar: asla kopyalar ya da kötüler değil.
-841	Telefonun dışında bir kopya saklanır. Başka bir uygulama (galeri, temizleyici, bulut…) bir dosyayı silerse ya da telefon bozulur veya kaybolursa kopyan yerinde durur.
-842	Sana yazdığında bir bildirim
-843	Her seferinde bir fotoğraf: atmak için sola, tutmak için sağa kaydır
-844	Her seferinde bir fotoğraf: atmak için sola, tutmak için sağa kaydır.
-845	Bir soru, bir sorun, tam sürüm? Bana yaz:
-846	Free adresini ve şifreni kullan.
-847	La Poste adresini ve şifreni kullan.
-848	Orange adresini ve şifreni kullan.
-849	SFR adresini ve şifreni kullan.
-850	Gece 2 civarında yeni fotoğraflar yedekleme klasörüne kopyalanır. Olmazsa bir bildirim seni uyarır.
-851	Tam sürüm
-852	Kurulu sürüm: %1
-853	Boşalt
-854	Çöp kutusu boşaltılsın mı?
-855	Clean Smart çöp kutusunu boşalt
-856	Clean Smart çöp kutusu boşaltılsın mı?
-857	Çöp kutusunu şimdi boşalt
-858	Önbellekleri temizle
-859	Şimdi boşalt
-860	Videolar
-861	Eski mesajlaşma dosyaları (6 aydan eski)
-862	Eski mesajlaşma dosyaları…
-863	Eski e-postalar çöp kutusuna…
-864	Eski indirmeler (6 aydan eski)
-865	Hız
-866	Gör
-867	Izgara olarak gör ›
-868	Listeyi gör ve at
-869	Listeyi gör ve yer aç
-870	İstenmeyen e-postaları gör, sonra çöp kutusuna at
-871	İpuçlarını gör
-872	Dosyaları gör ›
-873	Google alanımı gör
-874	iCloud alanımı gör
-875	Tek tek gör ›
-876	Faturanız
-877	Seyahatler ve rezervasyonlar
-878	Yedek kontrol ediliyor
-879	Disk kontrol ediliyor
-880	Google e-postasında her dosyanın (001, 002, 003…) işlendiğini kontrol et.
-881	Kontrol et, sonra %1 alanını boşalt (istersen)
-882	WhatsApp, LINE, Instagram, TikTok…: alınan veya gönderilen fotoğraf ve videolar
-884	Gözler kapalı
-885	uygulama
+706	Android reddederse («Kısıtlanmış ayar»): telefon ayarlarında Clean Smart sayfasını aç, sağ üstteki ⋮ simgesine, sonra «Kısıtlanmış ayarlara izin ver» seçeneğine dokun.
+707	Bağlantı reddedilirse, Microsoft hesabının güvenlik bölümünde bir uygulama şifresi oluştur (2 adımlı doğrulama gerekir).
+708	Bir şey takılırsa: süreleri ve sorunları içeren önceden doldurulmuş bir posta; fotoğrafların ya da postaların içeriği asla yok. Göndermeden önce okursun.
+709	Yoksa iPhone fotoğrafları yeniden iCloud'a gönderir ve iCloud'da silmek onları iPhone'dan da silebilir.
+710	Yoksa telefon fotoğrafları yeniden Google'a gönderir ve Google'da silmek onları bu telefondan da silebilir.
+711	Kış indirimleri
+712	Sonradan çoğu zaman gereksiz
+714	Telefon deposu
+715	Katı
+716	Adımları sırayla izle. Her adım, yapmadan önce ne yapacağını söyler.
+717	İleri
+718	İleri ›
+719	Yer açmak için bu dosyayı İndirilenler'den kendin sil.
+720	Sil
+721	%1 silinsin mi?
+722	Bu dosya telefondan silinsin mi?
+723	Her dosyayı kopyalanıp doğrulandıktan sonra telefondan sil (önerilen: yer açık kalır)
+724	Kopyaları sil
+725	Boş kayıtları sil
+726	Gmail'de gelen kutusunda kalırlar ve «Korunanlar» etiketi alırlar. Her gece yeniden.
+727	Google Takeout'ta, 1 dakikada
+728	account.apple.com → Uygulamaya özel parolalar → bir tane oluştur.
+729	iPhone'da: Ayarlar › adın › iCloud: «Fotoğraflar»ın kullandığı yer görünür. Ya da icloud.com'a bak. Buraya yaz (GB olarak).
+730	iPhone'da veya icloud.com/photos'ta: fotoğrafları seç, sonra «Sil». «Son Silinenler» albümü onları 30 gün saklar.
+731	Her uygulamanın sayfasında “Depolama”ya, sonra “Önbelleği temizle”ye dokunman gerekir. İstediğin zaman yeniden başlayabilirsin.
+732	Açılan sayfada: Depolama › «Önbelleği temizle». Android bunu ister, Clean Smart senin yerine yapamaz.
+733	Açılan sayfada: “Depolama”ya, sonra “Önbelleği temizle”ye dokun, sonra Clean Smart’a dön.
+734	Telefonda 2-3 GB boş yer yeter: bir seferde tek dosya. Şu an boş: %1.
+735	privacy.apple.com'da, 2 dakikada
+736	privacy.apple.com'da dosyaların adı «iCloud Photos Part 1 of 12»: son sayı (burada 12) dosya sayısıdır. Clean Smart bunu kendisi de okur.
+737	Hesap güvenliği → Uygulama şifresi oluştur, sonra buraya yapıştır.
+738	Güvenlik, başarısız fotoğraflar, tanıtım…
+739	Katılık
+740	BİTTİ
+741	E-posta sağlayıcın
+742	30 günlük deneme süren bitti.
+743	%1 boyutu (GB)
+744	Yazı boyutu
+745	En büyük dosya boyutu: 1 GB veya 2 GB
+746	Geçen süre
+747	Kalan süre
+748	Bitir
+749	Talebi tamamla
+750	Bitti
+751	Kişilerin, bankalar, kamu kurumları, sağlık ve korunan gönderenler baştan işaretli. Diğerlerini işaretle ya da kaldır. Kalkan 🛡️ göndereni sonsuza dek tutar.
+752	iPhone fotoğrafların USB bellekte veya diskte, yıla göre, kopyasız
+753	Son 2 ayın fotoğrafları henüz diskte değil. Google Takeout'tan yeni bir kopya iste, otomatik mod yalnızca yeni fotoğrafları ekler, kopyasız.
+754	Son 2 ayın fotoğrafları henüz diskte değil. Apple'dan yeni bir kopya iste: Clean Smart yalnızca yeni fotoğrafları ekler, kopyasız.
+755	Fotoğrafların güvende
+756	Ayarların ve posta kutun korunacak.
+757	Mesajında uygulamanın adı, sürümü ve telefon modelin zaten var: sadece sorununu yaz. Fransızca yanıt veririm (yanıtımı okumak için çeviri kullan).
+758	Telefonun dolu mu?
+759	Telefonun temiz, fotoğrafların güvende
+760	Telefonun ve posta kutun temiz, fotoğrafların güvende
+761	Buraya dokun: kendisi iner ve kurulur (Android sadece “Güncelle” der)
+762	İndirmek için buraya dokun, sonra kurmak için dosyayı aç
+763	Tam sürüm veya bir soru için buraya dokun
+764	Büyük yeşil düğmeye dokun: Clean Smart seni ekran ekran yönlendirir. 30 gün dolmadan hiçbir şey kalıcı olarak silinmez.
+765	Silinecek e-postalara dokun. Hesabının çöp kutusuna gider (30 gün). Korunan e-posta silinemez.
+766	Silinecek fotoğraflara dokun. Android çöp kutusuna gider (30 gün). Korunan fotoğraf silinemez: önce korumayı kaldır.
+767	Atılacak fotoğraflara dokun. Diğerlerinin hepsi saklanır. Uzun bas: büyük gör.
+768	Kapatmak için dokun
+769	Kaldırmak için dokun
+770	Tekrar kontrol için dokun
+771	Google e-postasındaki «İndir» bağlantılarına dokunman yeterli. Clean Smart her dosyayı Download'a ulaşır ulaşmaz diske kopyalar, diğerleri inerken bile.
+772	Bir gönderene dokun: her zaman at, her zaman tut, bana haber ver, abonelikten çık.
+773	Seçmek için «Sana en çok kim yazıyor» bölümünde bir gönderene dokun
+774	Açmak için bir dosyaya dokun. Saklamak istediklerinin işaretini kaldır.
+775	Saklamak için bir e-postaya dokun.
+776	Korumak (🛡️) veya korumayı kaldırmak için bir e-postaya dokun.
+777	İşaretlemek için bir resme dokun · büyük görmek için uzun bas
+778	Temizlemek için bir satıra dokun. Burada yalnızca bakılır: hiçbir şey değişmez.
+779	Bir fotoğrafa dokunup işaretle, sonra "Temizle". Uzun basınca büyük görünür. Her şey çöpe gider ve geri alabilirsin.
+780	Korumak (🛡️) veya korumayı kaldırmak için bir fotoğrafa dokun. Uzun bas: büyüt.
+781	“Depolama”ya, sonra “Önbelleği temizle”ye dokun, sonra Clean Smart’a dön.
+782	İncelemek için dokun
+783	Görmek için dokun
+784	Her zaman tut
+785	Her zaman at
+786	Tüm dosyalar işlendi mi?
+787	PDF içeren tüm e-postalar
+788	%1 gönderenin tüm e-postaları (en az %2 e-posta) e-posta çöp kutuna gider.
+789	%1 bülten gönderenin tüm e-postaları e-posta çöp kutuna gider (yalnızca incelenenler değil, tüm gelen kutusu).\n\nÇöp kutusundan geri alabilirsin.
+790	Buradaki her şeye e-posta temizliğinde asla dokunulmaz.
+791	Giden her şey 30 gün çöp kutusunda. Hepsini tek dokunuşla geri koyabilirsin.
+792	Tümünü işaretle
+793	Tüm işaretleri kaldır
+794	Seçimi kaldır
+795	Her şey temiz
+796	Hepsini çöp kutusuna at
+797	Hepsini temizle
+798	Her şey çöp kutusundan geçer: geri almak için 30 gün. Ve «Hata yaptım» tek dokunuşla geri alır.
+799	Her şeye baştan başla
+800	Her şeye baştan başlansın mı?
+801	Hepsini geri koy
+802	Hepsini kaydet (tüm gelen kutusu)
+803	Tüm içeriği diske kopyalandı ve doğrulandı. Silmek sonraki için yer açar.\n\nFotoğrafların Google Fotoğraflar'da da kalır.
+804	Her şey yolunda, böyle devam!
+805	Her şey zaten yedeklenmişti 👍
+806	Tüm fotoğrafların USB bellekte veya diskte, yıla göre, kopyasız
+807	Yedeklemeden önce ayıklama
+808	Gönderenler ayıklanıyor
+809	Hızlı ayıklama
+810	Ayıklama bitti!
+811	Ayıkla
+812	Önce ayıkla, en iyisini tut, yalnızca iyi fotoğrafları yedekle, yer aç, sonra e-postaları temizle.
+813	Önce ayıkla, en iyisini tut, yalnızca iyi fotoğrafları yedekle, sonra yer aç.
+814	Önce ayıkla, önemlileri güvene al, sonra kutuyu boşalt. Banka, resmi kurum veya sağlık e-postaları asla atılmaz.
+815	Kaydırarak ayıkla
+816	Gönderenleri ayıkla
+817	Ayıkla, tut, yedekle, yer aç
+818	Ayıkla, önemlileri güvene al, kutuyu boşalt
+819	Ayıkla, koru
+820	Çok aydınlık
+821	Çok küçük
+822	Çok karanlık
+823	Çok büyük
+824	Diskteki kopyanı sildin ve artık hiçbir şey kopyalanmıyor mu? Ekranın altındaki «Her şeye baştan başla (kopyamı sildim)»e dokun, sonra ZIP dosyalarını yeniden başlat.
+825	iPhone'un mu vardı? iCloud fotoğrafların USB bellekte veya diskte
+826	Bağlantılara dokunmak için uygulamadan çıkabilirsin: kopyalama devam eder («Otomatik kopya» bildirimi).
+827	Tür: .zip   ·   Boyut: 2 GB
+828	Bir seferde yalnızca TEK ZIP indir, Wi-Fi'de. İşle, sil, sonra sonrakini indir.
+829	Dosyaları privacy.apple.com'dan indirmen yeterli. Clean Smart her dosyayı Download'a ulaşır ulaşmaz diske kopyalar.
+830	İndiriliyor: %1 / %2
+831	Telefon
+832	Telefon dolu: Galeri çöp kutusunu boşalt, işlenmiş ZIP'leri sil, rehberli temizliği yap. En az 300 MB boş yer gerekir.
+833	Telefon, fotoğraflar ve e-postalar: sana ekran ekran rehberlik ederim
+834	Tek düğme, ve ayıklandı
+835	Önbellek, uygulamaların daha hızlı çalışmak için sakladığı geçici kopyalardır (Facebook görselleri, WhatsApp medyaları, Chrome sayfaları…). Kendiliğinden yeniden oluşur: ne fotoğraf, ne mesaj, ne de şifre kaybedersin. Bir uygulamanın ilk açılışı sadece biraz daha yavaştır.
+836	Bir kelime
+837	Bir sorun mu var? Bana yaz
+838	Bir adres ya da bir isim
+839	Her gönderen için bir kart: TÜM e-postalarını atmak için sola, tutmak için sağa kaydır.
+840	Gönderici başına bir kart: tüm postalarını atmak için sola, tutmak için sağa kaydır.
+841	Önemli olanın bir kopyası SD kart, USB bellek ya da Google Drive'a. Sadece iyi fotoğraflar: asla kopyalar ya da kötüler değil.
+842	Telefonun dışında bir kopya saklanır. Başka bir uygulama (galeri, temizleyici, bulut…) bir dosyayı silerse ya da telefon bozulur veya kaybolursa kopyan yerinde durur.
+843	Sana yazdığında bir bildirim
+844	Her seferinde bir fotoğraf: atmak için sola, tutmak için sağa kaydır
+845	Her seferinde bir fotoğraf: atmak için sola, tutmak için sağa kaydır.
+846	Bir soru, bir sorun, tam sürüm? Bana yaz:
+847	Free adresini ve şifreni kullan.
+848	La Poste adresini ve şifreni kullan.
+849	Orange adresini ve şifreni kullan.
+850	SFR adresini ve şifreni kullan.
+851	Gece 2 civarında yeni fotoğraflar yedekleme klasörüne kopyalanır. Olmazsa bir bildirim seni uyarır.
+852	Tam sürüm
+853	Kurulu sürüm: %1
+854	Boşalt
+855	Çöp kutusu boşaltılsın mı?
+856	Clean Smart çöp kutusunu boşalt
+857	Clean Smart çöp kutusu boşaltılsın mı?
+858	Çöp kutusunu şimdi boşalt
+859	Önbellekleri temizle
+860	Şimdi boşalt
+861	Videolar
+862	Eski mesajlaşma dosyaları (6 aydan eski)
+863	Eski mesajlaşma dosyaları…
+864	Eski e-postalar çöp kutusuna…
+865	Eski indirmeler (6 aydan eski)
+866	Hız
+867	Gör
+868	Izgara olarak gör ›
+869	Listeyi gör ve at
+870	Listeyi gör ve yer aç
+871	İstenmeyen e-postaları gör, sonra çöp kutusuna at
+872	İpuçlarını gör
+873	Dosyaları gör ›
+874	Google alanımı gör
+875	iCloud alanımı gör
+876	Tek tek gör ›
+877	Faturanız
+878	Seyahatler ve rezervasyonlar
+879	Yedek kontrol ediliyor
+880	Disk kontrol ediliyor
+881	Google e-postasında her dosyanın (001, 002, 003…) işlendiğini kontrol et.
+882	Kontrol et, sonra %1 alanını boşalt (istersen)
+883	WhatsApp, LINE, Instagram, TikTok…: alınan veya gönderilen fotoğraf ve videolar
+885	Gözler kapalı
 886	uygulama
-887	hesaplanıyor…
-888	bir yedek klasörü seç
-889	sıkıştırma başarısız
-890	kopya kişi
+887	uygulama
+888	hesaplanıyor…
+889	bir yedek klasörü seç
+890	sıkıştırma başarısız
 891	kopya kişi
-892	kopya
+892	kopya kişi
 893	kopya
-894	fotoğraf arşivinin güvende
-895	son dosya
-896	kopya
+894	kopya
+895	fotoğraf arşivinin güvende
+896	son dosya
 897	kopya
-898	hata
+898	kopya
 899	hata
-900	gönderen
+900	hata
 901	gönderen
-902	posta kutunu temizle
-903	fotoğraflarını yedekle
-904	kayıt
-905	boş kayıt
-906	birleştirilecek kayıt
-907	kayıt
-908	boş kayıt
-909	birleştirilecek kayıt
-910	dosya
-911	dosya kopyalandı
-912	dosya kopyalandı ve doğrulandı
-913	dosya
+902	gönderen
+903	posta kutunu temizle
+904	fotoğraflarını yedekle
+905	kayıt
+906	boş kayıt
+907	birleştirilecek kayıt
+908	kayıt
+909	boş kayıt
+910	birleştirilecek kayıt
+911	dosya
+912	dosya kopyalandı
+913	dosya kopyalandı ve doğrulandı
 914	dosya
-915	dosya kopyalandı
-916	dosya kopyalandı ve doğrulandı
-917	dosya
-918	iCloud Fotoğrafları
-919	%1 sn önce
-920	gün
-921	gün kaldı
-922	gün
-923	gün kaldı
-924	en kolayı
-925	boş · %1 % kullanılıyor
-926	Tam temizlik ile yer aç
-927	açıldı
-928	e-posta
-929	e-posta geri alındı
-930	e-posta
-931	e-posta geri alındı
-932	e-posta çöpte
-933	telefonun gereksiz dosyalarını temizle
-934	numarasız ve e-postasız isim
-935	numarasız ve e-postasız isimler
-936	yeni dosya
+915	dosya
+916	dosya kopyalandı
+917	dosya kopyalandı ve doğrulandı
+918	dosya
+919	iCloud Fotoğrafları
+920	%1 sn önce
+921	gün
+922	gün kaldı
+923	gün
+924	gün kaldı
+925	en kolayı
+926	boş · %1 % kullanılıyor
+927	Tam temizlik ile yer aç
+928	açıldı
+929	e-posta
+930	e-posta geri alındı
+931	e-posta
+932	e-posta geri alındı
+933	e-posta çöpte
+934	telefonun gereksiz dosyalarını temizle
+935	numarasız ve e-postasız isim
+936	numarasız ve e-postasız isimler
 937	yeni dosya
-938	isimsiz numara
+938	yeni dosya
 939	isimsiz numara
-940	adım adım
-941	fotoğraf
-942	tutulan fotoğraf
-943	fotoğraf veya video
-944	çekilen fotoğraf veya video
-945	korunan fotoğraf
-946	fotoğraf
-947	tutulan fotoğraf
-948	fotoğraf veya video
-949	çekilen fotoğraf veya video
-950	korunan fotoğraf
-951	sonra «Sonraki adım»:
-952	seri çekim
+940	isimsiz numara
+941	adım adım
+942	fotoğraf
+943	tutulan fotoğraf
+944	fotoğraf veya video
+945	çekilen fotoğraf veya video
+946	korunan fotoğraf
+947	fotoğraf
+948	tutulan fotoğraf
+949	fotoğraf veya video
+950	çekilen fotoğraf veya video
+951	korunan fotoğraf
+952	sonra «Sonraki adım»:
 953	seri çekim
-954	posta kutunu bağla
-955	%1 içinden geri kazanıldı
-956	fotoğraflarını USB belleğe veya SD karta yedekle
-957	zaten yedeğinde güvende (aynı ad, aynı boyut).\n\nGaleri çöp kutusuna giderler (30 gün geri alınabilir). En yeniler telefonda kalır.
-960	%1 kişiden
-961	fotoğraflarını ayıkla (kopyalar, seri çekimler, bulanıklar)
-962	indirme
+954	seri çekim
+955	posta kutunu bağla
+956	%1 içinden geri kazanıldı
+957	fotoğraflarını USB belleğe veya SD karta yedekle
+958	zaten yedeğinde güvende (aynı ad, aynı boyut).\n\nGaleri çöp kutusuna giderler (30 gün geri alınabilir). En yeniler telefonda kalır.
+961	%1 kişiden
+962	fotoğraflarını ayıkla (kopyalar, seri çekimler, bulanıklar)
 963	indirme
-964	kullanılıyor
-965	video
-966	sıkıştırılmış video
-967	video
-968	sıkıştırılmış video
-969	eski e-posta
+964	indirme
+965	kullanılıyor
+966	video
+967	sıkıştırılmış video
+968	video
+969	sıkıştırılmış video
 970	eski e-posta
-971	«Bozuk dosya»: indirme kesildi. Bu ZIP'i Google e-postasından yeniden indir ve tekrar başlat: kopyalanmış olanlar yeniden kopyalanmaz.
-972	«Yer aç»: telefonda son … içindeki fotoğrafları tut
-973	TUT
-974	AT
-975	HIZLI BUL
-976	Güvende
-977	Temizlenecek
-978	Sen karar ver
-979	Karar senin
-980	Diskteki kopyanı sildiysen bunu kullan: Clean Smart kopyaladıklarını unutur ve sonraki ZIP dosyası tamamen yeniden kopyalanır.\n\nSeçilen disk ve ayarların korunur. Diskte veya %1 tarafında hiçbir şey silinmez.
-981	İyi çalışıyor: bekleyebilirsin
-982	Yazılamıyor
-983	Elektrik
-984	Adım %1 / %2
-985	atılacak
-986	az önce
-987	%1 içinde geri kazanılabilir
-988	öğe
+971	eski e-posta
+972	«Bozuk dosya»: indirme kesildi. Bu ZIP'i Google e-postasından yeniden indir ve tekrar başlat: kopyalanmış olanlar yeniden kopyalanmaz.
+973	«Yer aç»: telefonda son … içindeki fotoğrafları tut
+974	TUT
+975	AT
+976	HIZLI BUL
+977	Güvende
+978	Temizlenecek
+979	Sen karar ver
+980	Karar senin
+981	Diskteki kopyanı sildiysen bunu kullan: Clean Smart kopyaladıklarını unutur ve sonraki ZIP dosyası tamamen yeniden kopyalanır.\n\nSeçilen disk ve ayarların korunur. Diskte veya %1 tarafında hiçbir şey silinmez.
+982	İyi çalışıyor: bekleyebilirsin
+983	Yazılamıyor
+984	Elektrik
+985	Adım %1 / %2
+986	atılacak
+987	az önce
+988	%1 içinde geri kazanılabilir
 989	öğe
-990	… ve aynı türden %1 e-posta daha (işaretli).
-991	‹ Geri
-992	ℹ️ %1 hatasız okundu. Kopyanın parmak izleri artık bu telefonda değil: karşılaştırma yapılamıyor.
-993	↩️ %1 gelen kutusunda
-994	↩️ %1 posta kesintiden önce yedeklenmişti: kaldığı yerden devam edildi.
-995	↩️ %1 galeriye geri konuldu
-996	↩️ %1 yerine geri konuldu
-997	↩️ Geri al
-998	↩️ Bugünkü temizliği geri al
-999	↩️ Hata yaptım: %1 geri koy
-1000	↩️ Galeriye geri koy
-1001	↩️ E-postalar geri alındı (tanıtım)
-1002	↩️ Temizlik geri alındı (demo)
-1003	↩️ %1 gelen kutuma geri koy
-1004	↩️ E-postaları geri al
-1005	↩️ Bunları yeniden dene
-1006	↩️ Her şeyi yerine koy
-1007	↩️ Yarıda kalan posta yedeği kaldığı yerden devam eder.
-1008	⏳ Download'da sonraki dosya bekleniyor. E-postadaki «İndir» bağlantılarına dokun.
-1009	⏳ Download'da sonraki dosya bekleniyor…
-1010	⏳ kopyalanıyor…
-1011	⏳ sonra
-1012	⏸️ Devre dışı bırak (Android sayfası)
-1013	⏹ Durdur
-1014	☁️ Bulut klasörü (%1): kopya %1 uygulaması tarafından gönderilir. Wi-Fi’yi açık tut ve bitmesini bekle: USB belleğe göre daha yavaştır.
-1015	☁️ Bulut da olur: açılan pencerede OneDrive, Dropbox, Google Drive veya Nextcloud klasörü seç (sunuluyorsa).
-1016	☑️ Tümünü işaretle
-1017	⚙️ Uygulama önbelleği ve sistem dosyaları
-1018	⚙️ Seçenekler
-1019	⚠ Android hiçbir kaydı silmedi. Elle silmek için Android'in Kişiler uygulamasını aç.
-1020	⚠️ %1: yeniden başlatılacak.\n
-1021	⚠️ %1 hatalı: devam etmeden önce «yeniden başlatılacak» işaretli ZIP'leri yeniden başlat.
-1022	⚠️ %1 posta yedeklenemedi
-1023	⚠️ %1 e-posta atlandı (indirmesi çok yavaş ya da okunamıyor): bu adımı daha sonra tekrar çalıştır.
-1024	⚠️ %1 yedeklenemedi: telefonda kalıyor.
-1025	⚠️ Diskteki %1 artık aynı değil veya okunamıyor:\n
-1026	⚠️ Bu gece yedek yok
-1027	⚠️ Dosya %1 yeniden yapılacak
-1028	⚠️ Yaklaşık %1 gerekiyor, %2 kaldı. Başlayabilirsin: dolunca başka bir disk takarsın ve kopyasız devam ederiz.
-1029	⚠️ Kopyalama durdu: %1\n\nHiçbir şey kaybolmaz: otomatik modu yeniden başlat, kopyasız devam ederiz.
-1030	⚠️ Yedek klasörüne erişilemiyor (bellek ya da kart çıkarıldı mı?): hiçbir şey silinmedi.
-1031	⚠️ Başlamıyoruz
-1032	⚠️ Gece yedeği
-1033	⚠️ bozuk: e-postadan yeniden indir, kendiliğinden kopyalanacak
-1034	⚠️ disk dolu
-1035	⚠️ başlamadı
-1036	⚠️ yeniden başlatılacak
-1037	⚠️ yeniden başlatılacak (%1)
-1038	⚡ Otomatik modu aç
-1039	⚡ Hepsini benim için yap
-1040	⚡ Postalar daha hızlı yedekleniyor ve kum saati gerçekten hareket ediyor.
-1041	⚡ Hepsini otomatik temizle
-1042	⛔ Kopya tam değil (bozuk dosya, yeniden başlatılacak veya henüz kopyalanmadı). Önce kopyayı bitir: %1 tarafında hiçbir şey silme.
-1043	✅ %1: %2 geri kazanıldı
-1044	✅ %1: bitti ve doğrulandı.\n
-1045	✅ %1 kopya silindi
-1046	✅ %1 kişi birleştirildi
-1047	✅ %1 kişi silindi
-1048	✅ %1 boş kişi silindi
-1049	✅ %1 e-posta çöp kutusuna taşındı
-1050	✅ %1 e-posta kaydedildi · %2 PDF · CleanSmart/Mails/index.html arşivi güncel
-1051	✅ %1 önemli e-posta güvende · %2 PDF toplandı · index.html arşivi güncel
-1052	✅ %1 e-posta güvende · %2 PDF toplandı · index.html arşivi güncel
-1053	✅ %1 yeni fotoğraf yedeklendi
-1054	✅ %1 fotoğraf güvene kopyalandı
-1055	✅ %1 · %2 süredir
-1056	✅ %1 güvende
-1057	✅ 312 önemli e-posta güvende (tanıtım)
-1058	✅ 7.958 iyi fotoğraf yedeklendi (tanıtım)
-1059	✅ «%1» üzerinde yeterli yer var.
-1060	✅ Posta kutusu bağlandı
-1061	✅ Disk kontrol edildi: %1 yeniden okundu, hiçbiri bozuk değil.
-1062	✅ Kopyalar silindi (tanıtım)
-1063	✅ Kişiler birleştirildi (demo)
-1064	✅ Kişiler silindi (demo)
-1065	✅ Boş kişiler silindi (demo)
-1066	✅ Dosya %1 bitti
-1067	✅ Diskteki kopya tam ve doğrulandı.
-1068	✅ E-postalar kaydedildi (tanıtım)
-1069	✅ Güvene alma tamamlandı (demo)
-1070	✅ Her şey mükemmel
-1071	✅ kopya tam ve doğrulandı\n✅ telefon yedeklemesi kapatıldı\n✅ fotoğraflar diskte kontrol edildi\n\n%1 açılsın mı? Neyi sileceğini sen seçersin.
-1072	✅ kopyalandı ve doğrulandı
-1073	✅ kopyalandı, doğrulandı, telefondan silindi
-1074	✉️ %1 atıldı · posta kutunda %2 açıldı
-1075	✉️ %1 e-posta
-1076	✉️ %1 e-posta («Mails Gmail» klasörü, index.html'i aç)\n
-1077	✉️ Posta kutusu
-1078	✉️ E-POSTA: HANGİ GÖNDERENLER
-1079	✉️ E-postalar
-1080	✉️ %1 e-postaları
-1081	✉️ Risksiz e-postalar
-1082	✋ Hepsini sakla, ayıklama (%1)
-1083	✋ Hepsini sakla, ayıklama ›
-1084	✓ %1 seçildi
-1085	✓ Tamam
-1086	✨ %1 açıldı (Galeri çöp kutusunda 30 gün geri alınabilir)
-1087	✨ %1 e-posta çöp kutusuna taşındı
-1088	✨ %1 çöp kutusuna taşındı (tanıtım)
-1089	✨ %1 e-posta çöp kutuna taşındı («E-postaları geri al» ile geri alınabilir)
-1090	✨ %1 temizlendi · %2 açıldı
-1091	✨ %1 eski e-posta çöp kutusuna (önemliler korundu)
-1092	✨ 1.249 e-posta çöp kutusuna (tanıtım)
-1093	✨ 1,1 GB açıldı (tanıtım)
-1094	✨ 6,4 GB açıldı (tanıtım)
-1095	✨ Tamam: her pazar risksiz temizlik kendiliğinden yapılacak.
-1096	✨ Her pazar bunu kendim yapayım mı?
-1097	✨ E-postalar çöp kutusuna (tanıtım)
-1098	✨ Otomatik pazar temizliği
-1099	✨ Tam temizlik
-1100	✨ Rehberli tam temizlik
-1101	✨ Pazar temizliği
-1102	✨ Yenilikler: %1
-1103	✨ Eski e-postalar çöp kutusuna (tanıtım)
-1104	❓ İsimsiz numaralar
-1105	❓ Her ekranın üstündeki küçük "?" ne işe yaradığını açıklar.
-1106	❤️ Telefon sağlığı: %1 / 100
-1107	➕ Bu kelimeyi ekle
-1108	➕ Bu göndereni ekle
-1109	⬅ Sola kaydır: tüm e-postaları çöp kutusuna   ·   Sağa kaydır: tutulur ➡
-1110	⬅ Atmak için sola kaydır   ·   Tutmak için sağa kaydır ➡
-1111	⬇️ %1 sürüyor: bitince kopyalama başlayacak.
-1112	⬜ Tüm işaretleri kaldır
-1113	⭐ %1 koru
-1116	🍏 iCloud fotoğraflarım
-1117	🍏 Yeni bir iCloud kopyası zamanı
-1118	🍏 iCloud Fotoğrafları'ndan ayrıl
-1119	🎁 Tam temizliğin sonunda bir bonus: “Hepsini benim için yap” yüzde 100 otomatik kalır.
-1120	🎁 Deneme sürümü · %1
-1121	🎉 Toplam %1 açıldı
-1122	🎉 50 MB’ı aşan önbellek yok: temizlenecek bir şey yok.
-1123	🎉 Gereksiz dosya yok: telefon temiz!
-1124	🎉 Burada atılacak e-posta yok.
-1125	🎉 Unutulmuş uygulama yok: hepsini kullanıyorsun!
-1126	🎉 Burada artık hiçbir şey yok.
-1127	🎉 Temizlenecek bir şey yok, her şey temiz!
-1128	🎉 Bitti!
-1129	🎉 Bitti: %1 kopyalandı ve doğrulandı. Diskte toplam: %2 ve %3.
-1130	🎉 Tüm dosyalar tamam
-1131	🎬 Tanıtım
-1132	🎬 TANITIM MODU: telefonda hiçbir şeye dokunulmaz
-1133	🎬 Tanıtım modu: telefonda hiçbir şeye dokunulmaz
-1134	🏭 Telefonla gelenler
-1135	🏭 Uygulamalarım: telefonla gelen ve hiç açmadığın uygulamalar için yeni bir sekme.
-1136	👀 Her düğme önce e-posta listesini gösterir: tutmak istediklerinin işaretini kaldırır, sonra onaylarsın.
-1137	👀 E-postalarını şimdi gör ve at
-1138	👁️ Bir çöpü boşaltmadan önce içinde ne olduğunu görebilirsin.
-1139	👁️ Oku
-1140	👁️ Gör
-1141	👁️ İçindekileri gör
-1142	👆 Attığın gönderenler
-1143	👆 Gönderenler ayıklanıyor
-1144	👆 Hızlı ayıklama
-1145	👉 +%1 puan: %2
-1146	👉 Şimdi: Google e-postasında %1 dosyasını indir (Wi-Fi'de). Sonra yeşil düğmeye dokun ve İndirilenler'den seç.
-1147	👉 Şimdi: privacy.apple.com'da «Part %1» dosyasını indir (Wi-Fi'de). Sonra yeşil düğmeye dokun ve İndirilenler'den seç.
-1148	👉 Sağlık halkasının altında dokunulabilir bir öneri: dokun, puan kazanman için seni doğru ekrana götüreyim.
-1149	👉 Şimdi yapılacak
-1150	👉 indirilip işlenecek
-1151	👍 Zaten en son sürüm sende (%1)
-1152	👤 Gönderenler
-1153	👯 Yinelenen dosyalar (belgeler, müzik…), kazanılan alanın “📈 Geçmişim”i ve buluta yedekleme.
-1154	👯 Kopya e-postalar
-1155	💡 Yardım
-1156	💡 İpucu: artık almamak için abonelikten çık («Sana en çok kim yazıyor» listesindeki düğme).
-1157	💡 Takılırsan
-1158	💡 Takılırsan: tüm ipuçları
-1159	💬 LINE, Instagram, TikTok, Facebook, Snapchat… fotoğraf ve videoları artık « Mesajlaşma medyası » içinde.
-1160	💬 Eski mesajlaşma dosyaları (WhatsApp, Telegram) artık “Telefon”da görünüyor.
-1161	💬 Bir sorun mu var? Bana yaz
-1162	💾 «%2» üzerinde %1
-1163	💾 Gece yedeği
-1164	💾 %1 kaydet
-1165	💾 Tüm fotoğraflarımı yedekle
-1166	💾 E-postaları kaydet
-1167	📁 Önce klasörü seç
-1168	📁 Yedekleme klasörünü seç
-1169	📁 Bir klasör seç
-1170	📁 CleanSmart / Mails: e-postanın tamamı (.eml)\n📕 CleanSmart / PDF: tüm PDF'ler bir arada\n📎 CleanSmart / Pieces jointes: diğer dosyalar
-1171	📁 Yedekleme klasörü kaydedildi
-1172	📂 Bir ZIP dosyası işle
-1173	📂 Bir ZIP dosyasını elle işle
-1174	📅 Aylık raporun
-1175	📇 Kişilerimi aç
-1176	📇 Gör ve seç
-1177	📈 Geçmişim
-1178	📊 Yeni: «Yerim nereye gidiyor?». Bir halka ve çubuklar: fotoğraflar, videolar, uygulamalar, önbellekler… Temizlemek için bir satıra dokun.
-1179	📊 Yerim nereye gidiyor?
-1180	📊 Çubuğun altındaki küçük pano her şeyin iyi çalıştığını gösterir.
-1181	📎 Büyük e-postalar
-1182	📕 PDF'leri işaretle
-1183	📕 PDF İndirilenler / Clean Smart'a kaydedildi
-1184	📕 Anı PDF'i oluşturuldu (tanıtım)
-1185	📖 Kullanım kılavuzu
-1186	📖 Kullanım kılavuzunu gör
-1187	📤 Gönder (%1)
-1188	📦 En büyükler
-1189	📦 Google Fotoğraflar'dan ayrıl
-1190	📦 Yeni Google kopyan hazır olabilir
-1191	📧 Google e-postasını aç
-1192	📰 Bültenler ve reklamlar
-1193	📱 Uygulamalarım
-1194	📱 Google Fotoğraflar uygulamasını aç
-1195	📱 Telefon
-1196	📱 Telefon neredeyse dolu
-1197	📵 Numarasız ve e-postasız isimler
-1198	📸 %1 fotoğraf ve %2 video kopyalandı ve doğrulandı, yıla göre düzenlendi\n
-1199	📸 FOTOĞRAFLAR: HANGİ KLASÖRLER
-1200	📸 Fotoğraflar
-1201	🔄 %1 ve %2 bir sonraki temizlikte yeniden önerilecek.
-1202	🔄 Yeniden incele
-1203	🔄 Yeniden ara
-1204	🔄 Her şeye baştan başla (kopyamı sildim)
-1205	🔍 Posta kutumu incele
-1206	🔍 Telefonumu incele
-1207	🔍 Ekli e-postaları ara
-1208	🔍 Başla
-1209	🔎 Diski kontrol et (her fotoğrafı yeniden okur)
-1210	🔑 Şifreyi değiştir
-1211	🔑 E-posta hizmetin kayıtlı şifreyi reddediyor
-1212	🔒 Şifren telefonunda şifreli kalır. Yalnızca e-posta sağlayıcının sunucusuna gönderilir.
-1213	🔓 İzin ver
-1214	🔓 Dosyalara erişime izin ver
-1215	🔓 Daha fazlası için bir izin
-1216	🔓 Bir izin, yalnızca bir kez
-1217	🔓 Yalnızca bir kez: Clean Smart'ın Download klasörünü görmesi için «Tüm dosyalara erişim»e izin ver. Yalnızca %1 dosyalarını okur.
-1218	🔔 Son güvene almandan beri %1 öğe daha korudun: kopyalamak için çalıştır.
-1219	🔔 %1 e-postası
-1220	🔔 Sana yazdığında haber verilecek
-1221	🔔 Önbellekler 1 GB’ı aşarsa ayda bir hatırlatma ve widget’ta “🧊 Önbellek” düğmesi.
-1222	🔤 E-postada geçen kelimeler
-1223	🕰️ Eski e-postalar
-1224	🕰️ Eski e-postalar (önemliler korunur)
-1225	🗑️ Yakında kalıcı olarak silinecek
-1226	🗑️ Çöp kutusu boşaltıldı: %1 kalıcı olarak kazanıldı
-1227	🗑️ Çöp kutusunda
-1228	🗑️ Kaldır
-1229	🗑️ Sil
-1230	🗑️ %1 fotoğrafı sil
-1231	🗑️ Dosya telefondan silindi: sonraki için yer açıldı
-1232	🗑️ «Her zaman at» gönderenlerim
-1233	🗑️ %1 e-postayı çöp kutusuna taşı
-1234	🗑️ %1 çöp kutusuna at
-1235	🗑️ Silmek için %1 aç
-1236	🗑️ Fotoğraflar yakında kalıcı olarak silinecek
-1237	🗑️ E-postaları her gece çöp kutusuna gidecek
-1238	🗑️ %1 sil
-1239	🗑️ Bu ZIP'i telefondan sil (önerilen)
-1240	🗑️ Her zaman at: %1   🛡️ Her zaman tut: %2   🔔 Bana haber ver: %3
-1241	🗑️ Kalıcı olarak boşalt
-1242	🗑️ Çöpü boşalt (%1)
-1243	🗜️ Sıkıştır (%1)
-1244	😴 3 aydır açılmadı
-1245	🚨 %1 önemli posta GÜVENDE DEĞİL
-1246	🚨 Dikkat: %1 önemli posta yedeklenemedi.
-1247	🚨 Önemli bir posta yedeklenemezse uyarılırsın ve yeniden deneyebilirsin.
-1248	🚫 Abonelikten çık
-1250	🛟 Güvene al
-1251	🛟 Önemli olanı güvene al
-1252	🛟 Yeni: “Güvene al”. Korunacak fotoğraf ve e-postaları seçersin, diğer uygulamalardan bile, 🛡️ kalkanıyla asla silinmezler.
-1253	🛟 Hiçbir şey kaybolmadı
-1254	🛟 Güvende: diğer uygulamalardan bile korunur
-1255	🛡️ %1 (favori yapıldı)
-1256	🛡️ %1 e-postanın «Korunanlar» klasörüne konuldu
-1257	🛡️ Clean Smart zaten koruyor
-1258	🛡️ Önemli gönderen (banka, resmi kurum, sağlık…): e-postaları asla atılmaz.
-1259	🛡️ Silme düğmesi, kopya tamamlandığında ve 1 ile 2 numaralı kutular işaretlendiğinde görünür.
-1260	🛡️ Bankandan, resmi kurumlardan veya sağlıktan gelen e-postalar asla çöp kutusuna gitmez.
-1261	🛡️ Korunan listem
-1262	🛡️ Korunanlarım
-1263	🛡️ Kopya kontrol edilmeden %1 asla boşaltılmaz: önce ilk kutuyu işaretle.
-1264	🛡️ Koru
-1265	🛡️ Koru (%1)
-1266	🛡️ Önemli e-postalarımı yerleştir
-1267	🛡️ E-postaları asla atılmayacak
-1268	🛡️ Korunanlarımı gör
-1269	🤖 Fotoğraflarının otomatik kopyası
-1270	🤖 Otomatik modu başlat
-1271	🤖 Tamamen otomatik (en kolayı)
-1272	🧊 Bonus: uygulamalarının önbellekleri
-1273	🧊 Önbellek
-1274	🧊 Uygulamalarının önbellekleri
-1275	🧊 Yeni: “Önbellekleri temizle” (Facebook, WhatsApp, Chrome…). Yer açmak için seni uygulama uygulama yönlendiririm.
-1276	🧊 Önbelleklerin %1 yer kaplıyor
-1277	🧊 Önbellekleri temizle
-1278	🧊 Önbellekleri adım adım temizle
-1279	🧊 Önbelleğini temizle
-1280	🧩 Daha eksiksiz kişiler: birleştirilecek kayıtlar (hiçbir şey silinmez), boş kayıtlar, isimsiz numaralar.
-1281	🧩 Kişileri birleştir
-1282	🧬 %1 kopya ve 🎞️ %2 seri çekim fotoğrafı ayrıldı\n
-1283	🧬 kopyalar   🎞️ başarısız seri çekimler\n📱 ekran görüntüleri   🎬 büyük videolar\n💬 WhatsApp medyası   👥 kopya kişiler\n✉️ bültenler ve büyük e-postalar
-1284	🧭 Temizlik
-1285	🧭 E-posta temizliği
-1286	🧭 Rehberli temizlik
-1287	🧹 Gereksiz dosyalar
-1288	🧹 %1 at, gerisini sakla
-1289	🧹 %1 e-postalarını at
-1290	🧹 Güvenli temizlik
-1291	🧹 E-postalar bu gece ayıklandı
-1292	🧹 %1 çöp kutusuna at
-1293	🧹 Daha eksiksiz temizlik: ekran kayıtları, çift RAW + JPEG fotoğraflar, en büyük dosyalar ve Xiaomi Galeri çöp kutusu. Hiçbir şey önceden işaretli değil: sen karar verirsin.
-1294	🧹 Güvenli temizlik
-1295	🧹 Güvenli temizlik: bültenler, bildirimler, kopyalar
-1296	🧹 Bunların hepsini temizle
-1297	🧹 Temizle · %1
-1298	🧹 Temizle · %1 · %2
-1299	🧹 Telefon
+990	öğe
+991	… ve aynı türden %1 e-posta daha (işaretli).
+992	‹ Geri
+993	ℹ️ %1 hatasız okundu. Kopyanın parmak izleri artık bu telefonda değil: karşılaştırma yapılamıyor.
+994	↩️ %1 gelen kutusunda
+995	↩️ %1 posta kesintiden önce yedeklenmişti: kaldığı yerden devam edildi.
+996	↩️ %1 galeriye geri konuldu
+997	↩️ %1 yerine geri konuldu
+998	↩️ Geri al
+999	↩️ Bugünkü temizliği geri al
+1000	↩️ Hata yaptım: %1 geri koy
+1001	↩️ Galeriye geri koy
+1002	↩️ E-postalar geri alındı (tanıtım)
+1003	↩️ Temizlik geri alındı (demo)
+1004	↩️ %1 gelen kutuma geri koy
+1005	↩️ E-postaları geri al
+1006	↩️ Bunları yeniden dene
+1007	↩️ Her şeyi yerine koy
+1008	↩️ Yarıda kalan posta yedeği kaldığı yerden devam eder.
+1009	⏳ Download'da sonraki dosya bekleniyor. E-postadaki «İndir» bağlantılarına dokun.
+1010	⏳ Download'da sonraki dosya bekleniyor…
+1011	⏳ kopyalanıyor…
+1012	⏳ sonra
+1013	⏸️ Devre dışı bırak (Android sayfası)
+1014	⏹ Durdur
+1015	☁️ Bulut klasörü (%1): kopya %1 uygulaması tarafından gönderilir. Wi-Fi’yi açık tut ve bitmesini bekle: USB belleğe göre daha yavaştır.
+1016	☁️ Bulut da olur: açılan pencerede OneDrive, Dropbox, Google Drive veya Nextcloud klasörü seç (sunuluyorsa).
+1017	☑️ Tümünü işaretle
+1018	⚙️ Uygulama önbelleği ve sistem dosyaları
+1019	⚙️ Seçenekler
+1020	⚠ Android hiçbir kaydı silmedi. Elle silmek için Android'in Kişiler uygulamasını aç.
+1021	⚠️ %1: yeniden başlatılacak.\n
+1022	⚠️ %1 hatalı: devam etmeden önce «yeniden başlatılacak» işaretli ZIP'leri yeniden başlat.
+1023	⚠️ %1 posta yedeklenemedi
+1024	⚠️ %1 e-posta atlandı (indirmesi çok yavaş ya da okunamıyor): bu adımı daha sonra tekrar çalıştır.
+1025	⚠️ %1 yedeklenemedi: telefonda kalıyor.
+1026	⚠️ Diskteki %1 artık aynı değil veya okunamıyor:\n
+1027	⚠️ Bu gece yedek yok
+1028	⚠️ Dosya %1 yeniden yapılacak
+1029	⚠️ Yaklaşık %1 gerekiyor, %2 kaldı. Başlayabilirsin: dolunca başka bir disk takarsın ve kopyasız devam ederiz.
+1030	⚠️ Kopyalama durdu: %1\n\nHiçbir şey kaybolmaz: otomatik modu yeniden başlat, kopyasız devam ederiz.
+1031	⚠️ Yedek klasörüne erişilemiyor (bellek ya da kart çıkarıldı mı?): hiçbir şey silinmedi.
+1032	⚠️ Başlamıyoruz
+1033	⚠️ Gece yedeği
+1034	⚠️ bozuk: e-postadan yeniden indir, kendiliğinden kopyalanacak
+1035	⚠️ disk dolu
+1036	⚠️ başlamadı
+1037	⚠️ yeniden başlatılacak
+1038	⚠️ yeniden başlatılacak (%1)
+1039	⚡ Otomatik modu aç
+1040	⚡ Hepsini benim için yap
+1041	⚡ Postalar daha hızlı yedekleniyor ve kum saati gerçekten hareket ediyor.
+1042	⚡ Hepsini otomatik temizle
+1043	⛔ Kopya tam değil (bozuk dosya, yeniden başlatılacak veya henüz kopyalanmadı). Önce kopyayı bitir: %1 tarafında hiçbir şey silme.
+1044	✅ %1: %2 geri kazanıldı
+1045	✅ %1: bitti ve doğrulandı.\n
+1046	✅ %1 kopya silindi
+1047	✅ %1 kişi birleştirildi
+1048	✅ %1 kişi silindi
+1049	✅ %1 boş kişi silindi
+1050	✅ %1 e-posta çöp kutusuna taşındı
+1051	✅ %1 e-posta kaydedildi · %2 PDF · CleanSmart/Mails/index.html arşivi güncel
+1052	✅ %1 önemli e-posta güvende · %2 PDF toplandı · index.html arşivi güncel
+1053	✅ %1 e-posta güvende · %2 PDF toplandı · index.html arşivi güncel
+1054	✅ %1 yeni fotoğraf yedeklendi
+1055	✅ %1 fotoğraf güvene kopyalandı
+1056	✅ %1 · %2 süredir
+1057	✅ %1 güvende
+1058	✅ 312 önemli e-posta güvende (tanıtım)
+1059	✅ 7.958 iyi fotoğraf yedeklendi (tanıtım)
+1060	✅ «%1» üzerinde yeterli yer var.
+1061	✅ Posta kutusu bağlandı
+1062	✅ Disk kontrol edildi: %1 yeniden okundu, hiçbiri bozuk değil.
+1063	✅ Kopyalar silindi (tanıtım)
+1064	✅ Kişiler birleştirildi (demo)
+1065	✅ Kişiler silindi (demo)
+1066	✅ Boş kişiler silindi (demo)
+1067	✅ Dosya %1 bitti
+1068	✅ Diskteki kopya tam ve doğrulandı.
+1069	✅ E-postalar kaydedildi (tanıtım)
+1070	✅ Güvene alma tamamlandı (demo)
+1071	✅ Her şey mükemmel
+1072	✅ kopya tam ve doğrulandı\n✅ telefon yedeklemesi kapatıldı\n✅ fotoğraflar diskte kontrol edildi\n\n%1 açılsın mı? Neyi sileceğini sen seçersin.
+1073	✅ kopyalandı ve doğrulandı
+1074	✅ kopyalandı, doğrulandı, telefondan silindi
+1075	✉️ %1 atıldı · posta kutunda %2 açıldı
+1076	✉️ %1 e-posta
+1077	✉️ %1 e-posta («Mails Gmail» klasörü, index.html'i aç)\n
+1078	✉️ Posta kutusu
+1079	✉️ E-POSTA: HANGİ GÖNDERENLER
+1080	✉️ E-postalar
+1081	✉️ %1 e-postaları
+1082	✉️ Risksiz e-postalar
+1083	✋ Hepsini sakla, ayıklama (%1)
+1084	✋ Hepsini sakla, ayıklama ›
+1085	✓ %1 seçildi
+1086	✓ Tamam
+1087	✨ %1 açıldı (Galeri çöp kutusunda 30 gün geri alınabilir)
+1088	✨ %1 e-posta çöp kutusuna taşındı
+1089	✨ %1 çöp kutusuna taşındı (tanıtım)
+1090	✨ %1 e-posta çöp kutuna taşındı («E-postaları geri al» ile geri alınabilir)
+1091	✨ %1 temizlendi · %2 açıldı
+1092	✨ %1 eski e-posta çöp kutusuna (önemliler korundu)
+1093	✨ 1.249 e-posta çöp kutusuna (tanıtım)
+1094	✨ 1,1 GB açıldı (tanıtım)
+1095	✨ 6,4 GB açıldı (tanıtım)
+1096	✨ Tamam: her pazar risksiz temizlik kendiliğinden yapılacak.
+1097	✨ Her pazar bunu kendim yapayım mı?
+1098	✨ E-postalar çöp kutusuna (tanıtım)
+1099	✨ Otomatik pazar temizliği
+1100	✨ Tam temizlik
+1101	✨ Rehberli tam temizlik
+1102	✨ Pazar temizliği
+1103	✨ Yenilikler: %1
+1104	✨ Eski e-postalar çöp kutusuna (tanıtım)
+1105	❓ İsimsiz numaralar
+1106	❓ Her ekranın üstündeki küçük "?" ne işe yaradığını açıklar.
+1107	❤️ Telefon sağlığı: %1 / 100
+1108	➕ Bu kelimeyi ekle
+1109	➕ Bu göndereni ekle
+1110	⬅ Sola kaydır: tüm e-postaları çöp kutusuna   ·   Sağa kaydır: tutulur ➡
+1111	⬅ Atmak için sola kaydır   ·   Tutmak için sağa kaydır ➡
+1112	⬇️ %1 sürüyor: bitince kopyalama başlayacak.
+1113	⬜ Tüm işaretleri kaldır
+1114	⭐ %1 koru
+1117	🍏 iCloud fotoğraflarım
+1118	🍏 Yeni bir iCloud kopyası zamanı
+1119	🍏 iCloud Fotoğrafları'ndan ayrıl
+1120	🎁 Tam temizliğin sonunda bir bonus: “Hepsini benim için yap” yüzde 100 otomatik kalır.
+1121	🎁 Deneme sürümü · %1
+1122	🎉 Toplam %1 açıldı
+1123	🎉 50 MB’ı aşan önbellek yok: temizlenecek bir şey yok.
+1124	🎉 Gereksiz dosya yok: telefon temiz!
+1125	🎉 Burada atılacak e-posta yok.
+1126	🎉 Unutulmuş uygulama yok: hepsini kullanıyorsun!
+1127	🎉 Burada artık hiçbir şey yok.
+1128	🎉 Temizlenecek bir şey yok, her şey temiz!
+1129	🎉 Bitti!
+1130	🎉 Bitti: %1 kopyalandı ve doğrulandı. Diskte toplam: %2 ve %3.
+1131	🎉 Tüm dosyalar tamam
+1132	🎬 Tanıtım
+1133	🎬 TANITIM MODU: telefonda hiçbir şeye dokunulmaz
+1134	🎬 Tanıtım modu: telefonda hiçbir şeye dokunulmaz
+1135	🏭 Telefonla gelenler
+1136	🏭 Uygulamalarım: telefonla gelen ve hiç açmadığın uygulamalar için yeni bir sekme.
+1137	👀 Her düğme önce e-posta listesini gösterir: tutmak istediklerinin işaretini kaldırır, sonra onaylarsın.
+1138	👀 E-postalarını şimdi gör ve at
+1139	👁️ Bir çöpü boşaltmadan önce içinde ne olduğunu görebilirsin.
+1140	👁️ Oku
+1141	👁️ Gör
+1142	👁️ İçindekileri gör
+1143	👆 Attığın gönderenler
+1144	👆 Gönderenler ayıklanıyor
+1145	👆 Hızlı ayıklama
+1146	👉 +%1 puan: %2
+1147	👉 Şimdi: Google e-postasında %1 dosyasını indir (Wi-Fi'de). Sonra yeşil düğmeye dokun ve İndirilenler'den seç.
+1148	👉 Şimdi: privacy.apple.com'da «Part %1» dosyasını indir (Wi-Fi'de). Sonra yeşil düğmeye dokun ve İndirilenler'den seç.
+1149	👉 Sağlık halkasının altında dokunulabilir bir öneri: dokun, puan kazanman için seni doğru ekrana götüreyim.
+1150	👉 Şimdi yapılacak
+1151	👉 indirilip işlenecek
+1152	👍 Zaten en son sürüm sende (%1)
+1153	👤 Gönderenler
+1154	👯 Yinelenen dosyalar (belgeler, müzik…), kazanılan alanın “📈 Geçmişim”i ve buluta yedekleme.
+1155	👯 Kopya e-postalar
+1156	💡 Yardım
+1157	💡 İpucu: artık almamak için abonelikten çık («Sana en çok kim yazıyor» listesindeki düğme).
+1158	💡 Takılırsan
+1159	💡 Takılırsan: tüm ipuçları
+1160	💬 LINE, Instagram, TikTok, Facebook, Snapchat… fotoğraf ve videoları artık « Mesajlaşma medyası » içinde.
+1161	💬 Eski mesajlaşma dosyaları (WhatsApp, Telegram) artık “Telefon”da görünüyor.
+1162	💬 Bir sorun mu var? Bana yaz
+1163	💾 «%2» üzerinde %1
+1164	💾 Gece yedeği
+1165	💾 %1 kaydet
+1166	💾 Tüm fotoğraflarımı yedekle
+1167	💾 E-postaları kaydet
+1168	📁 Önce klasörü seç
+1169	📁 Yedekleme klasörünü seç
+1170	📁 Bir klasör seç
+1171	📁 CleanSmart / Mails: e-postanın tamamı (.eml)\n📕 CleanSmart / PDF: tüm PDF'ler bir arada\n📎 CleanSmart / Pieces jointes: diğer dosyalar
+1172	📁 Yedekleme klasörü kaydedildi
+1173	📂 Bir ZIP dosyası işle
+1174	📂 Bir ZIP dosyasını elle işle
+1175	📅 Aylık raporun
+1176	📇 Kişilerimi aç
+1177	📇 Gör ve seç
+1178	📈 Geçmişim
+1179	📊 Yeni: «Yerim nereye gidiyor?». Bir halka ve çubuklar: fotoğraflar, videolar, uygulamalar, önbellekler… Temizlemek için bir satıra dokun.
+1180	📊 Yerim nereye gidiyor?
+1181	📊 Çubuğun altındaki küçük pano her şeyin iyi çalıştığını gösterir.
+1182	📎 Büyük e-postalar
+1183	📕 PDF'leri işaretle
+1184	📕 PDF İndirilenler / Clean Smart'a kaydedildi
+1185	📕 Anı PDF'i oluşturuldu (tanıtım)
+1186	📖 Kullanım kılavuzu
+1187	📖 Kullanım kılavuzunu gör
+1188	📤 Gönder (%1)
+1189	📦 En büyükler
+1190	📦 Google Fotoğraflar'dan ayrıl
+1191	📦 Yeni Google kopyan hazır olabilir
+1192	📧 Google e-postasını aç
+1193	📰 Bültenler ve reklamlar
+1194	📱 Uygulamalarım
+1195	📱 Google Fotoğraflar uygulamasını aç
+1196	📱 Telefon
+1197	📱 Telefon neredeyse dolu
+1198	📵 Numarasız ve e-postasız isimler
+1199	📸 %1 fotoğraf ve %2 video kopyalandı ve doğrulandı, yıla göre düzenlendi\n
+1200	📸 FOTOĞRAFLAR: HANGİ KLASÖRLER
+1201	📸 Fotoğraflar
+1202	🔄 %1 ve %2 bir sonraki temizlikte yeniden önerilecek.
+1203	🔄 Yeniden incele
+1204	🔄 Yeniden ara
+1205	🔄 Her şeye baştan başla (kopyamı sildim)
+1206	🔍 Posta kutumu incele
+1207	🔍 Telefonumu incele
+1208	🔍 Ekli e-postaları ara
+1209	🔍 Başla
+1210	🔎 Diski kontrol et (her fotoğrafı yeniden okur)
+1211	🔑 Şifreyi değiştir
+1212	🔑 E-posta hizmetin kayıtlı şifreyi reddediyor
+1213	🔒 Şifren telefonunda şifreli kalır. Yalnızca e-posta sağlayıcının sunucusuna gönderilir.
+1214	🔓 İzin ver
+1215	🔓 Dosyalara erişime izin ver
+1216	🔓 Daha fazlası için bir izin
+1217	🔓 Bir izin, yalnızca bir kez
+1218	🔓 Yalnızca bir kez: Clean Smart'ın Download klasörünü görmesi için «Tüm dosyalara erişim»e izin ver. Yalnızca %1 dosyalarını okur.
+1219	🔔 Son güvene almandan beri %1 öğe daha korudun: kopyalamak için çalıştır.
+1220	🔔 %1 e-postası
+1221	🔔 Sana yazdığında haber verilecek
+1222	🔔 Önbellekler 1 GB’ı aşarsa ayda bir hatırlatma ve widget’ta “🧊 Önbellek” düğmesi.
+1223	🔤 E-postada geçen kelimeler
+1224	🕰️ Eski e-postalar
+1225	🕰️ Eski e-postalar (önemliler korunur)
+1226	🗑️ Yakında kalıcı olarak silinecek
+1227	🗑️ Çöp kutusu boşaltıldı: %1 kalıcı olarak kazanıldı
+1228	🗑️ Çöp kutusunda
+1229	🗑️ Kaldır
+1230	🗑️ Sil
+1231	🗑️ %1 fotoğrafı sil
+1232	🗑️ Dosya telefondan silindi: sonraki için yer açıldı
+1233	🗑️ «Her zaman at» gönderenlerim
+1234	🗑️ %1 e-postayı çöp kutusuna taşı
+1235	🗑️ %1 çöp kutusuna at
+1236	🗑️ Silmek için %1 aç
+1237	🗑️ Fotoğraflar yakında kalıcı olarak silinecek
+1238	🗑️ E-postaları her gece çöp kutusuna gidecek
+1239	🗑️ %1 sil
+1240	🗑️ Bu ZIP'i telefondan sil (önerilen)
+1241	🗑️ Her zaman at: %1   🛡️ Her zaman tut: %2   🔔 Bana haber ver: %3
+1242	🗑️ Kalıcı olarak boşalt
+1243	🗑️ Çöpü boşalt (%1)
+1244	🗜️ Sıkıştır (%1)
+1245	😴 3 aydır açılmadı
+1246	🚨 %1 önemli posta GÜVENDE DEĞİL
+1247	🚨 Dikkat: %1 önemli posta yedeklenemedi.
+1248	🚨 Önemli bir posta yedeklenemezse uyarılırsın ve yeniden deneyebilirsin.
+1249	🚫 Abonelikten çık
+1251	🛟 Güvene al
+1252	🛟 Önemli olanı güvene al
+1253	🛟 Yeni: “Güvene al”. Korunacak fotoğraf ve e-postaları seçersin, diğer uygulamalardan bile, 🛡️ kalkanıyla asla silinmezler.
+1254	🛟 Hiçbir şey kaybolmadı
+1255	🛟 Güvende: diğer uygulamalardan bile korunur
+1256	🛡️ %1 (favori yapıldı)
+1257	🛡️ %1 e-postanın «Korunanlar» klasörüne konuldu
+1258	🛡️ Clean Smart zaten koruyor
+1259	🛡️ Önemli gönderen (banka, resmi kurum, sağlık…): e-postaları asla atılmaz.
+1260	🛡️ Silme düğmesi, kopya tamamlandığında ve 1 ile 2 numaralı kutular işaretlendiğinde görünür.
+1261	🛡️ Bankandan, resmi kurumlardan veya sağlıktan gelen e-postalar asla çöp kutusuna gitmez.
+1262	🛡️ Korunan listem
+1263	🛡️ Korunanlarım
+1264	🛡️ Kopya kontrol edilmeden %1 asla boşaltılmaz: önce ilk kutuyu işaretle.
+1265	🛡️ Koru
+1266	🛡️ Koru (%1)
+1267	🛡️ Önemli e-postalarımı yerleştir
+1268	🛡️ E-postaları asla atılmayacak
+1269	🛡️ Korunanlarımı gör
+1270	🤖 Fotoğraflarının otomatik kopyası
+1271	🤖 Otomatik modu başlat
+1272	🤖 Tamamen otomatik (en kolayı)
+1273	🧊 Bonus: uygulamalarının önbellekleri
+1274	🧊 Önbellek
+1275	🧊 Uygulamalarının önbellekleri
+1276	🧊 Yeni: “Önbellekleri temizle” (Facebook, WhatsApp, Chrome…). Yer açmak için seni uygulama uygulama yönlendiririm.
+1277	🧊 Önbelleklerin %1 yer kaplıyor
+1278	🧊 Önbellekleri temizle
+1279	🧊 Önbellekleri temizle: Clean Smart artık «Önbelleği temizle» düğmesine senin yerine, uygulama uygulama dokunabilir. Önbellek ekranından sen açarsın.
+1280	🧊 Önbellekleri adım adım temizle
+1281	🧊 Önbelleğini temizle
+1282	🧩 Daha eksiksiz kişiler: birleştirilecek kayıtlar (hiçbir şey silinmez), boş kayıtlar, isimsiz numaralar.
+1283	🧩 Kişileri birleştir
+1284	🧬 %1 kopya ve 🎞️ %2 seri çekim fotoğrafı ayrıldı\n
+1285	🧬 kopyalar   🎞️ başarısız seri çekimler\n📱 ekran görüntüleri   🎬 büyük videolar\n💬 WhatsApp medyası   👥 kopya kişiler\n✉️ bültenler ve büyük e-postalar
+1286	🧭 Temizlik
+1287	🧭 E-posta temizliği
+1288	🧭 Rehberli temizlik
+1289	🧹 Gereksiz dosyalar
+1290	🧹 %1 at, gerisini sakla
+1291	🧹 %1 e-postalarını at
+1292	🧹 Güvenli temizlik
+1293	🧹 E-postalar bu gece ayıklandı
+1294	🧹 %1 çöp kutusuna at
+1295	🧹 Daha eksiksiz temizlik: ekran kayıtları, çift RAW + JPEG fotoğraflar, en büyük dosyalar ve Xiaomi Galeri çöp kutusu. Hiçbir şey önceden işaretli değil: sen karar verirsin.
+1296	🧹 Güvenli temizlik
+1297	🧹 Güvenli temizlik: bültenler, bildirimler, kopyalar
+1298	🧹 Bunların hepsini temizle
+1299	🧹 Temizle · %1
+1300	🧹 Temizle · %1 · %2
+1301	🧹 Telefon

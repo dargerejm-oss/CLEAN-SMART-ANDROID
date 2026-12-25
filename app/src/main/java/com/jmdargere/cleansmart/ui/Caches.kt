@@ -59,6 +59,7 @@ import kotlinx.coroutines.delay
 fun Caches(vm: AppViewModel, fermer: () -> Unit) {
     val ctx = LocalContext.current
     var acces by remember { mutableStateOf(vm.cachesAcces()) }
+    var auto by remember { mutableStateOf(CacheAuto.actif(ctx)) }
     val vie = LocalLifecycleOwner.current
 
     fun ouvrir() {
@@ -78,6 +79,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
     DisposableEffect(vie) {
         val o = LifecycleEventObserver { _, e ->
             if (e == Lifecycle.Event.ON_RESUME) {
+                auto = CacheAuto.actif(ctx)
                 val a = vm.cachesAcces()
                 if (a != acces) acces = a
                 if (a) {
@@ -130,7 +132,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
                 }
             }
             else -> {
-                item { Bilan(vm, liste) }
+                item { Bilan(vm, liste, auto) }
                 items(liste, key = { it.pkg }) { a -> LigneCache(a) }
             }
         }
@@ -138,7 +140,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
 }
 
 @Composable
-private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>) {
+private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>, auto: Boolean) {
     val total = liste.sumOf { it.cache }
     BoxCard {
         Text(Tr.t("🧊 Les caches de tes applis"), fontWeight = FontWeight.Black, fontSize = 17.sp, color = Texte)
@@ -152,20 +154,23 @@ private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>) {
         Text(Tr.t("Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante."),
             color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
         Gap(10)
-        BigButton(Tr.t("🧊 Vider les caches pas à pas"), color = Vert) { vm.cachesDemarrer() }
-        Gap(8)
         val contexte = LocalContext.current
-        if (CacheAuto.actif(contexte)) {
+        if (auto) {
             Text(Tr.t("Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici."), color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
             Gap(6)
             BigButton(Tr.t("⚡ Vider tout seul"), color = Vert) { vm.cachesDemarrerAuto() }
         } else {
+            BigButton(Tr.t("🧊 Vider les caches pas à pas"), color = Vert) { vm.cachesDemarrer() }
+            Gap(8)
             Text(Tr.t("Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton."),
                 color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
             Gap(6)
             BigButton(Tr.t("⚡ Activer le mode tout seul"), color = Vert) {
                 runCatching { contexte.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
             }
+            Gap(6)
+            Text(Tr.t("Si Android refuse (« Paramètre restreint ») : ouvre la page de Clean Smart dans les réglages du téléphone, touche ⋮ en haut à droite, puis « Autoriser les paramètres restreints »."),
+                color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
         }
     }
 }

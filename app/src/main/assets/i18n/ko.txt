@@ -687,6 +687,7 @@ Seulement les bonnes photos : jamais les doublons, rafales en trop ou ratées. L
 Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google Drive. Même Google Photos peut être rapatrié.	좋은 사진만 USB 메모리, 디스크, Google Drive에 백업합니다. Google 포토도 되찾을 수 있습니다.
 Seules les nouvelles photos sont copiées à chaque fois.	매번 새 사진만 복사합니다.
 Seuls les 20 premiers fichiers sont envoyés.	처음 20개 파일만 보냅니다.
+Si Android refuse (« Paramètre restreint ») : ouvre la page de Clean Smart dans les réglages du téléphone, touche ⋮ en haut à droite, puis « Autoriser les paramètres restreints ».	Android가 거부하면(「제한된 설정」): 휴대폰 설정에서 Clean Smart 페이지를 열고 오른쪽 위 ⋮를 누른 뒤 「제한된 설정 허용」을 누르세요.
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	로그인이 거부되면 Microsoft 계정 보안에서 앱 비밀번호를 만드세요(2단계 인증 필요).
 Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	문제가 생겼을 때: 시간과 문제가 미리 적힌 메일입니다. 사진이나 메일 내용은 절대 포함되지 않습니다. 보내기 전에 읽어 볼 수 있습니다.
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	그렇지 않으면 iPhone이 사진을 iCloud로 다시 보내고, iCloud에서 지우면 iPhone에서도 지워질 수 있습니다.
@@ -1252,6 +1253,7 @@ vieux mails	통 오래된 메일
 🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 새 기능: ‘캐시 삭제’(Facebook, WhatsApp, Chrome 등). 앱을 하나씩 안내해 공간을 확보해요.
 🧊 Tes caches pèsent %1	🧊 캐시가 %1이나 돼요
 🧊 Vider les caches	🧊 캐시 삭제
+🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 캐시 지우기: 이제 Clean Smart가 앱마다 차례로 「캐시 지우기」를 대신 눌러 줄 수 있어요. 캐시 화면에서 직접 켜면 됩니다.
 🧊 Vider les caches pas à pas	🧊 캐시를 차례로 삭제
 🧊 Vider son cache	🧊 캐시 지우기
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 더 충실해진 연락처: 합칠 연락처(아무것도 삭제되지 않아요), 빈 연락처, 이름 없는 번호.

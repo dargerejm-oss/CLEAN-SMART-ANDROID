@@ -4,5 +4,5 @@
     android:accessibilityFeedbackType="feedbackGeneric"
     android:canRetrieveWindowContent="true"
     android:notificationTimeout="100"
-    android:packageNames="com.android.settings"
+    android:packageNames="com.android.settings,com.miui.securitycenter"
     android:description="@string/cache_access_description" />

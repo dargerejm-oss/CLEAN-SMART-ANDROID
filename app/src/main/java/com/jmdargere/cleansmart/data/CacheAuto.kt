@@ -20,6 +20,32 @@ object CacheAuto {
         "Clear cache", "Clear Cache"
     )
 
+    /** Libelles de la ligne « Stockage » de la page d'une appli (selon les marques). */
+    private val STOCKAGE = listOf(
+        "Stockage", "Stockage et cache", "Espace de stockage et cache", "Espace de stockage",
+        "Storage", "Storage & cache", "Storage and cache", "Almacenamiento", "Almacenamiento y caché",
+        "Armazenamento", "Armazenamento e cache", "Speicher", "Speicher und Cache", "Speicher & Cache",
+        "Spazio di archiviazione", "Spazio di archiviazione e cache", "Memoria", "Memoria archiviazione",
+        "存储", "存储和缓存", "存储空间和缓存", "ストレージ", "ストレージとキャッシュ", "저장공간", "저장공간 및 캐시",
+        "Penyimpanan", "Penyimpanan & cache", "Depolama", "Depolama ve önbellek", "Bộ nhớ", "Bộ nhớ và bộ nhớ đệm",
+        "Αποθηκευτικός χώρος", "Αποθηκευτικός χώρος και κρυφή μνήμη", "พื้นที่เก็บข้อมูล", "พื้นที่เก็บข้อมูลและแคช",
+        "स्टोरेज", "स्टोरेज और कैश", "التخزين", "مساحة التخزين", "مساحة التخزين وذاكرة التخزين المؤقت"
+    )
+
+    /** Le texte exact ecrit par les reglages de CE telephone, dans sa langue (vide si introuvable). */
+    private fun duTelephone(ctx: Context, vararg noms: String): List<String> = runCatching {
+        val r = ctx.packageManager.getResourcesForApplication("com.android.settings")
+        noms.mapNotNull { n ->
+            val id = r.getIdentifier(n, "string", "com.android.settings")
+            if (id == 0) null else runCatching { r.getString(id).trim() }.getOrNull()?.takeIf { it.isNotEmpty() }
+        }
+    }.getOrDefault(emptyList())
+
+    fun vider(ctx: Context): List<String> = (duTelephone(ctx, "clear_cache_btn_text") + LIBELLES).distinct()
+
+    fun stockage(ctx: Context): List<String> =
+        (duTelephone(ctx, "storage_settings_for_app", "storage_label") + STOCKAGE).distinct()
+
     /** Appli dont on attend le bouton (null = rien à faire). */
     @Volatile var pkg: String? = null
     /** Nom affiché de cette appli, pour vérifier qu'on est bien sur sa page. */

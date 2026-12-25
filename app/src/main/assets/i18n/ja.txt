@@ -687,6 +687,7 @@ Seulement les bonnes photos : jamais les doublons, rafales en trop ou ratées. L
 Seules les bonnes photos sont sauvegardées, sur une clé, un disque ou Google Drive. Même Google Photos peut être rapatrié.	良い写真だけを USB メモリ、ディスク、Google Drive にバックアップ。Google フォトも取り戻せます。
 Seules les nouvelles photos sont copiées à chaque fois.	毎回新しい写真だけをコピーします。
 Seuls les 20 premiers fichiers sont envoyés.	最初の 20 ファイルだけ送ります。
+Si Android refuse (« Paramètre restreint ») : ouvre la page de Clean Smart dans les réglages du téléphone, touche ⋮ en haut à droite, puis « Autoriser les paramètres restreints ».	Android に拒否された場合（「制限付き設定」）：端末の設定で Clean Smart のページを開き、右上の ⋮ を押して「制限付き設定を許可」を選んでください。
 Si la connexion est refusée, crée un mot de passe d'application dans la sécurité du compte Microsoft (validation en 2 étapes requise).	ログインが拒否されたら、Microsoft アカウントのセキュリティでアプリ パスワードを作ってください（2 段階認証が必要）。
 Si quelque chose a bloqué : un mail déjà rempli avec les temps et les soucis, jamais tes photos ni le contenu de tes mails. Tu le relis avant de l'envoyer.	何か止まったとき：時間と問題を入力済みのメールを作ります。写真やメールの内容は含みません。送る前に確認できます。
 Sinon l'iPhone renvoie les photos sur iCloud, et effacer sur iCloud peut aussi les effacer de l'iPhone.	そうしないと iPhone が写真を iCloud に送り直し、iCloud で削除すると iPhone からも消えることがあります。
@@ -1252,6 +1253,7 @@ vieux mails	通の古いメール
 🧊 Nouveau : « Vider les caches » (Facebook, WhatsApp, Chrome…). Je te guide appli par appli pour récupérer de la place.	🧊 新機能：「キャッシュを削除」（Facebook、WhatsApp、Chrome など）。アプリごとにご案内して空き容量を増やします。
 🧊 Tes caches pèsent %1	🧊 キャッシュが %1 になっています
 🧊 Vider les caches	🧊 キャッシュを削除
+🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 キャッシュの消去：Clean Smart が代わりに「キャッシュを消去」を 1 アプリずつ押せるようになりました。オンにするかどうかは、キャッシュ画面で自分で決められます。
 🧊 Vider les caches pas à pas	🧊 キャッシュを順番に削除
 🧊 Vider son cache	🧊 キャッシュを削除
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 連絡先がより充実：まとめる連絡先（何も削除されません）、空の連絡先、名前のない番号。

@@ -855,10 +855,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         if (cachesIndex >= (caches?.size ?: 0)) { cachesPhase = 2; cachesAuto = false } else cachesAuto = true
     }
 
-    /** Retour de la page Android : on remesure le cache de l'appli pour dire combien de place est revenue. */
     /** 2.4.2 : pas à pas, mais le service d'accessibilité clique tout seul sur « Vider le cache ». */
     fun cachesDemarrerAuto() { cachesDemarrer(); if (cachesPhase == 1) cachesAuto = true }
 
+    /** Retour de la page Android : on remesure le cache de l'appli pour dire combien de place est revenue. */
     fun cachesRetour() {
         val a = cachesCourante() ?: run { cachesPhase = 2; return }
         cachesLance = 0
