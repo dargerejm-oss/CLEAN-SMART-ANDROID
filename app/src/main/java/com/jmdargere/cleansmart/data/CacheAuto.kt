@@ -33,15 +33,35 @@ object CacheAuto {
     )
 
     /** Le texte exact ecrit par les reglages de CE telephone, dans sa langue (vide si introuvable). */
-    private fun duTelephone(ctx: Context, vararg noms: String): List<String> = runCatching {
-        val r = ctx.packageManager.getResourcesForApplication("com.android.settings")
+    private fun duTelephone(ctx: Context, vararg noms: String, chez: String = "com.android.settings"): List<String> = runCatching {
+        val r = ctx.packageManager.getResourcesForApplication(chez)
         noms.mapNotNull { n ->
-            val id = r.getIdentifier(n, "string", "com.android.settings")
+            val id = r.getIdentifier(n, "string", chez)
             if (id == 0) null else runCatching { r.getString(id).trim() }.getOrNull()?.takeIf { it.isNotEmpty() }
         }
     }.getOrDefault(emptyList())
 
-    fun vider(ctx: Context): List<String> = (duTelephone(ctx, "clear_cache_btn_text") + LIBELLES).distinct()
+    fun vider(ctx: Context): List<String> = (duTelephone(ctx, "clear_cache_btn_text") +
+        duTelephone(ctx, "app_manager_clear_cache", chez = XIAOMI) + LIBELLES).distinct()
+
+    private const val XIAOMI = "com.miui.securitycenter"
+
+    /** Xiaomi : « Effacer toutes les donnees » : jamais touche (l'appli n'a pas de cache). */
+    fun toutesDonnees(ctx: Context): List<String> = duTelephone(ctx, "app_manager_clear_all_data", chez = XIAOMI)
+
+    /** Xiaomi : « Effacer les donnees », qui ouvre un petit menu ou se trouve « Vider le cache ». */
+    fun menuDonnees(ctx: Context): List<String> =
+        duTelephone(ctx, "app_manager_menu_clear_data", chez = XIAOMI).ifEmpty { listOf("Effacer les données", "Clear data") } - toutesDonnees(ctx).toSet()
+
+    /** Xiaomi : le titre de la question « Vider le cache ? ». */
+    fun questions(ctx: Context): List<String> =
+        duTelephone(ctx, "app_manager_dlg_clear_cache_title", chez = XIAOMI) + listOf("Vider le cache ?", "Clear cache?")
+
+    /** Deux applis de suite sans trouver le bouton : on arrete le mode tout seul (au lieu de rester bloque). */
+    @Volatile var abandon = false; private set
+    private var echecs = 0
+    fun resultat(reussi: Boolean) { echecs = if (reussi) 0 else echecs + 1; if (echecs >= 2) abandon = true }
+    fun repartir() { echecs = 0; abandon = false }
 
     fun stockage(ctx: Context): List<String> =
         (duTelephone(ctx, "storage_settings_for_app", "storage_label") + STOCKAGE).distinct()

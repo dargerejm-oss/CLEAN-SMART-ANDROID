@@ -852,11 +852,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     private fun cachesSuite() {
         cachesIndex++
-        if (cachesIndex >= (caches?.size ?: 0)) { cachesPhase = 2; cachesAuto = false } else cachesAuto = true
+        if (cachesIndex >= (caches?.size ?: 0)) { cachesPhase = 2; cachesAuto = false }
+        else cachesAuto = !com.jmdargere.cleansmart.data.CacheAuto.abandon
     }
 
     /** 2.4.2 : pas à pas, mais le service d'accessibilité clique tout seul sur « Vider le cache ». */
-    fun cachesDemarrerAuto() { cachesDemarrer(); if (cachesPhase == 1) cachesAuto = true }
+    fun cachesDemarrerAuto() { com.jmdargere.cleansmart.data.CacheAuto.repartir(); cachesDemarrer(); if (cachesPhase == 1) cachesAuto = true }
 
     /** Retour de la page Android : on remesure le cache de l'appli pour dire combien de place est revenue. */
     fun cachesRetour() {

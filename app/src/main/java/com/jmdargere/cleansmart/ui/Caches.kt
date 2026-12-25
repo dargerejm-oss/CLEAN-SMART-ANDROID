@@ -65,7 +65,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
     fun ouvrir() {
         val a = vm.cachesCourante() ?: return
         vm.cachesLance = System.currentTimeMillis()
-        if (CacheAuto.actif(ctx)) {
+        if (CacheAuto.actif(ctx) && !CacheAuto.abandon) {
             CacheAuto.attendre(a.pkg, a.nom)
             Toast.makeText(ctx, Tr.t("Je clique toute seule sur « Vider le cache »."), Toast.LENGTH_LONG).show()
         } else {
@@ -100,7 +100,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
     // après la première appli, la page de la suivante s'ouvre toute seule (après un petit temps pour lire le résultat)
     LaunchedEffect(vm.cachesPhase, vm.cachesIndex, vm.cachesAuto) {
         if (vm.cachesPhase == 1 && vm.cachesAuto && vm.cachesLance == 0L) {
-            delay(2500)
+            delay(if (CacheAuto.actif(ctx)) 1200 else 2500)
             if (vm.cachesPhase == 1 && vm.cachesAuto && vm.cachesLance == 0L) ouvrir()
         }
     }

@@ -24,6 +24,8 @@
 
     <!-- Fichiers inutiles : savoir quelles applis sont installees (restes d'applis desinstallees) -->
     <queries>
+        <package android:name="com.android.settings" />
+        <package android:name="com.miui.securitycenter" />
         <intent>
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />

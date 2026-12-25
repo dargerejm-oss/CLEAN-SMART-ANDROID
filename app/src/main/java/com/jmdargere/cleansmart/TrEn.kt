@@ -1305,5 +1305,6 @@ object TrEn {
         put("⚡ Activer le mode tout seul", "⚡ Turn on automatic mode")
         put("Si Android refuse (« Paramètre restreint ») : ouvre la page de Clean Smart dans les réglages du téléphone, touche ⋮ en haut à droite, puis « Autoriser les paramètres restreints ».", "If Android refuses (“Restricted setting”): open the Clean Smart page in your phone's settings, tap ⋮ at the top right, then “Allow restricted settings”.")
         put("🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».", "🧊 Clear caches: Clean Smart can now tap “Clear cache” for you, one app after another. You decide to turn it on, under “Clear caches”.")
+        put("Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).", "I can't reach the button on this phone. Carry on by hand, and send the report to the author (Options › Advanced settings).")
     } }
 }
