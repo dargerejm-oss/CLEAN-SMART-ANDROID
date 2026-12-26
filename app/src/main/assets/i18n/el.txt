@@ -370,12 +370,14 @@ Je libère la boîte	Αδειάζω το γραμματοκιβώτιο
 Je libère la place	Ελευθερώνω χώρο
 Je lis le mail…	Διαβάζω το email…
 Je lis les mails…	Διαβάζω τα email…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	Το αναλαμβάνω: μην αγγίξεις τίποτα. Η σελίδα κάθε εφαρμογής ανοίγει και κλείνει μόνη της.
 Je mesure…	Μετράω…
 Je mets l'important à l'abri	Βάζω τα σημαντικά σε ασφαλές μέρος
 Je mets à l'abri	Κρατάω ασφαλές αντίγραφο
 Je mets à l'abri les bonnes	Βάζω τις καλές σε ασφαλές μέρος
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	Δεν φτάνω το κουμπί σε αυτό το τηλέφωνο. Συνέχισε με το χέρι και στείλε την αναφορά στον δημιουργό (Επιλογές › Προχωρημένες ρυθμίσεις).
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Καθαρίζω μόνο ό,τι είναι χωρίς ρίσκο, κρατάω όλα τα υπόλοιπα και σου δείχνω τον απολογισμό. Μπορείς να τα αναιρέσεις όλα.
+Je préfère le faire à la main ›	Προτιμώ να το κάνω με το χέρι ›
 Je prépare la liste	Ετοιμάζω τη λίστα
 Je prépare la liste…	Ετοιμάζω τη λίστα…
 Je regarde	Κοιτάζω
@@ -419,6 +421,8 @@ Le dossier entier est déjà protégé.	Ολόκληρος ο φάκελος ε�
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	Ο φάκελος «%1» δεν βρίσκεται στον δίσκο. Έλεγξε ότι ο δίσκος είναι συνδεδεμένος (βήμα 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Πρώτα τελειώνει το τρέχον αρχείο. Τα αρχεία που ήδη αντιγράφηκαν είναι ασφαλή· τα υπόλοιπα την επόμενη φορά, χωρίς διπλότυπα.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Ο σύνδεσμος στο email της Google λήγει μετά από περίπου μία εβδομάδα: σε αυτή την περίπτωση, ζήτα ξανά εξαγωγή (δεν χάνεται τίποτα, συνεχίζουμε χωρίς διπλότυπα).
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Το Android έκλεισε την αυτόματη λειτουργία. Στην Προσβασιμότητα, κλείσε και άνοιξε ξανά τον διακόπτη του Clean Smart και γύρνα εδώ: ξεκινώ χωρίς να ρωτήσω.
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	Η αυτόματη λειτουργία δεν πέτυχε σε καμία εφαρμογή. Στείλε την αναφορά στον δημιουργό (Επιλογές › Σύνθετες ρυθμίσεις): λέει τι την εμπόδισε.
 Le mois dernier	Τον περασμένο μήνα
 Le ménage sûr	Ο ασφαλής καθαρισμός
 Le refaire quand même	Επανάληψη ούτως ή άλλως
@@ -545,6 +549,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Άνοιξε το Clea
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Άνοιξε τη σελίδα σου στη Google και δες τον χώρο που πιάνει το Google Photos. Γράψ' τον εδώ (σε GB).
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	Άνοιξε «Μεγάλα βίντεο», επίλεξέ τα και μετά «Συμπίεση»
 Ouvrir	Άνοιγμα
+Ouvrir Accessibilité	Άνοιγμα Προσβασιμότητας
 Ouvrir Google Photos	Άνοιγμα του Google Photos
 Ouvrir Google Takeout	Άνοιγμα του Google Takeout
 Ouvrir iCloud Photos	Άνοιγμα Φωτογραφιών iCloud
@@ -563,6 +568,7 @@ Pas encore de ménage : touche ici pour commencer	Δεν έγινε ακόμη �
 Pas encore regardé	Δεν ελέγχθηκε ακόμη
 Pas maintenant	Όχι τώρα
 Pas ouverte depuis plus d'un an	Δεν έχει ανοιχτεί πάνω από έναν χρόνο
+Pas vidées : %1	Δεν εκκαθαρίστηκαν: %1
 Passer	Παράλειψη
 Passer cette appli ›	Παράλειψη αυτής της εφαρμογής ›
 Passer cette étape ›	Παράλειψη βήματος ›
@@ -1254,6 +1260,7 @@ vieux mails	παλιά email
 🧊 Tes caches pèsent %1	🧊 Οι προσωρινές μνήμες σου ζυγίζουν %1
 🧊 Vider les caches	🧊 Καθάρισμα προσωρινών μνημών
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 Εκκαθάριση κρυφής μνήμης: το Clean Smart μπορεί πλέον να πατάει το κουμπί στη θέση σου, τη μία εφαρμογή μετά την άλλη. Εσύ το ενεργοποιείς, στην οθόνη της κρυφής μνήμης.
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 Εκκαθάριση cache: αν μια εφαρμογή αντισταθεί, το Clean Smart την προσπερνά και συνεχίζει μόνο του ως το τέλος. Δεν χρειάζεται πια να τελειώνεις με το χέρι.
 🧊 Vider les caches pas à pas	🧊 Καθάρισε τις προσωρινές μνήμες βήμα βήμα
 🧊 Vider son cache	🧊 Άδειασμα προσωρινής μνήμης
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Πιο πλήρεις επαφές: επαφές προς ένωση (δεν διαγράφεται τίποτα), κενές επαφές, αριθμοί χωρίς όνομα.

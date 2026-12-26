@@ -9,9 +9,7 @@ import android.os.Handler
 import android.os.Looper
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
-import android.widget.Toast
 import com.jmdargere.cleansmart.MainActivity
-import com.jmdargere.cleansmart.Tr
 
 /**
  * 2.4.3 : vide le cache de l'appli attendue a la place de l'utilisateur, puis revient a Clean Smart.
@@ -30,13 +28,20 @@ class CacheAccessibility : AccessibilityService() {
     private var essais = 0                 // depuis le debut de l'etape
     private var place: Rect? = null        // position du bouton au tour precedent (le menu glisse en s'ouvrant)
 
-    override fun onServiceConnected() { super.onServiceConnected(); JournalMail.init(this) }
+    private var pageVue = false            // les reglages se sont ouverts pour cette appli
 
-    override fun onAccessibilityEvent(event: AccessibilityEvent?) {
+    override fun onServiceConnected() { super.onServiceConnected(); enMarche = this; JournalMail.init(this) }
+
+    override fun onUnbind(intent: Intent?): Boolean { enMarche = null; return super.onUnbind(intent) }
+
+    override fun onAccessibilityEvent(event: AccessibilityEvent?) = commencer()
+
+    /** Appele aussi directement par [CacheAuto.attendre] : on ne depend plus d'un signal d'Android qui peut manquer. */
+    fun commencer() {
         val p = CacheAuto.pkg ?: return
         if (suivi == p) return
         main.removeCallbacksAndMessages(null)
-        suivi = p; aller(Etape.PAGE)
+        suivi = p; pageVue = false; aller(Etape.PAGE)
         main.postDelayed({ tour() }, PAS_MS)
     }
 
@@ -55,10 +60,13 @@ class CacheAccessibility : AccessibilityService() {
         val chez = racine?.packageName?.toString()
         if (racine == null || chez !in REGLAGES) {
             if (essais < ESSAIS_MAX) return false
-            // l'utilisateur est parti ailleurs : on le laisse tranquille
+            // page jamais ouverte (l'ecran « Vider les caches » passe a la suite) ou utilisateur parti ailleurs
+            JournalMail.note("cache auto : page des reglages pas visible, etape $etape")
+            CacheAuto.resultat(false)
             CacheAuto.fini(); suivi = null
             return true
         }
+        if (!pageVue) { pageVue = true; essais = 1 }
         val xiaomi = chez == XIAOMI
         val vider = CacheAuto.vider(this)
         when (etape) {
@@ -134,8 +142,6 @@ class CacheAccessibility : AccessibilityService() {
     private fun termine(reussi: Boolean): Boolean {
         CacheAuto.resultat(reussi)
         CacheAuto.fini(); suivi = null
-        if (CacheAuto.abandon)
-            Toast.makeText(this, Tr.t("Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés)."), Toast.LENGTH_LONG).show()
         main.postDelayed({ revenir(0) }, 1300)
         return true
     }
@@ -196,12 +202,14 @@ class CacheAccessibility : AccessibilityService() {
 
     override fun onInterrupt() {}
 
-    override fun onDestroy() { main.removeCallbacksAndMessages(null); super.onDestroy() }
+    override fun onDestroy() { enMarche = null; main.removeCallbacksAndMessages(null); super.onDestroy() }
 
-    private companion object {
-        const val PAS_MS = 400L
-        const val ESSAIS_MAX = 18
-        const val XIAOMI = "com.miui.securitycenter"
-        val REGLAGES = setOf("com.android.settings", XIAOMI)
+    companion object {
+        /** Le service en marche (null = arrete). */
+        @Volatile var enMarche: CacheAccessibility? = null; private set
+        private const val PAS_MS = 400L
+        private const val ESSAIS_MAX = 18
+        private const val XIAOMI = "com.miui.securitycenter"
+        private val REGLAGES = setOf("com.android.settings", XIAOMI)
     }
 }

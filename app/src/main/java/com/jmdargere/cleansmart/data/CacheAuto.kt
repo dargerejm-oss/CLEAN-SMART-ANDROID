@@ -57,11 +57,15 @@ object CacheAuto {
     fun questions(ctx: Context): List<String> =
         duTelephone(ctx, "app_manager_dlg_clear_cache_title", chez = XIAOMI) + listOf("Vider le cache ?", "Clear cache?")
 
-    /** Deux applis de suite sans trouver le bouton : on arrete le mode tout seul (au lieu de rester bloque). */
+    /** 2.4.5 : une appli ratee est sautee. On n'arrete que si les 4 premieres ratent sans AUCUNE reussite (telephone inconnu). */
     @Volatile var abandon = false; private set
     private var echecs = 0
-    fun resultat(reussi: Boolean) { echecs = if (reussi) 0 else echecs + 1; if (echecs >= 2) abandon = true }
-    fun repartir() { echecs = 0; abandon = false }
+    private var reussites = 0
+    fun resultat(reussi: Boolean) {
+        if (reussi) reussites++ else echecs++
+        if (reussites == 0 && echecs >= 4) abandon = true
+    }
+    fun repartir() { echecs = 0; reussites = 0; abandon = false }
 
     fun stockage(ctx: Context): List<String> =
         (duTelephone(ctx, "storage_settings_for_app", "storage_label") + STOCKAGE).distinct()
@@ -71,7 +75,10 @@ object CacheAuto {
     /** Nom affiché de cette appli, pour vérifier qu'on est bien sur sa page. */
     @Volatile var nom: String = ""
 
-    fun attendre(p: String, n: String) { pkg = p; nom = n }
+    /** Le service tourne vraiment (Android peut le laisser coche dans les reglages alors qu'il est arrete). */
+    fun pret(ctx: Context) = actif(ctx) && CacheAccessibility.enMarche != null
+
+    fun attendre(p: String, n: String) { pkg = p; nom = n; CacheAccessibility.enMarche?.commencer() }
 
     fun fini() { pkg = null; nom = "" }
 

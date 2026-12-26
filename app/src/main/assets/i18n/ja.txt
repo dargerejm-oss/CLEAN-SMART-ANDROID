@@ -371,12 +371,14 @@ Je libère la boîte	受信箱をすっきり
 Je libère la place	空き容量を作る
 Je lis le mail…	メールを読み込み中…
 Je lis les mails…	メールを読み込み中…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	おまかせください。何も触らないでください。各アプリのページが自動で開いて閉じます。
 Je mesure…	測定中…
 Je mets l'important à l'abri	大事なものを守る
 Je mets à l'abri	安全に保管します
 Je mets à l'abri les bonnes	良い写真を守る
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	この端末ではボタンを押せません。手動で続け、作者にレポートを送ってください（オプション › 詳細設定）。
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	リスクのないものだけを片付け、それ以外はすべて残して結果をお見せします。すべて元に戻せます。
+Je préfère le faire à la main ›	手動で行う ›
 Je prépare la liste	リストを準備中
 Je prépare la liste…	リストを準備中…
 Je regarde	確認
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	フォルダ全体がすでに保護さ�
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	ディスクに「%1」フォルダが見つかりません。ディスクがつながっているか確認してください（手順 2）。
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	まず現在のファイルを完了します。コピー済みのファイルは安全です。残りは次回、重複なしで。
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google のメールのリンクは約 1 週間で期限が切れます：その場合はもう一度エクスポートを依頼してください（何も失われず、重複なしで続けます）。
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android が自動モードをオフにしました。ユーザー補助で Clean Smart のスイッチを一度オフにしてオンに戻し、ここに戻ると自動で始まります。
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	自動モードはどのアプリでも成功しませんでした。作者にレポートを送ってください（オプション › 詳細設定）。原因が記録されています。
 Le mois dernier	先月
 Le ménage sûr	安全な整理
 Le refaire quand même	それでもやり直す
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Clean Smart を開い�
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Google のページを開き、Google フォトの使用容量を確認して、ここに入力してください（GB）。
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	「大きな動画」を開き、チェックして「圧縮」
 Ouvrir	開く
+Ouvrir Accessibilité	ユーザー補助を開く
 Ouvrir Google Photos	Google フォトを開く
 Ouvrir Google Takeout	Google データ エクスポートを開く
 Ouvrir iCloud Photos	iCloud 写真を開く
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	まだお掃除していませ
 Pas encore regardé	まだ確認していません
 Pas maintenant	今はしない
 Pas ouverte depuis plus d'un an	1 年以上開いていない
+Pas vidées : %1	消去できなかったアプリ：%1
 Passer	スキップ
 Passer cette appli ›	このアプリをスキップ ›
 Passer cette étape ›	このステップを飛ばす ›
@@ -1255,6 +1261,7 @@ vieux mails	通の古いメール
 🧊 Tes caches pèsent %1	🧊 キャッシュが %1 になっています
 🧊 Vider les caches	🧊 キャッシュを削除
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 キャッシュの消去：Clean Smart が代わりに「キャッシュを消去」を 1 アプリずつ押せるようになりました。オンにするかどうかは、キャッシュ画面で自分で決められます。
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 キャッシュを消去：うまくいかないアプリは飛ばして、最後まで自動で続けます。手動で仕上げる必要はありません。
 🧊 Vider les caches pas à pas	🧊 キャッシュを順番に削除
 🧊 Vider son cache	🧊 キャッシュを削除
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 連絡先がより充実：まとめる連絡先（何も削除されません）、空の連絡先、名前のない番号。

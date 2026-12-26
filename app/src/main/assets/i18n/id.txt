@@ -371,12 +371,14 @@ Je libère la boîte	Saya mengosongkan kotak surat
 Je libère la place	Saya mengosongkan ruang
 Je lis le mail…	Membaca email…
 Je lis les mails…	Membaca email…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	Saya yang urus: jangan sentuh apa pun. Halaman tiap aplikasi terbuka lalu tertutup sendiri.
 Je mesure…	Mengukur…
 Je mets l'important à l'abri	Saya mengamankan yang penting
 Je mets à l'abri	Saya amankan
 Je mets à l'abri les bonnes	Saya mengamankan yang bagus
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	Tombolnya tidak bisa kujangkau di ponsel ini. Lanjutkan secara manual dan kirim laporan ke pembuatnya (Opsi › Setelan lanjutan).
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Aku hanya membersihkan yang tanpa risiko, menyimpan sisanya, lalu menunjukkan ringkasannya. Semua bisa dibatalkan.
+Je préfère le faire à la main ›	Saya lebih suka manual ›
 Je prépare la liste	Menyiapkan daftar
 Je prépare la liste…	Menyiapkan daftar…
 Je regarde	Periksa
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	Seluruh folder sudah dilindungi.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	Folder «%1» tidak ditemukan di disk. Pastikan disk terpasang (langkah 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	File saat ini diselesaikan dulu. File yang sudah tersalin aman; sisanya lain kali, tanpa duplikat.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Link di email Google kedaluwarsa setelah sekitar seminggu: jika begitu, minta ekspor baru (tidak ada yang hilang, kami lanjut tanpa duplikat).
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android mematikan mode otomatis. Di Aksesibilitas, matikan lalu nyalakan lagi Clean Smart, dan kembali ke sini: saya langsung mulai.
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	Mode otomatis tidak berhasil di aplikasi mana pun. Kirim laporan ke pembuat (Opsi › Setelan lanjutan): isinya menjelaskan hambatannya.
 Le mois dernier	Bulan lalu
 Le ménage sûr	Pembersihan aman
 Le refaire quand même	Tetap ulangi
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Buka Clean Smart untuk
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Buka halaman Google-mu dan lihat ruang yang dipakai Google Foto. Tulis di sini (dalam GB).
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	Buka «Video besar», centang, lalu «Kompres»
 Ouvrir	Buka
+Ouvrir Accessibilité	Buka Aksesibilitas
 Ouvrir Google Photos	Buka Google Foto
 Ouvrir Google Takeout	Buka Google Takeout
 Ouvrir iCloud Photos	Buka Foto iCloud
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	Belum ada pembersihan: sentuh 
 Pas encore regardé	Belum diperiksa
 Pas maintenant	Nanti saja
 Pas ouverte depuis plus d'un an	Tidak dibuka lebih dari setahun
+Pas vidées : %1	Belum dihapus: %1
 Passer	Lewati
 Passer cette appli ›	Lewati aplikasi ini ›
 Passer cette étape ›	Lewati langkah ini ›
@@ -1255,6 +1261,7 @@ vieux mails	email lama
 🧊 Tes caches pèsent %1	🧊 Cache-mu seberat %1
 🧊 Vider les caches	🧊 Hapus cache
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 Hapus cache: Clean Smart kini bisa mengetuk «Hapus cache» untukmu, satu aplikasi demi satu. Kamu sendiri yang mengaktifkannya di layar cache.
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 Hapus cache: jika ada aplikasi yang gagal, Clean Smart melewatinya dan lanjut sendiri sampai selesai. Tak perlu diselesaikan manual.
 🧊 Vider les caches pas à pas	🧊 Hapus cache selangkah demi selangkah
 🧊 Vider son cache	🧊 Kosongkan cache-nya
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Kontak lebih lengkap: kontak untuk digabung (tidak ada yang dihapus), kontak kosong, nomor tanpa nama.

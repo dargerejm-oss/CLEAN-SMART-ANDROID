@@ -1306,5 +1306,12 @@ object TrEn {
         put("Si Android refuse (« Paramètre restreint ») : ouvre la page de Clean Smart dans les réglages du téléphone, touche ⋮ en haut à droite, puis « Autoriser les paramètres restreints ».", "If Android refuses (“Restricted setting”): open the Clean Smart page in your phone's settings, tap ⋮ at the top right, then “Allow restricted settings”.")
         put("🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».", "🧊 Clear caches: Clean Smart can now tap “Clear cache” for you, one app after another. You decide to turn it on, under “Clear caches”.")
         put("Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).", "I can't reach the button on this phone. Carry on by hand, and send the report to the author (Options › Advanced settings).")
+        put("Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.", "I'm on it: don't touch anything. Each app's page opens, then closes by itself.")
+        put("Pas vidées : %1", "Not cleared: %1")
+        put("Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.", "Android has turned off automatic mode. In Accessibility, switch Clean Smart off, then on again, and come back here: I start without asking anything.")
+        put("Ouvrir Accessibilité", "Open Accessibility")
+        put("Je préfère le faire à la main ›", "I'd rather do it by hand ›")
+        put("Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.", "Automatic mode didn't work on any app. Send the report to the author (Options › Advanced settings): it says what blocked.")
+        put("🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.", "🧊 Clear caches: if an app resists, Clean Smart skips it and carries on by itself to the end. No more finishing by hand.")
     } }
 }

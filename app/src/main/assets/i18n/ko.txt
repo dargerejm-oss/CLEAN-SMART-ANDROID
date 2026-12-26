@@ -371,12 +371,14 @@ Je libère la boîte	메일함 비우기
 Je libère la place	공간 확보
 Je lis le mail…	메일을 읽는 중…
 Je lis les mails…	메일을 읽는 중…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	제가 처리합니다. 아무것도 누르지 마세요. 각 앱의 페이지가 저절로 열리고 닫힙니다.
 Je mesure…	측정 중…
 Je mets l'important à l'abri	중요한 것 지키기
 Je mets à l'abri	안전하게 보관해요
 Je mets à l'abri les bonnes	좋은 사진 지키기
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	이 휴대폰에서는 버튼을 누를 수 없어요. 직접 계속하고 제작자에게 보고서를 보내 주세요 (옵션 › 고급 설정).
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	위험 없는 것만 정리하고 나머지는 모두 보관한 뒤 결과를 보여 드립니다. 모두 되돌릴 수 있습니다.
+Je préfère le faire à la main ›	직접 할게요 ›
 Je prépare la liste	목록을 준비하는 중
 Je prépare la liste…	목록을 준비하는 중…
 Je regarde	살펴보기
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	폴더 전체가 이미 보호돼 있어
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	디스크에서 「%1」 폴더를 찾을 수 없습니다. 디스크가 연결되었는지 확인하세요(2단계).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	현재 파일을 먼저 마칩니다. 이미 복사된 파일은 안전하며, 나머지는 다음에 중복 없이.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google 메일의 링크는 약 일주일 후 만료됩니다: 그런 경우 내보내기를 다시 요청하세요(잃는 것 없이 중복 없이 계속합니다).
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android가 자동 모드를 껐습니다. 접근성에서 Clean Smart 스위치를 껐다가 다시 켜고 여기로 돌아오면 바로 시작합니다.
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	자동 모드가 어떤 앱에서도 성공하지 못했습니다. 제작자에게 보고서를 보내 주세요(옵션 › 고급 설정). 막힌 이유가 적혀 있습니다.
 Le mois dernier	지난달
 Le ménage sûr	안전한 정리
 Le refaire quand même	그래도 다시 하기
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Clean Smart를 열어 
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Google 페이지를 열어 Google 포토가 쓰는 공간을 확인하고 여기에 입력하세요(GB).
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	「큰 동영상」을 열어 체크한 후 「압축」
 Ouvrir	열기
+Ouvrir Accessibilité	접근성 열기
 Ouvrir Google Photos	Google 포토 열기
 Ouvrir Google Takeout	Google 테이크아웃 열기
 Ouvrir iCloud Photos	iCloud 사진 열기
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	아직 정리 전이에요: �
 Pas encore regardé	아직 살펴보지 않았어요
 Pas maintenant	나중에
 Pas ouverte depuis plus d'un an	1년 넘게 열지 않음
+Pas vidées : %1	지우지 못함: %1
 Passer	건너뛰기
 Passer cette appli ›	이 앱 건너뛰기 ›
 Passer cette étape ›	이 단계 건너뛰기 ›
@@ -1255,6 +1261,7 @@ vieux mails	통 오래된 메일
 🧊 Tes caches pèsent %1	🧊 캐시가 %1이나 돼요
 🧊 Vider les caches	🧊 캐시 삭제
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 캐시 지우기: 이제 Clean Smart가 앱마다 차례로 「캐시 지우기」를 대신 눌러 줄 수 있어요. 캐시 화면에서 직접 켜면 됩니다.
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 캐시 지우기: 안 되는 앱은 건너뛰고 끝까지 자동으로 계속합니다. 더 이상 직접 마무리할 필요가 없습니다.
 🧊 Vider les caches pas à pas	🧊 캐시를 차례로 삭제
 🧊 Vider son cache	🧊 캐시 지우기
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 더 충실해진 연락처: 합칠 연락처(아무것도 삭제되지 않아요), 빈 연락처, 이름 없는 번호.

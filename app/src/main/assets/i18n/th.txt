@@ -370,12 +370,14 @@ Je libère la boîte	ฉันล้างกล่องจดหมาย
 Je libère la place	ฉันเพิ่มพื้นที่ว่าง
 Je lis le mail…	กำลังอ่านอีเมล…
 Je lis les mails…	กำลังอ่านอีเมล…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	ฉันจัดการเอง ไม่ต้องแตะอะไร หน้าของแต่ละแอปจะเปิดและปิดเอง
 Je mesure…	กำลังวัด…
 Je mets l'important à l'abri	ฉันเก็บของสำคัญให้ปลอดภัย
 Je mets à l'abri	ฉันสำรองไว้
 Je mets à l'abri les bonnes	ฉันเก็บรูปดีให้ปลอดภัย
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	ฉันแตะปุ่มบนโทรศัพท์เครื่องนี้ไม่ได้ โปรดทำต่อด้วยตัวเอง และส่งรายงานให้ผู้สร้าง (ตัวเลือก › การตั้งค่าขั้นสูง)
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	ฉันจะล้างเฉพาะสิ่งที่ไม่มีความเสี่ยง เก็บที่เหลือไว้ทั้งหมด แล้วแสดงสรุปให้ดู ยกเลิกได้ทั้งหมด
+Je préfère le faire à la main ›	ฉันอยากทำเอง ›
 Je prépare la liste	กำลังเตรียมรายการ
 Je prépare la liste…	กำลังเตรียมรายการ…
 Je regarde	ตรวจดู
@@ -419,6 +421,8 @@ Le dossier entier est déjà protégé.	โฟลเดอร์ทั้งห�
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	ไม่พบโฟลเดอร์ «%1» บนดิสก์ ตรวจว่าเสียบดิสก์แล้ว (ขั้นตอนที่ 2)
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	จะทำไฟล์ปัจจุบันให้เสร็จก่อน ไฟล์ที่คัดลอกแล้วปลอดภัย ที่เหลือครั้งหน้าโดยไม่ซ้ำ
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	ลิงก์ในอีเมลของ Google หมดอายุหลังประมาณหนึ่งสัปดาห์: หากหมดอายุ ให้ขอส่งออกใหม่ (ไม่มีอะไรหาย ทำต่อโดยไม่ซ้ำ)
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android ปิดโหมดอัตโนมัติแล้ว ในการช่วยเหลือพิเศษ ให้ปิดแล้วเปิดสวิตช์ Clean Smart ใหม่ จากนั้นกลับมาที่นี่ ฉันจะเริ่มเองทันที
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	โหมดอัตโนมัติไม่สำเร็จกับแอปใดเลย ส่งรายงานให้ผู้พัฒนา (ตัวเลือก › การตั้งค่าขั้นสูง) ซึ่งบอกว่าติดขัดที่ใด
 Le mois dernier	เดือนที่แล้ว
 Le ménage sûr	การล้างแบบปลอดภัย
 Le refaire quand même	ทำซ้ำอยู่ดี
@@ -545,6 +549,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	เปิด Clean Sma
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	เปิดหน้า Google ของคุณแล้วดูพื้นที่ที่ Google Photos ใช้ กรอกที่นี่ (เป็น GB)
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	เปิด «วิดีโอขนาดใหญ่» เลือก แล้ว «บีบอัด»
 Ouvrir	เปิด
+Ouvrir Accessibilité	เปิดการช่วยเหลือพิเศษ
 Ouvrir Google Photos	เปิด Google Photos
 Ouvrir Google Takeout	เปิด Google Takeout
 Ouvrir iCloud Photos	เปิดรูปภาพ iCloud
@@ -563,6 +568,7 @@ Pas encore de ménage : touche ici pour commencer	ยังไม่เคยล
 Pas encore regardé	ยังไม่ได้ตรวจ
 Pas maintenant	ไม่ใช่ตอนนี้
 Pas ouverte depuis plus d'un an	ไม่ได้เปิดมากกว่าหนึ่งปี
+Pas vidées : %1	ยังไม่ได้ล้าง: %1
 Passer	ข้าม
 Passer cette appli ›	ข้ามแอปนี้ ›
 Passer cette étape ›	ข้ามขั้นนี้ ›
@@ -1254,6 +1260,7 @@ vieux mails	อีเมลเก่า
 🧊 Tes caches pèsent %1	🧊 แคชของคุณหนัก %1
 🧊 Vider les caches	🧊 ล้างแคช
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 ล้างแคช: ตอนนี้ Clean Smart แตะ «ล้างแคช» แทนคุณได้ ทีละแอป คุณเป็นผู้เปิดใช้เองในหน้าล้างแคช
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 ล้างแคช: ถ้าแอปใดล้างไม่ได้ Clean Smart จะข้ามและทำต่อเองจนจบ ไม่ต้องทำต่อด้วยมือ
 🧊 Vider les caches pas à pas	🧊 ล้างแคชทีละขั้น
 🧊 Vider son cache	🧊 ล้างแคช
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 รายชื่อสมบูรณ์ขึ้น: รายการที่ต้องรวม (ไม่ลบอะไร) รายชื่อว่างเปล่า เบอร์ที่ไม่มีชื่อ

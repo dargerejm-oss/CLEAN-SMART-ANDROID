@@ -60,12 +60,22 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
     val ctx = LocalContext.current
     var acces by remember { mutableStateOf(vm.cachesAcces()) }
     var auto by remember { mutableStateOf(CacheAuto.actif(ctx)) }
+    var pret by remember { mutableStateOf(CacheAuto.pret(ctx)) }
+    /** L'utilisateur est parti activer le mode tout seul : au retour, on demarre sans rien demander. */
+    var demande by remember { mutableStateOf(false) }
     val vie = LocalLifecycleOwner.current
+
+    fun activer() {
+        demande = true
+        if (vm.cachesPhase == 2) vm.cachesRecommencer()
+        runCatching { ctx.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
+    }
 
     fun ouvrir() {
         val a = vm.cachesCourante() ?: return
+        if (vm.cachesSeul && !CacheAuto.pret(ctx)) { vm.cachesArreter(); return }   // coupe en route : on le dit, sans passer a la main
         vm.cachesLance = System.currentTimeMillis()
-        if (CacheAuto.actif(ctx) && !CacheAuto.abandon) {
+        if (vm.cachesSeul) {
             CacheAuto.attendre(a.pkg, a.nom)
             Toast.makeText(ctx, Tr.t("Je clique toute seule sur « Vider le cache »."), Toast.LENGTH_LONG).show()
         } else {
@@ -95,12 +105,24 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
     }
     // on quitte l'écran en plein pas à pas (hors page Android) : on arrête, pour ne pas rouvrir une page toute seule plus tard
     DisposableEffect(Unit) { onDispose { CacheAuto.fini(); if (vm.cachesPhase == 1 && vm.cachesLance == 0L) vm.cachesArreter() } }
+    // le service se branche une ou deux secondes apres l'ouverture de l'appli ou apres l'interrupteur
+    LaunchedEffect(Unit) {
+        while (true) {
+            auto = CacheAuto.actif(ctx); pret = CacheAuto.pret(ctx)
+            val visible = vie.lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)
+            if (visible && demande && pret && acces && vm.cachesPhase == 0 && !vm.caches.isNullOrEmpty()) { demande = false; vm.cachesDemarrerAuto() }
+            // rien ne se passe plus et Clean Smart est a l'ecran : on passe a l'appli suivante
+            if (visible && vm.cachesPhase == 1 && vm.cachesSeul && vm.cachesLance > 0 && CacheAuto.pkg == null &&
+                System.currentTimeMillis() - vm.cachesLance > 4000) vm.cachesRetour()
+            delay(700)
+        }
+    }
     LaunchedEffect(acces) { if (acces && vm.cachesPhase == 0 && vm.caches == null) vm.cachesMesurer() }
 
     // après la première appli, la page de la suivante s'ouvre toute seule (après un petit temps pour lire le résultat)
     LaunchedEffect(vm.cachesPhase, vm.cachesIndex, vm.cachesAuto) {
         if (vm.cachesPhase == 1 && vm.cachesAuto && vm.cachesLance == 0L) {
-            delay(if (CacheAuto.actif(ctx)) 1200 else 2500)
+            delay(if (vm.cachesSeul) 1200 else 2500)
             if (vm.cachesPhase == 1 && vm.cachesAuto && vm.cachesLance == 0L) ouvrir()
         }
     }
@@ -122,7 +144,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
                 }
             }
             vm.cachesPhase == 1 -> item { PasAPas(vm, ::ouvrir) }
-            vm.cachesPhase == 2 -> item { Fin(vm, fermer) }
+            vm.cachesPhase == 2 -> item { Fin(vm, pret, ::activer, fermer) }
             vm.caches == null -> item {
                 BoxCard { Text(Tr.t("Je regarde le cache de tes applis…"), color = Gris, fontSize = 15.sp) }
             }
@@ -132,7 +154,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
                 }
             }
             else -> {
-                item { Bilan(vm, liste, auto) }
+                item { Bilan(vm, liste, auto, pret, ::activer) }
                 items(liste, key = { it.pkg }) { a -> LigneCache(a) }
             }
         }
@@ -140,7 +162,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
 }
 
 @Composable
-private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>, auto: Boolean) {
+private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>, auto: Boolean, pret: Boolean, activer: () -> Unit) {
     val total = liste.sumOf { it.cache }
     BoxCard {
         Text(Tr.t("🧊 Les caches de tes applis"), fontWeight = FontWeight.Black, fontSize = 17.sp, color = Texte)
@@ -151,26 +173,28 @@ private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>, auto: Boolean) {
         Text(Tr.t("Un cache, ce sont des copies temporaires que les applis gardent pour aller plus vite (images de Facebook, médias de WhatsApp, pages de Chrome…). Elles se recréent toutes seules : tu ne perds ni photo, ni message, ni mot de passe. La première ouverture d'une appli est juste un peu plus lente."),
             color = Texte, fontSize = 14.sp, lineHeight = 20.sp)
         Gap(6)
-        Text(Tr.t("Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante."),
+        if (!auto) Text(Tr.t("Android ne laisse pas une appli vider les caches des autres. Je t'emmène donc appli par appli : sur chaque page, 2 touches (Stockage, puis Vider le cache), puis tu reviens et je passe à la suivante."),
             color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
         Gap(10)
-        val contexte = LocalContext.current
-        if (auto) {
+        if (auto && !pret) {
+            Text(Tr.t("Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander."),
+                color = Texte, fontSize = 14.sp, lineHeight = 20.sp)
+            Gap(6)
+            BigButton(Tr.t("Ouvrir Accessibilité"), color = Vert) { activer() }
+        } else if (auto) {
             Text(Tr.t("Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici."), color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
             Gap(6)
             BigButton(Tr.t("⚡ Vider tout seul"), color = Vert) { vm.cachesDemarrerAuto() }
         } else {
-            BigButton(Tr.t("🧊 Vider les caches pas à pas"), color = Vert) { vm.cachesDemarrer() }
-            Gap(8)
             Text(Tr.t("Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton."),
                 color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
             Gap(6)
-            BigButton(Tr.t("⚡ Activer le mode tout seul"), color = Vert) {
-                runCatching { contexte.startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
-            }
+            BigButton(Tr.t("⚡ Activer le mode tout seul"), color = Vert) { activer() }
             Gap(6)
             Text(Tr.t("Si Android refuse (« Paramètre restreint ») : ouvre la page de Clean Smart dans les réglages du téléphone, touche ⋮ en haut à droite, puis « Autoriser les paramètres restreints »."),
                 color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
+            Text(Tr.t("Je préfère le faire à la main ›"), color = Gris, fontSize = 14.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().clickable { vm.cachesDemarrer() }.padding(12.dp))
         }
     }
 }
@@ -202,7 +226,9 @@ private fun PasAPas(vm: AppViewModel, ouvrir: () -> Unit) {
             }
         }
         Gap(10)
-        if (vm.cachesAuto && vm.cachesLance == 0L) {
+        if (vm.cachesSeul) {
+            Text(Tr.t("Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule."), color = Texte, fontSize = 15.sp, lineHeight = 21.sp)
+        } else if (vm.cachesAuto && vm.cachesLance == 0L) {
             Text(Tr.t("Je t'emmène sur la page de %1 dans un instant…", a.nom), color = Texte, fontSize = 15.sp, lineHeight = 21.sp)
         } else {
             Text(Tr.t("Sur la page qui s'ouvre : touche « Stockage », puis « Vider le cache », puis reviens à Clean Smart."), color = Texte, fontSize = 15.sp, lineHeight = 21.sp)
@@ -217,7 +243,7 @@ private fun PasAPas(vm: AppViewModel, ouvrir: () -> Unit) {
 }
 
 @Composable
-private fun Fin(vm: AppViewModel, fermer: () -> Unit) {
+private fun Fin(vm: AppViewModel, pret: Boolean, activer: () -> Unit, fermer: () -> Unit) {
     BoxCard {
         if (vm.cachesLibere > 0) {
             Text(Tr.t("🎉 Terminé !"), fontWeight = FontWeight.Black, fontSize = 20.sp, color = Vert)
@@ -227,7 +253,9 @@ private fun Fin(vm: AppViewModel, fermer: () -> Unit) {
         } else {
             Text(Tr.t("Rien n'a été vidé"), fontWeight = FontWeight.Black, fontSize = 18.sp, color = Texte)
             Gap(4)
-            Text(Tr.t("Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux."),
+            if (vm.cachesSeul) { if (pret && vm.cachesRatees.isNotEmpty()) Text(Tr.t("Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué."),
+                color = Gris, fontSize = 14.sp, lineHeight = 20.sp) }
+            else Text(Tr.t("Sur la page de chaque appli, il faut toucher « Stockage », puis « Vider le cache ». Tu peux recommencer quand tu veux."),
                 color = Gris, fontSize = 14.sp, lineHeight = 20.sp)
         }
         if (vm.cachesLibere > 0 && vm.cachesPlaceApres > vm.cachesPlaceAvant) {
@@ -237,6 +265,14 @@ private fun Fin(vm: AppViewModel, fermer: () -> Unit) {
         }
         vm.cachesDernier?.let { (nom, gagne) ->
             if (vm.cachesLibere > 0 && gagne > 0) { Gap(6); Text(Tr.t("Dernière : %1 (%2)", nom, fmtBytes(gagne)), color = Gris, fontSize = 13.sp) }
+        }
+        if (vm.cachesRatees.isNotEmpty()) { Gap(8); Text(Tr.t("Pas vidées : %1", vm.cachesRatees.joinToString(", ")), color = Gris, fontSize = 14.sp, lineHeight = 20.sp) }
+        if (vm.cachesSeul && !pret) {
+            Gap(8)
+            Text(Tr.t("Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander."),
+                color = Texte, fontSize = 14.sp, lineHeight = 20.sp)
+            Gap(6)
+            BigButton(Tr.t("Ouvrir Accessibilité"), color = Vert) { activer() }
         }
         Gap(12)
         BigButton(Tr.t("Terminé"), color = Vert) { fermer() }

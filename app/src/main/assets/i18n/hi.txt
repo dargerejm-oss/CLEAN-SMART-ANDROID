@@ -370,12 +370,14 @@ Je libère la boîte	मैं मेलबॉक्स साफ़ करत�
 Je libère la place	मैं जगह बनाता हूँ
 Je lis le mail…	मेल पढ़ रहा हूँ…
 Je lis les mails…	मेल पढ़ रहा हूँ…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	मैं कर रहा हूँ: कुछ न छुएँ। हर ऐप का पेज अपने आप खुलेगा और बंद होगा।
 Je mesure…	नाप रहा हूँ…
 Je mets l'important à l'abri	मैं ज़रूरी चीज़ें सुरक्षित करता हूँ
 Je mets à l'abri	मैं सुरक्षित रखता हूँ
 Je mets à l'abri les bonnes	मैं अच्छी फ़ोटो सुरक्षित करता हूँ
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	इस फ़ोन पर बटन नहीं दब पा रहा। आगे खुद करें और लेखक को रिपोर्ट भेजें (विकल्प › उन्नत सेटिंग)।
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	मैं सिर्फ़ जोखिम-रहित चीज़ें साफ़ करूँगा, बाकी सब रखूँगा और आपको सारांश दिखाऊँगा। आप सब कुछ पूर्ववत कर सकते हैं।
+Je préfère le faire à la main ›	मैं खुद हाथ से करूँगा ›
 Je prépare la liste	सूची तैयार कर रहा हूँ
 Je prépare la liste…	सूची तैयार कर रहा हूँ…
 Je regarde	देखना
@@ -419,6 +421,8 @@ Le dossier entier est déjà protégé.	पूरा फ़ोल्डर प�
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	डिस्क पर फ़ोल्डर «%1» नहीं मिला। जाँचें कि डिस्क लगी है (चरण 2)।
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	पहले मौजूदा फ़ाइल पूरी होगी। कॉपी हुई फ़ाइलें सुरक्षित हैं, बाकी अगली बार बिना दोहराव के।
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google के ईमेल के लिंक लगभग एक हफ़्ते बाद समाप्त हो जाते हैं: ऐसा हो तो नया एक्सपोर्ट माँगें (कुछ नहीं खोता, बिना दोहराव के जारी)।
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android ने ऑटोमैटिक मोड बंद कर दिया है। सुलभता में Clean Smart का स्विच बंद करके फिर चालू करें और यहाँ लौटें: मैं बिना पूछे शुरू कर दूँगा।
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	ऑटोमैटिक मोड किसी ऐप पर सफल नहीं हुआ। लेखक को रिपोर्ट भेजें (विकल्प › उन्नत सेटिंग्स): उसमें रुकावट लिखी है।
 Le mois dernier	पिछला महीना
 Le ménage sûr	सुरक्षित सफ़ाई
 Le refaire quand même	फिर भी दोबारा करें
@@ -545,6 +549,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	क्या करन
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	अपना Google पेज खोलें और देखें कि Google Photos कितनी जगह ले रहा है। यहाँ लिखें (GB में)।
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	«बड़े वीडियो» खोलें, चुनें, फिर «कंप्रेस करें»।
 Ouvrir	खोलें
+Ouvrir Accessibilité	सुलभता खोलें
 Ouvrir Google Photos	Google Photos खोलें
 Ouvrir Google Takeout	Google Takeout खोलें
 Ouvrir iCloud Photos	iCloud फ़ोटो खोलें
@@ -563,6 +568,7 @@ Pas encore de ménage : touche ici pour commencer	अभी तक सफ़ा�
 Pas encore regardé	अभी देखा नहीं गया
 Pas maintenant	अभी नहीं
 Pas ouverte depuis plus d'un an	एक साल से ज़्यादा से नहीं खोला
+Pas vidées : %1	साफ़ नहीं हुए: %1
 Passer	छोड़ें
 Passer cette appli ›	इस ऐप को छोड़ें ›
 Passer cette étape ›	यह चरण छोड़ें ›
@@ -1254,6 +1260,7 @@ vieux mails	पुराने ईमेल
 🧊 Tes caches pèsent %1	🧊 तुम्हारे कैश का आकार %1 है
 🧊 Vider les caches	🧊 कैश साफ़ करें
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 कैश साफ़ करना: अब Clean Smart आपकी जगह «कैश साफ़ करें» दबा सकता है, एक के बाद एक ऐप। इसे चालू करना आपके हाथ में है, कैश वाली स्क्रीन पर।
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 कैश साफ़ करें: कोई ऐप अटके तो Clean Smart उसे छोड़कर अंत तक अपने आप चलता है। अब हाथ से पूरा करने की ज़रूरत नहीं।
 🧊 Vider les caches pas à pas	🧊 कैश कदम-दर-कदम साफ़ करें
 🧊 Vider son cache	🧊 कैश साफ़ करें
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 और पूरे संपर्क: जोड़ने वाली फ़ाइलें (कुछ नहीं मिटता), खाली संपर्क, बिना नाम के नंबर।

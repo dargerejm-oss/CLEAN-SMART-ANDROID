@@ -371,12 +371,14 @@ Je libère la boîte	我清空邮箱
 Je libère la place	我释放空间
 Je lis le mail…	正在读取邮件…
 Je lis les mails…	正在读取邮件…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	我来处理，请不要触碰屏幕。每个应用的页面会自动打开并关闭。
 Je mesure…	正在测量…
 Je mets l'important à l'abri	我保护重要内容
 Je mets à l'abri	我做好备份
 Je mets à l'abri les bonnes	我保护好照片
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	我无法在这部手机上点到按钮。请手动继续，并把报告发给作者（选项 › 高级设置）。
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	我只清理没有风险的内容，其余全部保留，然后给你看总结。你可以全部撤销。
+Je préfère le faire à la main ›	我想手动清除 ›
 Je prépare la liste	正在准备列表
 Je prépare la liste…	正在准备列表…
 Je regarde	查看
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	整个文件夹已受保护。
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	磁盘上找不到「%1」文件夹。检查磁盘是否已插好（第 2 步）。
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	先完成当前文件。已复制的文件都安全；其余的下次复制，不会重复。
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google 邮件中的链接约一周后失效：如果失效，请重新申请导出（什么都不会丢失，会继续且不重复）。
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android 已关闭自动模式。请在无障碍设置中关闭再打开 Clean Smart 的开关，然后返回此处，我会直接开始。
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	自动模式对所有应用均未成功。请将报告发送给作者（选项 › 高级设置），其中说明了受阻原因。
 Le mois dernier	上个月
 Le ménage sûr	安全清理
 Le refaire quand même	仍然重做
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	打开 Clean Smart 看
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	打开你的 Google 页面，查看 Google 相册占用的空间，填在这里（单位 GB）。
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	打开「大视频」，勾选后点「压缩」
 Ouvrir	打开
+Ouvrir Accessibilité	打开无障碍设置
 Ouvrir Google Photos	打开 Google 相册
 Ouvrir Google Takeout	打开 Google Takeout
 Ouvrir iCloud Photos	打开 iCloud 照片
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	还没清理过：点这里开
 Pas encore regardé	还没查看
 Pas maintenant	暂不
 Pas ouverte depuis plus d'un an	超过一年未打开
+Pas vidées : %1	未清除：%1
 Passer	跳过
 Passer cette appli ›	跳过此应用 ›
 Passer cette étape ›	跳过这一步 ›
@@ -1255,6 +1261,7 @@ vieux mails	封旧邮件
 🧊 Tes caches pèsent %1	🧊 你的缓存占用 %1
 🧊 Vider les caches	🧊 清除缓存
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 清除缓存：Clean Smart 现在可以代你逐个应用点击“清除缓存”。是否开启由你在缓存页面决定。
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 清除缓存：如果某个应用无法清除，Clean Smart 会跳过它并自动继续到底，无需再手动完成。
 🧊 Vider les caches pas à pas	🧊 逐步清除缓存
 🧊 Vider son cache	🧊 清除缓存
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 更完整的联系人功能：待合并的联系人（不会删除任何内容）、空联系人、无姓名的号码。

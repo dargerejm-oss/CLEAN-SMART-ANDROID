@@ -371,12 +371,14 @@ Je libère la boîte	Libero el buzón
 Je libère la place	Libero espacio
 Je lis le mail…	Leo el correo…
 Je lis les mails…	Leo los correos…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	Yo me encargo: no toques nada. La página de cada aplicación se abre y se cierra sola.
 Je mesure…	Midiendo…
 Je mets l'important à l'abri	Pongo a salvo lo importante
 Je mets à l'abri	Pongo a salvo
 Je mets à l'abri les bonnes	Pongo a salvo las buenas
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	No consigo tocar el botón en este teléfono. Sigue a mano y envía el informe al autor (Opciones › Ajustes avanzados).
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Solo limpio lo que no tiene riesgo, conservo todo lo demás y te muestro el resumen. Podrás deshacerlo todo.
+Je préfère le faire à la main ›	Prefiero hacerlo a mano ›
 Je prépare la liste	Preparo la lista
 Je prépare la liste…	Preparo la lista…
 Je regarde	Reviso
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	Toda la carpeta ya está protegida.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	La carpeta «%1» no se encuentra en el disco. Comprueba que el disco esté conectado (paso 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Primero se termina el archivo en curso. Los archivos ya copiados están a salvo; los demás lo estarán la próxima vez, sin duplicados.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	El enlace del correo de Google caduca en una semana aproximadamente: si es el caso, vuelve a pedir la exportación (no se pierde nada, seguimos sin duplicados).
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android ha desactivado el modo automático. En Accesibilidad, apaga y vuelve a encender el interruptor de Clean Smart y regresa aquí: empiezo sin preguntarte nada.
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	El modo automático no funcionó en ninguna aplicación. Envía el informe al autor (Opciones › Ajustes avanzados): dice qué lo bloqueó.
 Le mois dernier	El mes pasado
 Le ménage sûr	La limpieza segura
 Le refaire quand même	Repetirlo igualmente
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Abre Clean Smart para 
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Abre tu página de Google y mira el espacio usado por Google Fotos. Escríbelo aquí (en GB).
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	Abre «Vídeos grandes», márcalos y luego «Comprimir»
 Ouvrir	Abrir
+Ouvrir Accessibilité	Abrir Accesibilidad
 Ouvrir Google Photos	Abrir Google Fotos
 Ouvrir Google Takeout	Abrir Google Takeout
 Ouvrir iCloud Photos	Abrir Fotos de iCloud
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	Aún no hay limpieza: toca aqu
 Pas encore regardé	Aún no revisado
 Pas maintenant	Ahora no
 Pas ouverte depuis plus d'un an	No abierta desde hace más de un año
+Pas vidées : %1	Sin vaciar: %1
 Passer	Saltar
 Passer cette appli ›	Saltar esta aplicación ›
 Passer cette étape ›	Saltar este paso ›
@@ -1255,6 +1261,7 @@ vieux mails	correos antiguos
 🧊 Tes caches pèsent %1	🧊 Tus cachés pesan %1
 🧊 Vider les caches	🧊 Borrar cachés
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 Vaciar cachés: Clean Smart ya puede tocar «Borrar caché» por ti, una app tras otra. Tú decides activarlo, en el apartado de cachés.
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 Vaciar cachés: si una aplicación se resiste, Clean Smart la salta y sigue solo hasta el final. Ya no hay que terminar a mano.
 🧊 Vider les caches pas à pas	🧊 Borrar cachés paso a paso
 🧊 Vider son cache	🧊 Vaciar su caché
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Contactos más completos: fichas por reunir (no se elimina nada), fichas vacías, números sin nombre.

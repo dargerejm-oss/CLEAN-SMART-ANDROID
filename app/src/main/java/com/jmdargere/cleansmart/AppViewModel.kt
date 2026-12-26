@@ -820,6 +820,10 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     var cachesDernier by mutableStateOf<Pair<String, Long>?>(null); private set
     /** Vrai quand la page de l'appli suivante doit s'ouvrir toute seule (apres la premiere). */
     var cachesAuto by mutableStateOf(false); private set
+    /** 2.4.5 : mode « tout seul » : ne repasse JAMAIS au pas a pas a la main. */
+    var cachesSeul by mutableStateOf(false); private set
+    /** Mode tout seul : les applis dont le cache n'a pas bouge. */
+    var cachesRatees by mutableStateOf<List<String>>(emptyList()); private set
     /** Heure a laquelle on a ouvert la page Android de l'appli (0 = on n'attend pas de retour). */
     var cachesLance = 0L
     private var cachesEnCours = false
@@ -836,7 +840,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         if (cachesEnCours || cachesPhase == 1) return
         cachesEnCours = true
         viewModelScope.launch {
-            try { caches = withContext(Dispatchers.IO) { cachesMoteur.lister() } }
+            try { val l = withContext(Dispatchers.IO) { cachesMoteur.lister() }; if (cachesPhase != 1) caches = l }
             finally { cachesEnCours = false }
         }
     }
@@ -846,18 +850,18 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     fun cachesDemarrer() {
         if (caches.isNullOrEmpty()) return
         cachesPhase = 1; cachesIndex = 0; cachesLibere = 0; cachesFaites = 0
-        cachesDernier = null; cachesAuto = false; cachesLance = 0
+        cachesDernier = null; cachesAuto = false; cachesLance = 0; cachesSeul = false; cachesRatees = emptyList()
         cachesPlaceAvant = placeLibre(); cachesPlaceApres = cachesPlaceAvant
     }
 
     private fun cachesSuite() {
         cachesIndex++
-        if (cachesIndex >= (caches?.size ?: 0)) { cachesPhase = 2; cachesAuto = false }
-        else cachesAuto = !com.jmdargere.cleansmart.data.CacheAuto.abandon
+        if (cachesIndex >= (caches?.size ?: 0) || (cachesSeul && com.jmdargere.cleansmart.data.CacheAuto.abandon)) { cachesPhase = 2; cachesAuto = false }
+        else cachesAuto = true
     }
 
     /** 2.4.2 : pas à pas, mais le service d'accessibilité clique tout seul sur « Vider le cache ». */
-    fun cachesDemarrerAuto() { com.jmdargere.cleansmart.data.CacheAuto.repartir(); cachesDemarrer(); if (cachesPhase == 1) cachesAuto = true }
+    fun cachesDemarrerAuto() { com.jmdargere.cleansmart.data.CacheAuto.repartir(); cachesDemarrer(); if (cachesPhase == 1) { cachesSeul = true; cachesAuto = true } }
 
     /** Retour de la page Android : on remesure le cache de l'appli pour dire combien de place est revenue. */
     fun cachesRetour() {
@@ -870,6 +874,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             if (apres >= 0) cachesMoteur.noter(a.pkg, apres)
             cachesPlaceApres = placeLibre()
             cachesDernier = a.nom to gagne
+            if (cachesSeul && gagne == 0L) cachesRatees = cachesRatees + a.nom
+            if (cachesPhase != 1) return@launch
             cachesSuite()
         }
     }

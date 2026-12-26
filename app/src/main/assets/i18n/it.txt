@@ -371,12 +371,14 @@ Je libère la boîte	Libero la casella
 Je libère la place	Libero spazio
 Je lis le mail…	Leggo la mail…
 Je lis les mails…	Leggo le mail…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	Ci penso io: non toccare nulla. La pagina di ogni app si apre e si chiude da sola.
 Je mesure…	Sto misurando…
 Je mets l'important à l'abri	Metto al sicuro l'importante
 Je mets à l'abri	Metto al sicuro
 Je mets à l'abri les bonnes	Metto al sicuro le buone
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	Non riesco a toccare il pulsante su questo telefono. Continua a mano e invia il rapporto all'autore (Opzioni › Impostazioni avanzate).
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Pulisco solo ciò che è senza rischi, tengo tutto il resto e ti mostro il riepilogo. Potrai annullare tutto.
+Je préfère le faire à la main ›	Preferisco farlo a mano ›
 Je prépare la liste	Preparo l'elenco
 Je prépare la liste…	Preparo l'elenco…
 Je regarde	Guardo
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	L'intera cartella è già protetta.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	La cartella «%1» non si trova sul disco. Controlla che il disco sia collegato (passo 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Prima si finisce il file in corso. I file già copiati sono al sicuro; gli altri lo saranno la prossima volta, senza doppioni.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Il link dell'email di Google scade dopo circa una settimana: in tal caso, richiedi di nuovo l'esportazione (non si perde niente, continuiamo senza doppioni).
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android ha disattivato la modalità automatica. In Accessibilità, spegni e riaccendi Clean Smart, poi torna qui: parto senza chiederti nulla.
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	La modalità automatica non ha funzionato con nessuna app. Invia il rapporto all'autore (Opzioni › Impostazioni avanzate): dice cosa ha bloccato.
 Le mois dernier	Il mese scorso
 Le ménage sûr	La pulizia sicura
 Le refaire quand même	Rifallo comunque
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Apri Clean Smart per v
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Apri la tua pagina Google e guarda lo spazio usato da Google Foto. Scrivilo qui (in GB).
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	Apri «Video grandi», spuntali, poi «Comprimi»
 Ouvrir	Apri
+Ouvrir Accessibilité	Apri Accessibilità
 Ouvrir Google Photos	Apri Google Foto
 Ouvrir Google Takeout	Apri Google Takeout
 Ouvrir iCloud Photos	Apri Foto di iCloud
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	Ancora nessuna pulizia: tocca 
 Pas encore regardé	Non ancora controllato
 Pas maintenant	Non ora
 Pas ouverte depuis plus d'un an	Non aperta da oltre un anno
+Pas vidées : %1	Non svuotate: %1
 Passer	Salta
 Passer cette appli ›	Salta questa app ›
 Passer cette étape ›	Salta questo passo ›
@@ -1255,6 +1261,7 @@ vieux mails	email vecchie
 🧊 Tes caches pèsent %1	🧊 Le tue cache pesano %1
 🧊 Vider les caches	🧊 Svuota le cache
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 Svuotare le cache: Clean Smart ora può toccare «Svuota cache» al posto tuo, un'app dopo l'altra. Sei tu ad attivarlo, nella schermata delle cache.
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 Svuotare le cache: se un'app resiste, Clean Smart la salta e continua da solo fino alla fine. Non serve più finire a mano.
 🧊 Vider les caches pas à pas	🧊 Svuota le cache passo dopo passo
 🧊 Vider son cache	🧊 Svuota la cache
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Contatti più completi: schede da unire (non viene eliminato nulla), schede vuote, numeri senza nome.

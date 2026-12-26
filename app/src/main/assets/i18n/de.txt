@@ -371,12 +371,14 @@ Je libère la boîte	Ich leere das Postfach
 Je libère la place	Ich gebe Platz frei
 Je lis le mail…	Ich lese die Mail…
 Je lis les mails…	Ich lese die Mails…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	Ich kümmere mich darum: nichts berühren. Die Seite jeder App öffnet und schließt sich von selbst.
 Je mesure…	Ich messe…
 Je mets l'important à l'abri	Ich bringe das Wichtige in Sicherheit
 Je mets à l'abri	Ich sichere
 Je mets à l'abri les bonnes	Ich bringe die guten in Sicherheit
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	Ich komme auf diesem Telefon nicht an den Knopf. Mach von Hand weiter und sende den Bericht an den Autor (Optionen › Erweiterte Einstellungen).
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Ich räume nur auf, was ohne Risiko ist, behalte alles andere und zeige dir die Bilanz. Du kannst alles rückgängig machen.
+Je préfère le faire à la main ›	Ich mache es lieber von Hand ›
 Je prépare la liste	Ich bereite die Liste vor
 Je prépare la liste…	Ich bereite die Liste vor…
 Je regarde	Ich schaue
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	Der ganze Ordner ist schon geschützt.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	Der Ordner „%1“ ist auf dem Datenträger nicht zu finden. Prüfe, ob der Datenträger angeschlossen ist (Schritt 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Die aktuelle Datei wird zuerst fertig. Bereits kopierte Dateien sind sicher; die anderen beim nächsten Mal, ohne Duplikate.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Der Link in der Google-Mail läuft nach etwa einer Woche ab: Fordere dann einen neuen Export an (nichts geht verloren, wir machen ohne Duplikate weiter).
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android hat den Automatikmodus abgeschaltet. Schalte Clean Smart unter Bedienungshilfen aus und wieder ein und komm zurück: Ich starte ohne Rückfrage.
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	Der Automatikmodus hat bei keiner App funktioniert. Sende den Bericht an den Autor (Optionen › Erweiterte Einstellungen): Er zeigt, was blockiert hat.
 Le mois dernier	Letzten Monat
 Le ménage sûr	Die sichere Reinigung
 Le refaire quand même	Trotzdem wiederholen
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Öffne Clean Smart, um
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Öffne deine Google-Seite und sieh nach, wie viel Platz Google Fotos belegt. Trag es hier ein (in GB).
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	Öffne „Große Videos“, hake sie an, dann „Komprimieren“
 Ouvrir	Öffnen
+Ouvrir Accessibilité	Bedienungshilfen öffnen
 Ouvrir Google Photos	Google Fotos öffnen
 Ouvrir Google Takeout	Google Takeout öffnen
 Ouvrir iCloud Photos	iCloud-Fotos öffnen
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	Noch keine Reinigung: Hier tip
 Pas encore regardé	Noch nicht angeschaut
 Pas maintenant	Jetzt nicht
 Pas ouverte depuis plus d'un an	Seit über einem Jahr nicht geöffnet
+Pas vidées : %1	Nicht geleert: %1
 Passer	Überspringen
 Passer cette appli ›	Diese App überspringen ›
 Passer cette étape ›	Diesen Schritt überspringen ›
@@ -1255,6 +1261,7 @@ vieux mails	alte Mails
 🧊 Tes caches pèsent %1	🧊 Deine Caches wiegen %1
 🧊 Vider les caches	🧊 Caches leeren
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 Caches leeren: Clean Smart kann jetzt für dich auf „Cache leeren“ tippen, eine App nach der anderen. Du schaltest es selbst im Cache-Bildschirm ein.
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 Caches leeren: Wenn eine App sich sperrt, überspringt Clean Smart sie und macht allein bis zum Ende weiter. Kein Fertigstellen von Hand mehr.
 🧊 Vider les caches pas à pas	🧊 Caches Schritt für Schritt leeren
 🧊 Vider son cache	🧊 Cache leeren
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Vollständigere Kontakte: Einträge zum Zusammenführen (nichts wird gelöscht), leere Einträge, Nummern ohne Namen.

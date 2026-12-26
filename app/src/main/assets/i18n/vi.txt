@@ -371,12 +371,14 @@ Je libère la boîte	Tôi dọn hộp thư
 Je libère la place	Tôi giải phóng dung lượng
 Je lis le mail…	Đang đọc thư…
 Je lis les mails…	Đang đọc thư…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	Để tôi lo: đừng chạm vào gì. Trang của từng ứng dụng tự mở rồi tự đóng.
 Je mesure…	Đang đo…
 Je mets l'important à l'abri	Tôi cất giữ những gì quan trọng
 Je mets à l'abri	Tôi sao lưu
 Je mets à l'abri les bonnes	Tôi cất giữ ảnh đẹp
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	Tôi không nhấn được nút trên điện thoại này. Hãy tiếp tục bằng tay và gửi báo cáo cho tác giả (Tùy chọn › Cài đặt nâng cao).
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Tôi chỉ dọn những gì không có rủi ro, giữ lại mọi thứ khác và cho bạn xem tổng kết. Bạn có thể hoàn tác tất cả.
+Je préfère le faire à la main ›	Tôi muốn tự làm ›
 Je prépare la liste	Đang chuẩn bị danh sách
 Je prépare la liste…	Đang chuẩn bị danh sách…
 Je regarde	Xem
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	Cả thư mục đã được bảo vệ
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	Không tìm thấy thư mục «%1» trên ổ đĩa. Kiểm tra ổ đĩa đã được cắm (bước 2).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Tệp hiện tại được hoàn tất trước. Các tệp đã sao chép đều an toàn; các tệp còn lại lần sau, không trùng lặp.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Liên kết trong email của Google hết hạn sau khoảng một tuần: nếu vậy, hãy yêu cầu xuất lại (không mất gì, ta tiếp tục không trùng lặp).
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android đã tắt chế độ tự động. Trong Hỗ trợ tiếp cận, tắt rồi bật lại Clean Smart và quay lại đây: tôi bắt đầu ngay.
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	Chế độ tự động không thành công với ứng dụng nào. Hãy gửi báo cáo cho tác giả (Tùy chọn › Cài đặt nâng cao): báo cáo cho biết điều gì đã chặn.
 Le mois dernier	Tháng trước
 Le ménage sûr	Dọn dẹp an toàn
 Le refaire quand même	Vẫn làm lại
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Mở Clean Smart để
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Mở trang Google của bạn và xem dung lượng Google Ảnh đang dùng. Ghi vào đây (tính bằng GB).
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	Mở «Video lớn», chọn chúng rồi «Nén»
 Ouvrir	Mở
+Ouvrir Accessibilité	Mở Hỗ trợ tiếp cận
 Ouvrir Google Photos	Mở Google Ảnh
 Ouvrir Google Takeout	Mở Google Takeout
 Ouvrir iCloud Photos	Mở Ảnh iCloud
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	Chưa dọn dẹp: chạm vào
 Pas encore regardé	Chưa xem
 Pas maintenant	Để sau
 Pas ouverte depuis plus d'un an	Chưa mở hơn một năm
+Pas vidées : %1	Chưa xóa: %1
 Passer	Bỏ qua
 Passer cette appli ›	Bỏ qua ứng dụng này ›
 Passer cette étape ›	Bỏ qua bước này ›
@@ -1255,6 +1261,7 @@ vieux mails	email cũ
 🧊 Tes caches pèsent %1	🧊 Bộ nhớ đệm của bạn nặng %1
 🧊 Vider les caches	🧊 Xóa bộ nhớ đệm
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 Xóa bộ nhớ đệm: giờ Clean Smart có thể nhấn «Xóa bộ nhớ đệm» thay bạn, lần lượt từng ứng dụng. Chính bạn bật tính năng này trong màn hình bộ nhớ đệm.
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 Xóa bộ nhớ đệm: nếu một ứng dụng không xóa được, Clean Smart bỏ qua và tự làm tiếp đến hết. Không cần tự làm nốt.
 🧊 Vider les caches pas à pas	🧊 Xóa bộ nhớ đệm từng bước
 🧊 Vider son cache	🧊 Xóa bộ nhớ đệm
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Danh bạ đầy đủ hơn: mục cần gộp (không xóa gì), mục trống, số không tên.

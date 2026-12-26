@@ -371,12 +371,14 @@ Je libère la boîte	Kutuyu boşaltıyorum
 Je libère la place	Yer açıyorum
 Je lis le mail…	E-posta okunuyor…
 Je lis les mails…	E-postalar okunuyor…
+Je m'en occupe : ne touche à rien. La page de chaque appli s'ouvre, puis se referme toute seule.	Ben hallediyorum: hiçbir şeye dokunma. Her uygulamanın sayfası kendiliğinden açılıp kapanır.
 Je mesure…	Ölçüyorum…
 Je mets l'important à l'abri	Önemlileri güvene alıyorum
 Je mets à l'abri	Güvene alıyorum
 Je mets à l'abri les bonnes	İyileri güvene alıyorum
 Je n'arrive pas à toucher le bouton sur ce téléphone. Continue à la main, et envoie le rapport à l'auteur (Options › Réglages avancés).	Bu telefonda düğmeye ulaşamıyorum. Elle devam et ve raporu yapımcıya gönder (Seçenekler › Gelişmiş ayarlar).
 Je nettoie seulement ce qui est sans risque, je garde tout le reste et je te montre le bilan. Tu pourras tout annuler.	Yalnızca risksiz olanları temizler, gerisini saklar ve sana özeti gösteririm. Hepsini geri alabilirsin.
+Je préfère le faire à la main ›	Elle yapmayı tercih ederim ›
 Je prépare la liste	Liste hazırlanıyor
 Je prépare la liste…	Liste hazırlanıyor…
 Je regarde	Bakıyorum
@@ -420,6 +422,8 @@ Le dossier entier est déjà protégé.	Klasörün tamamı zaten korunuyor.
 Le dossier « %1 » est introuvable sur le disque. Vérifie que le disque est branché (étape 2).	«%1» klasörü diskte bulunamadı. Diskin takılı olduğunu kontrol et (2. adım).
 Le fichier en cours est terminé d'abord. Les fichiers déjà copiés sont à l'abri ; les autres le seront la prochaine fois, sans doublon.	Önce geçerli dosya biter. Kopyalanmış dosyalar güvende; diğerleri bir dahaki sefere, kopyasız.
 Le lien du mail de Google expire au bout d'environ une semaine : si c'est le cas, refais une demande d'export (rien n'est perdu, on continue sans doublon).	Google e-postasındaki bağlantı yaklaşık bir hafta sonra sona erer: öyleyse yeni bir dışa aktarma iste (hiçbir şey kaybolmaz, kopyasız devam ederiz).
+Le mode tout seul est coupé par Android. Dans Accessibilité, coupe l'interrupteur de Clean Smart, remets-le, puis reviens ici : je démarre sans rien te demander.	Android otomatik modu kapattı. Erişilebilirlik'te Clean Smart anahtarını kapatıp yeniden aç ve buraya dön: sormadan başlarım.
+Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.	Otomatik mod hiçbir uygulamada başarılı olmadı. Raporu yazara gönder (Seçenekler › Gelişmiş ayarlar): neyin engellediğini gösterir.
 Le mois dernier	Geçen ay
 Le ménage sûr	Güvenli temizlik
 Le refaire quand même	Yine de tekrarla
@@ -546,6 +550,7 @@ Ouvre Clean Smart pour voir quoi faire. Rien n'est perdu.	Ne yapacağını görm
 Ouvre ta page Google et regarde la place utilisée par Google Photos. Écris-la ici (en Go).	Google sayfanı aç ve Google Fotoğraflar'ın kullandığı yere bak. Buraya yaz (GB olarak).
 Ouvre « Grosses vidéos », coche-les puis « Compresser »	«Büyük videolar»ı aç, işaretle, sonra «Sıkıştır»
 Ouvrir	Aç
+Ouvrir Accessibilité	Erişilebilirliği aç
 Ouvrir Google Photos	Google Fotoğraflar'ı aç
 Ouvrir Google Takeout	Google Takeout'u aç
 Ouvrir iCloud Photos	iCloud Fotoğrafları'nı aç
@@ -564,6 +569,7 @@ Pas encore de ménage : touche ici pour commencer	Henüz temizlik yok: başlamak
 Pas encore regardé	Henüz bakılmadı
 Pas maintenant	Şimdi değil
 Pas ouverte depuis plus d'un an	Bir yıldan fazladır açılmadı
+Pas vidées : %1	Temizlenmeyenler: %1
 Passer	Atla
 Passer cette appli ›	Bu uygulamayı atla ›
 Passer cette étape ›	Bu adımı atla ›
@@ -1255,6 +1261,7 @@ vieux mails	eski e-posta
 🧊 Tes caches pèsent %1	🧊 Önbelleklerin %1 yer kaplıyor
 🧊 Vider les caches	🧊 Önbellekleri temizle
 🧊 Vider les caches : Clean Smart peut maintenant toucher « Vider le cache » à ta place, une appli après l'autre. C'est toi qui l'actives, dans « Vider les caches ».	🧊 Önbellekleri temizle: Clean Smart artık «Önbelleği temizle» düğmesine senin yerine, uygulama uygulama dokunabilir. Önbellek ekranından sen açarsın.
+🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.	🧊 Önbellekleri temizle: bir uygulama direnirse Clean Smart onu atlar ve sonuna kadar kendi devam eder. Artık elle bitirmek yok.
 🧊 Vider les caches pas à pas	🧊 Önbellekleri adım adım temizle
 🧊 Vider son cache	🧊 Önbelleğini temizle
 🧩 Contacts plus complets : fiches à réunir (rien n'est supprimé), fiches vides, numéros sans nom.	🧩 Daha eksiksiz kişiler: birleştirilecek kayıtlar (hiçbir şey silinmez), boş kayıtlar, isimsiz numaralar.
