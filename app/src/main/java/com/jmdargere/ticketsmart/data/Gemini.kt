@@ -28,13 +28,18 @@ Règles : une entrée par étiquette lisible. "prix" = le prix que le client doi
 Réponds UNIQUEMENT par un JSON de la forme :
 {"magasin":"nom du magasin","date":"AAAA-MM-JJ ou vide","devise":"THB ou EUR","total":123.5,
  "lignes":[{"nom":"libellé tel qu'imprimé","nom_fr":"nom court en français (traduit ou translittéré si thaï)","quantite":1,"prix_unitaire":12.5,"total_ligne":12.5,"remise":0,"code":""}],
- "remises_globales":0}
-Règles : une ligne par article acheté. "quantite" = nombre d'articles (ou poids si vendu au poids). "prix_unitaire" = prix pour une pièce ou par kilo si le ticket l'indique, sinon null. "total_ligne" = montant de la ligne avant remise. "code" = le code article imprimé sur la ligne (souvent 8 à 13 chiffres) s'il y en a un, sinon une chaîne vide. Une ligne de remise ou de promotion se rattache à l'article concerné dans "remise" (nombre positif) ; une remise sur tout le ticket va dans "remises_globales". N'inclus PAS la TVA, les sous-totaux, l'argent donné, la monnaie rendue, les points de fidélité. "total" = montant final à payer. Nombres avec un point décimal, sans monnaie. Ne devine jamais un chiffre illisible."""
+ "remises_globales":0,
+ "autres":[{"texte":"autre texte du ticket tel qu'imprimé","fr":"sa traduction en français"}]}
+Règles : une ligne par article acheté. "nom_fr" est en français compréhensible, abréviations développées, jamais de lettres thaïes ; garde la marque et le poids ou le volume. "quantite" = nombre d'articles (ou poids si vendu au poids). "prix_unitaire" = prix pour une pièce ou par kilo si le ticket l'indique, sinon null. "total_ligne" = montant de la ligne avant remise. "code" = le code article imprimé sur la ligne (souvent 8 à 13 chiffres) s'il y en a un, sinon une chaîne vide. Une ligne de remise ou de promotion se rattache à l'article concerné dans "remise" (nombre positif) ; une remise sur tout le ticket va dans "remises_globales". N'inclus PAS la TVA, les sous-totaux, l'argent donné, la monnaie rendue, les points de fidélité. "total" = montant final à payer. "autres" = les autres textes utiles du ticket, dans l'ordre et 15 au maximum (promotions, sous-total, TVA, mode de paiement, monnaie rendue, points gagnés, conditions d'échange, messages), chacun avec sa traduction ; n'y mets JAMAIS de nom de personne, de téléphone, de numéro de carte ou de membre. Nombres avec un point décimal, sans monnaie. Ne devine jamais un chiffre illisible."""
 
     private const val CONSIGNE_APPARIER = """Voici des étiquettes de prix photographiées en rayon et les lignes du ticket de caisse du même passage en caisse.
 Associe chaque ligne du ticket à l'étiquette du même article (les noms peuvent être écrits différemment : abréviations, thaï/anglais/français, marque seule).
 Réponds UNIQUEMENT par un JSON : {"paires":[{"ligne":"id de la ligne","etiquette":"id de l'étiquette"}]}
 Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même article ; chaque ligne et chaque étiquette au plus une fois ; ne compare pas les prix pour décider (un prix différent est justement ce qu'on cherche)."""
+
+    private const val CONSIGNE_TRADUIRE = """Voici des libellés d'articles imprimés en thaï sur un ticket de caisse de supermarché, souvent abrégés.
+Traduis chacun en français simple et court, abréviations développées ; garde la marque et le poids ou le volume. Jamais de lettres thaïes dans la réponse.
+Réponds UNIQUEMENT par un JSON : {"noms":[{"id":"id reçu","fr":"nom en français"}]}"""
 
     private suspend fun appeler(cle: String, modele: String, consigne: String, images: List<ByteArray>, donnees: String? = null, rapide: Boolean = false): JSONObject =
         withContext(Dispatchers.IO) {
@@ -193,8 +198,33 @@ Règles : n'associe que si tu es raisonnablement sûr qu'il s'agit du même arti
         if (lignes.isEmpty()) throw GeminiErreur("Je n'ai trouvé aucun article sur ce ticket. Reprends la photo bien à plat, avec de la lumière, tout le ticket visible.")
         return Ticket(
             r.optString("magasin"), r.optString("date"), r.optString("devise").ifBlank { "THB" },
-            r.nombre("total"), kotlin.math.abs(r.nombre("remises_globales") ?: 0.0), lignes,
+            r.nombre("total"), kotlin.math.abs(r.nombre("remises_globales") ?: 0.0), lignes, lireAutres(r.optJSONArray("autres")),
         )
+    }
+
+    private fun lireAutres(tab: JSONArray?): List<TexteTicket> {
+        if (tab == null) return emptyList()
+        return (0 until tab.length()).mapNotNull { i ->
+            val o = tab.optJSONObject(i) ?: return@mapNotNull null
+            val x = TexteTicket(o.optString("texte").trim(), o.optString("fr").trim())
+            if (x.fr.isBlank()) null else x
+        }.take(20)
+    }
+
+    /** Traduit les articles d'un ticket déjà lu (sans photo). Rend : id de la ligne -> nom français. */
+    suspend fun traduire(cle: String, modele: String, lignes: List<LigneTicket>): Map<String, String> {
+        if (lignes.isEmpty()) return emptyMap()
+        // de petits numéros plutôt que les longs identifiants, pour que la réponse soit sûre
+        val a = JSONArray(); lignes.forEachIndexed { i, l -> a.put(JSONObject().put("id", "$i").put("nom", l.nom)) }
+        val tab = appeler(cle, modele, CONSIGNE_TRADUIRE, emptyList(), a.toString()).optJSONArray("noms") ?: return emptyMap()
+        val res = LinkedHashMap<String, String>()
+        for (i in 0 until tab.length()) {
+            val o = tab.optJSONObject(i) ?: continue
+            val l = lignes.getOrNull(o.optString("id").toIntOrNull() ?: continue) ?: continue
+            val fr = o.optString("fr").trim()
+            if (fr.isNotBlank() && !fr.enThai()) res[l.id] = fr
+        }
+        return res
     }
 
     /** ligne du ticket -> étiquette. Si Gemini est injoignable, on se rabat sur la ressemblance des noms et des prix. */

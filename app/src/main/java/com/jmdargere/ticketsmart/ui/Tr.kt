@@ -16,6 +16,15 @@ object Tr {
     var langue by mutableStateOf("fr")
 
     private val th = mapOf(
+        "Mon ticket en français" to "ใบเสร็จของฉันเป็นภาษาฝรั่งเศส",
+        "Traduire" to "แปล",
+        "Nom en français" to "ชื่อภาษาฝรั่งเศส",
+        "Remise sur le ticket" to "ส่วนลดทั้งใบเสร็จ",
+        "Total payé" to "ยอดที่จ่าย",
+        "Le reste du ticket" to "ส่วนอื่นของใบเสร็จ",
+        "Partager la traduction" to "แชร์คำแปล",
+        "Pour traduire aussi les promotions et les messages du bas, refais la photo de ce ticket." to "ถ้าต้องการแปลโปรโมชั่นและข้อความด้านล่างด้วย ให้ถ่ายรูปใบเสร็จนี้ใหม่",
+        "Traduction automatique : les noms sont souvent abrégés sur les tickets, une erreur est possible. Les prix sont ceux du ticket." to "แปลอัตโนมัติ ชื่อในใบเสร็จมักเป็นตัวย่อ อาจมีข้อผิดพลาด ราคาเป็นราคาตามใบเสร็จ",
         "Annuler" to "ยกเลิก", "Article affiché" to "สินค้าที่แสดงราคา", "Article" to "สินค้า", "Attention" to "ระวัง",
         "Aucun article trop cher : rien à réclamer." to "ไม่มีสินค้าที่แพงเกินป้าย ไม่ต้องขอคืนเงิน",
         "Aucune" to "ไม่มี", "Chaque prix payé est gardé : tu vois quel magasin est le moins cher et si un prix monte ou baisse." to "เก็บทุกราคาที่จ่ายไว้ ดูได้ว่าร้านไหนถูกที่สุดและราคาขึ้นหรือลง",
@@ -60,6 +69,15 @@ object Tr {
         "Ta liste est vide : ajoute des articles dans « Ma liste de courses »." to "รายการว่างอยู่ เพิ่มสินค้าใน «รายการซื้อของ»", "Rien pour l'instant : vérifie un ticket et le résumé arrivera ici." to "ยังไม่มีอะไร ตรวจใบเสร็จแล้วสรุปจะมาอยู่ที่นี่",
     )
     private val en = mapOf(
+        "Mon ticket en français" to "My receipt in French",
+        "Traduire" to "Translate",
+        "Nom en français" to "French name",
+        "Remise sur le ticket" to "Receipt discount",
+        "Total payé" to "Total paid",
+        "Le reste du ticket" to "Rest of the receipt",
+        "Partager la traduction" to "Share the translation",
+        "Pour traduire aussi les promotions et les messages du bas, refais la photo de ce ticket." to "To also translate the promotions and the messages at the bottom, retake the photo of this receipt.",
+        "Traduction automatique : les noms sont souvent abrégés sur les tickets, une erreur est possible. Les prix sont ceux du ticket." to "Automatic translation: names are often abbreviated on receipts, so mistakes are possible. Prices are those on the receipt.",
         "Annuler" to "Cancel", "Article affiché" to "Displayed item", "Article" to "Item", "Attention" to "Warning",
         "Aucun article trop cher : rien à réclamer." to "No item is overpriced: nothing to claim.", "Aucune" to "None",
         "Chaque prix payé est gardé : tu vois quel magasin est le moins cher et si un prix monte ou baisse." to "Every price you paid is kept: see which store is cheapest and whether a price goes up or down.",

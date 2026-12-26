@@ -39,7 +39,16 @@ data class LigneTicket(
     val remise: Double,
     /** Code article imprimé sur la ligne, vide si absent. */
     val code: String = "",
-)
+) {
+    /** Il manque une vraie traduction : pas de nom français, ou encore du thaï dedans. */
+    val aTraduire: Boolean get() = nom.enThai() && (nomFr.isBlank() || nomFr.enThai())
+}
+
+/** Vrai s'il y a des lettres thaïes. */
+fun String.enThai(): Boolean = any { it in '\u0E00'..'\u0E7F' }
+
+/** Autre texte du ticket (promotion, message, paiement…) et sa traduction. */
+data class TexteTicket(val texte: String, val fr: String)
 
 data class Ticket(
     val magasin: String,
@@ -48,7 +57,11 @@ data class Ticket(
     val total: Double?,
     val remisesGlobales: Double,
     val lignes: List<LigneTicket>,
-)
+    /** Le reste du ticket, traduit en français (vide sur les tickets lus avant la version 1.6). */
+    val autres: List<TexteTicket> = emptyList(),
+) {
+    val enThai: Boolean get() = magasin.enThai() || lignes.any { it.nom.enThai() } || autres.any { it.texte.enThai() }
+}
 
 enum class Statut { OK, PLUS_CHER, MOINS_CHER, SANS_ETIQUETTE, A_VERIFIER }
 

@@ -52,7 +52,8 @@ object Stockage {
             for (x in t.lignes) l.put(JSONObject().put("id", x.id).put("nom", x.nom).put("nomFr", x.nomFr).put("quantite", x.quantite)
                 .put("prixUnitaire", x.prixUnitaire ?: JSONObject.NULL).put("total", x.total).put("remise", x.remise).put("code", x.code))
             o.put("ticket", JSONObject().put("magasin", t.magasin).put("date", t.date).put("devise", t.devise)
-                .put("total", t.total ?: JSONObject.NULL).put("remisesGlobales", t.remisesGlobales).put("lignes", l))
+                .put("total", t.total ?: JSONObject.NULL).put("remisesGlobales", t.remisesGlobales).put("lignes", l)
+                .put("autres", JSONArray().also { a -> t.autres.forEach { x -> a.put(JSONObject().put("texte", x.texte).put("fr", x.fr)) } }))
         }
         return o
     }
@@ -66,7 +67,8 @@ object Stockage {
         val t = o.optJSONObject("ticket")?.let { t ->
             val l = t.getJSONArray("lignes").let { a -> (0 until a.length()).map { i -> a.getJSONObject(i).let {
                 LigneTicket(it.getString("id"), it.getString("nom"), it.optString("nomFr"), it.getDouble("quantite"), it.dbl("prixUnitaire"), it.getDouble("total"), it.optDouble("remise", 0.0), it.optString("code")) } } }
-            Ticket(t.optString("magasin"), t.optString("date"), t.optString("devise", "THB"), t.dbl("total"), t.optDouble("remisesGlobales", 0.0), l)
+            Ticket(t.optString("magasin"), t.optString("date"), t.optString("devise", "THB"), t.dbl("total"), t.optDouble("remisesGlobales", 0.0), l,
+                t.optJSONArray("autres")?.let { a -> (0 until a.length()).map { i -> a.getJSONObject(i).let { x -> TexteTicket(x.optString("texte"), x.optString("fr")) } } } ?: emptyList())
         }
         return Course(o.getString("id"), o.getLong("date"), et, t, pa, o.optInt("nbPhotosTicket"))
     }

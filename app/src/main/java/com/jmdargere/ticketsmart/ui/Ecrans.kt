@@ -51,6 +51,7 @@ fun App(vm: AppViewModel) {
             Ecran.LISTE -> ListeEcran(vm)
             Ecran.MOIS -> MoisEcran(vm)
             Ecran.COMPARE -> CompareEcran(vm)
+            Ecran.TRADUCTION -> TraductionEcran(vm)
         }
     }
     vm.occupe?.let { Occupe(it) }
@@ -324,6 +325,8 @@ private fun Resultat(vm: AppViewModel) {
             Text("Les lignes lues font ${Format.montant(v.totalCalcule, d)} alors que le ticket indique ${Format.montant(v.totalLu ?: 0.0, d)}. Une ligne est peut-être mal lue ou manquante : touche les lignes pour les corriger, ou refais la photo du ticket.", fontSize = 14.sp)
         }
 
+        if (t.enThai) GrosBouton("🇫🇷  Mon ticket en français", Turquoise, hauteur = 60.dp) { vm.ecran = Ecran.TRADUCTION }
+
         val affiche = Rapprocher.totalAffiche(c.etiquettes)
         if (affiche > 0 && t.total != null) Text("Total des prix affichés (articles photographiés) : ${Format.montant(affiche, d)} · total du ticket : ${Format.montant(t.total, d)}", fontSize = 14.sp, color = Gris)
 
@@ -384,7 +387,7 @@ private fun Section(titre: String, couleur: Color, liste: List<Controle>, devise
                 Spacer(Modifier.width(12.dp))
             }
             Column(Modifier.weight(1f)) {
-                Text(ct.ligne.nom.ifBlank { ct.ligne.nomFr }, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                NomsArticle(ct.ligne)
                 val q = if (ct.ligne.quantite != 1.0) " × ${Format.montant(ct.ligne.quantite, "")}" else ""
                 val paye = ct.ligne.total - ct.ligne.remise
                 if (ct.etiquette != null) {
@@ -405,6 +408,7 @@ private fun Section(titre: String, couleur: Color, liste: List<Controle>, devise
 private fun EditLigne(ct: Controle, etiquettes: List<Etiquette>, onSauver: (LigneTicket, String?) -> Unit, onFermer: () -> Unit) {
     val l = ct.ligne
     var nom by remember { mutableStateOf(l.nom) }
+    var nomFr by remember { mutableStateOf(l.nomFr) }
     var qte by remember { mutableStateOf(Format.montant(l.quantite, "")) }
     var total by remember { mutableStateOf(Format.montant(l.total, "")) }
     var remise by remember { mutableStateOf(Format.montant(l.remise, "")) }
@@ -415,6 +419,7 @@ private fun EditLigne(ct: Controle, etiquettes: List<Etiquette>, onSauver: (Lign
         text = {
             Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedTextField(nom, { nom = it }, label = { Text("Article") }, singleLine = true)
+                OutlinedTextField(nomFr, { nomFr = it }, label = { Text("Nom en français") }, singleLine = true)
                 OutlinedTextField(qte, { qte = it }, label = { Text("Quantité") }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
                 OutlinedTextField(total, { total = it }, label = { Text("Montant de la ligne") }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
                 OutlinedTextField(remise, { remise = it }, label = { Text("Remise") }, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal))
@@ -431,7 +436,7 @@ private fun EditLigne(ct: Controle, etiquettes: List<Etiquette>, onSauver: (Lign
         confirmButton = {
             TextButton(onClick = {
                 val q = Format.nombre(qte); val t = Format.nombre(total); val r = Format.nombre(remise) ?: 0.0
-                if (q != null && q > 0 && t != null) onSauver(l.copy(nom = nom.trim(), quantite = q, total = t, remise = r), choix)
+                if (q != null && q > 0 && t != null) onSauver(l.copy(nom = nom.trim(), nomFr = nomFr.trim(), quantite = q, total = t, remise = r), choix)
             }) { Text("Enregistrer", fontWeight = FontWeight.Bold) }
         },
         dismissButton = { TextButton(onClick = onFermer) { Text("Annuler") } },
@@ -444,7 +449,7 @@ private fun texteResume(t: Ticket, v: Verdict): String {
     sb.append("Vérification du ticket ${t.magasin} ${t.date}\n")
     if (v.tropCher) sb.append("Écart : ${Format.montant(v.enPlus, d)} payés en trop par rapport aux prix affichés.\n\n") else sb.append("Tous les prix sont conformes à l'affichage.\n\n")
     v.controles.filter { it.statut == Statut.PLUS_CHER }.forEach {
-        sb.append("• ${it.ligne.nom.ifBlank { it.ligne.nomFr }} : affiché ${Format.montant(it.etiquette!!.prix, d)}, payé ${Format.montant(it.ligne.total - it.ligne.remise, d)} (écart ${Format.ecart(it.ecart, d)})\n")
+        sb.append("• ${nomsTexte(it.ligne)} : affiché ${Format.montant(it.etiquette!!.prix, d)}, payé ${Format.montant(it.ligne.total - it.ligne.remise, d)} (écart ${Format.ecart(it.ecart, d)})\n")
     }
     return sb.toString().trim()
 }

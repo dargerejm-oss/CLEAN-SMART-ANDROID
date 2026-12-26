@@ -13,7 +13,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.util.UUID
 
-enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES, CAISSE, HISTORIQUE, LISTE, MOIS, COMPARE }
+enum class Ecran { ACCUEIL, ETIQUETTES, TICKET, RESULTAT, REGLAGES, CAISSE, HISTORIQUE, LISTE, MOIS, COMPARE, TRADUCTION }
 
 class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val ctx get() = getApplication<Application>()
@@ -100,7 +100,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         when (ecran) {
             Ecran.ACCUEIL -> {}
             Ecran.TICKET -> ecran = Ecran.ETIQUETTES
-            Ecran.CAISSE -> ecran = Ecran.RESULTAT
+            Ecran.CAISSE, Ecran.TRADUCTION -> ecran = Ecran.RESULTAT
             else -> { ecran = Ecran.ACCUEIL }
         }
     }
@@ -211,6 +211,24 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val c = course ?: return
         val t = c.ticket ?: return
         sauver(c.copy(ticket = t.copy(lignes = t.lignes.map { if (it.id == l.id) l else it })))
+    }
+
+    /** Traduit les articles qui n'ont pas encore de nom français (tickets anciens). */
+    fun traduireTicket() {
+        val c = course ?: return
+        val t = c.ticket ?: return
+        viewModelScope.launch {
+            try {
+                occupe = "Je traduis le ticket…"
+                val noms = Gemini.traduire(cle, modele, t.lignes.filter { it.aTraduire })
+                if (noms.isEmpty()) message = "Je n'ai pas réussi à traduire. Réessaie dans un instant."
+                else sauver(c.copy(ticket = t.copy(lignes = t.lignes.map { l -> noms[l.id]?.let { l.copy(nomFr = it) } ?: l })))
+            } catch (e: GeminiErreur) {
+                message = e.message
+            } finally {
+                occupe = null
+            }
+        }
     }
 
     fun changerPaire(ligneId: String, etiquetteId: String?) {
