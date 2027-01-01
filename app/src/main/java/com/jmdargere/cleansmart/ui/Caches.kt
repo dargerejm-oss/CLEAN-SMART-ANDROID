@@ -65,6 +65,8 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
     var demande by remember { mutableStateOf(false) }
     val vie = LocalLifecycleOwner.current
 
+    var aideAllume by remember { mutableStateOf(false) }
+
     fun activer() {
         demande = true
         if (vm.cachesPhase == 2) vm.cachesRecommencer()
@@ -127,6 +129,8 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
         }
     }
 
+    if (aideAllume) ResterAllumeDialog(accessibilite = ::activer) { aideAllume = false }
+
     val liste = vm.caches ?: emptyList()
     LazyColumn(contentPadding = PaddingValues(16.dp, 8.dp, 16.dp, 24.dp)) {
         when {
@@ -144,7 +148,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
                 }
             }
             vm.cachesPhase == 1 -> item { PasAPas(vm, ::ouvrir) }
-            vm.cachesPhase == 2 -> item { Fin(vm, pret, ::activer, fermer) }
+            vm.cachesPhase == 2 -> item { Fin(vm, pret, ::activer, { aideAllume = true }, fermer) }
             vm.caches == null -> item {
                 BoxCard { Text(Tr.t("Je regarde le cache de tes applis…"), color = Gris, fontSize = 15.sp) }
             }
@@ -154,7 +158,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
                 }
             }
             else -> {
-                item { Bilan(vm, liste, auto, pret, ::activer) }
+                item { Bilan(vm, liste, auto, pret, ::activer) { aideAllume = true } }
                 items(liste, key = { it.pkg }) { a -> LigneCache(a) }
             }
         }
@@ -162,7 +166,7 @@ fun Caches(vm: AppViewModel, fermer: () -> Unit) {
 }
 
 @Composable
-private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>, auto: Boolean, pret: Boolean, activer: () -> Unit) {
+private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>, auto: Boolean, pret: Boolean, activer: () -> Unit, allume: () -> Unit) {
     val total = liste.sumOf { it.cache }
     BoxCard {
         Text(Tr.t("🧊 Les caches de tes applis"), fontWeight = FontWeight.Black, fontSize = 17.sp, color = Texte)
@@ -181,10 +185,14 @@ private fun Bilan(vm: AppViewModel, liste: List<CacheAppli>, auto: Boolean, pret
                 color = Texte, fontSize = 14.sp, lineHeight = 20.sp)
             Gap(6)
             BigButton(Tr.t("Ouvrir Accessibilité"), color = Vert) { activer() }
+            Gap(8)
+            BigButton("🔋 " + Tr.t("Pour que ça reste allumé"), color = Bleu) { allume() }
         } else if (auto) {
             Text(Tr.t("Je clique moi-même sur « Vider le cache » pour chaque appli, puis je reviens ici."), color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
             Gap(6)
             BigButton(Tr.t("⚡ Vider tout seul"), color = Vert) { vm.cachesDemarrerAuto() }
+            Text("🔋 " + Tr.t("Pour que ça reste allumé") + " ›", color = Gris, fontSize = 14.sp, textAlign = TextAlign.Center,
+                modifier = Modifier.fillMaxWidth().clickable { allume() }.padding(12.dp))
         } else {
             Text(Tr.t("Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton."),
                 color = Gris, fontSize = 13.sp, lineHeight = 19.sp)
@@ -243,7 +251,7 @@ private fun PasAPas(vm: AppViewModel, ouvrir: () -> Unit) {
 }
 
 @Composable
-private fun Fin(vm: AppViewModel, pret: Boolean, activer: () -> Unit, fermer: () -> Unit) {
+private fun Fin(vm: AppViewModel, pret: Boolean, activer: () -> Unit, allume: () -> Unit, fermer: () -> Unit) {
     BoxCard {
         if (vm.cachesLibere > 0) {
             Text(Tr.t("🎉 Terminé !"), fontWeight = FontWeight.Black, fontSize = 20.sp, color = Vert)
@@ -273,6 +281,8 @@ private fun Fin(vm: AppViewModel, pret: Boolean, activer: () -> Unit, fermer: ()
                 color = Texte, fontSize = 14.sp, lineHeight = 20.sp)
             Gap(6)
             BigButton(Tr.t("Ouvrir Accessibilité"), color = Vert) { activer() }
+            Gap(8)
+            BigButton("🔋 " + Tr.t("Pour que ça reste allumé"), color = Bleu) { allume() }
         }
         Gap(12)
         BigButton(Tr.t("Terminé"), color = Vert) { fermer() }

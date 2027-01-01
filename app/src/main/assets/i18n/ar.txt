@@ -91,6 +91,7 @@ AUTOMATIQUE	تلقائي
 AUTRE	أخرى
 Adresse mail	عنوان البريد
 Adresse, serveur et mot de passe sont obligatoires.	العنوان والخادم وكلمة المرور مطلوبة
+Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.	اعرض التطبيقات الأخيرة، واضغط مطولًا على Clean Smart ثم المس القفل إن وُجد.
 Aide	مساعدة
 Alerte retirée	تم إلغاء التنبيه
 Alertes et rapport du mois	التنبيهات والتقرير الشهري
@@ -116,6 +117,7 @@ Appliquer « toujours jeter » maintenant	طبّق «احذف دائمًا» ا�
 Applis	التطبيقات
 Appui long sur un mail : le lire.	اضغط مطولًا على رسالة لقراءتها.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	بعد النسخ، أزل من الهاتف ما نُسخ بأمان (ليس أبدًا عناصر 🛡️ ولا جهات اتصالك ولا الرسائل المهمة)
+Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.	بعد إعادة تشغيل الهاتف، قد يلزم تكرار الخطوة الأخيرة فقط.
 Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	أرشيفات وملفات PDF وملفات تثبيت… أكبر من 100 ميغابايت، الأثقل أولاً. تحقق قبل أن تحدد.
 Arrêt après le fichier en cours…	سيتوقف بعد الملف الحالي…
 Arrêter	إيقاف
@@ -143,6 +145,7 @@ Banque, administration, santé, factures et tous les mails avec un PDF : sauvega
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	البنك، الإدارات، الصحة، الفواتير وكل الرسائل التي فيها PDF: تُنسخ احتياطيًا، وتُجمع ملفات PDF، مع أرشيف index.html للحاسوب. وفي صندوق البريد تُرتب في «محمية».
 Banque, impôts, santé, factures et tous les mails avec un PDF.	البنك والضرائب والصحة والفواتير وكل رسالة فيها PDF.
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	البنك، الضرائب، الصحة، المنزل، العائلة (جهات اتصالك): تُرتب جانبًا ولا تُحذف أبدًا.
+Batterie	البطارية
 Batterie faible (%1 %)	البطارية منخفضة (%1 %)
 Bilan	الحصيلة
 Bonjour	مرحبًا
@@ -201,6 +204,7 @@ Choisis tes photos et tes mails à protéger, même des autres applis.	اختر 
 Choisis une carte SD, une clé USB ou Google Drive	اختر بطاقة SD أو ذاكرة USB أو Google Drive
 Choisis une carte SD, une clé USB ou un cloud	اختر بطاقة SD أو قرص USB أو سحابة
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	اختر فئة (مكررات، صور فاشلة، لقطات شاشة…) لترى ما يقترحه Clean Smart. لا يُمحى شيء حتى تلمس «تنظيف».
+Choisis « Aucune restriction », puis reviens ici.	اختر «بلا قيود» ثم ارجع إلى هنا.
 Choix des plus belles photos…	اختيار أجمل الصور…
 Clean Smart : copie automatique	Clean Smart: نسخ تلقائي
 Clean Smart attend les fichiers dans Download…	Clean Smart ينتظر ملفًا في Download…
@@ -249,10 +253,12 @@ Corbeille Clean Smart	سلة Clean Smart
 Corbeille de la Galerie Xiaomi	سلة مهملات معرض Xiaomi
 Corbeille de la messagerie	سلة البريد
 Correct, mais peut mieux faire	جيد، لكن يمكن تحسينه
+Coupe l'interrupteur de Clean Smart, puis remets-le.	أوقف مفتاح Clean Smart ثم شغّله من جديد.
 Créer une exportation	إنشاء تصدير
 Dans Google Photos : appuie longuement sur une photo, coche des journées entières, puis « Supprimer ». La corbeille de Google garde tout 60 jours.	في Google Photos: اضغط مطولًا على صورة، اختر اليوم كله، ثم «حذف». سلة Google تحتفظ بكل شيء 60 يومًا.
 Dans Google Takeout, choisis des fichiers de 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	في Google Takeout اختر ملفات بحجم 2 GB: نعالجها واحدًا تلو الآخر، فلا يحتاج الهاتف مساحة كبيرة.
 Dans la demande Apple, choisis des fichiers de 1 ou 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	في طلب Apple اختر ملفات بحجم 1 أو 2 GB: نعالجها واحدًا تلو الآخر، فلا يحتاج الهاتف مساحة كبيرة.
+Dans la liste, allume l'interrupteur de Clean Smart.	في القائمة، شغّل مفتاح Clean Smart.
 Dans le mail de Google, compte les boutons « Télécharger » : c'est le nombre de fichiers.	في رسالة Google عُدّ أزرار «تنزيل»: هذا هو عدد الملفات.
 Demander la copie à %1	اطلب نسخة من %1
 Demander une copie de tes données	اطلب نسخة من بياناتك
@@ -290,6 +296,7 @@ Doublons, rafales, floues	مكررات، متتابعات، ضبابية
 Doublons, rafales, photos ratées, captures	مكررات، لقطات متتابعة، صور فاشلة، لقطات شاشة
 Décoche les fiches à garder.	ألغِ تحديد الجهات التي تريد الاحتفاظ بها.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	أزل العلامة عن الرسائل التي تريد الاحتفاظ بها. رسائل البنك والضرائب والصحة ومرسلي «احتفظ دائمًا» ليست في هذه القائمة. كل شيء يذهب إلى سلة البريد (يمكن استرجاعه).
+Démarrage automatique	التشغيل التلقائي
 Démonstration…	عرض…
 Déplacement vers la corbeille…	النقل إلى السلة…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	معطل افتراضيًا. عند تفعيله تُنسخ الصور (وجهات الاتصال بصيغة ‎.vcf) إلى هذا المجلد قبل كل تنظيف، للاحتياط.
@@ -598,9 +605,11 @@ Pour gagner des points : %1.	لرفع النتيجة: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	للحصول على النسخة الكاملة من Clean Smart أو لطرح سؤال، راسلني:
 Pour obtenir la version complète, écris-moi :	للحصول على النسخة الكاملة، راسلني:
 Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	لكي ينقر Clean Smart على «مسح ذاكرة التخزين المؤقت» بدلًا منك، فعّله مرة واحدة من إمكانية الوصول. لا يلمس إلا هذا الزر.
+Pour que ça reste allumé	ليبقى مفعّلًا
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	للعثور على الملفات غير المفيدة يجب أن يرى Clean Smart تخزين الهاتف: اسمح بـ «الوصول إلى جميع الملفات». لا يُرسل شيء إلى أي مكان.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	لحساب آخر أو قرص آخر. الملفات المنسوخة على القرص لا تُلمس.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	لعرض ذاكرة التخزين المؤقت لكل تطبيق، يحتاج Clean Smart إلى «الوصول إلى بيانات الاستخدام». لا يُرسَل أي شيء إلى أي مكان.
+Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.	لتوفير البطارية، يوقف هاتفك Clean Smart فيتوقف مفتاح إمكانية الوصول عن العمل. اضبط هذه الإعدادات مرة واحدة فقط.
 Protéger mes favoris	احمِ صوري المفضلة
 Prudente	حذر
 Prudente : moins de photos proposées. Stricte : davantage.	حذر: تُقترح صور أقل. صارم: أكثر.
@@ -809,6 +818,7 @@ Trier, protéger	افرز، احمِ
 Trop claire	فاتحة جدًا
 Trop petite	صغيرة جدًا
 Trop sombre	داكنة جدًا
+Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.	ابحث عن Clean Smart واختر «عدم التحسين» أو «غير مقيّد» ثم ارجع إلى هنا.
 Très gros	كبيرة جدًا
 Tu as effacé ta copie sur le disque et plus rien n'est recopié ? Touche « Tout recommencer (j'ai effacé ma copie) » en bas de l'écran, puis relance tes fichiers ZIP.	حذفت النسخة على القرص ولم يعد يُنسخ شيء؟ المس «كل شيء من البداية (حذفت النسخة)» أسفل الشاشة، ثم أعد فتح ملفات ZIP.
 Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque	كان لديك iPhone؟ صور iCloud الخاصة بك على ذاكرة USB أو قرص.
@@ -1187,6 +1197,7 @@ vieux mails	رسائل قديمة
 🔄 Analyser à nouveau	🔄 أعد التحليل
 🔄 Chercher à nouveau	🔄 ابحث من جديد
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 كل شيء من البداية (حذفت النسخة)
+🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.	🔋 مسح ذاكرة التخزين المؤقت: إذا أوقف هاتفك الوضع التلقائي، تساعدك شاشة جديدة على إبقائه مفعّلًا بأزرار تفتح الإعدادات المناسبة.
 🔍 Analyser ma boîte mail	🔍 حلّل صندوق بريدي
 🔍 Analyser mon téléphone	🔍 حلّل هاتفي
 🔍 Chercher les mails avec pièces jointes	🔍 ابحث عن الرسائل التي بها مرفقات

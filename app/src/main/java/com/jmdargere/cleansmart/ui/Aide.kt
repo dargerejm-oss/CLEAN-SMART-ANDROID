@@ -75,7 +75,7 @@ fun NouveautesDialog(onClose: () -> Unit) {
                     color = Bleu, textAlign = TextAlign.Center)
                 Spacer(Modifier.height(12.dp))
                 listOf(
-                    Tr.t("🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main."),
+                    Tr.t("🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages."),
                 ).forEach {
                     Text(it, color = Texte, fontSize = 15.sp, lineHeight = 21.sp, modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp))
                 }

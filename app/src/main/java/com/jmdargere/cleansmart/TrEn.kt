@@ -1313,5 +1313,16 @@ object TrEn {
         put("Je préfère le faire à la main ›", "I'd rather do it by hand ›")
         put("Le mode tout seul n'a réussi sur aucune appli. Envoie le rapport à l'auteur (Options › Réglages avancés) : il dit ce qui a bloqué.", "Automatic mode didn't work on any app. Send the report to the author (Options › Advanced settings): it says what blocked.")
         put("🧊 Vider les caches : si une appli résiste, Clean Smart la saute et continue tout seul jusqu'au bout. Plus besoin de finir à la main.", "🧊 Clear caches: if an app resists, Clean Smart skips it and carries on by itself to the end. No more finishing by hand.")
+        put("Pour que ça reste allumé", "To keep it switched on")
+        put("Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.", "To save battery, your phone stops Clean Smart, and the Accessibility switch no longer works. Do these settings just once.")
+        put("Dans la liste, allume l'interrupteur de Clean Smart.", "In the list, switch on Clean Smart.")
+        put("Démarrage automatique", "Autostart")
+        put("Choisis « Aucune restriction », puis reviens ici.", "Choose “No restrictions”, then come back here.")
+        put("Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.", "Find Clean Smart and choose “Don't optimize” or “Unrestricted”, then come back here.")
+        put("Batterie", "Battery")
+        put("Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.", "Show recent apps, press and hold Clean Smart and tap the padlock, if there is one.")
+        put("Coupe l'interrupteur de Clean Smart, puis remets-le.", "Switch Clean Smart off, then on again.")
+        put("Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.", "After restarting the phone, you may need to redo just the last step.")
+        put("🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.", "🔋 Clear caches: if your phone turns off automatic mode, a new screen helps you keep it on, with buttons that open the right settings.")
     } }
 }
