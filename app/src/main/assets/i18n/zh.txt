@@ -91,6 +91,7 @@ AUTOMATIQUE	自动
 AUTRE	其他
 Adresse mail	邮箱地址
 Adresse, serveur et mot de passe sont obligatoires.	地址、服务器和密码为必填项。
+Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.	打开最近任务，长按 Clean Smart，如有锁形图标请点按。
 Aide	帮助
 Alerte retirée	已取消提醒
 Alertes et rapport du mois	提醒和月度报告
@@ -116,6 +117,7 @@ Appliquer « toujours jeter » maintenant	立即执行「总是删除」
 Applis	应用
 Appui long sur un mail : le lire.	长按邮件即可阅读。
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	复制后，从手机中移除已安全复制的内容（绝不包括 🛡️ 项目、你的联系人和重要邮件）
+Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.	手机重启后，有时只需重做最后一步。
 Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	超过 100 MB 的压缩包、PDF、安装包……最大的排在前面。勾选前请先查看。
 Arrêt après le fichier en cours…	当前文件完成后停止…
 Arrêter	停止
@@ -143,6 +145,7 @@ Banque, administration, santé, factures et tous les mails avec un PDF : sauvega
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	银行、政府、医疗、账单以及所有带 PDF 的邮件：已备份，PDF 已汇总，电脑上有 index.html 存档。在你的邮箱中，它们归入「受保护」。
 Banque, impôts, santé, factures et tous les mails avec un PDF.	银行、税务、医疗、账单，以及所有带 PDF 的邮件。
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	银行、税务、医疗、家居、家人（你的联系人）：单独归档，永不删除
+Batterie	电池
 Batterie faible (%1 %)	电量低（%1 %）
 Bilan	总结
 Bonjour	你好
@@ -201,6 +204,7 @@ Choisis tes photos et tes mails à protéger, même des autres applis.	选择要
 Choisis une carte SD, une clé USB ou Google Drive	选择 SD 卡、U 盘或 Google Drive
 Choisis une carte SD, une clé USB ou un cloud	选择 SD 卡、U 盘或云盘
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	选择一个类别（重复、拍坏的照片、截图…）查看 Clean Smart 的建议。在你点“清理”之前，什么都不会删除。
+Choisis « Aucune restriction », puis reviens ici.	选择“无限制”，然后返回此处。
 Choix des plus belles photos…	正在挑选最美的照片…
 Clean Smart : copie automatique	Clean Smart：自动复制
 Clean Smart attend les fichiers dans Download…	Clean Smart 正在等待 Download 中的文件…
@@ -249,10 +253,12 @@ Corbeille Clean Smart	Clean Smart 回收站
 Corbeille de la Galerie Xiaomi	小米相册回收站
 Corbeille de la messagerie	邮箱回收站
 Correct, mais peut mieux faire	还行，但可以更好
+Coupe l'interrupteur de Clean Smart, puis remets-le.	关闭 Clean Smart 的开关，再重新打开。
 Créer une exportation	创建导出
 Dans Google Photos : appuie longuement sur une photo, coche des journées entières, puis « Supprimer ». La corbeille de Google garde tout 60 jours.	在 Google 相册中：长按一张照片，勾选整天，然后「删除」。Google 回收站会保留所有内容 60 天。
 Dans Google Takeout, choisis des fichiers de 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	在 Google Takeout 中选择 2 GB 的文件：我们逐个处理，手机从不需要很多空间。
 Dans la demande Apple, choisis des fichiers de 1 ou 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	在 Apple 请求中选择 1 或 2 GB 的文件：我们逐个处理，手机从不需要很多空间。
+Dans la liste, allume l'interrupteur de Clean Smart.	在列表中打开 Clean Smart 的开关。
 Dans le mail de Google, compte les boutons « Télécharger » : c'est le nombre de fichiers.	在 Google 邮件中数一数「下载」按钮：这就是文件数量。
 Demander la copie à %1	向 %1 申请副本
 Demander une copie de tes données	申请你的数据副本
@@ -290,6 +296,7 @@ Doublons, rafales, floues	重复、连拍、模糊
 Doublons, rafales, photos ratées, captures	重复照片、连拍、拍坏的照片、截图
 Décoche les fiches à garder.	取消勾选要保留的联系人。
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	取消勾选你想保留的邮件。银行、税务、医疗以及「总是保留」发件人的邮件永远不会出现在此列表中。全部进入邮箱回收站（可恢复）。
+Démarrage automatique	自启动
 Démonstration…	演示…
 Déplacement vers la corbeille…	正在移至回收站…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	默认关闭。开启后，每次清理前都会把照片（和 .vcf 联系人）复制到文件夹，以防万一。
@@ -599,9 +606,11 @@ Pour gagner des points : %1.	想得更高分：%1。
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	获取 Clean Smart 完整版或有任何问题，请联系我：
 Pour obtenir la version complète, écris-moi :	获取完整版，请联系我：
 Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	要让 Clean Smart 代你点击“清除缓存”，请在无障碍中开启一次。它只会点击这个按钮。
+Pour que ça reste allumé	让它保持开启
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	要找到无用文件，Clean Smart 需要查看手机存储：请允许「所有文件访问权限」。不会向任何地方发送任何内容。
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	用于其他账号或其他磁盘。已复制到磁盘的文件不会被触碰。
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	要查看每个应用的缓存，Clean Smart 需要“使用情况访问权限”。不会向任何地方发送任何内容。
+Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.	为了省电，手机会停止 Clean Smart，无障碍开关随之失效。以下设置只需做一次。
 Protéger mes favoris	保护我的收藏
 Prudente	谨慎
 Prudente : moins de photos proposées. Stricte : davantage.	谨慎：建议的照片较少。严格：较多。
@@ -810,6 +819,7 @@ Trier, protéger	整理、保护
 Trop claire	太亮
 Trop petite	太小
 Trop sombre	太暗
+Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.	找到 Clean Smart，选择“不优化”或“无限制”，然后返回此处。
 Très gros	特大
 Tu as effacé ta copie sur le disque et plus rien n'est recopié ? Touche « Tout recommencer (j'ai effacé ma copie) » en bas de l'écran, puis relance tes fichiers ZIP.	删除了磁盘上的副本后什么都不再复制？点屏幕底部的「全部重新开始（我删除了副本）」，再重新运行 ZIP 文件。
 Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque	以前用 iPhone？把 iCloud 照片存到 U 盘或磁盘
@@ -1188,6 +1198,7 @@ vieux mails	封旧邮件
 🔄 Analyser à nouveau	🔄 重新分析
 🔄 Chercher à nouveau	🔄 重新查找
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 全部重新开始（我删除了副本）
+🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.	🔋 清除缓存：如果手机关闭了自动模式，新页面会帮助你保持开启，并提供直达相关设置的按钮。
 🔍 Analyser ma boîte mail	🔍 分析我的邮箱
 🔍 Analyser mon téléphone	🔍 分析我的手机
 🔍 Chercher les mails avec pièces jointes	🔍 查找带附件的邮件

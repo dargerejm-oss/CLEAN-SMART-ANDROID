@@ -91,6 +91,7 @@ AUTOMATIQUE	자동
 AUTRE	기타
 Adresse mail	이메일 주소
 Adresse, serveur et mot de passe sont obligatoires.	주소, 서버, 비밀번호는 필수입니다.
+Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.	최근 앱을 열고 Clean Smart를 길게 누른 뒤 자물쇠가 있으면 누르세요.
 Aide	도움말
 Alerte retirée	알림을 해제했습니다
 Alertes et rapport du mois	알림 및 월간 보고서
@@ -116,6 +117,7 @@ Appliquer « toujours jeter » maintenant	「항상 버리기」 지금 적용
 Applis	앱
 Appui long sur un mail : le lire.	메일을 길게 누르면 읽을 수 있어요.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	복사 후 안전하게 복사된 항목을 휴대폰에서 제거 (🛡️ 항목, 연락처, 중요한 메일은 제외)
+Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.	휴대전화를 다시 시작하면 마지막 단계만 다시 해야 할 때가 있습니다.
 Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	100MB가 넘는 압축 파일, PDF, 설치 파일… 큰 것부터 보여 줍니다. 체크하기 전에 확인하세요.
 Arrêt après le fichier en cours…	현재 파일 이후 중지합니다…
 Arrêter	중지
@@ -143,6 +145,7 @@ Banque, administration, santé, factures et tous les mails avec un PDF : sauvega
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	은행, 관공서, 건강, 청구서, PDF가 있는 모든 메일: 백업하고 PDF를 모아 PC용 index.html 보관함을 만듭니다. 메일함에서는 「보호됨」에 정리됩니다.
 Banque, impôts, santé, factures et tous les mails avec un PDF.	은행, 세금, 건강, 청구서와 PDF가 있는 모든 메일.
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	은행, 세금, 건강, 집, 가족(내 연락처): 따로 정리, 절대 버리지 않음
+Batterie	배터리
 Batterie faible (%1 %)	배터리 부족(%1 %)
 Bilan	결과
 Bonjour	안녕하세요
@@ -201,6 +204,7 @@ Choisis tes photos et tes mails à protéger, même des autres applis.	보호할
 Choisis une carte SD, une clé USB ou Google Drive	SD 카드, USB 메모리 또는 Google Drive를 선택하세요
 Choisis une carte SD, une clé USB ou un cloud	SD 카드, USB 또는 클라우드를 선택하세요
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	카테고리(중복, 실패한 사진, 스크린샷…)를 선택해 Clean Smart의 제안을 확인하세요. "정리"를 누르기 전에는 아무것도 지워지지 않습니다.
+Choisis « Aucune restriction », puis reviens ici.	‘제한 없음’을 선택한 뒤 여기로 돌아오세요.
 Choix des plus belles photos…	가장 멋진 사진을 고르는 중…
 Clean Smart : copie automatique	Clean Smart: 자동 복사
 Clean Smart attend les fichiers dans Download…	Clean Smart가 Download의 파일을 기다리는 중…
@@ -249,10 +253,12 @@ Corbeille Clean Smart	Clean Smart 휴지통
 Corbeille de la Galerie Xiaomi	샤오미 갤러리 휴지통
 Corbeille de la messagerie	메일 휴지통
 Correct, mais peut mieux faire	괜찮지만 더 좋아질 수 있어요
+Coupe l'interrupteur de Clean Smart, puis remets-le.	Clean Smart 스위치를 껐다가 다시 켜세요.
 Créer une exportation	내보내기 만들기
 Dans Google Photos : appuie longuement sur une photo, coche des journées entières, puis « Supprimer ». La corbeille de Google garde tout 60 jours.	Google 포토에서: 사진을 길게 눌러 날짜 전체를 선택한 다음 「삭제」. Google 휴지통은 60일 동안 모두 보관합니다.
 Dans Google Takeout, choisis des fichiers de 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	Google 테이크아웃에서 2GB 파일을 선택하세요: 하나씩 처리하므로 휴대폰에 공간이 많이 필요하지 않습니다.
 Dans la demande Apple, choisis des fichiers de 1 ou 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	Apple 요청에서 1GB 또는 2GB 파일을 선택하세요: 하나씩 처리하므로 휴대폰에 공간이 많이 필요하지 않습니다.
+Dans la liste, allume l'interrupteur de Clean Smart.	목록에서 Clean Smart 스위치를 켜세요.
 Dans le mail de Google, compte les boutons « Télécharger » : c'est le nombre de fichiers.	Google 메일에서 「다운로드」 버튼 수를 세세요: 그것이 파일 수입니다.
 Demander la copie à %1	%1에 사본 요청
 Demander une copie de tes données	내 데이터 사본 요청
@@ -290,6 +296,7 @@ Doublons, rafales, floues	중복, 연속 촬영, 흐림
 Doublons, rafales, photos ratées, captures	중복, 연사, 실패한 사진, 스크린샷
 Décoche les fiches à garder.	남길 연락처는 체크를 해제하세요.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	보관할 메일의 체크를 해제하세요. 은행, 세금, 건강, 「항상 보관」 보낸 사람의 메일은 이 목록에 없습니다. 모두 메일 휴지통으로 갑니다(복원 가능).
+Démarrage automatique	자동 시작
 Démonstration…	데모…
 Déplacement vers la corbeille…	휴지통으로 이동 중…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	기본값은 꺼짐. 켜면 정리 전에 사진(과 연락처 .vcf)을 안전을 위해 폴더에 복사합니다.
@@ -599,9 +606,11 @@ Pour gagner des points : %1.	점수를 올리려면: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Clean Smart 정식 버전이나 문의는 여기로 연락하세요:
 Pour obtenir la version complète, écris-moi :	정식 버전은 여기로 연락하세요:
 Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Clean Smart가 대신 「캐시 지우기」를 누르게 하려면 접근성에서 한 번만 켜세요. 그 버튼만 누릅니다.
+Pour que ça reste allumé	계속 켜져 있게 하려면
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	불필요한 파일을 찾으려면 Clean Smart가 휴대폰 저장공간을 볼 수 있어야 합니다: 「모든 파일에 대한 접근」을 허용하세요. 아무것도 전송되지 않습니다.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	다른 계정이나 다른 디스크용. 디스크에 이미 복사된 파일은 건드리지 않습니다.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	각 앱의 캐시를 보려면 Clean Smart에 ‘사용 기록 접근’ 권한이 필요합니다. 어디로도 전송되지 않습니다.
+Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.	배터리를 아끼려고 휴대전화가 Clean Smart를 멈추면 접근성 스위치가 작동하지 않습니다. 이 설정은 한 번만 하면 됩니다.
 Protéger mes favoris	즐겨찾기 보호
 Prudente	신중
 Prudente : moins de photos proposées. Stricte : davantage.	신중: 제안하는 사진이 적음. 엄격: 더 많음.
@@ -810,6 +819,7 @@ Trier, protéger	정리, 보호
 Trop claire	너무 밝음
 Trop petite	너무 작음
 Trop sombre	너무 어두움
+Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.	Clean Smart를 찾아 ‘최적화 안 함’이나 ‘제한 없음’을 선택한 뒤 돌아오세요.
 Très gros	아주 크게
 Tu as effacé ta copie sur le disque et plus rien n'est recopié ? Touche « Tout recommencer (j'ai effacé ma copie) » en bas de l'écran, puis relance tes fichiers ZIP.	디스크의 사본을 지웠더니 더 이상 복사가 안 되나요? 화면 아래 「모두 다시 시작(사본을 지웠어요)」를 탭한 후 ZIP 파일을 다시 실행하세요.
 Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque	예전에 iPhone을 쓰셨나요? iCloud 사진을 USB 메모리나 디스크에
@@ -1188,6 +1198,7 @@ vieux mails	통 오래된 메일
 🔄 Analyser à nouveau	🔄 다시 분석
 🔄 Chercher à nouveau	🔄 다시 찾기
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 모두 다시 시작(사본을 지웠어요)
+🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.	🔋 캐시 지우기: 휴대전화가 자동 모드를 끄면 새 화면이 계속 켜 두도록 도와줍니다. 버튼으로 알맞은 설정을 바로 엽니다.
 🔍 Analyser ma boîte mail	🔍 내 메일함 분석
 🔍 Analyser mon téléphone	🔍 내 휴대폰 분석
 🔍 Chercher les mails avec pièces jointes	🔍 첨부 파일 있는 메일 찾기

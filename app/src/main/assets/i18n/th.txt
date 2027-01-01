@@ -91,6 +91,7 @@ AUTOMATIQUE	อัตโนมัติ
 AUTRE	อื่นๆ
 Adresse mail	ที่อยู่อีเมล
 Adresse, serveur et mot de passe sont obligatoires.	ต้องกรอกที่อยู่ เซิร์ฟเวอร์ และรหัสผ่าน
+Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.	เปิดแอปล่าสุด แตะค้างที่ Clean Smart แล้วแตะรูปแม่กุญแจ (ถ้ามี)
 Aide	ช่วยเหลือ
 Alerte retirée	ยกเลิกการแจ้งเตือนแล้ว
 Alertes et rapport du mois	การแจ้งเตือนและรายงานประจำเดือน
@@ -116,6 +117,7 @@ Appliquer « toujours jeter » maintenant	ใช้ «ทิ้งเสมอ»
 Applis	แอป
 Appui long sur un mail : le lire.	กดค้างที่อีเมลเพื่ออ่าน
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	หลังคัดลอก ให้เอาสิ่งที่คัดลอกเรียบร้อยออกจากโทรศัพท์ (ไม่แตะรายการ 🛡️ ผู้ติดต่อ และอีเมลสำคัญ)
+Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.	หลังรีสตาร์ทโทรศัพท์ บางครั้งต้องทำเฉพาะขั้นตอนสุดท้ายอีกครั้ง
 Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	ไฟล์บีบอัด PDF ตัวติดตั้ง… ที่ใหญ่กว่า 100 MB เรียงจากใหญ่สุดก่อน ดูให้ดีก่อนติ๊ก
 Arrêt après le fichier en cours…	จะหยุดหลังไฟล์ปัจจุบัน…
 Arrêter	หยุด
@@ -143,6 +145,7 @@ Banque, administration, santé, factures et tous les mails avec un PDF : sauvega
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	ธนาคาร หน่วยงานราชการ สุขภาพ ใบแจ้งหนี้ และอีเมลทั้งหมดที่มี PDF: สำรองแล้ว รวม PDF ไว้ด้วยกัน มีไฟล์เก็บ index.html สำหรับคอมพิวเตอร์ ในกล่องจดหมายจะถูกจัดไว้ใน «ได้รับการปกป้อง»
 Banque, impôts, santé, factures et tous les mails avec un PDF.	ธนาคาร ภาษี สุขภาพ ใบแจ้งหนี้ และอีเมลทุกฉบับที่มี PDF
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	ธนาคาร ภาษี สุขภาพ บ้าน ครอบครัว (รายชื่อติดต่อของคุณ): แยกเก็บ ไม่ทิ้งเด็ดขาด
+Batterie	แบตเตอรี่
 Batterie faible (%1 %)	แบตเตอรี่ต่ำ (%1 %)
 Bilan	สรุป
 Bonjour	สวัสดี
@@ -201,6 +204,7 @@ Choisis tes photos et tes mails à protéger, même des autres applis.	เลื
 Choisis une carte SD, une clé USB ou Google Drive	เลือกการ์ด SD, แฟลชไดรฟ์ USB หรือ Google Drive
 Choisis une carte SD, une clé USB ou un cloud	เลือกการ์ด SD แฟลชไดรฟ์ USB หรือคลาวด์
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	เลือกหมวด (รูปซ้ำ รูปเสีย ภาพหน้าจอ…) เพื่อดูสิ่งที่ Clean Smart แนะนำ ไม่มีอะไรถูกลบจนกว่าคุณจะแตะ "ล้าง"
+Choisis « Aucune restriction », puis reviens ici.	เลือก “ไม่มีข้อจำกัด” แล้วกลับมาที่นี่
 Choix des plus belles photos…	กำลังเลือกรูปที่สวยที่สุด…
 Clean Smart : copie automatique	Clean Smart: คัดลอกอัตโนมัติ
 Clean Smart attend les fichiers dans Download…	Clean Smart กำลังรอไฟล์ใน Download…
@@ -249,10 +253,12 @@ Corbeille Clean Smart	ถังขยะของ Clean Smart
 Corbeille de la Galerie Xiaomi	ถังขยะของแกลเลอรี Xiaomi
 Corbeille de la messagerie	ถังขยะอีเมล
 Correct, mais peut mieux faire	พอใช้ แต่ดีขึ้นได้
+Coupe l'interrupteur de Clean Smart, puis remets-le.	ปิดสวิตช์ Clean Smart แล้วเปิดใหม่
 Créer une exportation	สร้างการส่งออก
 Dans Google Photos : appuie longuement sur une photo, coche des journées entières, puis « Supprimer ». La corbeille de Google garde tout 60 jours.	ใน Google Photos: กดค้างที่รูป เลือกทั้งวัน แล้ว «ลบ» ถังขยะของ Google เก็บทุกอย่างไว้ 60 วัน
 Dans Google Takeout, choisis des fichiers de 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	ใน Google Takeout ให้เลือกไฟล์ขนาด 2 GB: เราจัดการทีละไฟล์ โทรศัพท์ไม่ต้องใช้พื้นที่มาก
 Dans la demande Apple, choisis des fichiers de 1 ou 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	ในคำขอของ Apple ให้เลือกไฟล์ขนาด 1 หรือ 2 GB: เราจัดการทีละไฟล์ โทรศัพท์ไม่ต้องใช้พื้นที่มาก
+Dans la liste, allume l'interrupteur de Clean Smart.	ในรายการ ให้เปิดสวิตช์ของ Clean Smart
 Dans le mail de Google, compte les boutons « Télécharger » : c'est le nombre de fichiers.	ในอีเมลของ Google นับปุ่ม «ดาวน์โหลด»: นั่นคือจำนวนไฟล์
 Demander la copie à %1	ขอสำเนาจาก %1
 Demander une copie de tes données	ขอสำเนาข้อมูลของคุณ
@@ -290,6 +296,7 @@ Doublons, rafales, floues	รูปซ้ำ ถ่ายต่อเนื่�
 Doublons, rafales, photos ratées, captures	รูปซ้ำ ภาพถ่ายต่อเนื่อง รูปเสีย ภาพหน้าจอ
 Décoche les fiches à garder.	เอาเครื่องหมายออกจากรายชื่อที่ต้องการเก็บไว้
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	ยกเลิกเครื่องหมายอีเมลที่ต้องการเก็บ อีเมลจากธนาคาร ภาษี สุขภาพ และผู้ส่ง «เก็บเสมอ» จะไม่อยู่ในรายการนี้ ทั้งหมดไปที่ถังขยะอีเมล (กู้คืนได้)
+Démarrage automatique	เริ่มอัตโนมัติ
 Démonstration…	สาธิต…
 Déplacement vers la corbeille…	กำลังย้ายไปถังขยะ…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	ปิดเป็นค่าเริ่มต้น ถ้าเปิด รูป (และรายชื่อติดต่อแบบ .vcf) จะถูกคัดลอกไปที่โฟลเดอร์ก่อนการล้างทุกครั้ง เพื่อความปลอดภัย
@@ -598,9 +605,11 @@ Pour gagner des points : %1.	เพิ่มคะแนน: %1
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	หากต้องการเวอร์ชันเต็มของ Clean Smart หรือมีคำถาม เขียนถึงฉัน:
 Pour obtenir la version complète, écris-moi :	หากต้องการเวอร์ชันเต็ม เขียนถึงฉัน:
 Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	หาก Clean Smart จะแตะ «ล้างแคช» แทนคุณ ให้เปิดในการตั้งค่าการเข้าถึงครั้งเดียว มันแตะเฉพาะปุ่มนั้น
+Pour que ça reste allumé	เพื่อให้เปิดอยู่ตลอด
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	เพื่อหาไฟล์ไม่จำเป็น Clean Smart ต้องดูพื้นที่ของโทรศัพท์ได้: อนุญาต «การเข้าถึงไฟล์ทั้งหมด» ไม่มีการส่งข้อมูลไปที่ใด
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	สำหรับบัญชีหรือดิสก์อื่น ไฟล์ที่คัดลอกไปที่ดิสก์แล้วจะไม่ถูกแตะ
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	เพื่อดูแคชของแต่ละแอป Clean Smart ต้องได้รับ “สิทธิ์เข้าถึงข้อมูลการใช้งาน” ไม่มีข้อมูลถูกส่งไปที่ไหน
+Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.	เพื่อประหยัดแบตเตอรี่ โทรศัพท์จะหยุด Clean Smart และสวิตช์การช่วยเหลือพิเศษจะไม่ทำงาน ตั้งค่าเหล่านี้เพียงครั้งเดียว
 Protéger mes favoris	ปกป้องรูปโปรดของฉัน
 Prudente	ระมัดระวัง
 Prudente : moins de photos proposées. Stricte : davantage.	ระมัดระวัง: เสนอรูปน้อยลง เข้มงวด: มากขึ้น
@@ -809,6 +818,7 @@ Trier, protéger	จัด ปกป้อง
 Trop claire	สว่างเกินไป
 Trop petite	เล็กเกินไป
 Trop sombre	มืดเกินไป
+Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.	หา Clean Smart แล้วเลือก “ไม่เพิ่มประสิทธิภาพ” หรือ “ไม่จำกัด” จากนั้นกลับมาที่นี่
 Très gros	ใหญ่มาก
 Tu as effacé ta copie sur le disque et plus rien n'est recopié ? Touche « Tout recommencer (j'ai effacé ma copie) » en bas de l'écran, puis relance tes fichiers ZIP.	ลบสำเนาบนดิสก์แล้วไม่มีอะไรถูกคัดลอกอีก? แตะ «เริ่มใหม่ทั้งหมด (ฉันลบสำเนาแล้ว)» ด้านล่างหน้าจอ แล้วเปิดไฟล์ ZIP อีกครั้ง
 Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque	เคยใช้ iPhone? รูป iCloud ของคุณบนแฟลชไดรฟ์หรือดิสก์
@@ -1187,6 +1197,7 @@ vieux mails	อีเมลเก่า
 🔄 Analyser à nouveau	🔄 วิเคราะห์อีกครั้ง
 🔄 Chercher à nouveau	🔄 ค้นหาอีกครั้ง
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 เริ่มใหม่ทั้งหมด (ฉันลบสำเนาแล้ว)
+🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.	🔋 ล้างแคช: ถ้าโทรศัพท์ปิดโหมดอัตโนมัติ หน้าจอใหม่จะช่วยให้เปิดอยู่ตลอด พร้อมปุ่มเปิดการตั้งค่าที่ถูกต้อง
 🔍 Analyser ma boîte mail	🔍 วิเคราะห์กล่องจดหมายของฉัน
 🔍 Analyser mon téléphone	🔍 วิเคราะห์โทรศัพท์ของฉัน
 🔍 Chercher les mails avec pièces jointes	🔍 หาอีเมลที่มีไฟล์แนบ

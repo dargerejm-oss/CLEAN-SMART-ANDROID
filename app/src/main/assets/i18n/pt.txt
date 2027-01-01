@@ -91,6 +91,7 @@ AUTOMATIQUE	AUTOMÁTICO
 AUTRE	OUTROS
 Adresse mail	Endereço de e-mail
 Adresse, serveur et mot de passe sont obligatoires.	Endereço, servidor e palavra-passe são obrigatórios.
+Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.	Abre as apps recentes, mantém premido o Clean Smart e toca no cadeado, se existir.
 Aide	Ajuda
 Alerte retirée	Alerta removido
 Alertes et rapport du mois	Alertas e relatório do mês
@@ -116,6 +117,7 @@ Appliquer « toujours jeter » maintenant	Aplicar «deitar sempre fora» agora
 Applis	Aplicações
 Appui long sur un mail : le lire.	Toque longo num e-mail para o ler.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Depois de copiar, retirar do telemóvel o que está bem copiado (nunca os 🛡️, os teus contactos nem os e-mails importantes)
+Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.	Depois de reiniciar o telefone, por vezes é preciso repetir só o último passo.
 Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	Arquivos compactados, PDF, instaladores… com mais de 100 MB, os mais pesados primeiro. Veja antes de marcar.
 Arrêt après le fichier en cours…	Paragem após o ficheiro em curso…
 Arrêter	Parar
@@ -143,6 +145,7 @@ Banque, administration, santé, factures et tous les mails avec un PDF : sauvega
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	Banco, administração, saúde, faturas e todos os e-mails com PDF: guardados, PDF reunidos, arquivo index.html no PC. No seu correio, ficam em «Protegidos».
 Banque, impôts, santé, factures et tous les mails avec un PDF.	Banco, impostos, saúde, faturas e todos os e-mails com PDF.
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	Banco, impostos, saúde, casa, família (os seus contactos): guardados à parte, nunca deitados fora
+Batterie	Bateria
 Batterie faible (%1 %)	Bateria fraca (%1 %)
 Bilan	Resumo
 Bonjour	Olá
@@ -201,6 +204,7 @@ Choisis tes photos et tes mails à protéger, même des autres applis.	Escolhe a
 Choisis une carte SD, une clé USB ou Google Drive	Escolha um cartão SD, uma pen USB ou o Google Drive
 Choisis une carte SD, une clé USB ou un cloud	Escolhe um cartão SD, uma pen USB ou uma nuvem
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Escolhe uma categoria (duplicados, fotos falhadas, capturas…) para ver o que o Clean Smart sugere. Nada é apagado até tocares em "Limpar".
+Choisis « Aucune restriction », puis reviens ici.	Escolhe «Sem restrições» e volta aqui.
 Choix des plus belles photos…	Escolha das fotos mais bonitas…
 Clean Smart : copie automatique	Clean Smart: cópia automática
 Clean Smart attend les fichiers dans Download…	O Clean Smart espera os ficheiros em Download…
@@ -249,10 +253,12 @@ Corbeille Clean Smart	Lixeira do Clean Smart
 Corbeille de la Galerie Xiaomi	Lixeira da Galeria da Xiaomi
 Corbeille de la messagerie	Lixeira do correio
 Correct, mais peut mieux faire	Razoável, mas pode melhorar
+Coupe l'interrupteur de Clean Smart, puis remets-le.	Desliga o interruptor do Clean Smart e volta a ligá-lo.
 Créer une exportation	Criar exportação
 Dans Google Photos : appuie longuement sur une photo, coche des journées entières, puis « Supprimer ». La corbeille de Google garde tout 60 jours.	No Google Fotos: mantenha premida uma foto, marque dias inteiros e depois «Eliminar». A lixeira da Google guarda tudo 60 dias.
 Dans Google Takeout, choisis des fichiers de 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	No Google Takeout, escolha ficheiros de 2 GB: tratamo-los um a um, o telemóvel nunca precisa de muito espaço.
 Dans la demande Apple, choisis des fichiers de 1 ou 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	No pedido à Apple, escolha ficheiros de 1 ou 2 GB: tratamo-los um a um, o telemóvel nunca precisa de muito espaço.
+Dans la liste, allume l'interrupteur de Clean Smart.	Na lista, liga o interruptor do Clean Smart.
 Dans le mail de Google, compte les boutons « Télécharger » : c'est le nombre de fichiers.	No e-mail da Google, conte os botões «Transferir»: é o número de ficheiros.
 Demander la copie à %1	Pedir a cópia a %1
 Demander une copie de tes données	Pedir uma cópia dos seus dados
@@ -290,6 +296,7 @@ Doublons, rafales, floues	Duplicados, rajadas, desfocadas
 Doublons, rafales, photos ratées, captures	Duplicados, sequências, fotos falhadas, capturas
 Décoche les fiches à garder.	Desmarca as fichas a manter.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	Desmarque os e-mails que quer manter. Os e-mails do seu banco, dos impostos, da saúde e dos remetentes «manter sempre» nunca estão nesta lista. Tudo vai para a lixeira do seu correio (recuperável).
+Démarrage automatique	Início automático
 Démonstration…	Demonstração…
 Déplacement vers la corbeille…	A mover para a lixeira…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	Desligado por defeito. Se o ligar, as fotos (e os contactos em .vcf) são copiados para a pasta antes de cada limpeza, por segurança.
@@ -599,9 +606,11 @@ Pour gagner des points : %1.	Para ganhar pontos: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Para obter a versão completa do Clean Smart, ou para qualquer pergunta, escreva-me:
 Pour obtenir la version complète, écris-moi :	Para obter a versão completa, escreva-me:
 Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Para o Clean Smart tocar em «Limpar cache» por você, ative-o uma só vez em Acessibilidade. Ele só toca nesse botão.
+Pour que ça reste allumé	Para que fique ligado
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Para encontrar os ficheiros inúteis, o Clean Smart precisa de ver o armazenamento do telemóvel: autorize «Acesso a todos os ficheiros». Nada é enviado para lado nenhum.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Para outra conta ou outro disco. Os ficheiros já copiados no disco não são tocados.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Para ver o cache de cada app, o Clean Smart precisa de «Acesso aos dados de utilização». Nada é enviado para lado nenhum.
+Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.	Para poupar bateria, o teu telefone para o Clean Smart e o interruptor de Acessibilidade deixa de funcionar. Faz estes ajustes uma única vez.
 Protéger mes favoris	Proteger as minhas favoritas
 Prudente	Prudente
 Prudente : moins de photos proposées. Stricte : davantage.	Prudente: menos fotos propostas. Estrita: mais.
@@ -810,6 +819,7 @@ Trier, protéger	Ordenar, proteger
 Trop claire	Demasiado clara
 Trop petite	Demasiado pequena
 Trop sombre	Demasiado escura
+Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.	Encontra o Clean Smart e escolhe «Não otimizar» ou «Sem restrições»; depois volta aqui.
 Très gros	Muito grande
 Tu as effacé ta copie sur le disque et plus rien n'est recopié ? Touche « Tout recommencer (j'ai effacé ma copie) » en bas de l'écran, puis relance tes fichiers ZIP.	Apagou a sua cópia do disco e já nada é copiado? Toque em «Recomeçar tudo (apaguei a minha cópia)» no fundo do ecrã e execute de novo os seus ficheiros ZIP.
 Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque	Tinha um iPhone? As suas fotos do iCloud numa pen ou num disco
@@ -1188,6 +1198,7 @@ vieux mails	e-mails antigos
 🔄 Analyser à nouveau	🔄 Analisar de novo
 🔄 Chercher à nouveau	🔄 Procurar de novo
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 Recomeçar tudo (apaguei a minha cópia)
+🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.	🔋 Limpar caches: se o telefone desligar o modo automático, um novo ecrã ajuda-te a mantê-lo ligado, com botões que abrem as definições certas.
 🔍 Analyser ma boîte mail	🔍 Analisar a minha caixa de correio
 🔍 Analyser mon téléphone	🔍 Analisar o meu telemóvel
 🔍 Chercher les mails avec pièces jointes	🔍 Procurar e-mails com anexos

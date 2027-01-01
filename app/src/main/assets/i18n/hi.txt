@@ -91,6 +91,7 @@ AUTOMATIQUE	स्वचालित
 AUTRE	अन्य
 Adresse mail	ईमेल पता
 Adresse, serveur et mot de passe sont obligatoires.	पता, सर्वर और पासवर्ड ज़रूरी हैं
+Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.	हाल के ऐप्स खोलें, Clean Smart को दबाए रखें और ताला हो तो उस पर टैप करें।
 Aide	मदद
 Alerte retirée	अलर्ट रद्द हुआ
 Alertes et rapport du mois	अलर्ट और मासिक रिपोर्ट
@@ -116,6 +117,7 @@ Appliquer « toujours jeter » maintenant	अभी «हमेशा फें�
 Applis	ऐप्स
 Appui long sur un mail : le lire.	पढ़ने के लिए मेल को देर तक दबाएँ।
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	कॉपी के बाद, जो ठीक से कॉपी हो गया उसे फ़ोन से हटाएँ (🛡️ वाले, आपके संपर्क और ज़रूरी मेल कभी नहीं)
+Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.	फ़ोन रीस्टार्ट करने के बाद कभी-कभी केवल आख़िरी चरण दोहराना पड़ता है।
 Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	100 MB से बड़ी आर्काइव, PDF, इंस्टॉलर… सबसे भारी पहले। टिक करने से पहले देख लें।
 Arrêt après le fichier en cours…	मौजूदा फ़ाइल के बाद रुकेगा…
 Arrêter	रोकें
@@ -143,6 +145,7 @@ Banque, administration, santé, factures et tous les mails avec un PDF : sauvega
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	बैंक, सरकारी दफ़्तर, स्वास्थ्य, बिल और PDF वाले सभी ईमेल: बैकअप होते हैं, PDF एक जगह इकट्ठा, कंप्यूटर के लिए index.html संग्रह के साथ। मेलबॉक्स में ये «सुरक्षित» में रखे जाते हैं।
 Banque, impôts, santé, factures et tous les mails avec un PDF.	बैंक, टैक्स, स्वास्थ्य, बिल और PDF वाले सभी मेल।
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	बैंक, कर, स्वास्थ्य, घर, परिवार (आपके संपर्क): अलग रखे जाते हैं, कभी नहीं फेंके जाते।
+Batterie	बैटरी
 Batterie faible (%1 %)	बैटरी कम (%1 %)
 Bilan	सारांश
 Bonjour	नमस्ते
@@ -201,6 +204,7 @@ Choisis tes photos et tes mails à protéger, même des autres applis.	जिन
 Choisis une carte SD, une clé USB ou Google Drive	SD कार्ड, USB या Google Drive चुनें
 Choisis une carte SD, une clé USB ou un cloud	SD कार्ड, USB ड्राइव या क्लाउड चुनें
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Clean Smart का सुझाव देखने के लिए श्रेणी चुनें (डुप्लिकेट, खराब तस्वीरें, स्क्रीनशॉट…)। जब तक आप "साफ़ करें" नहीं दबाते, कुछ नहीं मिटता।
+Choisis « Aucune restriction », puis reviens ici.	“कोई प्रतिबंध नहीं” चुनें, फिर यहाँ लौटें।
 Choix des plus belles photos…	सबसे सुंदर फ़ोटो चुनी जा रही हैं…
 Clean Smart : copie automatique	Clean Smart: स्वचालित कॉपी
 Clean Smart attend les fichiers dans Download…	Clean Smart Download में फ़ाइल का इंतज़ार कर रहा है…
@@ -249,10 +253,12 @@ Corbeille Clean Smart	Clean Smart कूड़ेदान
 Corbeille de la Galerie Xiaomi	Xiaomi गैलरी का ट्रैश
 Corbeille de la messagerie	ईमेल कूड़ेदान
 Correct, mais peut mieux faire	ठीक है, पर बेहतर हो सकता है
+Coupe l'interrupteur de Clean Smart, puis remets-le.	Clean Smart का स्विच बंद करें, फिर चालू करें।
 Créer une exportation	एक्सपोर्ट बनाएँ
 Dans Google Photos : appuie longuement sur une photo, coche des journées entières, puis « Supprimer ». La corbeille de Google garde tout 60 jours.	Google Photos में: किसी फ़ोटो को दबाकर रखें, पूरा दिन चुनें, फिर «हटाएँ»। Google का कूड़ेदान सब कुछ 60 दिन रखता है।
 Dans Google Takeout, choisis des fichiers de 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	Google Takeout में 2 GB की फ़ाइलें चुनें: हम एक-एक फ़ाइल करते हैं, फ़ोन को ज़्यादा जगह नहीं चाहिए।
 Dans la demande Apple, choisis des fichiers de 1 ou 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	Apple अनुरोध में 1 या 2 GB की फ़ाइलें चुनें: हम एक-एक फ़ाइल करते हैं, फ़ोन को ज़्यादा जगह नहीं चाहिए।
+Dans la liste, allume l'interrupteur de Clean Smart.	सूची में Clean Smart का स्विच चालू करें।
 Dans le mail de Google, compte les boutons « Télécharger » : c'est le nombre de fichiers.	Google के ईमेल में «डाउनलोड» बटन गिनें: यही फ़ाइलों की संख्या है।
 Demander la copie à %1	%1 से एक कॉपी माँगें
 Demander une copie de tes données	अपने डेटा की कॉपी माँगें
@@ -290,6 +296,7 @@ Doublons, rafales, floues	डुप्लिकेट, बर्स्ट, ध�
 Doublons, rafales, photos ratées, captures	डुप्लिकेट, बर्स्ट, ख़राब फ़ोटो, स्क्रीनशॉट
 Décoche les fiches à garder.	जिन फ़ाइलों को रखना है उनका निशान हटाएँ।
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	जो ईमेल रखने हैं उनका निशान हटाएँ। बैंक, कर, स्वास्थ्य और «हमेशा रखें» प्रेषकों के ईमेल इस सूची में नहीं हैं। सब ईमेल कूड़ेदान में जाता है (वापस ला सकते हैं)।
+Démarrage automatique	ऑटोस्टार्ट
 Démonstration…	डेमो…
 Déplacement vers la corbeille…	कूड़ेदान में भेज रहा है…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	डिफ़ॉल्ट रूप से बंद। चालू करने पर हर सफ़ाई से पहले फ़ोटो (और .vcf में संपर्क) इस फ़ोल्डर में कॉपी होती हैं, सुरक्षा के लिए।
@@ -598,9 +605,11 @@ Pour gagner des points : %1.	स्कोर बढ़ाने के लिए
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Clean Smart का पूरा संस्करण पाने या कोई सवाल पूछने के लिए मुझे लिखें:
 Pour obtenir la version complète, écris-moi :	पूरा संस्करण पाने के लिए मुझे लिखें:
 Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Clean Smart आपकी जगह «कैश साफ़ करें» दबाए, इसके लिए इसे सुलभता में एक बार चालू करें। यह सिर्फ़ उसी बटन को छूता है।
+Pour que ça reste allumé	ताकि यह चालू रहे
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	बेकार फ़ाइलें ढूँढने के लिए Clean Smart को फ़ोन का स्टोरेज देखना होगा: «सभी फ़ाइलों तक पहुँच» की अनुमति दें। कुछ भी कहीं नहीं भेजा जाता।
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	दूसरे खाते या दूसरी डिस्क के लिए। डिस्क पर पहले से कॉपी फ़ाइलों को नहीं छुआ जाता।
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	हर ऐप का कैश देखने के लिए Clean Smart को “उपयोग डेटा तक पहुँच” चाहिए। कुछ भी कहीं नहीं भेजा जाता।
+Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.	बैटरी बचाने के लिए फ़ोन Clean Smart को रोक देता है और सुलभता का स्विच काम नहीं करता। ये सेटिंग्स बस एक बार करें।
 Protéger mes favoris	मेरी पसंदीदा फ़ोटो सुरक्षित करें
 Prudente	सावधान
 Prudente : moins de photos proposées. Stricte : davantage.	सावधान: कम फ़ोटो सुझाई जाती हैं। सख़्त: ज़्यादा।
@@ -809,6 +818,7 @@ Trier, protéger	छाँटें, सुरक्षित करें
 Trop claire	बहुत चमकीली
 Trop petite	बहुत छोटी
 Trop sombre	बहुत गहरी
+Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.	Clean Smart ढूँढें, “ऑप्टिमाइज़ न करें” या “कोई प्रतिबंध नहीं” चुनें, फिर यहाँ लौटें।
 Très gros	बहुत बड़ी
 Tu as effacé ta copie sur le disque et plus rien n'est recopié ? Touche « Tout recommencer (j'ai effacé ma copie) » en bas de l'écran, puis relance tes fichiers ZIP.	डिस्क की कॉपी हटाई और अब कुछ कॉपी नहीं होता? स्क्रीन के नीचे «सब शुरू से (मैंने कॉपी हटा दी)» पर टैप करें, फिर ZIP फ़ाइलें फिर खोलें।
 Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque	पहले iPhone था? आपकी iCloud फ़ोटो USB या डिस्क पर।
@@ -1187,6 +1197,7 @@ vieux mails	पुराने ईमेल
 🔄 Analyser à nouveau	🔄 फिर विश्लेषण करें
 🔄 Chercher à nouveau	🔄 फिर खोजें
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 सब शुरू से (मैंने कॉपी हटा दी)
+🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.	🔋 कैश साफ़ करें: फ़ोन ऑटोमैटिक मोड बंद कर दे तो नई स्क्रीन उसे चालू रखने में मदद करती है, सही सेटिंग्स खोलने वाले बटनों के साथ।
 🔍 Analyser ma boîte mail	🔍 मेरे मेलबॉक्स का विश्लेषण करें
 🔍 Analyser mon téléphone	🔍 मेरे फ़ोन का विश्लेषण करें
 🔍 Chercher les mails avec pièces jointes	🔍 अटैचमेंट वाले ईमेल ढूँढें

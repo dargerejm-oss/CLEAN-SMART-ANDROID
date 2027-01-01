@@ -91,6 +91,7 @@ AUTOMATIQUE	TỰ ĐỘNG
 AUTRE	KHÁC
 Adresse mail	Địa chỉ email
 Adresse, serveur et mot de passe sont obligatoires.	Địa chỉ, máy chủ và mật khẩu là bắt buộc.
+Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.	Mở ứng dụng gần đây, nhấn giữ Clean Smart và chạm vào ổ khóa nếu có.
 Aide	Trợ giúp
 Alerte retirée	Đã gỡ thông báo
 Alertes et rapport du mois	Cảnh báo và báo cáo hằng tháng
@@ -116,6 +117,7 @@ Appliquer « toujours jeter » maintenant	Áp dụng «luôn bỏ» ngay
 Applis	Ứng dụng
 Appui long sur un mail : le lire.	Nhấn giữ một thư để đọc.
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	Sau khi sao chép, gỡ khỏi điện thoại những gì đã sao chép an toàn (không bao giờ mục 🛡️, danh bạ hay thư quan trọng)
+Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.	Sau khi khởi động lại điện thoại, đôi khi chỉ cần làm lại bước cuối.
 Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	Tệp nén, PDF, bộ cài… trên 100 MB, nặng nhất trước. Hãy xem trước khi đánh dấu.
 Arrêt après le fichier en cours…	Dừng sau tệp hiện tại…
 Arrêter	Dừng
@@ -143,6 +145,7 @@ Banque, administration, santé, factures et tous les mails avec un PDF : sauvega
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	Ngân hàng, cơ quan nhà nước, y tế, hóa đơn và mọi email có PDF: đã lưu, gom PDF, tệp lưu trữ index.html trên máy tính. Trong hộp thư, chúng được xếp vào «Được bảo vệ».
 Banque, impôts, santé, factures et tous les mails avec un PDF.	Ngân hàng, thuế, sức khỏe, hóa đơn và mọi thư có PDF.
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	Ngân hàng, thuế, y tế, nhà cửa, gia đình (danh bạ của bạn): xếp riêng, không bao giờ bỏ
+Batterie	Pin
 Batterie faible (%1 %)	Pin yếu (%1 %)
 Bilan	Tổng kết
 Bonjour	Xin chào
@@ -201,6 +204,7 @@ Choisis tes photos et tes mails à protéger, même des autres applis.	Chọn �
 Choisis une carte SD, une clé USB ou Google Drive	Chọn thẻ SD, USB hoặc Google Drive
 Choisis une carte SD, une clé USB ou un cloud	Chọn thẻ SD, USB hoặc đám mây
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	Chọn một nhóm (trùng lặp, ảnh hỏng, ảnh chụp màn hình…) để xem Clean Smart gợi ý gì. Không có gì bị xóa cho đến khi bạn chạm "Dọn".
+Choisis « Aucune restriction », puis reviens ici.	Chọn “Không hạn chế” rồi quay lại đây.
 Choix des plus belles photos…	Đang chọn những ảnh đẹp nhất…
 Clean Smart : copie automatique	Clean Smart: sao chép tự động
 Clean Smart attend les fichiers dans Download…	Clean Smart đang chờ tệp trong Download…
@@ -249,10 +253,12 @@ Corbeille Clean Smart	Thùng rác Clean Smart
 Corbeille de la Galerie Xiaomi	Thùng rác Thư viện Xiaomi
 Corbeille de la messagerie	Thùng rác email
 Correct, mais peut mieux faire	Tạm được, nhưng có thể tốt hơn
+Coupe l'interrupteur de Clean Smart, puis remets-le.	Tắt công tắc Clean Smart rồi bật lại.
 Créer une exportation	Tạo bản xuất
 Dans Google Photos : appuie longuement sur une photo, coche des journées entières, puis « Supprimer ». La corbeille de Google garde tout 60 jours.	Trong Google Ảnh: nhấn giữ một ảnh, chọn cả ngày, rồi «Xóa». Thùng rác Google giữ mọi thứ 60 ngày.
 Dans Google Takeout, choisis des fichiers de 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	Trong Google Takeout, chọn tệp 2 GB: chúng tôi xử lý từng tệp, điện thoại không bao giờ cần nhiều chỗ.
 Dans la demande Apple, choisis des fichiers de 1 ou 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	Trong yêu cầu gửi Apple, chọn tệp 1 hoặc 2 GB: chúng tôi xử lý từng tệp, điện thoại không bao giờ cần nhiều chỗ.
+Dans la liste, allume l'interrupteur de Clean Smart.	Trong danh sách, bật công tắc của Clean Smart.
 Dans le mail de Google, compte les boutons « Télécharger » : c'est le nombre de fichiers.	Trong email của Google, đếm các nút «Tải xuống»: đó là số tệp.
 Demander la copie à %1	Yêu cầu %1 gửi bản sao
 Demander une copie de tes données	Yêu cầu bản sao dữ liệu của bạn
@@ -290,6 +296,7 @@ Doublons, rafales, floues	Ảnh trùng, liên tiếp, mờ
 Doublons, rafales, photos ratées, captures	Ảnh trùng, chụp liên tiếp, ảnh hỏng, ảnh chụp màn hình
 Décoche les fiches à garder.	Bỏ chọn những mục muốn giữ lại.
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	Bỏ chọn các email bạn muốn giữ. Email từ ngân hàng, thuế, y tế và người gửi «luôn giữ» không bao giờ có trong danh sách này. Tất cả vào thùng rác email (khôi phục được).
+Démarrage automatique	Tự khởi chạy
 Démonstration…	Minh họa…
 Déplacement vers la corbeille…	Đang chuyển vào thùng rác…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	Tắt theo mặc định. Nếu bật, ảnh (và danh bạ dạng .vcf) được sao chép vào thư mục trước mỗi lần dọn, để an toàn.
@@ -599,9 +606,11 @@ Pour gagner des points : %1.	Để được thêm điểm: %1.
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Để có bản đầy đủ của Clean Smart, hoặc cho mọi câu hỏi, hãy viết cho tôi:
 Pour obtenir la version complète, écris-moi :	Để có bản đầy đủ, hãy viết cho tôi:
 Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Để Clean Smart tự nhấn «Xóa bộ nhớ đệm» giúp bạn, hãy bật một lần trong Trợ năng. Ứng dụng chỉ chạm vào nút đó.
+Pour que ça reste allumé	Để luôn được bật
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	Để tìm tệp vô ích, Clean Smart cần xem bộ nhớ điện thoại: hãy cho phép «Truy cập tất cả tệp». Không gì được gửi đi đâu cả.
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	Cho tài khoản hoặc ổ đĩa khác. Các tệp đã sao chép trên ổ đĩa không bị đụng tới.
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	Để xem bộ nhớ đệm của từng ứng dụng, Clean Smart cần “Quyền truy cập dữ liệu sử dụng”. Không có gì được gửi đi đâu cả.
+Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.	Để tiết kiệm pin, điện thoại dừng Clean Smart và công tắc Hỗ trợ tiếp cận không còn hoạt động. Chỉ cần cài đặt một lần.
 Protéger mes favoris	Bảo vệ ảnh yêu thích của tôi
 Prudente	Thận trọng
 Prudente : moins de photos proposées. Stricte : davantage.	Thận trọng: đề xuất ít ảnh hơn. Nghiêm ngặt: nhiều hơn.
@@ -810,6 +819,7 @@ Trier, protéger	Sắp xếp, bảo vệ
 Trop claire	Quá sáng
 Trop petite	Quá nhỏ
 Trop sombre	Quá tối
+Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.	Tìm Clean Smart, chọn “Không tối ưu hóa” hoặc “Không hạn chế” rồi quay lại đây.
 Très gros	Rất lớn
 Tu as effacé ta copie sur le disque et plus rien n'est recopié ? Touche « Tout recommencer (j'ai effacé ma copie) » en bas de l'écran, puis relance tes fichiers ZIP.	Bạn đã xóa bản sao trên ổ đĩa và không còn gì được sao chép? Chạm «Làm lại tất cả (tôi đã xóa bản sao)» ở cuối màn hình, rồi chạy lại các tệp ZIP.
 Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque	Trước đây dùng iPhone? Ảnh iCloud của bạn trên USB hoặc ổ đĩa
@@ -1188,6 +1198,7 @@ vieux mails	email cũ
 🔄 Analyser à nouveau	🔄 Phân tích lại
 🔄 Chercher à nouveau	🔄 Tìm lại
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 Làm lại tất cả (tôi đã xóa bản sao)
+🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.	🔋 Xóa bộ nhớ đệm: nếu điện thoại tắt chế độ tự động, màn hình mới giúp bạn giữ nó luôn bật, với các nút mở đúng cài đặt.
 🔍 Analyser ma boîte mail	🔍 Phân tích hộp thư của tôi
 🔍 Analyser mon téléphone	🔍 Phân tích điện thoại của tôi
 🔍 Chercher les mails avec pièces jointes	🔍 Tìm email có tệp đính kèm

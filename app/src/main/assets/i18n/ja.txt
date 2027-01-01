@@ -91,6 +91,7 @@ AUTOMATIQUE	自動
 AUTRE	その他
 Adresse mail	メールアドレス
 Adresse, serveur et mot de passe sont obligatoires.	アドレス、サーバー、パスワードは必須です。
+Affiche les applis récentes, appuie longtemps sur Clean Smart et touche le cadenas, s'il y en a un.	最近使ったアプリを開き、Clean Smart を長押しして、鍵のマークがあれば押します。
 Aide	ヘルプ
 Alerte retirée	通知を解除しました
 Alertes et rapport du mois	通知と月次レポート
@@ -116,6 +117,7 @@ Appliquer « toujours jeter » maintenant	「常に削除」を今すぐ適用
 Applis	アプリ
 Appui long sur un mail : le lire.	メールを長押しすると読めます。
 Après la copie, enlever du téléphone ce qui est bien copié (jamais les 🛡️, tes contacts ni les mails importants)	コピー後、きちんとコピーできたものをスマホから外す（🛡️、連絡先、重要なメールは対象外）
+Après un redémarrage du téléphone, il faut parfois refaire seulement la dernière étape.	スマホの再起動後は、最後の手順だけやり直しが必要な場合があります。
 Archives, PDF, installations… de plus de 100 Mo, les plus lourds d'abord. Regarde avant de cocher.	100 MB を超えるアーカイブ、PDF、インストーラーなど。大きい順です。チェックする前に確認してください。
 Arrêt après le fichier en cours…	現在のファイルの後で停止します…
 Arrêter	停止
@@ -143,6 +145,7 @@ Banque, administration, santé, factures et tous les mails avec un PDF : sauvega
 Banque, administration, santé, factures et tous les mails avec un PDF : sauvegardés, PDF réunis, archive index.html sur le PC. Dans ta messagerie, ils sont rangés dans « Protégés ».	銀行、役所、医療、請求書、PDF 付きのすべてのメール：保存し、PDF をまとめ、PC 用の index.html アーカイブを作成。メールボックスでは「保護」に整理されます。
 Banque, impôts, santé, factures et tous les mails avec un PDF.	銀行・税金・健康・請求書、そして PDF 付きのすべてのメール。
 Banque, impôts, santé, maison, famille (tes contacts) : rangés à part, jamais jetés	銀行、税金、医療、住まい、家族（連絡先）：別に整理し、決して削除しません
+Batterie	電池
 Batterie faible (%1 %)	バッテリー残量低下（%1 %）
 Bilan	結果
 Bonjour	こんにちは
@@ -201,6 +204,7 @@ Choisis tes photos et tes mails à protéger, même des autres applis.	守りた
 Choisis une carte SD, une clé USB ou Google Drive	SD カード、USB メモリ、Google Drive を選んでください
 Choisis une carte SD, une clé USB ou un cloud	SDカード、USBメモリ、クラウドのいずれかを選択
 Choisis une catégorie (doublons, photos ratées, captures…) pour voir ce que Clean Smart te propose. Rien n'est effacé sans que tu touches « Nettoyer ».	カテゴリ（重複、失敗写真、スクリーンショット…）を選ぶと Clean Smart の提案が見られます。「クリーン」をタップするまで何も消えません。
+Choisis « Aucune restriction », puis reviens ici.	「制限なし」を選んで、ここに戻ります。
 Choix des plus belles photos…	いちばん良い写真を選んでいます…
 Clean Smart : copie automatique	Clean Smart：自動コピー
 Clean Smart attend les fichiers dans Download…	Clean Smart は Download のファイルを待っています…
@@ -249,10 +253,12 @@ Corbeille Clean Smart	Clean Smart のごみ箱
 Corbeille de la Galerie Xiaomi	Xiaomi ギャラリーのゴミ箱
 Corbeille de la messagerie	メールのごみ箱
 Correct, mais peut mieux faire	まずまず、改善の余地あり
+Coupe l'interrupteur de Clean Smart, puis remets-le.	Clean Smart のスイッチをオフにし、もう一度オンにします。
 Créer une exportation	エクスポートを作成
 Dans Google Photos : appuie longuement sur une photo, coche des journées entières, puis « Supprimer ». La corbeille de Google garde tout 60 jours.	Google フォトで：写真を長押しし、日ごとにまとめて選んで「削除」。Google のごみ箱は 60 日間すべてを保管します。
 Dans Google Takeout, choisis des fichiers de 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	Google データ エクスポートでは 2 GB のファイルを選んでください：1 つずつ処理するので、スマホに大きな空きは要りません。
 Dans la demande Apple, choisis des fichiers de 1 ou 2 Go : on les traite un par un, le téléphone n'a jamais besoin de beaucoup de place.	Apple へのリクエストでは 1 GB か 2 GB のファイルを選んでください：1 つずつ処理するので、スマホに大きな空きは要りません。
+Dans la liste, allume l'interrupteur de Clean Smart.	一覧で Clean Smart のスイッチをオンにします。
 Dans le mail de Google, compte les boutons « Télécharger » : c'est le nombre de fichiers.	Google のメールの「ダウンロード」ボタンを数えてください：それがファイルの数です。
 Demander la copie à %1	%1 にコピーを依頼
 Demander une copie de tes données	データのコピーを依頼
@@ -290,6 +296,7 @@ Doublons, rafales, floues	重複、連写、ピンぼけ
 Doublons, rafales, photos ratées, captures	重複・連写・失敗写真・スクリーンショット
 Décoche les fiches à garder.	残したい連絡先のチェックを外してください。
 Décoche les mails que tu veux garder. Les mails de ta banque, des impôts, de santé et les expéditeurs « toujours garder » ne sont jamais dans cette liste. Tout va dans la corbeille de ta messagerie (récupérable).	残したいメールのチェックを外してください。銀行、税金、医療、「常に残す」送信者のメールはこの一覧に入りません。すべてメールのごみ箱へ（復元可）。
+Démarrage automatique	自動起動
 Démonstration…	デモ…
 Déplacement vers la corbeille…	ごみ箱へ移動中…
 Désactivé par défaut. Si tu l'actives, les photos (et les contacts en .vcf) sont copiés dans le dossier avant chaque nettoyage, par sécurité.	初期設定ではオフ。オンにすると、整理の前に写真（と連絡先の .vcf）を念のためフォルダにコピーします。
@@ -599,9 +606,11 @@ Pour gagner des points : %1.	ポイントを上げるには：%1。
 Pour obtenir la version complète de Clean Smart, ou pour toute question, écris-moi :	Clean Smart の完全版、またはご質問はこちらへ：
 Pour obtenir la version complète, écris-moi :	完全版はこちらへご連絡ください：
 Pour que Clean Smart clique tout seul sur « Vider le cache » à ta place, active-le une seule fois dans Accessibilité. Il ne touche qu'à ce bouton.	Clean Smart に「キャッシュを消去」を代わりに押させるには、ユーザー補助で一度だけオンにしてください。そのボタンにしか触れません。
+Pour que ça reste allumé	オンのままにするには
 Pour trouver les fichiers inutiles, Clean Smart doit pouvoir regarder le stockage du téléphone : autorise « Accès à tous les fichiers ». Rien n'est envoyé nulle part.	不要ファイルを見つけるには、Clean Smart がスマホのストレージを見る必要があります：「すべてのファイルへのアクセス」を許可してください。どこにも何も送信されません。
 Pour un autre compte ou un autre disque. Les fichiers déjà copiés sur le disque ne sont pas touchés.	別のアカウントまたは別のディスク用。ディスクにコピー済みのファイルには触れません。
 Pour voir le cache de chaque appli, Clean Smart a besoin de « Accès aux données d'utilisation ». Rien n'est envoyé nulle part.	各アプリのキャッシュを見るには、Clean Smart に「使用状況へのアクセス」が必要です。何もどこにも送信されません。
+Pour économiser la batterie, ton téléphone arrête Clean Smart, et l'interrupteur d'Accessibilité ne marche plus. Fais ces réglages une seule fois.	電池を節約するため、スマホが Clean Smart を停止し、ユーザー補助のスイッチが効かなくなります。この設定は一度だけで済みます。
 Protéger mes favoris	お気に入りを保護
 Prudente	控えめ
 Prudente : moins de photos proposées. Stricte : davantage.	控えめ：提案する写真が少なめ。厳しめ：多め。
@@ -810,6 +819,7 @@ Trier, protéger	整理、保護
 Trop claire	明るすぎ
 Trop petite	小さすぎ
 Trop sombre	暗すぎ
+Trouve Clean Smart et choisis « Ne pas optimiser » ou « Aucune restriction », puis reviens ici.	Clean Smart を探し、「最適化しない」か「制限なし」を選んで、ここに戻ります。
 Très gros	特大
 Tu as effacé ta copie sur le disque et plus rien n'est recopié ? Touche « Tout recommencer (j'ai effacé ma copie) » en bas de l'écran, puis relance tes fichiers ZIP.	ディスクのコピーを消したら何もコピーされなくなった？ 画面下の「すべてやり直す（コピーを消した）」をタップし、ZIP ファイルをもう一度実行してください。
 Tu avais un iPhone ? Tes photos iCloud sur une clé ou un disque	以前 iPhone を使っていた？ iCloud の写真を USB メモリかディスクへ
@@ -1188,6 +1198,7 @@ vieux mails	通の古いメール
 🔄 Analyser à nouveau	🔄 もう一度分析
 🔄 Chercher à nouveau	🔄 もう一度探す
 🔄 Tout recommencer (j'ai effacé ma copie)	🔄 すべてやり直す（コピーを消した）
+🔋 Vider les caches : si ton téléphone coupe le mode tout seul, un nouvel écran t'aide à le garder allumé, avec des boutons qui ouvrent les bons réglages.	🔋 キャッシュを消去：スマホが自動モードを切ってしまう場合、オンのままにするための新しい画面が役立ちます。必要な設定をボタンで開けます。
 🔍 Analyser ma boîte mail	🔍 メールボックスを分析
 🔍 Analyser mon téléphone	🔍 スマホを分析
 🔍 Chercher les mails avec pièces jointes	🔍 添付ファイル付きのメールを探す
